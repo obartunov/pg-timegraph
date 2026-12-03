@@ -1,0 +1,27 @@
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/bootstrap'
+/tmp/tg003-lab/tools/usr/bin/bison -Wno-deprecated  -d -o bootparse.c bootparse.y
+/tmp/tg003-lab/tools/usr/bin/flex   -o'bootscanner.c' bootscanner.l
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/bootstrap'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/parser'
+/tmp/tg003-lab/tools/usr/bin/flex -b -CF -p -p -o'scan.c' scan.l
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/parser'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/replication'
+/tmp/tg003-lab/tools/usr/bin/bison -Wno-deprecated  -d -o repl_gram.c repl_gram.y
+/tmp/tg003-lab/tools/usr/bin/flex   -o'repl_scanner.c' repl_scanner.l
+/tmp/tg003-lab/tools/usr/bin/bison -Wno-deprecated  -d -o syncrep_gram.c syncrep_gram.y
+/tmp/tg003-lab/tools/usr/bin/flex   -o'syncrep_scanner.c' syncrep_scanner.l
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/replication'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/utils/misc'
+/tmp/tg003-lab/tools/usr/bin/flex   -o'guc-file.c' guc-file.l
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/utils/misc'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/utils/adt'
+/tmp/tg003-lab/tools/usr/bin/flex -b -CF -p -p -o'jsonpath_scan.c' jsonpath_scan.l
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/backend/utils/adt'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/pl/plpgsql/src'
+/tmp/tg003-lab/tools/usr/bin/bison -Wno-deprecated  -d -o pl_gram.c pl_gram.y
+'/usr/bin/perl' -I ../../../../src/tools ../../../../src/tools/gen_keywordlist.pl --varname ReservedPLKeywords pl_reserved_kwlist.h
+'/usr/bin/perl' -I ../../../../src/tools ../../../../src/tools/gen_keywordlist.pl --varname UnreservedPLKeywords pl_unreserved_kwlist.h
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/pl/plpgsql/src'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/common'
+'/usr/bin/perl' -I ../../src/tools ../../src/tools/gen_keywordlist.pl --extern ../../src/include/parser/kwlist.h
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/common'

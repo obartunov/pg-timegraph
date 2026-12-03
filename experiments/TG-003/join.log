@@ -1,0 +1,20 @@
+{
+  "source_snapshot": "f03a0f8",
+  "binary_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+  "summary": {
+    "phase_associations": 56,
+    "kernel_dynamic_edges": 36,
+    "module_dynamic_edges": 36,
+    "transition_evidence": 36,
+    "wait_samples": 4
+  },
+  "compiled_function_symbols": 20280,
+  "dwarf_mappings": 3,
+  "limitations": [
+    "All runtime evidence from saved TG-002; no new query executed.",
+    "Symbols are a compiled inventory, not complete source-to-binary mapping.",
+    "Phase associations are not observed core function calls.",
+    "Module body is not native int4_sum.",
+    "Wait samples are not exact intervals or observed lock/EPQ function calls."
+  ]
+}

@@ -1,0 +1,17 @@
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/pl/plpgsql/src'
+'/usr/bin/perl' ./generate-plerrcodes.pl ../../../../src/backend/utils/errcodes.txt > plerrcodes.h
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/pl/plpgsql/src'
+make: Entering directory '/tmp/tg003-lab/pg-dev-kit/src/src/port'
+echo "#define PGBINDIR \"/tmp/pg-dev-kit/install/bin\"" >pg_config_paths.h
+echo "#define PGSHAREDIR \"/tmp/pg-dev-kit/install/share/postgresql\"" >>pg_config_paths.h
+echo "#define SYSCONFDIR \"/tmp/pg-dev-kit/install/etc/postgresql\"" >>pg_config_paths.h
+echo "#define INCLUDEDIR \"/tmp/pg-dev-kit/install/include\"" >>pg_config_paths.h
+echo "#define PKGINCLUDEDIR \"/tmp/pg-dev-kit/install/include/postgresql\"" >>pg_config_paths.h
+echo "#define INCLUDEDIRSERVER \"/tmp/pg-dev-kit/install/include/postgresql/server\"" >>pg_config_paths.h
+echo "#define LIBDIR \"/tmp/pg-dev-kit/install/lib\"" >>pg_config_paths.h
+echo "#define PKGLIBDIR \"/tmp/pg-dev-kit/install/lib/postgresql\"" >>pg_config_paths.h
+echo "#define LOCALEDIR \"/tmp/pg-dev-kit/install/share/locale\"" >>pg_config_paths.h
+echo "#define DOCDIR \"/tmp/pg-dev-kit/install/share/doc//postgresql\"" >>pg_config_paths.h
+echo "#define HTMLDIR \"/tmp/pg-dev-kit/install/share/doc//postgresql\"" >>pg_config_paths.h
+echo "#define MANDIR \"/tmp/pg-dev-kit/install/share/man\"" >>pg_config_paths.h
+make: Leaving directory '/tmp/tg003-lab/pg-dev-kit/src/src/port'
