@@ -1,0 +1,23 @@
+BEGIN
+CREATE EXTENSION
+CREATE EXTENSION
+CREATE TABLE
+INSERT 0 10000
+CREATE INDEX
+ANALYZE
+SET
+                     QUERY PLAN                     
+----------------------------------------------------
+ Bitmap Heap Scan on documents
+   Recheck Cond: (doc @> '{"group": 3}'::jsonb)
+   ->  Bitmap Index Scan on documents_doc_idx
+         Index Cond: (doc @> '{"group": 3}'::jsonb)
+(4 rows)
+
+DO
+ROLLBACK
+   result   
+------------
+ smoke PASS
+(1 row)
+

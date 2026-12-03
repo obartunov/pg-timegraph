@@ -1,0 +1,11 @@
+--- good.c
++++ mutant.c
+@@ -14,7 +14,7 @@
+ 	if (PG_ARGISNULL(1))
+ 	{
+ 		/* NULL value being aggregated, so return state unchanged */
+-		PG_RETURN_ARG(0);
++		PG_RETURN_INT64(0);
+ 	}
+ 
+ 	if (PG_ARGISNULL(0))

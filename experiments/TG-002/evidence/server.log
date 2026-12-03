@@ -1,0 +1,611 @@
+744 [] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+744 [] LOG:  listening on Unix socket "/tmp/timegraph-002-run/socket/.s.PGSQL.55483"
+749 [] LOG:  database system was shut down at 2026-12-03 04:27:34 UTC
+744 [] LOG:  database system is ready to accept connections
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":762,"query_id":-4303987545586959498,"phase":"planner","start_ns":305638900995,"end_ns":305639136011,"cpu_ns":236993,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":762,"query_id":-4303987545586959498,"phase":"executor_start","start_ns":305639158275,"end_ns":305639278503,"cpu_ns":120834,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":762,"query_id":-4303987545586959498,"phase":"executor_run","start_ns":305639286570,"end_ns":305639466319,"cpu_ns":180490,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":762,"query_id":-4303987545586959498,"phase":"executor_finish","start_ns":305639474026,"end_ns":305639474294,"cpu_ns":524,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":762,"query_id":-4303987545586959498,"phase":"executor_end","start_ns":305639477565,"end_ns":305639482719,"cpu_ns":5452,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":762,"query_id":8517773158593988417,"phase":"planner","start_ns":305639723884,"end_ns":305639734757,"cpu_ns":11288,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":762,"query_id":8517773158593988417,"phase":"executor_start","start_ns":305639741634,"end_ns":305639753043,"cpu_ns":11732,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":1,"ns":305639460111,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":2,"ns":305639460197,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":3,"ns":305639460257,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":4,"ns":305639460283,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":5,"ns":305639460350,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":6,"ns":305639460737,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":7,"ns":305639460764,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":8,"ns":305639460818,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":9,"ns":305639460844,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":true,"input":0,"result_null":false,"result":10}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":10,"ns":305639460901,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":11,"ns":305639461060,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":12,"ns":305639461086,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":13,"ns":305639461155,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":14,"ns":305639461179,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":false,"input":7,"result_null":false,"result":17}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":15,"ns":305639461217,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":16,"ns":305639461310,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":17,"ns":305639461335,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":18,"ns":305639461385,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":19,"ns":305639461410,"kind":"transition","function":"tg_step","state_null":false,"state":17,"input_null":false,"input":-2,"result_null":false,"result":15}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_EVENT {"pid":762,"seq":20,"ns":305639461433,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  TG_CAPTURE {"pid":762,"events":20,"dropped":0}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":762,"query_id":8517773158593988417,"phase":"executor_run","start_ns":305639756792,"end_ns":305641006180,"cpu_ns":1250146,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":762,"query_id":8517773158593988417,"phase":"executor_finish","start_ns":305641011029,"end_ns":305641011292,"cpu_ns":591,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+762 [good_mixed] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":762,"query_id":8517773158593988417,"phase":"executor_end","start_ns":305641014292,"end_ns":305641015854,"cpu_ns":1862,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+762 [good_mixed] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":764,"query_id":-4303987545586959498,"phase":"planner","start_ns":305647560996,"end_ns":305647743693,"cpu_ns":183930,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":764,"query_id":-4303987545586959498,"phase":"executor_start","start_ns":305647765122,"end_ns":305647879378,"cpu_ns":114903,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":764,"query_id":-4303987545586959498,"phase":"executor_run","start_ns":305647886985,"end_ns":305647939470,"cpu_ns":53076,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":764,"query_id":-4303987545586959498,"phase":"executor_finish","start_ns":305647944892,"end_ns":305647945017,"cpu_ns":369,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":764,"query_id":-4303987545586959498,"phase":"executor_end","start_ns":305647948193,"end_ns":305647952928,"cpu_ns":4993,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":764,"query_id":8517773158593988417,"phase":"planner","start_ns":305648529521,"end_ns":305648539942,"cpu_ns":10987,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":764,"query_id":8517773158593988417,"phase":"executor_start","start_ns":305648552572,"end_ns":305648565185,"cpu_ns":12919,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":1,"ns":305647934712,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":2,"ns":305647934773,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":3,"ns":305647934829,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":4,"ns":305647934854,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":5,"ns":305647934921,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":6,"ns":305647935243,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":7,"ns":305647935269,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":8,"ns":305647935344,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":9,"ns":305647935369,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":false,"input":7,"result_null":false,"result":17}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":10,"ns":305647935408,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":11,"ns":305647935478,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":12,"ns":305647935501,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":13,"ns":305647935551,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":14,"ns":305647935577,"kind":"transition","function":"tg_step","state_null":false,"state":17,"input_null":false,"input":-2,"result_null":false,"result":15}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_EVENT {"pid":764,"seq":15,"ns":305647935601,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  TG_CAPTURE {"pid":764,"events":15,"dropped":0}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":764,"query_id":8517773158593988417,"phase":"executor_run","start_ns":305648569623,"end_ns":305649575615,"cpu_ns":1006832,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":764,"query_id":8517773158593988417,"phase":"executor_finish","start_ns":305649580565,"end_ns":305649580806,"cpu_ns":531,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+764 [good_non_null] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":764,"query_id":8517773158593988417,"phase":"executor_end","start_ns":305649583677,"end_ns":305649585299,"cpu_ns":1929,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+764 [good_non_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":766,"query_id":-4303987545586959498,"phase":"planner","start_ns":305656307481,"end_ns":305656511519,"cpu_ns":204988,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":766,"query_id":-4303987545586959498,"phase":"executor_start","start_ns":305656532276,"end_ns":305656645776,"cpu_ns":114112,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":766,"query_id":-4303987545586959498,"phase":"executor_run","start_ns":305656653363,"end_ns":305656720811,"cpu_ns":68058,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":766,"query_id":-4303987545586959498,"phase":"executor_finish","start_ns":305656727088,"end_ns":305656727242,"cpu_ns":426,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":766,"query_id":-4303987545586959498,"phase":"executor_end","start_ns":305656730539,"end_ns":305656735439,"cpu_ns":5142,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":766,"query_id":8517773158593988417,"phase":"planner","start_ns":305657024495,"end_ns":305657034308,"cpu_ns":10203,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":766,"query_id":8517773158593988417,"phase":"executor_start","start_ns":305657042719,"end_ns":305657086575,"cpu_ns":44273,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":1,"ns":305656717212,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":2,"ns":305656717267,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":3,"ns":305656717336,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":4,"ns":305656717361,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":true,"input":0,"result_null":true,"result":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":5,"ns":305656717416,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":6,"ns":305656717724,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":7,"ns":305656717750,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":8,"ns":305656717775,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":9,"ns":305656717800,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":true,"input":0,"result_null":true,"result":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_EVENT {"pid":766,"seq":10,"ns":305656717825,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  TG_CAPTURE {"pid":766,"events":10,"dropped":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":766,"query_id":8517773158593988417,"phase":"executor_run","start_ns":305657091941,"end_ns":305657675432,"cpu_ns":584130,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":766,"query_id":8517773158593988417,"phase":"executor_finish","start_ns":305657685353,"end_ns":305657685595,"cpu_ns":509,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+766 [good_all_null] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":766,"query_id":8517773158593988417,"phase":"executor_end","start_ns":305657688813,"end_ns":305657690232,"cpu_ns":1717,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+766 [good_all_null] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":773,"query_id":-4808854367821736781,"phase":"planner","start_ns":305733710297,"end_ns":305733888039,"cpu_ns":178914,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":773,"query_id":-4808854367821736781,"phase":"executor_start","start_ns":305733909850,"end_ns":305734018828,"cpu_ns":109566,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":773,"query_id":-4808854367821736781,"phase":"executor_run","start_ns":305734026812,"end_ns":305734120430,"cpu_ns":94255,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":773,"query_id":-4808854367821736781,"phase":"executor_finish","start_ns":305734127105,"end_ns":305734127299,"cpu_ns":446,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":773,"query_id":-4808854367821736781,"phase":"executor_end","start_ns":305734130676,"end_ns":305734135559,"cpu_ns":5144,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='mixed';
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":773,"query_id":4077424789132057998,"phase":"planner","start_ns":305734335241,"end_ns":305734344873,"cpu_ns":10163,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":773,"query_id":4077424789132057998,"phase":"executor_start","start_ns":305734352059,"end_ns":305734362223,"cpu_ns":10470,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":1,"ns":305734114828,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":2,"ns":305734114880,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":3,"ns":305734114934,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":4,"ns":305734114960,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":5,"ns":305734115026,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":6,"ns":305734115375,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":7,"ns":305734115401,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":8,"ns":305734115460,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":9,"ns":305734115486,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":true,"input":0,"result_null":false,"result":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":10,"ns":305734115534,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":11,"ns":305734115668,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":12,"ns":305734115694,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":13,"ns":305734115769,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":14,"ns":305734115795,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":false,"input":7,"result_null":false,"result":7}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":15,"ns":305734115842,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":16,"ns":305734115934,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":17,"ns":305734115960,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":18,"ns":305734116011,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":19,"ns":305734116038,"kind":"transition","function":"tg_step","state_null":false,"state":7,"input_null":false,"input":-2,"result_null":false,"result":5}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_EVENT {"pid":773,"seq":20,"ns":305734116066,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  TG_CAPTURE {"pid":773,"events":20,"dropped":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":773,"query_id":4077424789132057998,"phase":"executor_run","start_ns":305734370564,"end_ns":305735518999,"cpu_ns":1149236,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":773,"query_id":4077424789132057998,"phase":"executor_finish","start_ns":305735523965,"end_ns":305735541855,"cpu_ns":18215,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+773 [mutant_mixed] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":773,"query_id":4077424789132057998,"phase":"executor_end","start_ns":305735545808,"end_ns":305735547357,"cpu_ns":1778,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+773 [mutant_mixed] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":775,"query_id":-4808854367821736781,"phase":"planner","start_ns":305741704046,"end_ns":305741902092,"cpu_ns":199267,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":775,"query_id":-4808854367821736781,"phase":"executor_start","start_ns":305741923624,"end_ns":305742032792,"cpu_ns":109807,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":775,"query_id":-4808854367821736781,"phase":"executor_run","start_ns":305742039952,"end_ns":305742341368,"cpu_ns":302219,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":775,"query_id":-4808854367821736781,"phase":"executor_finish","start_ns":305742349570,"end_ns":305742349732,"cpu_ns":428,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":775,"query_id":-4808854367821736781,"phase":"executor_end","start_ns":305742358090,"end_ns":305742363285,"cpu_ns":5433,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='non_null';
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":775,"query_id":4077424789132057998,"phase":"planner","start_ns":305742552188,"end_ns":305742561871,"cpu_ns":10085,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":775,"query_id":4077424789132057998,"phase":"executor_start","start_ns":305742567673,"end_ns":305742579687,"cpu_ns":12328,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":1,"ns":305742335669,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":2,"ns":305742335747,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":3,"ns":305742335789,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":4,"ns":305742335832,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":5,"ns":305742335902,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":6,"ns":305742336251,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":7,"ns":305742336278,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":8,"ns":305742336352,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":9,"ns":305742336378,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":false,"input":7,"result_null":false,"result":17}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":10,"ns":305742336415,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":11,"ns":305742336516,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":12,"ns":305742336542,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":13,"ns":305742336595,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":14,"ns":305742336622,"kind":"transition","function":"tg_step","state_null":false,"state":17,"input_null":false,"input":-2,"result_null":false,"result":15}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_EVENT {"pid":775,"seq":15,"ns":305742336649,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  TG_CAPTURE {"pid":775,"events":15,"dropped":0}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":775,"query_id":4077424789132057998,"phase":"executor_run","start_ns":305742582906,"end_ns":305743356158,"cpu_ns":773685,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":775,"query_id":4077424789132057998,"phase":"executor_finish","start_ns":305743360087,"end_ns":305743360231,"cpu_ns":454,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+775 [mutant_non_null] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":775,"query_id":4077424789132057998,"phase":"executor_end","start_ns":305743362843,"end_ns":305743364098,"cpu_ns":1471,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+775 [mutant_non_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":777,"query_id":-4808854367821736781,"phase":"planner","start_ns":305751528107,"end_ns":305751793508,"cpu_ns":266718,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":777,"query_id":-4808854367821736781,"phase":"executor_start","start_ns":305751814321,"end_ns":305751924385,"cpu_ns":110716,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":777,"query_id":-4808854367821736781,"phase":"executor_run","start_ns":305751932664,"end_ns":305751984905,"cpu_ns":52976,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":777,"query_id":-4808854367821736781,"phase":"executor_finish","start_ns":305751997571,"end_ns":305751997777,"cpu_ns":566,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":777,"query_id":-4808854367821736781,"phase":"executor_end","start_ns":305752050884,"end_ns":305752168438,"cpu_ns":118958,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='all_null';
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":777,"query_id":4077424789132057998,"phase":"planner","start_ns":305752484792,"end_ns":305752494696,"cpu_ns":10358,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":777,"query_id":4077424789132057998,"phase":"executor_start","start_ns":305752503126,"end_ns":305752516172,"cpu_ns":13435,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":1,"ns":305751977496,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":2,"ns":305751977548,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":3,"ns":305751977622,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":4,"ns":305751977648,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":true,"input":0,"result_null":false,"result":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":5,"ns":305751977703,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":6,"ns":305751978021,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":7,"ns":305751978047,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":8,"ns":305751978072,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":9,"ns":305751978097,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":true,"input":0,"result_null":false,"result":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_EVENT {"pid":777,"seq":10,"ns":305751978145,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  TG_CAPTURE {"pid":777,"events":10,"dropped":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":777,"query_id":4077424789132057998,"phase":"executor_run","start_ns":305752519999,"end_ns":305753131697,"cpu_ns":612174,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":777,"query_id":4077424789132057998,"phase":"executor_finish","start_ns":305753135989,"end_ns":305753136144,"cpu_ns":415,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+777 [mutant_all_null] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":777,"query_id":4077424789132057998,"phase":"executor_end","start_ns":305753139113,"end_ns":305753140447,"cpu_ns":1574,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+777 [mutant_all_null] STATEMENT:  SELECT tg_flush();
+851 [tg_lock_plain] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":851,"query_id":-4465995160188935281,"phase":"planner","start_ns":355180116492,"end_ns":355180511520,"cpu_ns":396198,"clock_ok":true,"rows":-1,"shared_hits":60,"shared_reads":1,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+851 [tg_lock_plain] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+851 [tg_lock_plain] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":851,"query_id":-4465995160188935281,"phase":"executor_start","start_ns":355180554598,"end_ns":355180745664,"cpu_ns":191596,"clock_ok":true,"rows":-1,"shared_hits":2,"shared_reads":2,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+851 [tg_lock_plain] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+851 [tg_lock_plain] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":851,"query_id":-4465995160188935281,"phase":"executor_run","start_ns":355180751864,"end_ns":355180814682,"cpu_ns":63167,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":1,"wal_fpi":0,"wal_bytes":71}
+851 [tg_lock_plain] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+851 [tg_lock_plain] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":851,"query_id":-4465995160188935281,"phase":"executor_finish","start_ns":355180819696,"end_ns":355180819911,"cpu_ns":436,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+851 [tg_lock_plain] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+851 [tg_lock_plain] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":851,"query_id":-4465995160188935281,"phase":"executor_end","start_ns":355180827552,"end_ns":355180838577,"cpu_ns":11283,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+851 [tg_lock_plain] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+860 [tg_lock_waiter] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":860,"query_id":-4465995160188935281,"phase":"planner","start_ns":355219965988,"end_ns":355220659516,"cpu_ns":695495,"clock_ok":true,"rows":-1,"shared_hits":61,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+860 [tg_lock_waiter] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+860 [tg_lock_waiter] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":860,"query_id":-4465995160188935281,"phase":"executor_start","start_ns":355220688629,"end_ns":355221368555,"cpu_ns":680704,"clock_ok":true,"rows":-1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+860 [tg_lock_waiter] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+860 [tg_lock_waiter] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":860,"query_id":-4465995160188935281,"phase":"executor_run","start_ns":355221378559,"end_ns":355351824089,"cpu_ns":397495,"clock_ok":true,"rows":0,"shared_hits":7,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":1,"wal_fpi":0,"wal_bytes":54}
+860 [tg_lock_waiter] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+860 [tg_lock_waiter] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":860,"query_id":-4465995160188935281,"phase":"executor_finish","start_ns":355351865062,"end_ns":355351865708,"cpu_ns":1238,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+860 [tg_lock_waiter] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+860 [tg_lock_waiter] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":860,"query_id":-4465995160188935281,"phase":"executor_end","start_ns":355351870061,"end_ns":355351942988,"cpu_ns":73253,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+860 [tg_lock_waiter] STATEMENT:  LOAD '/mnt/data/timegraph-002/pgtracekg.so'; UPDATE tg_lock SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance;
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":1007,"query_id":-4303987545586959498,"phase":"planner","start_ns":546235900095,"end_ns":546237157850,"cpu_ns":1260272,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":1007,"query_id":-4303987545586959498,"phase":"executor_start","start_ns":546237189106,"end_ns":546237464764,"cpu_ns":276382,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":1007,"query_id":-4303987545586959498,"phase":"executor_run","start_ns":546237491725,"end_ns":546237844106,"cpu_ns":353066,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":1007,"query_id":-4303987545586959498,"phase":"executor_finish","start_ns":546237852132,"end_ns":546237852288,"cpu_ns":428,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":1007,"query_id":-4303987545586959498,"phase":"executor_end","start_ns":546237855648,"end_ns":546237861740,"cpu_ns":6430,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":1007,"query_id":8517773158593988417,"phase":"planner","start_ns":546238158366,"end_ns":546238172013,"cpu_ns":14117,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":1007,"query_id":8517773158593988417,"phase":"executor_start","start_ns":546238179312,"end_ns":546238192421,"cpu_ns":13408,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":1,"ns":546237837358,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":2,"ns":546237837435,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":3,"ns":546237837480,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":4,"ns":546237837525,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":5,"ns":546237837592,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":6,"ns":546237837975,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":7,"ns":546237838001,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":8,"ns":546237838058,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":9,"ns":546237838084,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":true,"input":0,"result_null":false,"result":10}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":10,"ns":546237838135,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":11,"ns":546237838276,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":12,"ns":546237838302,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":13,"ns":546237838370,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":14,"ns":546237838395,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":false,"input":-10,"result_null":false,"result":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":15,"ns":546237838432,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":16,"ns":546237838544,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":17,"ns":546237838570,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":18,"ns":546237838595,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":19,"ns":546237838619,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":true,"input":0,"result_null":false,"result":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":20,"ns":546237838657,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":21,"ns":546237838761,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":22,"ns":546237838786,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":23,"ns":546237838838,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":24,"ns":546237838865,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":false,"input":7,"result_null":false,"result":7}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_EVENT {"pid":1007,"seq":25,"ns":546237838892,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  TG_CAPTURE {"pid":1007,"events":25,"dropped":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":1007,"query_id":8517773158593988417,"phase":"executor_run","start_ns":546238196442,"end_ns":546239536261,"cpu_ns":1340513,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":1007,"query_id":8517773158593988417,"phase":"executor_finish","start_ns":546239541472,"end_ns":546239541681,"cpu_ns":438,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1007 [good_masked] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":1007,"query_id":8517773158593988417,"phase":"executor_end","start_ns":546239544254,"end_ns":546239546011,"cpu_ns":2067,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1007 [good_masked] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":1009,"query_id":-4303987545586959498,"phase":"planner","start_ns":546247770610,"end_ns":546248229710,"cpu_ns":460971,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":1009,"query_id":-4303987545586959498,"phase":"executor_start","start_ns":546248256995,"end_ns":546248558300,"cpu_ns":301988,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":1009,"query_id":-4303987545586959498,"phase":"executor_run","start_ns":546248567753,"end_ns":546248905046,"cpu_ns":338071,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":1009,"query_id":-4303987545586959498,"phase":"executor_finish","start_ns":546248912929,"end_ns":546248913085,"cpu_ns":442,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":1009,"query_id":-4303987545586959498,"phase":"executor_end","start_ns":546248937034,"end_ns":546248942440,"cpu_ns":5696,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":1009,"query_id":8517773158593988417,"phase":"planner","start_ns":546249201968,"end_ns":546249213586,"cpu_ns":12100,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":1009,"query_id":8517773158593988417,"phase":"executor_start","start_ns":546249220487,"end_ns":546249234106,"cpu_ns":13904,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":1,"ns":546248899331,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":2,"ns":546248899417,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":3,"ns":546248899476,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":4,"ns":546248899502,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":5,"ns":546248899569,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":6,"ns":546248899879,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":7,"ns":546248899906,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":8,"ns":546248899981,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":9,"ns":546248900007,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":false,"input":-10,"result_null":false,"result":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":10,"ns":546248900057,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":11,"ns":546248900281,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":12,"ns":546248900307,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":13,"ns":546248900348,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":14,"ns":546248900374,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":true,"input":0,"result_null":false,"result":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":15,"ns":546248900421,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":16,"ns":546248900568,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":17,"ns":546248900595,"kind":"enter","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":18,"ns":546248900639,"kind":"exit","function":"tg_step_body","caller_module":"good.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":19,"ns":546248900663,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":false,"input":7,"result_null":false,"result":7}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_EVENT {"pid":1009,"seq":20,"ns":546248900688,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_good [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  TG_CAPTURE {"pid":1009,"events":20,"dropped":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":1009,"query_id":8517773158593988417,"phase":"executor_run","start_ns":546249238279,"end_ns":546250745097,"cpu_ns":1508447,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":1009,"query_id":8517773158593988417,"phase":"executor_finish","start_ns":546250752507,"end_ns":546250752798,"cpu_ns":571,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1009 [good_same_state] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":1009,"query_id":8517773158593988417,"phase":"executor_end","start_ns":546250755979,"end_ns":546250757979,"cpu_ns":2453,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1009 [good_same_state] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":1013,"query_id":-4808854367821736781,"phase":"planner","start_ns":546268453108,"end_ns":546269107332,"cpu_ns":655639,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":1013,"query_id":-4808854367821736781,"phase":"executor_start","start_ns":546269135469,"end_ns":546269261127,"cpu_ns":126260,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":1013,"query_id":-4808854367821736781,"phase":"executor_run","start_ns":546269268402,"end_ns":546269333997,"cpu_ns":66160,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":1013,"query_id":-4808854367821736781,"phase":"executor_finish","start_ns":546269339090,"end_ns":546269339218,"cpu_ns":388,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":1013,"query_id":-4808854367821736781,"phase":"executor_end","start_ns":546269342581,"end_ns":546269347499,"cpu_ns":5144,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='masked';
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":1013,"query_id":4077424789132057998,"phase":"planner","start_ns":546269610211,"end_ns":546269620979,"cpu_ns":11231,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":1013,"query_id":4077424789132057998,"phase":"executor_start","start_ns":546269628677,"end_ns":546269639722,"cpu_ns":11330,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":1,"ns":546269328562,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":2,"ns":546269328658,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":3,"ns":546269328715,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":4,"ns":546269328742,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":5,"ns":546269328809,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":6,"ns":546269329187,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":7,"ns":546269329212,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":8,"ns":546269329270,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":9,"ns":546269329295,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":true,"input":0,"result_null":false,"result":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":10,"ns":546269329352,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":11,"ns":546269329510,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":12,"ns":546269329536,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":13,"ns":546269329613,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":14,"ns":546269329639,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":false,"input":-10,"result_null":false,"result":-10}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":15,"ns":546269329681,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":16,"ns":546269329776,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":17,"ns":546269329801,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":18,"ns":546269329825,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":19,"ns":546269329850,"kind":"transition","function":"tg_step","state_null":false,"state":-10,"input_null":true,"input":0,"result_null":false,"result":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":20,"ns":546269329876,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":21,"ns":546269329992,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":22,"ns":546269330018,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":23,"ns":546269330067,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":24,"ns":546269330092,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":false,"input":7,"result_null":false,"result":7}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_EVENT {"pid":1013,"seq":25,"ns":546269330117,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  TG_CAPTURE {"pid":1013,"events":25,"dropped":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":1013,"query_id":4077424789132057998,"phase":"executor_run","start_ns":546269643324,"end_ns":546270806317,"cpu_ns":1163436,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":1013,"query_id":4077424789132057998,"phase":"executor_finish","start_ns":546270810659,"end_ns":546270810814,"cpu_ns":413,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1013 [mutant_masked] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":1013,"query_id":4077424789132057998,"phase":"executor_end","start_ns":546270813580,"end_ns":546270814931,"cpu_ns":1654,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1013 [mutant_masked] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":1,"parent_id":0,"backend_pid":1015,"query_id":-4808854367821736781,"phase":"planner","start_ns":546277252458,"end_ns":546277581612,"cpu_ns":330746,"clock_ok":true,"rows":-1,"shared_hits":50,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":2,"parent_id":0,"backend_pid":1015,"query_id":-4808854367821736781,"phase":"executor_start","start_ns":546277605464,"end_ns":546277805563,"cpu_ns":200826,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":3,"parent_id":0,"backend_pid":1015,"query_id":-4808854367821736781,"phase":"executor_run","start_ns":546277814977,"end_ns":546277878853,"cpu_ns":64499,"clock_ok":true,"rows":1,"shared_hits":4,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":4,"parent_id":0,"backend_pid":1015,"query_id":-4808854367821736781,"phase":"executor_finish","start_ns":546277890128,"end_ns":546277890313,"cpu_ns":457,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":5,"parent_id":0,"backend_pid":1015,"query_id":-4808854367821736781,"phase":"executor_end","start_ns":546277893753,"end_ns":546277898647,"cpu_ns":5131,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT sum(v ORDER BY n),tg_sum(v ORDER BY n) FROM fixture WHERE case_id='same_state';
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":6,"parent_id":0,"backend_pid":1015,"query_id":4077424789132057998,"phase":"planner","start_ns":546278183224,"end_ns":546278192931,"cpu_ns":10195,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":7,"parent_id":0,"backend_pid":1015,"query_id":4077424789132057998,"phase":"executor_start","start_ns":546278200093,"end_ns":546278210676,"cpu_ns":10889,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":1,"ns":546277873597,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":2,"ns":546277873662,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":3,"ns":546277873705,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":4,"ns":546277873731,"kind":"transition","function":"tg_step","state_null":true,"state":0,"input_null":false,"input":10,"result_null":false,"result":10}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":5,"ns":546277873799,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":6,"ns":546277874102,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":7,"ns":546277874127,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":8,"ns":546277874203,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":9,"ns":546277874228,"kind":"transition","function":"tg_step","state_null":false,"state":10,"input_null":false,"input":-10,"result_null":false,"result":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":10,"ns":546277874254,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":11,"ns":546277874472,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":12,"ns":546277874497,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":13,"ns":546277874544,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":14,"ns":546277874568,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":true,"input":0,"result_null":false,"result":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":15,"ns":546277874617,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":16,"ns":546277874754,"kind":"enter","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":17,"ns":546277874779,"kind":"enter","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":18,"ns":546277874823,"kind":"exit","function":"tg_step_body","caller_module":"mutant.so","caller_symbol":"tg_step","caller_return_offset":4915}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":19,"ns":546277874847,"kind":"transition","function":"tg_step","state_null":false,"state":0,"input_null":false,"input":7,"result_null":false,"result":7}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_EVENT {"pid":1015,"seq":20,"ns":546277874884,"kind":"exit","function":"tg_step","caller_module":"postgres: oai tg_mutant [local] SELECT","caller_symbol":"unknown","caller_return_offset":3744366}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  TG_CAPTURE {"pid":1015,"events":20,"dropped":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":8,"parent_id":0,"backend_pid":1015,"query_id":4077424789132057998,"phase":"executor_run","start_ns":546278214341,"end_ns":546279236036,"cpu_ns":1022337,"clock_ok":true,"rows":1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":9,"parent_id":0,"backend_pid":1015,"query_id":4077424789132057998,"phase":"executor_finish","start_ns":546279240489,"end_ns":546279240663,"cpu_ns":442,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+1015 [mutant_same_state] LOG:  PGTRACEKG {"span_id":10,"parent_id":0,"backend_pid":1015,"query_id":4077424789132057998,"phase":"executor_end","start_ns":546279247367,"end_ns":546279248826,"cpu_ns":1773,"clock_ok":true,"rows":-1,"shared_hits":0,"shared_reads":0,"shared_dirtied":0,"shared_written":0,"temp_reads":0,"temp_writes":0,"wal_records":0,"wal_fpi":0,"wal_bytes":0}
+1015 [mutant_same_state] STATEMENT:  SELECT tg_flush();
+744 [] LOG:  received fast shutdown request
+744 [] LOG:  aborting any active transactions
+744 [] LOG:  background worker "logical replication launcher" (PID 751) exited with exit code 1
+747 [] LOG:  shutting down
+747 [] LOG:  checkpoint starting: shutdown fast
+747 [] LOG:  checkpoint complete: shutdown fast: wrote 2083 buffers (12.7%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.108 s, sync=0.292 s, total=0.409 s; sync files=690, longest=0.005 s, average=0.001 s; distance=10130 kB, estimate=10130 kB; lsn=0/02154AE8, redo lsn=0/02154AE8
+744 [] LOG:  database system is shut down

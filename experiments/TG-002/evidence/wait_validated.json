@@ -1,0 +1,225 @@
+{
+  "plain_run": {
+    "span_id": 3,
+    "parent_id": 0,
+    "backend_pid": 851,
+    "query_id": -4465995160188935281,
+    "phase": "executor_run",
+    "start_ns": 355180751864,
+    "end_ns": 355180814682,
+    "cpu_ns": 63167,
+    "clock_ok": true,
+    "rows": 1,
+    "shared_hits": 4,
+    "shared_reads": 0,
+    "shared_dirtied": 0,
+    "shared_written": 0,
+    "temp_reads": 0,
+    "temp_writes": 0,
+    "wal_records": 1,
+    "wal_fpi": 0,
+    "wal_bytes": 71,
+    "raw_line": 321
+  },
+  "contended_run": {
+    "span_id": 3,
+    "parent_id": 0,
+    "backend_pid": 860,
+    "query_id": -4465995160188935281,
+    "phase": "executor_run",
+    "start_ns": 355221378559,
+    "end_ns": 355351824089,
+    "cpu_ns": 397495,
+    "clock_ok": true,
+    "rows": 0,
+    "shared_hits": 7,
+    "shared_reads": 0,
+    "shared_dirtied": 0,
+    "shared_written": 0,
+    "temp_reads": 0,
+    "temp_writes": 0,
+    "wal_records": 1,
+    "wal_fpi": 0,
+    "wal_bytes": 54,
+    "raw_line": 331
+  },
+  "observed_blocker_pid": 857,
+  "wait_samples": [
+    {
+      "start_ns": 355233553342,
+      "end_ns": 355242372569,
+      "observation": {
+        "pid": 860,
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "blockers": [
+          857
+        ],
+        "locks": [
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ShareLock",
+            "granted": false
+          },
+          {
+            "type": "tuple",
+            "xid": null,
+            "relation": "16622",
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "681",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          }
+        ]
+      }
+    },
+    {
+      "start_ns": 355267493467,
+      "end_ns": 355278622251,
+      "observation": {
+        "pid": 860,
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "blockers": [
+          857
+        ],
+        "locks": [
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ShareLock",
+            "granted": false
+          },
+          {
+            "type": "tuple",
+            "xid": null,
+            "relation": "16622",
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "681",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          }
+        ]
+      }
+    },
+    {
+      "start_ns": 355303745484,
+      "end_ns": 355316319470,
+      "observation": {
+        "pid": 860,
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "blockers": [
+          857
+        ],
+        "locks": [
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ShareLock",
+            "granted": false
+          },
+          {
+            "type": "tuple",
+            "xid": null,
+            "relation": "16622",
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "681",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          }
+        ]
+      }
+    },
+    {
+      "start_ns": 355341432157,
+      "end_ns": 355349840043,
+      "observation": {
+        "pid": 860,
+        "state": "active",
+        "wait_type": "Lock",
+        "wait_event": "transactionid",
+        "blockers": [
+          857
+        ],
+        "locks": [
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ShareLock",
+            "granted": false
+          },
+          {
+            "type": "tuple",
+            "xid": null,
+            "relation": "16622",
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "681",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          },
+          {
+            "type": "transactionid",
+            "xid": "680",
+            "relation": null,
+            "mode": "ExclusiveLock",
+            "granted": true
+          }
+        ]
+      }
+    }
+  ],
+  "first_last_observation_separation_min_ns": 99059588,
+  "scope": "observations at sampled points; no proof of continuous wait between them",
+  "oracle": "initial balance=90, plain returns100, conflicting committed value100 fails predicate; final100",
+  "epq": "inferred, not directly observed"
+}

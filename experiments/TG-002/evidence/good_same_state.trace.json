@@ -1,0 +1,250 @@
+{
+  "traceEvents": [
+    {
+      "name": "planner",
+      "cat": "phase",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 1,
+      "ts": 0.0,
+      "dur": 459.1,
+      "args": {
+        "query_id": "-4303987545586959498",
+        "raw_line": 409
+      }
+    },
+    {
+      "name": "executor_start",
+      "cat": "phase",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 1,
+      "ts": 486.385,
+      "dur": 301.305,
+      "args": {
+        "query_id": "-4303987545586959498",
+        "raw_line": 411
+      }
+    },
+    {
+      "name": "executor_run",
+      "cat": "phase",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 1,
+      "ts": 797.143,
+      "dur": 337.293,
+      "args": {
+        "query_id": "-4303987545586959498",
+        "raw_line": 413
+      }
+    },
+    {
+      "name": "executor_finish",
+      "cat": "phase",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 1,
+      "ts": 1142.319,
+      "dur": 0.156,
+      "args": {
+        "query_id": "-4303987545586959498",
+        "raw_line": 415
+      }
+    },
+    {
+      "name": "executor_end",
+      "cat": "phase",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 1,
+      "ts": 1166.424,
+      "dur": 5.406,
+      "args": {
+        "query_id": "-4303987545586959498",
+        "raw_line": 417
+      }
+    },
+    {
+      "name": "tg_step_body",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1128.807,
+      "dur": 0.059,
+      "args": {
+        "seq": 2,
+        "raw_line": 425
+      }
+    },
+    {
+      "name": "transition",
+      "cat": "semantic",
+      "ph": "i",
+      "s": "t",
+      "pid": 1009,
+      "tid": 3,
+      "ts": 1128.892,
+      "args": {
+        "seq": 4,
+        "state_null": true,
+        "state": 0,
+        "input_null": false,
+        "input": 10,
+        "result_null": false,
+        "result": 10,
+        "raw_line": 429
+      }
+    },
+    {
+      "name": "tg_step",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1128.721,
+      "dur": 0.238,
+      "args": {
+        "seq": 1,
+        "raw_line": 423
+      }
+    },
+    {
+      "name": "tg_step_body",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1129.296,
+      "dur": 0.075,
+      "args": {
+        "seq": 7,
+        "raw_line": 435
+      }
+    },
+    {
+      "name": "transition",
+      "cat": "semantic",
+      "ph": "i",
+      "s": "t",
+      "pid": 1009,
+      "tid": 3,
+      "ts": 1129.397,
+      "args": {
+        "seq": 9,
+        "state_null": false,
+        "state": 10,
+        "input_null": false,
+        "input": -10,
+        "result_null": false,
+        "result": 0,
+        "raw_line": 439
+      }
+    },
+    {
+      "name": "tg_step",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1129.269,
+      "dur": 0.178,
+      "args": {
+        "seq": 6,
+        "raw_line": 433
+      }
+    },
+    {
+      "name": "tg_step_body",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1129.697,
+      "dur": 0.041,
+      "args": {
+        "seq": 12,
+        "raw_line": 445
+      }
+    },
+    {
+      "name": "transition",
+      "cat": "semantic",
+      "ph": "i",
+      "s": "t",
+      "pid": 1009,
+      "tid": 3,
+      "ts": 1129.764,
+      "args": {
+        "seq": 14,
+        "state_null": false,
+        "state": 0,
+        "input_null": true,
+        "input": 0,
+        "result_null": false,
+        "result": 0,
+        "raw_line": 449
+      }
+    },
+    {
+      "name": "tg_step",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1129.671,
+      "dur": 0.14,
+      "args": {
+        "seq": 11,
+        "raw_line": 443
+      }
+    },
+    {
+      "name": "tg_step_body",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1129.985,
+      "dur": 0.044,
+      "args": {
+        "seq": 17,
+        "raw_line": 455
+      }
+    },
+    {
+      "name": "transition",
+      "cat": "semantic",
+      "ph": "i",
+      "s": "t",
+      "pid": 1009,
+      "tid": 3,
+      "ts": 1130.053,
+      "args": {
+        "seq": 19,
+        "state_null": false,
+        "state": 0,
+        "input_null": false,
+        "input": 7,
+        "result_null": false,
+        "result": 7,
+        "raw_line": 459
+      }
+    },
+    {
+      "name": "tg_step",
+      "cat": "function",
+      "ph": "X",
+      "pid": 1009,
+      "tid": 2,
+      "ts": 1129.958,
+      "dur": 0.12,
+      "args": {
+        "seq": 16,
+        "raw_line": 453
+      }
+    }
+  ],
+  "displayTimeUnit": "ns"
+}
