@@ -1,0 +1,38 @@
+Timing is on.
+SET
+Time: 0.220 ms
+DROP INDEX
+Time: 8.790 ms
+ total_bytes 
+-------------
+   227844096
+(1 row)
+
+Time: 2.005 ms
+CREATE TABLE
+Time: 5.994 ms
+DO
+Time: 80.355 ms
+  scope  | probes | median_us | p95_us 
+---------+--------+-----------+--------
+ all     |    300 |      73.0 |   97.1
+ version |    300 |      12.0 |   19.0
+(2 rows)
+
+Time: 2.399 ms
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=9.01..9.02 rows=1 width=16) (actual rows=1.00 loops=1)
+   Buffers: shared hit=3 read=1
+   ->  Index Only Scan using members_fvt on members  (cost=0.43..8.89 rows=23 width=4) (actual rows=26.00 loops=1)
+         Index Cond: ((f = 127) AND (v = 105))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=3 read=1
+ Planning Time: 0.039 ms
+ Execution Time: 0.289 ms
+(9 rows)
+
+Time: 0.627 ms
+COPY 600
+Time: 0.314 ms

@@ -1,0 +1,37 @@
+Timing is on.
+CREATE SCHEMA
+Time: 1.148 ms
+SET
+Time: 0.101 ms
+CREATE TABLE
+Time: 2.678 ms
+INSERT 0 3000000
+Time: 3362.447 ms (00:03.362)
+ raw_postings | unique_postings 
+--------------+-----------------
+      3000000 |         2999250
+(1 row)
+
+Time: 16811.095 ms (00:16.811)
+SELECT 2999250
+Time: 3401.961 ms (00:03.402)
+DROP TABLE
+Time: 9.631 ms
+CREATE INDEX
+Time: 1772.387 ms (00:01.772)
+CREATE INDEX
+Time: 2428.920 ms (00:02.429)
+VACUUM
+Time: 426.970 ms
+COPY 2999250
+Time: 844.162 ms
+CREATE TABLE
+Time: 7.190 ms
+INSERT 0 1000000
+Time: 2609.602 ms (00:02.610)
+CREATE INDEX
+Time: 581.125 ms
+VACUUM
+Time: 113.147 ms
+CREATE TABLE
+Time: 1.523 ms

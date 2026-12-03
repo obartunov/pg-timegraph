@@ -1,0 +1,94 @@
+Timing is on.
+SET
+Time: 0.186 ms
+    relname    |   bytes   | total_bytes 
+---------------+-----------+-------------
+ arr           |  76562432 |    89440256
+ arr_gin       |  12820480 |    12820480
+ composite     |  84459520 |   118292480
+ composite_gin |  33775616 |    33775616
+ members       | 133169152 |   322461696
+ members_fvt   |  94617600 |    94617600
+ members_vft   |  94617600 |    94617600
+(7 rows)
+
+Time: 1.639 ms
+COPY 7
+Time: 0.355 ms
+CREATE TABLE
+Time: 1.895 ms
+DO
+Time: 1893.634 ms (00:01.894)
+DO
+Time: 466.535 ms
+           oracle           
+----------------------------
+ SQL EXACT SET ORACLES PASS
+(1 row)
+
+Time: 0.154 ms
+    method     |  scope  | probes | median_us | p95_us 
+---------------+---------+--------+-----------+--------
+ btree         | all     |    300 |      92.0 |  157.1
+ btree         | version |    300 |      34.0 |   70.1
+ gin_composite | all     |    300 |    1659.5 | 2336.0
+ gin_composite | version |    300 |     202.0 |  293.3
+ gin_terms     | all     |    300 |    1565.5 | 2099.3
+ gin_terms     | version |    300 |     371.5 |  507.9
+(6 rows)
+
+Time: 2.810 ms
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=9.01..9.02 rows=1 width=16) (actual rows=1.00 loops=1)
+   Buffers: shared hit=2 read=2
+   ->  Index Only Scan using members_vft on members  (cost=0.43..8.89 rows=23 width=4) (actual rows=26.00 loops=1)
+         Index Cond: ((v = 105) AND (f = 127))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=2 read=2
+ Planning Time: 0.040 ms
+ Execution Time: 0.034 ms
+(9 rows)
+
+Time: 0.299 ms
+                                                QUERY PLAN                                                
+----------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=80.85..80.86 rows=1 width=16) (actual rows=1.00 loops=1)
+   Buffers: shared hit=35 read=7
+   ->  Bitmap Heap Scan on arr  (cost=30.08..80.79 rows=13 width=4) (actual rows=26.00 loops=1)
+         Recheck Cond: (features @> '{127,4101}'::integer[])
+         Heap Blocks: exact=25
+         Buffers: shared hit=35 read=7
+         ->  Bitmap Index Scan on arr_gin  (cost=0.00..30.08 rows=13 width=0) (actual rows=26.00 loops=1)
+               Index Cond: (features @> '{127,4101}'::integer[])
+               Index Searches: 1
+               Buffers: shared hit=16 read=1
+ Planning:
+   Buffers: shared hit=1
+ Planning Time: 0.037 ms
+ Execution Time: 0.397 ms
+(14 rows)
+
+Time: 0.601 ms
+                                                   QUERY PLAN                                                    
+-----------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=1418.19..1418.20 rows=1 width=16) (actual rows=1.00 loops=1)
+   Buffers: shared hit=24 read=5
+   ->  Bitmap Heap Scan on composite  (cost=19.28..1416.11 rows=417 width=4) (actual rows=26.00 loops=1)
+         Recheck Cond: (features @> '{24703}'::integer[])
+         Heap Blocks: exact=25
+         Buffers: shared hit=24 read=5
+         ->  Bitmap Index Scan on composite_gin  (cost=0.00..19.18 rows=417 width=0) (actual rows=26.00 loops=1)
+               Index Cond: (features @> '{24703}'::integer[])
+               Index Searches: 1
+               Buffers: shared hit=3 read=1
+ Planning:
+   Buffers: shared hit=1
+ Planning Time: 0.039 ms
+ Execution Time: 0.340 ms
+(14 rows)
+
+Time: 0.681 ms
+COPY 1800
+Time: 0.901 ms

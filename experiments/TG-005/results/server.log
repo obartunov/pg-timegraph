@@ -1,0 +1,45 @@
+2026-12-03 10:17:54.498 UTC [5307] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-03 10:17:54.500 UTC [5307] LOG:  listening on Unix socket "/tmp/tg005.jxBIRP/socket/.s.PGSQL.56405"
+2026-12-03 10:17:54.503 UTC [5312] LOG:  database system was shut down at 2026-12-03 10:17:54 UTC
+2026-12-03 10:17:54.505 UTC [5307] LOG:  database system is ready to accept connections
+2026-12-03 10:18:21.886 UTC [5310] LOG:  checkpoints are occurring too frequently (27 seconds apart)
+2026-12-03 10:18:21.886 UTC [5310] HINT:  Consider increasing the configuration parameter "max_wal_size".
+2026-12-03 10:18:21.893 UTC [5310] LOG:  checkpoint starting: wal
+2026-12-03 10:18:28.192 UTC [5307] LOG:  received fast shutdown request
+2026-12-03 10:18:28.194 UTC [5307] LOG:  aborting any active transactions
+2026-12-03 10:18:28.194 UTC [5316] FATAL:  terminating connection due to administrator command
+2026-12-03 10:18:28.194 UTC [5316] DETAIL:  Signal sent by PID 5307, UID 1000.
+2026-12-03 10:18:28.194 UTC [5316] STATEMENT:  INSERT INTO composite SELECT v.t, v.fs||ARRAY(SELECT 8192+(v.v-101)*4096+f FROM unnest(v.fs) f) FROM (SELECT v,t,array_agg(f ORDER BY f) fs FROM members GROUP BY v,t) v;
+2026-12-03 10:18:28.194 UTC [5316] LOG:  could not send data to client: Broken pipe
+2026-12-03 10:18:28.194 UTC [5316] STATEMENT:  INSERT INTO composite SELECT v.t, v.fs||ARRAY(SELECT 8192+(v.v-101)*4096+f FROM unnest(v.fs) f) FROM (SELECT v,t,array_agg(f ORDER BY f) fs FROM members GROUP BY v,t) v;
+2026-12-03 10:18:28.195 UTC [5307] LOG:  background worker "logical replication launcher" (PID 5314) exited with exit code 1
+2026-12-03 10:18:28.344 UTC [5310] LOG:  checkpoint complete: wal: wrote 876 buffers (5.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 33 recycled; write=6.303 s, sync=0.120 s, total=6.458 s; sync files=58, longest=0.049 s, average=0.003 s; distance=537183 kB, estimate=537183 kB; lsn=0/362EC940, redo lsn=0/22407D58
+2026-12-03 10:18:28.344 UTC [5310] LOG:  shutting down
+2026-12-03 10:18:28.344 UTC [5310] LOG:  checkpoint starting: shutdown fast
+2026-12-03 10:18:28.427 UTC [5310] LOG:  checkpoint complete: shutdown fast: wrote 13736 buffers (83.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 20 recycled; write=0.044 s, sync=0.030 s, total=0.084 s; sync files=35, longest=0.018 s, average=0.001 s; distance=326547 kB, estimate=516119 kB; lsn=0/362EC9C8, redo lsn=0/362EC9C8
+2026-12-03 10:18:28.437 UTC [5307] LOG:  database system is shut down
+2026-12-03 10:18:46.057 UTC [5359] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-03 10:18:46.060 UTC [5359] LOG:  listening on Unix socket "/tmp/tg005.jxBIRP/socket/.s.PGSQL.56405"
+2026-12-03 10:18:46.066 UTC [5364] LOG:  database system was shut down at 2026-12-03 10:18:28 UTC
+2026-12-03 10:18:46.071 UTC [5359] LOG:  database system is ready to accept connections
+2026-12-03 10:18:57.336 UTC [5386] ERROR:  syntax error at or near "iming" at character 1
+2026-12-03 10:18:57.336 UTC [5386] STATEMENT:  iming on
+	SET search_path=bench,public;
+2026-12-03 10:19:58.193 UTC [5359] LOG:  received fast shutdown request
+2026-12-03 10:19:58.194 UTC [5359] LOG:  aborting any active transactions
+2026-12-03 10:19:58.196 UTC [5359] LOG:  background worker "logical replication launcher" (PID 5366) exited with exit code 1
+2026-12-03 10:19:58.197 UTC [5362] LOG:  shutting down
+2026-12-03 10:19:58.199 UTC [5362] LOG:  checkpoint starting: shutdown fast
+2026-12-03 10:19:58.238 UTC [5362] LOG:  checkpoint complete: shutdown fast: wrote 562 buffers (3.4%), wrote 3 SLRU buffers; 0 WAL file(s) added, 9 removed, 0 recycled; write=0.011 s, sync=0.020 s, total=0.041 s; sync files=37, longest=0.016 s, average=0.001 s; distance=147366 kB, estimate=147366 kB; lsn=0/3F2D6278, redo lsn=0/3F2D6278
+2026-12-03 10:19:58.263 UTC [5359] LOG:  database system is shut down
+2026-12-03 10:20:44.587 UTC [5463] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-03 10:20:44.588 UTC [5463] LOG:  listening on Unix socket "/tmp/tg005.jxBIRP/socket/.s.PGSQL.56405"
+2026-12-03 10:20:44.591 UTC [5468] LOG:  database system was shut down at 2026-12-03 10:19:58 UTC
+2026-12-03 10:20:44.594 UTC [5463] LOG:  database system is ready to accept connections
+2026-12-03 10:20:45.820 UTC [5463] LOG:  received fast shutdown request
+2026-12-03 10:20:45.821 UTC [5463] LOG:  aborting any active transactions
+2026-12-03 10:20:45.821 UTC [5463] LOG:  background worker "logical replication launcher" (PID 5470) exited with exit code 1
+2026-12-03 10:20:45.822 UTC [5466] LOG:  shutting down
+2026-12-03 10:20:45.822 UTC [5466] LOG:  checkpoint starting: shutdown fast
+2026-12-03 10:20:45.832 UTC [5466] LOG:  checkpoint complete: shutdown fast: wrote 30 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.007 s, total=0.010 s; sync files=23, longest=0.001 s, average=0.001 s; distance=195 kB, estimate=195 kB; lsn=0/3F307170, redo lsn=0/3F307170
+2026-12-03 10:20:45.836 UTC [5463] LOG:  database system is shut down

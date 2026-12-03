@@ -1,0 +1,11 @@
+Timing is on.
+SET
+Time: 0.320 ms
+TRUNCATE TABLE
+Time: 4.333 ms
+INSERT 0 1000000
+Time: 2094.826 ms (00:02.095)
+CREATE INDEX
+Time: 1770.826 ms (00:01.771)
+VACUUM
+Time: 118.173 ms

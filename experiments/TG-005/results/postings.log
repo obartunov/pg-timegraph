@@ -1,0 +1,17 @@
+SIZE	global-fixed	12013388	18.6295
+SIZE	global-delta	5748128	12.1397
+SIZE	compound-fixed	12521292	25.8117
+SIZE	compound-delta	8545262	16.5281
+VERSION_BYTES	1000001
+VERSION_BITMAP_BYTES	4000256
+TIME	global-fixed	version	1803	2043
+TIME	global-fixed	all	831	901
+TIME	global-delta	version	2985	3345
+TIME	global-delta	all	1713	1833
+TIME	compound-fixed	version	70	90
+TIME	compound-fixed	all	921	1002
+TIME	compound-delta	version	100	140
+TIME	compound-delta	all	12729	13600
+TIME	global-delta-version-bitmap	version	3165	3725
+TIME	global-delta-version-bitmap	all	1713	1843
+ALL POSTINGS ORACLES PASS	19211707891620

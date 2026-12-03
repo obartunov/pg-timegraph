@@ -1,0 +1,48 @@
+[
+  {
+    "method": "Independent uint32 pairs",
+    "bytes": 1966136,
+    "gzip_bytes": 625485,
+    "records": 245767
+  },
+  {
+    "method": "Shared uint32 pairs + u8 mask",
+    "bytes": 1187253,
+    "gzip_bytes": 352323,
+    "records": 131917
+  },
+  {
+    "method": "Independent CSR uint32",
+    "bytes": 1184772,
+    "gzip_bytes": 331835,
+    "records": 245767,
+    "build_s_python": 0.1048983569999109
+  },
+  {
+    "method": "Shared CSR uint32",
+    "bytes": 760437,
+    "gzip_bytes": 182546,
+    "records": 131917,
+    "build_s_python": 0.11757129100033126
+  },
+  {
+    "method": "Independent CSR delta-varint",
+    "bytes": 580105,
+    "gzip_bytes": 309079,
+    "records": 245767,
+    "build_s_python": 0.28832789700027206
+  },
+  {
+    "method": "Shared CSR delta-varint",
+    "bytes": 332191,
+    "gzip_bytes": 176127,
+    "records": 131917,
+    "build_s_python": 0.259603829000298
+  },
+  {
+    "method": "Shared reverse CSR delta-varint",
+    "bytes": 292585,
+    "gzip_bytes": 146616,
+    "records": 131917
+  }
+]
