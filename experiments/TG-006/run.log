@@ -1,0 +1,49 @@
+/tmp/tg003-lab/pg-dev-kit/install/bin/postgres: OK
+/mnt/data/Query-Timegraph-TG-002-repro.zip: OK
+./STATE.md: OK
+./bench.sql: OK
+./input/ambiguous_old_edge.tsv: OK
+./input/coverage.tsv: OK
+./input/edge-membership.bin: OK
+./input/edge_catalog.tsv: OK
+./input/edge_membership.tsv: OK
+./input/edges-g1.bin: OK
+./input/edges-g2.bin: OK
+./input/entity.tsv: OK
+./input/graph_revision.tsv: OK
+./input/node_version.tsv: OK
+./input/summary.json: OK
+./input/trace.tsv: OK
+./input/trace_event.tsv: OK
+./input/trace_feature.tsv: OK
+./input/trace_feature_position.tsv: OK
+./prepare.py: OK
+./query_examples.sql: OK
+./reproduce.sh: OK
+./results/bench.log: OK
+./results/bench_timings.tsv: OK
+./results/environment.log: OK
+./results/initdb.log: OK
+./results/load.log: OK
+./results/prepare.log: OK
+./results/query_examples.log: OK
+./results/schema_refresh.log: OK
+./results/server.log: OK
+./results/start.log: OK
+./results/stop.log: OK
+./results/validate.log: OK
+./schema.sql: OK
+./validate.sql: OK
+prepared 10 saved aggregate cases; 10 reference query checks
+Q01 PASS 10 rows
+Q02 PASS 10 rows
+Q03 PASS 10 rows
+Q05 PASS 3 rows
+Q08 PASS 2 rows
+Q09-Q10 PASS 5 rows
+Q11 PASS 3 rows
+Q12 PASS 1 rows
+Q13 PASS 1 rows
+Q17 PASS 1 rows
+all 10 scoped reference checks PASS
+lab retained: /tmp/tg006.GqWorJ

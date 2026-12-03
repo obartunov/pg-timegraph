@@ -1,0 +1,11 @@
+Q01 PASS 10 rows
+Q02 PASS 10 rows
+Q03 PASS 10 rows
+Q05 PASS 3 rows
+Q08 PASS 2 rows
+Q09-Q10 PASS 5 rows
+Q11 PASS 3 rows
+Q12 PASS 1 rows
+Q13 PASS 1 rows
+Q17 PASS 1 rows
+all 10 scoped reference checks PASS

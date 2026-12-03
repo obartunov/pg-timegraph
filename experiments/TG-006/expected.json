@@ -1,0 +1,115 @@
+{
+  "Q01": [
+    "TG002:good_all_null",
+    "TG002:good_masked",
+    "TG002:good_mixed",
+    "TG002:good_non_null",
+    "TG002:good_same_state",
+    "TG002:mutant_all_null",
+    "TG002:mutant_masked",
+    "TG002:mutant_mixed",
+    "TG002:mutant_non_null",
+    "TG002:mutant_same_state"
+  ],
+  "Q02": [
+    "TG002:good_all_null",
+    "TG002:good_masked",
+    "TG002:good_mixed",
+    "TG002:good_non_null",
+    "TG002:good_same_state",
+    "TG002:mutant_all_null",
+    "TG002:mutant_masked",
+    "TG002:mutant_mixed",
+    "TG002:mutant_non_null",
+    "TG002:mutant_same_state"
+  ],
+  "Q03": [
+    "TG002:good_all_null",
+    "TG002:good_masked",
+    "TG002:good_mixed",
+    "TG002:good_non_null",
+    "TG002:good_same_state",
+    "TG002:mutant_all_null",
+    "TG002:mutant_masked",
+    "TG002:mutant_mixed",
+    "TG002:mutant_non_null",
+    "TG002:mutant_same_state"
+  ],
+  "Q05": [
+    "TG002:mutant_all_null",
+    "TG002:mutant_masked",
+    "TG002:mutant_mixed"
+  ],
+  "Q08": [
+    [
+      "19beta1",
+      0
+    ],
+    [
+      "20devel",
+      12
+    ]
+  ],
+  "Q09-Q10": [
+    [
+      "TG002:mutant_all_null",
+      true,
+      true,
+      true
+    ],
+    [
+      "TG002:mutant_masked",
+      true,
+      true,
+      false
+    ],
+    [
+      "TG002:mutant_mixed",
+      true,
+      true,
+      true
+    ],
+    [
+      "TG002:mutant_non_null",
+      false,
+      false,
+      false
+    ],
+    [
+      "TG002:mutant_same_state",
+      true,
+      false,
+      false
+    ]
+  ],
+  "Q11": [
+    [
+      "TG002:mutant_all_null",
+      4
+    ],
+    [
+      "TG002:mutant_masked",
+      9
+    ],
+    [
+      "TG002:mutant_mixed",
+      9
+    ]
+  ],
+  "Q12": [
+    [
+      "TG002:mutant_masked",
+      "TG002:good_masked"
+    ]
+  ],
+  "Q13": [
+    [
+      "TG002:lock_wait",
+      4,
+      857
+    ]
+  ],
+  "Q17": [
+    "TG002:mutant_masked"
+  ]
+}
