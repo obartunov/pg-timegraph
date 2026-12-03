@@ -1,0 +1,43 @@
+[
+  {
+    "case": "point",
+    "events": 16,
+    "sha256": "ea24f6bad28a02b32f91ce69f8bc1b85f17800f99ae424387945c0f71168a889"
+  },
+  {
+    "case": "seq_aggregate",
+    "events": 132,
+    "sha256": "7cf6c7f1cbaefdafcc94ec445cf9aa48413b6823181c8175e059290f82695666"
+  },
+  {
+    "case": "group_sort",
+    "events": 484,
+    "sha256": "09708f53a1f5a33fa28c7b82bb5ce00cb3bedc6461859ed2699d4482f73e4b24"
+  },
+  {
+    "case": "hash_join",
+    "events": 420,
+    "sha256": "22bfd5e97b0bcb700e7513d5dc99dc9d7bb3fb196bb2f11866d14998efac9a53"
+  },
+  {
+    "case": "native_sum_null",
+    "events": 66,
+    "sha256": "9699c9ac9a2d7d81ad440bfeff27f0d75cda4e6852fcfdc8257e5acafb7be5f7"
+  },
+  {
+    "case": "numeric",
+    "events": 3030,
+    "sha256": "0c0a3f392fa0a91063e99ce8070a4db732adc91d1c0305bf9379e09dae076881"
+  },
+  {
+    "case": "big_sum",
+    "events": 24612,
+    "sha256": "42ddd6a7b24facae6106fa10812e890d6632a5dc54e253b328af4ad0bb94cbe8"
+  },
+  {
+    "case": "overflow",
+    "events": 5,
+    "lost": 24607,
+    "sha256": "05cc4a93e88188c2ff29bc6cac45c6af5e96f07fc118aabba3b2435ec8829920"
+  }
+]
