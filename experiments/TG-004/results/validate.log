@@ -1,0 +1,68 @@
+SET
+psql:validate.sql:21: NOTICE:  TG004 SQL ORACLES PASS
+DO
+ version_label | nodes 
+---------------+-------
+ 19beta1       | 23973
+ 20devel       | 22848
+(2 rows)
+
+ version_mask | total  | scoped_candidates 
+--------------+--------+-------------------
+            1 |  10745 |               606
+            2 |   7322 |               795
+            3 | 113850 |             81073
+(3 rows)
+
+ version_label |    variant    |       trace_id        |         kind         |    feature    | event_count 
+---------------+---------------+-----------------------+----------------------+---------------+-------------
+ 20devel       | no-sum-module | TG002:lock_wait       | wait-sample-resource | transactionid |           4
+ 20devel       | mutant-module | TG002:mutant_all_null | obligation-fail      | SUM-I1        |           1
+ 20devel       | mutant-module | TG002:mutant_masked   | obligation-fail      | SUM-I1        |           2
+ 20devel       | mutant-module | TG002:mutant_mixed    | obligation-fail      | SUM-I1        |           1
+(4 rows)
+
+ version_label | real_traces 
+---------------+-------------
+ 19beta1       |           0
+ 20devel       |          12
+(2 rows)
+
+ version_label |          name          |                 file                  | line | entity_id |       match_class       
+---------------+------------------------+---------------------------------------+------+-----------+-------------------------
+ 19beta1       | ExecAggPlainTransByVal | src/backend/executor/execExprInterp.c | 5910 |      4467 | candidate-path-usr-name
+ 20devel       | ExecAggPlainTransByVal | src/backend/executor/execExprInterp.c | 5953 |      4467 | candidate-path-usr-name
+ 19beta1       | int4_sum               | src/backend/utils/adt/numeric.c       | 6338 |     15399 | candidate-path-usr-name
+ 20devel       | int4_sum               | src/backend/utils/adt/numeric.c       | 6385 |     15399 | candidate-path-usr-name
+(4 rows)
+
+                                                                          QUERY PLAN                                                                           
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Only Scan using edge_membership_graph_id_source_node_target_node_key on edge_membership m  (cost=0.42..29.59 rows=7 width=4) (actual rows=9.00 loops=1)
+   Index Cond: ((graph_id = 2) AND (source_node = 16541))
+   Heap Fetches: 0
+   Index Searches: 1
+   Buffers: shared hit=4
+ Planning Time: 0.039 ms
+ Execution Time: 0.027 ms
+(7 rows)
+
+        relname         | heap_bytes | index_bytes | total_bytes 
+------------------------+------------+-------------+-------------
+ ambiguous_old_edge     |     655360 |       57344 |      753664
+ coverage               |    1114112 |      147456 |     1294336
+ edge_catalog           |    7946240 |     8339456 |    16326656
+ edge_membership        |   12320768 |    32989184 |    45342720
+ edge_pair_comparison   |    6889472 |     4186112 |    11108352
+ entity                 |    3866624 |     2088960 |     5996544
+ graph_revision         |       8192 |       32768 |       49152
+ node_version           |    9633792 |     3473408 |    13148160
+ source_parent          |          0 |        8192 |       16384
+ source_revision        |       8192 |       16384 |       32768
+ trace                  |      16384 |       49152 |      106496
+ trace_event            |     163840 |       16384 |      221184
+ trace_feature          |      16384 |       65536 |      122880
+ trace_feature_position |      32768 |       57344 |      131072
+ version_ref            |       8192 |       32768 |       49152
+(15 rows)
+

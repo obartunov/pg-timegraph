@@ -1,0 +1,14 @@
+PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+on
+128MB
+0
+off
+off
+4MB
+64MB
+cgroup cpu.max:
+400000 100000
+cgroup memory.max:
+4294967296
+Linux x86_64
+model name	: AMD EPYC 9V74 80-Core Processor

@@ -1,0 +1,54 @@
+SET
+ version_label | graph_id |                         postgres_sha256                          |                          module_sha256                           |    variant    |       trace_id        | first_pos | event_count 
+---------------+----------+------------------------------------------------------------------+------------------------------------------------------------------+---------------+-----------------------+-----------+-------------
+ 20devel       |        2 | 64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd | 626c1ea9e5e9c834c27c72e6d4c32a14a9e2c15f0ac6c96ca894dadad0eb0bd7 | mutant-module | TG002:mutant_all_null |         5 |           1
+ 20devel       |        2 | 64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd | 626c1ea9e5e9c834c27c72e6d4c32a14a9e2c15f0ac6c96ca894dadad0eb0bd7 | mutant-module | TG002:mutant_masked   |         8 |           2
+ 20devel       |        2 | 64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd | 626c1ea9e5e9c834c27c72e6d4c32a14a9e2c15f0ac6c96ca894dadad0eb0bd7 | mutant-module | TG002:mutant_mixed    |         8 |           1
+(3 rows)
+
+ version_label | evidence_status  | traces 
+---------------+------------------+--------
+ 19beta1       | NO_OBSERVATIONS  |      0
+ 20devel       | HAS_OBSERVATIONS |     12
+(2 rows)
+
+      trace_id       | pos |  t_ns  |        kind         |                                                             oracle                                                              
+---------------------+-----+--------+---------------------+---------------------------------------------------------------------------------------------------------------------------------
+ TG002:mutant_masked |   5 | 875634 | obligation-evidence | {"index": 1, "local_ok": true, "observed": 10, "event_seq": 4, "global_ok": true, "local_expected": 10, "global_expected": 10}
+ TG002:mutant_masked |   6 | 876079 | runtime-edge        | 
+ TG002:mutant_masked |   7 | 876104 | module-edge         | 
+ TG002:mutant_masked |   8 | 876187 | obligation-evidence | {"index": 2, "local_ok": false, "observed": 0, "event_seq": 9, "global_ok": false, "local_expected": 10, "global_expected": 10}
+ TG002:mutant_masked |   9 | 876402 | runtime-edge        | 
+(5 rows)
+
+ version_label |   name   | line | direct_targets 
+---------------+----------+------+----------------
+ 19beta1       | int4_sum | 6338 |              3
+ 20devel       | int4_sum | 6385 |              9
+(2 rows)
+
+BEGIN
+INSERT 0 4
+INSERT 0 4
+INSERT 0 3
+INSERT 0 4
+INSERT 0 2
+INSERT 0 8
+INSERT 0 1
+INSERT 0 2
+psql:query_examples.sql:33: NOTICE:  branch fixture PASS (synthetic, rolled back)
+DO
+ version_label | edge_present 
+---------------+--------------
+ fixture-A     | f
+ fixture-B     | t
+ fixture-C     | f
+ fixture-D     | t
+(4 rows)
+
+ROLLBACK
+ fixture_rows_remaining 
+------------------------
+                      0
+(1 row)
+

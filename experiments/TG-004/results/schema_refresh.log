@@ -1,0 +1,14 @@
+NOTICE:  drop cascades to 13 other objects
+DETAIL:  drop cascades to table tg.source_revision
+drop cascades to table tg.source_parent
+drop cascades to table tg.graph_revision
+drop cascades to table tg.entity
+drop cascades to table tg.node_version
+drop cascades to table tg.coverage
+drop cascades to table tg.edge_catalog
+drop cascades to table tg.edge_membership
+drop cascades to table tg.ambiguous_old_edge
+drop cascades to table tg.trace
+drop cascades to table tg.trace_event
+drop cascades to table tg.trace_feature
+drop cascades to table tg.trace_feature_position

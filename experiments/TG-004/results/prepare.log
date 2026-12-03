@@ -1,0 +1,61 @@
+{
+  "graphs": [
+    {
+      "id": 1,
+      "label": "19beta1",
+      "nodes": 23973,
+      "resolved_local_edges": 124595,
+      "clean_c_units": 1008
+    },
+    {
+      "id": 2,
+      "label": "20devel",
+      "nodes": 22848,
+      "resolved_local_edges": 121172,
+      "clean_c_units": 1007
+    }
+  ],
+  "old_definition_records": 23973,
+  "old_original_edge_records": 126257,
+  "old_ambiguous_edges_retained": 1662,
+  "matched_candidate_entities": 21610,
+  "global_candidate_entities": 25211,
+  "version_local_nodes": {
+    "1": 2363,
+    "2": 1238
+  },
+  "common_clean_units": 924,
+  "common_configured_clean_units": 910,
+  "edge_masks": {
+    "3": 113850,
+    "2": 7322,
+    "1": 10745
+  },
+  "comparable_candidate_edge_masks": {
+    "3": 81073,
+    "1": 606,
+    "2": 795
+  },
+  "independent_edge_bytes": 1966136,
+  "shared_edge_mask_bytes": 1187253,
+  "real_traces": 12,
+  "real_events": 168,
+  "real_distinct_postings": 111,
+  "real_positional_postings": 244,
+  "failing_traces": [
+    "TG002:mutant_all_null",
+    "TG002:mutant_masked",
+    "TG002:mutant_mixed"
+  ],
+  "input_sha256": {
+    "old-index/functions.tsv": "629d242c0169c7152912c1b03f3e34515855237774c8d403a57ff973813809a9",
+    "old-index/resolved-direct-edges.tsv": "39c0c0c5d008d78a3ba2438c47ecfda9f96836eaebc3237749235e3cadbb8901",
+    "old-index/parse-manifest.json": "b14d9025d0ab1b6ad977bfdbff07766cd1d6fb9273cf2bdb31db76ef0cd38958",
+    "result/functions.tsv": "da4c36b4cc7338186505cfe2fdad0cd09cfa66f47e37fc6ce13eddbe572ee17e",
+    "result/resolved-edges.tsv": "806ab7b763bc1d52be28789316df2024d0b008d7f87430999e6155a2e121c28b",
+    "result/parse-manifest.json": "e191373843dae6fa98a626e201cbe7cb77300b5ddba814709dc0971ddf89cda2",
+    "result/trace-join.json": "bbe6435d45c04258a0a8826e7d7f306a159a3e60dfc2566f2c471ca83f9b0ee4"
+  },
+  "prepare_seconds": 3.533,
+  "note": "Membership of extracted graph, not proven source change or semantic lineage. Old ambiguous records preserved, compact pair representation excludes them."
+}

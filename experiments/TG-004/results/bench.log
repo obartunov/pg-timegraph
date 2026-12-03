@@ -1,0 +1,105 @@
+Timing is on.
+CREATE SCHEMA
+Time: 1.275 ms
+SET
+Time: 0.262 ms
+CREATE TABLE
+Time: 1.376 ms
+INSERT 0 3000000
+Time: 2730.277 ms (00:02.730)
+CREATE INDEX
+Time: 2076.490 ms (00:02.076)
+CREATE INDEX
+Time: 2290.872 ms (00:02.291)
+VACUUM
+Time: 193.209 ms
+ postings | synthetic_ids | min | max 
+----------+---------------+-----+-----
+  3000000 |       1000000 | 101 | 132
+(1 row)
+
+Time: 830.424 ms
+ heap_bytes | version_index_bytes | feature_index_bytes | total_bytes 
+------------+---------------------+---------------------+-------------
+  132849664 |            94617600 |            94617600 |   322142208
+(1 row)
+
+Time: 0.682 ms
+ count 
+-------
+    26
+(1 row)
+
+Time: 0.712 ms
+ count 
+-------
+   809
+(1 row)
+
+Time: 0.241 ms
+                                                          QUERY PLAN                                                           
+-------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=4.92..4.93 rows=1 width=8) (actual rows=1.00 loops=1)
+   Buffers: shared hit=4
+   ->  Index Only Scan using postings_feature_first on postings  (cost=0.43..4.87 rows=22 width=0) (actual rows=26.00 loops=1)
+         Index Cond: ((feature_id = 127) AND (version_bucket = 105))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=4
+ Planning Time: 0.028 ms
+ Execution Time: 0.020 ms
+(9 rows)
+
+Time: 0.279 ms
+                                                            QUERY PLAN                                                            
+----------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=27.01..27.02 rows=1 width=8) (actual rows=1.00 loops=1)
+   Buffers: shared hit=7
+   ->  Index Only Scan using postings_feature_first on postings  (cost=0.43..25.19 rows=729 width=0) (actual rows=809.00 loops=1)
+         Index Cond: (feature_id = 127)
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=7
+ Planning Time: 0.023 ms
+ Execution Time: 0.085 ms
+(9 rows)
+
+Time: 0.224 ms
+CREATE TABLE
+Time: 1.474 ms
+DO
+Time: 1080.236 ms (00:01.080)
+ method | probes | mean_ms  | median_ms |  p95_ms  | matched_total 
+--------+--------+----------+-----------+----------+---------------
+ index  |    100 |   0.0293 |    0.0200 |   0.0713 |          2311
+ seq    |     10 | 107.3720 |  104.1320 | 130.2326 |           220
+(2 rows)
+
+Time: 1.079 ms
+SET
+Time: 0.087 ms
+SET
+Time: 0.063 ms
+SET
+Time: 0.059 ms
+                                          QUERY PLAN                                           
+-----------------------------------------------------------------------------------------------
+ Aggregate  (cost=61217.06..61217.07 rows=1 width=8) (actual rows=1.00 loops=1)
+   Buffers: shared hit=16217
+   ->  Seq Scan on postings  (cost=0.00..61217.00 rows=22 width=0) (actual rows=26.00 loops=1)
+         Filter: ((version_bucket = 105) AND (feature_id = 127))
+         Rows Removed by Filter: 2999974
+         Buffers: shared hit=16217
+ Planning Time: 0.040 ms
+ Execution Time: 95.780 ms
+(8 rows)
+
+Time: 96.323 ms
+RESET
+Time: 0.138 ms
+RESET
+Time: 0.068 ms
+RESET
+Time: 0.062 ms
+COPY 110
+Time: 0.238 ms
