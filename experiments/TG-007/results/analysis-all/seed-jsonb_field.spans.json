@@ -1,0 +1,628 @@
+{
+  "case": {
+    "wave": "seed",
+    "name": "jsonb_field",
+    "raw": "../seed/jsonb_field.raw.json",
+    "origin": [
+      5130,
+      382649211
+    ],
+    "events": 86,
+    "entry_count": 43,
+    "closed_spans": 43,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 41,
+    "callee_count": 26,
+    "edge_count": 29,
+    "kind_counts": {
+      "direct_verified": 24,
+      "direct_other_target_or_tail": 6,
+      "indirect_call_continuation": 10,
+      "outside_kernel": 3
+    },
+    "edge_ids": [
+      "1f57aa:0x1f6390",
+      "1f5f1c:0x221430",
+      "1f6081:0x1f54b0",
+      "209071:0x21f360",
+      "2214a7:0x223720",
+      "22151b:0x223ba0",
+      "224674:0x222f30",
+      "257565:0x255bf0",
+      "2d79b3:0x70dc40",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "3936b7:0x639890",
+      "3973ab:0x39feb0",
+      "3973ab:0x3c3060",
+      "397f74:0x3a0000",
+      "3a3615:0x391cd0",
+      "3c2e6e:0x1f5eb0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "6398a2:0x70dc40",
+      "6398ae:0x70dcc0",
+      "6608fd:0x70dc40",
+      "6dc8a2:0x70dcc0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT doc->>'kind',doc->>'value' FROM tg007.t WHERE id=6",
+    "outcome": [
+      [
+        "a",
+        "6"
+      ]
+    ],
+    "client_wall_ns": 504664
+  },
+  "spans": [
+    {
+      "entry": 1,
+      "exit": 2,
+      "start_ns": 510253,
+      "end_ns": 525646,
+      "hook": 0,
+      "function": "pg_parse_query",
+      "node": 13268,
+      "return_offset": [
+        "postgres",
+        "0x5a2eca"
+      ]
+    },
+    {
+      "entry": 3,
+      "exit": 4,
+      "start_ns": 538134,
+      "end_ns": 541910,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 5,
+      "exit": 6,
+      "start_ns": 551354,
+      "end_ns": 554408,
+      "hook": 56,
+      "function": "pg_detoast_datum",
+      "node": 19316,
+      "return_offset": [
+        "postgres",
+        "0x2d79b3"
+      ]
+    },
+    {
+      "entry": 7,
+      "exit": 8,
+      "start_ns": 559506,
+      "end_ns": 562460,
+      "hook": 56,
+      "function": "pg_detoast_datum",
+      "node": 19316,
+      "return_offset": [
+        "postgres",
+        "0x2d79b3"
+      ]
+    },
+    {
+      "entry": 9,
+      "exit": 10,
+      "start_ns": 573717,
+      "end_ns": 576371,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 13,
+      "exit": 14,
+      "start_ns": 596801,
+      "end_ns": 599375,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 15,
+      "exit": 16,
+      "start_ns": 605143,
+      "end_ns": 607647,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 17,
+      "exit": 18,
+      "start_ns": 622599,
+      "end_ns": 625023,
+      "hook": 58,
+      "function": "detoast_attr",
+      "node": 175,
+      "return_offset": [
+        "postgres",
+        "0x6ef2d9"
+      ]
+    },
+    {
+      "entry": 12,
+      "exit": 19,
+      "start_ns": 587197,
+      "end_ns": 633355,
+      "hook": 2,
+      "function": "standard_planner",
+      "node": 8439,
+      "return_offset": [
+        "postgres",
+        "0x49a0ed"
+      ]
+    },
+    {
+      "entry": 11,
+      "exit": 20,
+      "start_ns": 582430,
+      "end_ns": 635869,
+      "hook": 1,
+      "function": "pg_plan_query",
+      "node": 13273,
+      "return_offset": [
+        "postgres",
+        "0x5a1f26"
+      ]
+    },
+    {
+      "entry": 23,
+      "exit": 24,
+      "start_ns": 654446,
+      "end_ns": 656970,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 22,
+      "exit": 25,
+      "start_ns": 648016,
+      "end_ns": 660094,
+      "hook": 8,
+      "function": "ExecInitNode",
+      "node": 4724,
+      "return_offset": [
+        "postgres",
+        "0x397f74"
+      ]
+    },
+    {
+      "entry": 21,
+      "exit": 26,
+      "start_ns": 642919,
+      "end_ns": 662508,
+      "hook": 4,
+      "function": "standard_ExecutorStart",
+      "node": 4641,
+      "return_offset": [
+        "postgres",
+        "0x5a5f6b"
+      ]
+    },
+    {
+      "entry": 31,
+      "exit": 32,
+      "start_ns": 687775,
+      "end_ns": 690639,
+      "hook": 44,
+      "function": "btbeginscan",
+      "node": 1313,
+      "return_offset": [
+        "postgres",
+        "0x209071"
+      ]
+    },
+    {
+      "entry": 36,
+      "exit": 37,
+      "start_ns": 709267,
+      "end_ns": 713153,
+      "hook": 47,
+      "function": "_bt_search",
+      "node": 1338,
+      "return_offset": [
+        "postgres",
+        "0x224674"
+      ]
+    },
+    {
+      "entry": 35,
+      "exit": 38,
+      "start_ns": 703328,
+      "end_ns": 717179,
+      "hook": 46,
+      "function": "_bt_first",
+      "node": 1344,
+      "return_offset": [
+        "postgres",
+        "0x22151b"
+      ]
+    },
+    {
+      "entry": 34,
+      "exit": 39,
+      "start_ns": 698972,
+      "end_ns": 719832,
+      "hook": 45,
+      "function": "btgettuple",
+      "node": 1311,
+      "return_offset": [
+        "postgres",
+        "0x1f5f1c"
+      ]
+    },
+    {
+      "entry": 41,
+      "exit": 42,
+      "start_ns": 729316,
+      "end_ns": 731870,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f57aa"
+      ]
+    },
+    {
+      "entry": 40,
+      "exit": 43,
+      "start_ns": 724870,
+      "end_ns": 734354,
+      "hook": 35,
+      "function": "heap_hot_search_buffer",
+      "node": 977,
+      "return_offset": [
+        "postgres",
+        "0x1f6081"
+      ]
+    },
+    {
+      "entry": 33,
+      "exit": 44,
+      "start_ns": 695066,
+      "end_ns": 736868,
+      "hook": 32,
+      "function": "heapam_index_plain_tuple_getnext_slot",
+      "node": 978,
+      "return_offset": [
+        "postgres",
+        "0x3c2e6e"
+      ]
+    },
+    {
+      "entry": 48,
+      "exit": 49,
+      "start_ns": 754754,
+      "end_ns": 757047,
+      "hook": 58,
+      "function": "detoast_attr",
+      "node": 175,
+      "return_offset": [
+        "other",
+        null
+      ]
+    },
+    {
+      "entry": 47,
+      "exit": 50,
+      "start_ns": 751129,
+      "end_ns": 759351,
+      "hook": 56,
+      "function": "pg_detoast_datum",
+      "node": 19316,
+      "return_offset": [
+        "postgres",
+        "0x6398a2"
+      ]
+    },
+    {
+      "entry": 51,
+      "exit": 52,
+      "start_ns": 763006,
+      "end_ns": 765380,
+      "hook": 57,
+      "function": "pg_detoast_datum_packed",
+      "node": 19319,
+      "return_offset": [
+        "postgres",
+        "0x6398ae"
+      ]
+    },
+    {
+      "entry": 46,
+      "exit": 53,
+      "start_ns": 747143,
+      "end_ns": 768184,
+      "hook": 52,
+      "function": "jsonb_object_field_text",
+      "node": 15689,
+      "return_offset": [
+        "postgres",
+        "0x3936b7"
+      ]
+    },
+    {
+      "entry": 56,
+      "exit": 57,
+      "start_ns": 779110,
+      "end_ns": 781363,
+      "hook": 58,
+      "function": "detoast_attr",
+      "node": 175,
+      "return_offset": [
+        "other",
+        null
+      ]
+    },
+    {
+      "entry": 55,
+      "exit": 58,
+      "start_ns": 775845,
+      "end_ns": 784247,
+      "hook": 56,
+      "function": "pg_detoast_datum",
+      "node": 19316,
+      "return_offset": [
+        "postgres",
+        "0x6398a2"
+      ]
+    },
+    {
+      "entry": 59,
+      "exit": 60,
+      "start_ns": 788394,
+      "end_ns": 790787,
+      "hook": 57,
+      "function": "pg_detoast_datum_packed",
+      "node": 19319,
+      "return_offset": [
+        "postgres",
+        "0x6398ae"
+      ]
+    },
+    {
+      "entry": 61,
+      "exit": 62,
+      "start_ns": 794473,
+      "end_ns": 796856,
+      "hook": 56,
+      "function": "pg_detoast_datum",
+      "node": 19316,
+      "return_offset": [
+        "postgres",
+        "0x6608fd"
+      ]
+    },
+    {
+      "entry": 54,
+      "exit": 63,
+      "start_ns": 772070,
+      "end_ns": 799941,
+      "hook": 52,
+      "function": "jsonb_object_field_text",
+      "node": 15689,
+      "return_offset": [
+        "postgres",
+        "0x3936b7"
+      ]
+    },
+    {
+      "entry": 45,
+      "exit": 64,
+      "start_ns": 742225,
+      "end_ns": 802294,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3a3615"
+      ]
+    },
+    {
+      "entry": 30,
+      "exit": 65,
+      "start_ns": 682227,
+      "end_ns": 804698,
+      "hook": 15,
+      "function": "ExecIndexScan",
+      "node": 5245,
+      "return_offset": [
+        "other",
+        null
+      ]
+    },
+    {
+      "entry": 29,
+      "exit": 66,
+      "start_ns": 677410,
+      "end_ns": 807021,
+      "hook": 9,
+      "function": "ExecProcNodeFirst",
+      "node": 4726,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 67,
+      "exit": 68,
+      "start_ns": 811127,
+      "end_ns": 813360,
+      "hook": 57,
+      "function": "pg_detoast_datum_packed",
+      "node": 19319,
+      "return_offset": [
+        "postgres",
+        "0x6dc8a2"
+      ]
+    },
+    {
+      "entry": 69,
+      "exit": 70,
+      "start_ns": 817006,
+      "end_ns": 819219,
+      "hook": 57,
+      "function": "pg_detoast_datum_packed",
+      "node": 19319,
+      "return_offset": [
+        "postgres",
+        "0x6dc8a2"
+      ]
+    },
+    {
+      "entry": 74,
+      "exit": 75,
+      "start_ns": 834752,
+      "end_ns": 837226,
+      "hook": 48,
+      "function": "_bt_next",
+      "node": 1345,
+      "return_offset": [
+        "postgres",
+        "0x2214a7"
+      ]
+    },
+    {
+      "entry": 73,
+      "exit": 76,
+      "start_ns": 830756,
+      "end_ns": 839850,
+      "hook": 45,
+      "function": "btgettuple",
+      "node": 1311,
+      "return_offset": [
+        "postgres",
+        "0x1f5f1c"
+      ]
+    },
+    {
+      "entry": 72,
+      "exit": 77,
+      "start_ns": 827171,
+      "end_ns": 842093,
+      "hook": 32,
+      "function": "heapam_index_plain_tuple_getnext_slot",
+      "node": 978,
+      "return_offset": [
+        "postgres",
+        "0x3c2e6e"
+      ]
+    },
+    {
+      "entry": 71,
+      "exit": 78,
+      "start_ns": 823225,
+      "end_ns": 844506,
+      "hook": 15,
+      "function": "ExecIndexScan",
+      "node": 5245,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 28,
+      "exit": 79,
+      "start_ns": 673414,
+      "end_ns": 847180,
+      "hook": 5,
+      "function": "standard_ExecutorRun",
+      "node": 4643,
+      "return_offset": [
+        "postgres",
+        "0x5a51b8"
+      ]
+    },
+    {
+      "entry": 27,
+      "exit": 80,
+      "start_ns": 669308,
+      "end_ns": 849684,
+      "hook": 3,
+      "function": "PortalRun",
+      "node": 13332,
+      "return_offset": [
+        "postgres",
+        "0x5a43b0"
+      ]
+    },
+    {
+      "entry": 82,
+      "exit": 83,
+      "start_ns": 858747,
+      "end_ns": 861101,
+      "hook": 6,
+      "function": "standard_ExecutorFinish",
+      "node": 4645,
+      "return_offset": [
+        "postgres",
+        "0x3381fb"
+      ]
+    },
+    {
+      "entry": 84,
+      "exit": 85,
+      "start_ns": 864846,
+      "end_ns": 869273,
+      "hook": 7,
+      "function": "standard_ExecutorEnd",
+      "node": 4647,
+      "return_offset": [
+        "postgres",
+        "0x338203"
+      ]
+    },
+    {
+      "entry": 81,
+      "exit": 86,
+      "start_ns": 854441,
+      "end_ns": 875783,
+      "hook": 66,
+      "function": "CommitTransaction",
+      "node": 1994,
+      "return_offset": [
+        "postgres",
+        "0x257565"
+      ]
+    }
+  ],
+  "unclosed": []
+}

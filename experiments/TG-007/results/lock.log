@@ -1,0 +1,5 @@
+Error creating directory /run/oai: Permission denied
+Unable to start idund: Unable to start idund: exited early
+waiter 6933 owner 6934 matching samples 2 xid 695
+plain events 1577 contended events 147 commit events 29
+lock scenario oracles PASS, SQL after detach PASS, restored fixture

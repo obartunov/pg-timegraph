@@ -1,0 +1,1 @@
+PASS: 23 streams, independent SQL expected results, 180 pair occurrence counts, 144 anchors, every raw event accounted for, 24 Perfetto exports

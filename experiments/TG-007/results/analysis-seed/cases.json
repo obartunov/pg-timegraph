@@ -1,0 +1,648 @@
+[
+  {
+    "wave": "seed",
+    "name": "group_sort",
+    "raw": "../seed/group_sort.raw.json",
+    "origin": [
+      5130,
+      334842997
+    ],
+    "events": 1096,
+    "entry_count": 548,
+    "closed_spans": 548,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 34,
+    "callee_count": 20,
+    "edge_count": 27,
+    "kind_counts": {
+      "direct_verified": 81,
+      "direct_other_target_or_tail": 5,
+      "indirect_call_continuation": 459,
+      "outside_kernel": 3
+    },
+    "edge_ids": [
+      "1f7614:0x1f6390",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "39226e:0x66e660",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3ad541:0x39feb0",
+      "3ad541:0x3d4690",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b0f65:0x391cd0",
+      "3b14c2:0x3a0000",
+      "3d2cd6:0x1e7830",
+      "3d2d1d:0x391cd0",
+      "3d2d95:0x1e72b0",
+      "3d48ea:0x39feb0",
+      "3d48ea:0x3d2c20",
+      "3d4a3d:0x3a0000",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0"
+    ],
+    "sql": "SELECT g,sum(amount) FROM tg007.t GROUP BY g ORDER BY g",
+    "outcome": [
+      [
+        "0",
+        "1100"
+      ],
+      [
+        "1",
+        "998"
+      ],
+      [
+        "2",
+        "1088"
+      ],
+      [
+        "3",
+        "1009"
+      ]
+    ],
+    "client_wall_ns": 4218660
+  },
+  {
+    "wave": "seed",
+    "name": "hash_join",
+    "raw": "../seed/hash_join.raw.json",
+    "origin": [
+      5130,
+      351213531
+    ],
+    "events": 1012,
+    "entry_count": 506,
+    "closed_spans": 506,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 38,
+    "callee_count": 22,
+    "edge_count": 34,
+    "kind_counts": {
+      "direct_verified": 90,
+      "direct_other_target_or_tail": 8,
+      "indirect_call_continuation": 404,
+      "outside_kernel": 4
+    },
+    "edge_ids": [
+      "1f7614:0x1f6390",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "39226e:0x66e660",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3ad541:0x39feb0",
+      "3ad541:0x3be510",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b14c2:0x3a0000",
+      "3ba4f7:0x3a0000",
+      "3badfe:0x391cd0",
+      "3bdca5:0x39feb0",
+      "3bdca5:0x3d2c20",
+      "3bdcf4:0x391cd0",
+      "3be810:0x3d3410",
+      "3bee46:0x39feb0",
+      "3c036e:0x3a0000",
+      "3c0392:0x3a0000",
+      "3d2cd6:0x1e7830",
+      "3d2d95:0x1e72b0",
+      "3d34bd:0x1e7830",
+      "3d350d:0x1e72b0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT sum(t.id) FROM tg007.t JOIN tg007.d USING(g)",
+    "outcome": [
+      [
+        "2080"
+      ]
+    ],
+    "client_wall_ns": 3597874
+  },
+  {
+    "wave": "seed",
+    "name": "jsonb_field",
+    "raw": "../seed/jsonb_field.raw.json",
+    "origin": [
+      5130,
+      382649211
+    ],
+    "events": 86,
+    "entry_count": 43,
+    "closed_spans": 43,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 41,
+    "callee_count": 26,
+    "edge_count": 29,
+    "kind_counts": {
+      "direct_verified": 24,
+      "direct_other_target_or_tail": 6,
+      "indirect_call_continuation": 10,
+      "outside_kernel": 3
+    },
+    "edge_ids": [
+      "1f57aa:0x1f6390",
+      "1f5f1c:0x221430",
+      "1f6081:0x1f54b0",
+      "209071:0x21f360",
+      "2214a7:0x223720",
+      "22151b:0x223ba0",
+      "224674:0x222f30",
+      "257565:0x255bf0",
+      "2d79b3:0x70dc40",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "3936b7:0x639890",
+      "3973ab:0x39feb0",
+      "3973ab:0x3c3060",
+      "397f74:0x3a0000",
+      "3a3615:0x391cd0",
+      "3c2e6e:0x1f5eb0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "6398a2:0x70dc40",
+      "6398ae:0x70dcc0",
+      "6608fd:0x70dc40",
+      "6dc8a2:0x70dcc0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT doc->>'kind',doc->>'value' FROM tg007.t WHERE id=6",
+    "outcome": [
+      [
+        "a",
+        "6"
+      ]
+    ],
+    "client_wall_ns": 504664
+  },
+  {
+    "wave": "seed",
+    "name": "jsonb_gin",
+    "raw": "../seed/jsonb_gin.raw.json",
+    "origin": [
+      5130,
+      389396894
+    ],
+    "events": 940,
+    "entry_count": 470,
+    "closed_spans": 470,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 42,
+    "callee_count": 23,
+    "edge_count": 34,
+    "kind_counts": {
+      "direct_verified": 264,
+      "direct_other_target_or_tail": 37,
+      "indirect_call_continuation": 135,
+      "outside_kernel": 34
+    },
+    "edge_ids": [
+      "1f4b59:0x1f54b0",
+      "1f57aa:0x1f6390",
+      "2093fd:0x1c1100",
+      "209d99:0x1bb450",
+      "257565:0x255bf0",
+      "2d79b3:0x70dc40",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3a3615:0x391cd0",
+      "3ad541:0x39feb0",
+      "3ad541:0x3b4d20",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b14c2:0x3a0000",
+      "3b4e39:0x391cd0",
+      "3b5094:0x1e72b0",
+      "3b548b:0x3a0000",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "62feba:0x70dc40",
+      "630136:0x70dcc0",
+      "630143:0x70dcc0",
+      "630d72:0x70dc40",
+      "630d7e:0x70dc40",
+      "6dc8a2:0x70dcc0",
+      "6ef23c:0x1a0a40"
+    ],
+    "sql": "SELECT count(*) FROM tg007.t WHERE doc @> '{\"kind\":\"a\"}'::jsonb",
+    "outcome": [
+      [
+        "32"
+      ]
+    ],
+    "client_wall_ns": 3396793
+  },
+  {
+    "wave": "seed",
+    "name": "native_sum_null",
+    "raw": "../seed/native_sum_null.raw.json",
+    "origin": [
+      5130,
+      413906723
+    ],
+    "events": 54,
+    "entry_count": 27,
+    "closed_spans": 27,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 25,
+    "callee_count": 14,
+    "edge_count": 18,
+    "kind_counts": {
+      "direct_verified": 7,
+      "indirect_call_continuation": 15,
+      "direct_other_target_or_tail": 4,
+      "outside_kernel": 1
+    },
+    "edge_ids": [
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "39226e:0x66e660",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3ad541:0x39feb0",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b14c2:0x3a0000",
+      "49a0ed:0x4996a0",
+      "4b0c1a:0x391cd0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0"
+    ],
+    "sql": "SELECT sum(x) FROM (VALUES (10::int),(NULL::int),(-10::int),(NULL::int),(7::int)) AS v(x)",
+    "outcome": [
+      [
+        "7"
+      ]
+    ],
+    "client_wall_ns": 385099
+  },
+  {
+    "wave": "seed",
+    "name": "nested_join",
+    "raw": "../seed/nested_join.raw.json",
+    "origin": [
+      5130,
+      366001053
+    ],
+    "events": 1172,
+    "entry_count": 586,
+    "closed_spans": 586,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 48,
+    "callee_count": 29,
+    "edge_count": 42,
+    "kind_counts": {
+      "direct_verified": 103,
+      "direct_other_target_or_tail": 11,
+      "indirect_call_continuation": 468,
+      "outside_kernel": 4
+    },
+    "edge_ids": [
+      "1f57aa:0x1f6390",
+      "1f5aa2:0x1f54b0",
+      "1f5c2a:0x221430",
+      "1f5d80:0x1f5990",
+      "1f7614:0x1f6390",
+      "209071:0x21f360",
+      "22151b:0x223ba0",
+      "224674:0x222f30",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "39226e:0x66e660",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3ad541:0x39feb0",
+      "3ad541:0x3d10e0",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b14c2:0x3a0000",
+      "3c20f0:0x1f5bd0",
+      "3c37f9:0x391cd0",
+      "3c6a79:0x391cd0",
+      "3c7247:0x391cd0",
+      "3c7763:0x39feb0",
+      "3c7763:0x3c2320",
+      "3c7f61:0x3a0000",
+      "3d1182:0x39feb0",
+      "3d12a6:0x39feb0",
+      "3d12a6:0x3d3410",
+      "3d165c:0x3a0000",
+      "3d1687:0x3a0000",
+      "3d34bd:0x1e7830",
+      "3d350d:0x1e72b0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT sum(t.id) FROM tg007.t JOIN tg007.d USING(g)",
+    "outcome": [
+      [
+        "2080"
+      ]
+    ],
+    "client_wall_ns": 5452606
+  },
+  {
+    "wave": "seed",
+    "name": "point",
+    "raw": "../seed/point.raw.json",
+    "origin": [
+      5130,
+      318061763
+    ],
+    "events": 58,
+    "entry_count": 29,
+    "closed_spans": 29,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 35,
+    "callee_count": 22,
+    "edge_count": 22,
+    "kind_counts": {
+      "direct_verified": 15,
+      "direct_other_target_or_tail": 6,
+      "indirect_call_continuation": 7,
+      "outside_kernel": 1
+    },
+    "edge_ids": [
+      "1f57aa:0x1f6390",
+      "1f5f1c:0x221430",
+      "1f6081:0x1f54b0",
+      "209071:0x21f360",
+      "2214a7:0x223720",
+      "22151b:0x223ba0",
+      "224674:0x222f30",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "3973ab:0x39feb0",
+      "3973ab:0x3c3060",
+      "397f74:0x3a0000",
+      "3c2e6e:0x1f5eb0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT amount FROM tg007.t WHERE id=5",
+    "outcome": [
+      [
+        "-5"
+      ]
+    ],
+    "client_wall_ns": 516952
+  },
+  {
+    "wave": "seed",
+    "name": "seq_aggregate",
+    "raw": "../seed/seq_aggregate.raw.json",
+    "origin": [
+      5130,
+      323444556
+    ],
+    "events": 540,
+    "entry_count": 270,
+    "closed_spans": 270,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 34,
+    "callee_count": 20,
+    "edge_count": 25,
+    "kind_counts": {
+      "direct_verified": 80,
+      "direct_other_target_or_tail": 7,
+      "indirect_call_continuation": 181,
+      "outside_kernel": 2
+    },
+    "edge_ids": [
+      "1f7614:0x1f6390",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "39226e:0x66e660",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3ad541:0x39feb0",
+      "3ad541:0x3d2f00",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b14c2:0x3a0000",
+      "3d2fb8:0x1e7830",
+      "3d2ff9:0x391cd0",
+      "3d308f:0x1e72b0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "6ef23c:0x1a0a40",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT sum(amount) FROM tg007.t WHERE g=2",
+    "outcome": [
+      [
+        "1088"
+      ]
+    ],
+    "client_wall_ns": 2216300
+  },
+  {
+    "wave": "seed",
+    "name": "toast_read",
+    "raw": "../seed/toast_read.raw.json",
+    "origin": [
+      5130,
+      401694822
+    ],
+    "events": 132,
+    "entry_count": 66,
+    "closed_spans": 66,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 40,
+    "callee_count": 25,
+    "edge_count": 27,
+    "kind_counts": {
+      "direct_verified": 37,
+      "direct_other_target_or_tail": 6,
+      "indirect_call_continuation": 21,
+      "outside_kernel": 2
+    },
+    "edge_ids": [
+      "1a0ba8:0x1a0820",
+      "1f57aa:0x1f6390",
+      "1f5f1c:0x221430",
+      "1f6081:0x1f54b0",
+      "208a37:0x1f5eb0",
+      "209071:0x21f360",
+      "2214a7:0x223720",
+      "22151b:0x223ba0",
+      "224674:0x222f30",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "3973ab:0x39feb0",
+      "3973ab:0x3c3060",
+      "397f74:0x3a0000",
+      "3a3615:0x391cd0",
+      "3c2e6e:0x1f5eb0",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0",
+      "5e703e:0x70dcc0",
+      "6dc8a2:0x70dcc0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "SELECT md5(payload) FROM tg007.t WHERE id=1",
+    "outcome": [
+      [
+        "928cd01e17db2d52805bc28731d85d2d"
+      ]
+    ],
+    "client_wall_ns": 666323
+  },
+  {
+    "wave": "seed",
+    "name": "update",
+    "raw": "../seed/update.raw.json",
+    "origin": [
+      5130,
+      408881197
+    ],
+    "events": 88,
+    "entry_count": 44,
+    "closed_spans": 44,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 43,
+    "callee_count": 30,
+    "edge_count": 34,
+    "kind_counts": {
+      "direct_verified": 23,
+      "direct_other_target_or_tail": 6,
+      "indirect_call_continuation": 13,
+      "outside_kernel": 2
+    },
+    "edge_ids": [
+      "1eb5aa:0x1f6a50",
+      "1ecfe4:0x267150",
+      "1f1cd2:0x1eade0",
+      "1f57aa:0x1f6390",
+      "1f5f1c:0x221430",
+      "1f6081:0x1f54b0",
+      "209071:0x21f360",
+      "2214a7:0x223720",
+      "22151b:0x223ba0",
+      "224674:0x222f30",
+      "3936b7:0x627d10",
+      "3973ab:0x39feb0",
+      "3973ab:0x3ceb40",
+      "397f74:0x3a0000",
+      "3a3615:0x391cd0",
+      "3c2e6e:0x1f5eb0",
+      "3cc38d:0x391cd0",
+      "3cc522:0x1f1c50",
+      "3ccaf4:0x3cc420",
+      "3cec86:0x39feb0",
+      "3cec86:0x3c3060",
+      "3cf3a4:0x3cc950",
+      "3cfd6d:0x3a0000",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "589f0a:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a572c:0x397af0",
+      "5a573b:0x397220",
+      "5a5768:0x397530",
+      "5a5770:0x398ba0",
+      "6ef2d9:0x1a0a40"
+    ],
+    "sql": "UPDATE tg007.t SET amount=amount+1 WHERE id=5 RETURNING amount",
+    "outcome": [
+      [
+        "-4"
+      ]
+    ],
+    "client_wall_ns": 517384
+  }
+]

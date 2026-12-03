@@ -1,0 +1,10 @@
+hooks 68 unresolved []
+backend 6650 uid 1000 Frida 17.28.0
+Traceback (most recent call last):
+  File "/mnt/data/tg007/capture.py", line 94, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/tg007/capture.py", line 61, in main
+    assert case['expected_plan'] in ns,(case['name'],ns)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('group_sort', ['Aggregate', 'Sort', 'Seq Scan'])

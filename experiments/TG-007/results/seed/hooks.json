@@ -1,0 +1,483 @@
+{
+  "requested": [
+    "pg_parse_query",
+    "pg_plan_query",
+    "standard_planner",
+    "PortalRun",
+    "standard_ExecutorStart",
+    "standard_ExecutorRun",
+    "standard_ExecutorFinish",
+    "standard_ExecutorEnd",
+    "ExecInitNode",
+    "ExecProcNodeFirst",
+    "ExecSeqScan",
+    "ExecSeqScanWithQual",
+    "ExecSeqScanWithProject",
+    "ExecSeqScanWithQualProject",
+    "ExecSeqScanEPQ",
+    "ExecIndexScan",
+    "ExecIndexOnlyScan",
+    "ExecBitmapHeapScan",
+    "ExecSort",
+    "ExecAgg",
+    "ExecHashJoin",
+    "ExecNestLoop",
+    "ExecMergeJoin",
+    "ExecLimit",
+    "ExecModifyTable",
+    "ExecUpdate",
+    "ExecUpdateAct",
+    "ExecInterpExpr",
+    "ExecEvalFuncExprFusage",
+    "ExecEvalFuncExprStrictFusage",
+    "heap_beginscan",
+    "heap_getnextslot",
+    "heapam_index_plain_tuple_getnext_slot",
+    "heapam_index_only_tuple_getnext_slot",
+    "heapam_index_only_heap_fetch",
+    "heap_hot_search_buffer",
+    "HeapTupleSatisfiesMVCC",
+    "HeapTupleSatisfiesUpdate",
+    "heapam_tuple_update",
+    "heap_update",
+    "heap_insert",
+    "heap_toast_insert_or_update",
+    "RelationGetBufferForTuple",
+    "ReadBufferExtended",
+    "btbeginscan",
+    "btgettuple",
+    "_bt_first",
+    "_bt_search",
+    "_bt_next",
+    "ginbeginscan",
+    "gingetbitmap",
+    "btgetbitmap",
+    "jsonb_object_field_text",
+    "jsonb_set",
+    "int4_sum",
+    "int4pl",
+    "pg_detoast_datum",
+    "pg_detoast_datum_packed",
+    "detoast_attr",
+    "toast_fetch_datum",
+    "XLogInsert",
+    "XLogFlush",
+    "EvalPlanQual",
+    "XactLockTableWait",
+    "WaitOnLock",
+    "ProcSleep",
+    "CommitTransaction",
+    "LockAcquireExtended"
+  ],
+  "hooks": [
+    {
+      "id": 0,
+      "name": "pg_parse_query",
+      "offset": "0x5a1730",
+      "size": 415
+    },
+    {
+      "id": 1,
+      "name": "pg_plan_query",
+      "offset": "0x5a1d60",
+      "size": 350
+    },
+    {
+      "id": 2,
+      "name": "standard_planner",
+      "offset": "0x4996a0",
+      "size": 2592
+    },
+    {
+      "id": 3,
+      "name": "PortalRun",
+      "offset": "0x5a6790",
+      "size": 909
+    },
+    {
+      "id": 4,
+      "name": "standard_ExecutorStart",
+      "offset": "0x397af0",
+      "size": 1995
+    },
+    {
+      "id": 5,
+      "name": "standard_ExecutorRun",
+      "offset": "0x397220",
+      "size": 746
+    },
+    {
+      "id": 6,
+      "name": "standard_ExecutorFinish",
+      "offset": "0x397530",
+      "size": 393
+    },
+    {
+      "id": 7,
+      "name": "standard_ExecutorEnd",
+      "offset": "0x398ba0",
+      "size": 388
+    },
+    {
+      "id": 8,
+      "name": "ExecInitNode",
+      "offset": "0x3a0000",
+      "size": 1175
+    },
+    {
+      "id": 9,
+      "name": "ExecProcNodeFirst",
+      "offset": "0x39feb0",
+      "size": 54
+    },
+    {
+      "id": 10,
+      "name": "ExecSeqScan",
+      "offset": "0x3d3410",
+      "size": 383
+    },
+    {
+      "id": 11,
+      "name": "ExecSeqScanWithQual",
+      "offset": "0x3d2f00",
+      "size": 575
+    },
+    {
+      "id": 12,
+      "name": "ExecSeqScanWithProject",
+      "offset": "0x3d2c20",
+      "size": 527
+    },
+    {
+      "id": 13,
+      "name": "ExecSeqScanWithQualProject",
+      "offset": "0x3d3140",
+      "size": 709
+    },
+    {
+      "id": 14,
+      "name": "ExecSeqScanEPQ",
+      "offset": "0x3d2bb0",
+      "size": 38
+    },
+    {
+      "id": 15,
+      "name": "ExecIndexScan",
+      "offset": "0x3c3060",
+      "size": 137
+    },
+    {
+      "id": 16,
+      "name": "ExecIndexOnlyScan",
+      "offset": "0x3c2320",
+      "size": 105
+    },
+    {
+      "id": 17,
+      "name": "ExecBitmapHeapScan",
+      "offset": "0x3b4d20",
+      "size": 57
+    },
+    {
+      "id": 18,
+      "name": "ExecSort",
+      "offset": "0x3d4690",
+      "size": 826
+    },
+    {
+      "id": 19,
+      "name": "ExecAgg",
+      "offset": "0x3b0970",
+      "size": 2350
+    },
+    {
+      "id": 20,
+      "name": "ExecHashJoin",
+      "offset": "0x3be510",
+      "size": 3464
+    },
+    {
+      "id": 21,
+      "name": "ExecNestLoop",
+      "offset": "0x3d10e0",
+      "size": 1305
+    },
+    {
+      "id": 22,
+      "name": "ExecMergeJoin",
+      "offset": "0x3c9ba0",
+      "size": 2501
+    },
+    {
+      "id": 23,
+      "name": "ExecLimit",
+      "offset": "0x3c5350",
+      "size": 1419
+    },
+    {
+      "id": 24,
+      "name": "ExecModifyTable",
+      "offset": "0x3ceb40",
+      "size": 3169
+    },
+    {
+      "id": 25,
+      "name": "ExecUpdate",
+      "offset": "0x3cc950",
+      "size": 1164
+    },
+    {
+      "id": 26,
+      "name": "ExecUpdateAct",
+      "offset": "0x3cc420",
+      "size": 1317
+    },
+    {
+      "id": 27,
+      "name": "ExecInterpExpr",
+      "offset": "0x391cd0",
+      "size": 8066
+    },
+    {
+      "id": 28,
+      "name": "ExecEvalFuncExprFusage",
+      "offset": "0x38d4b0",
+      "size": 75
+    },
+    {
+      "id": 29,
+      "name": "ExecEvalFuncExprStrictFusage",
+      "offset": "0x38d500",
+      "size": 140
+    },
+    {
+      "id": 30,
+      "name": "heap_beginscan",
+      "offset": "0x1e72b0",
+      "size": 663
+    },
+    {
+      "id": 31,
+      "name": "heap_getnextslot",
+      "offset": "0x1e7830",
+      "size": 178
+    },
+    {
+      "id": 32,
+      "name": "heapam_index_plain_tuple_getnext_slot",
+      "offset": "0x1f5eb0",
+      "size": 1071
+    },
+    {
+      "id": 33,
+      "name": "heapam_index_only_tuple_getnext_slot",
+      "offset": "0x1f5bd0",
+      "size": 728
+    },
+    {
+      "id": 34,
+      "name": "heapam_index_only_heap_fetch",
+      "offset": "0x1f5990",
+      "size": 572
+    },
+    {
+      "id": 35,
+      "name": "heap_hot_search_buffer",
+      "offset": "0x1f54b0",
+      "size": 1088
+    },
+    {
+      "id": 36,
+      "name": "HeapTupleSatisfiesMVCC",
+      "offset": "0x1f6390",
+      "size": 1552
+    },
+    {
+      "id": 37,
+      "name": "HeapTupleSatisfiesUpdate",
+      "offset": "0x1f6a50",
+      "size": 1243
+    },
+    {
+      "id": 38,
+      "name": "heapam_tuple_update",
+      "offset": "0x1f1c50",
+      "size": 306
+    },
+    {
+      "id": 39,
+      "name": "heap_update",
+      "offset": "0x1eade0",
+      "size": 10408
+    },
+    {
+      "id": 40,
+      "name": "heap_insert",
+      "offset": "0x1e8b10",
+      "size": 1685
+    },
+    {
+      "id": 41,
+      "name": "heap_toast_insert_or_update",
+      "offset": "0x1faec0",
+      "size": 1153
+    },
+    {
+      "id": 42,
+      "name": "RelationGetBufferForTuple",
+      "offset": "0x1fc940",
+      "size": 2728
+    },
+    {
+      "id": 43,
+      "name": "ReadBufferExtended",
+      "offset": "0x563580",
+      "size": 1314
+    },
+    {
+      "id": 44,
+      "name": "btbeginscan",
+      "offset": "0x21f360",
+      "size": 154
+    },
+    {
+      "id": 45,
+      "name": "btgettuple",
+      "offset": "0x221430",
+      "size": 384
+    },
+    {
+      "id": 46,
+      "name": "_bt_first",
+      "offset": "0x223ba0",
+      "size": 4515
+    },
+    {
+      "id": 47,
+      "name": "_bt_search",
+      "offset": "0x222f30",
+      "size": 903
+    },
+    {
+      "id": 48,
+      "name": "_bt_next",
+      "offset": "0x223720",
+      "size": 430
+    },
+    {
+      "id": 49,
+      "name": "ginbeginscan",
+      "offset": "0x1c1100",
+      "size": 183
+    },
+    {
+      "id": 50,
+      "name": "gingetbitmap",
+      "offset": "0x1bb450",
+      "size": 7470
+    },
+    {
+      "id": 51,
+      "name": "btgetbitmap",
+      "offset": "0x220f70",
+      "size": 280
+    },
+    {
+      "id": 52,
+      "name": "jsonb_object_field_text",
+      "offset": "0x639890",
+      "size": 222
+    },
+    {
+      "id": 53,
+      "name": "jsonb_set",
+      "offset": "0x636c20",
+      "size": 267
+    },
+    {
+      "id": 54,
+      "name": "int4_sum",
+      "offset": "0x66e660",
+      "size": 74
+    },
+    {
+      "id": 55,
+      "name": "int4pl",
+      "offset": "0x627d10",
+      "size": 38
+    },
+    {
+      "id": 56,
+      "name": "pg_detoast_datum",
+      "offset": "0x70dc40",
+      "size": 21
+    },
+    {
+      "id": 57,
+      "name": "pg_detoast_datum_packed",
+      "offset": "0x70dcc0",
+      "size": 37
+    },
+    {
+      "id": 58,
+      "name": "detoast_attr",
+      "offset": "0x1a0a40",
+      "size": 706
+    },
+    {
+      "id": 59,
+      "name": "toast_fetch_datum",
+      "offset": "0x1a0820",
+      "size": 192
+    },
+    {
+      "id": 60,
+      "name": "XLogInsert",
+      "offset": "0x267150",
+      "size": 2631
+    },
+    {
+      "id": 61,
+      "name": "XLogFlush",
+      "offset": "0x25c2d0",
+      "size": 867
+    },
+    {
+      "id": 62,
+      "name": "EvalPlanQual",
+      "offset": "0x39aa30",
+      "size": 307
+    },
+    {
+      "id": 63,
+      "name": "XactLockTableWait",
+      "offset": "0x584ff0",
+      "size": 400
+    },
+    {
+      "id": 64,
+      "name": "WaitOnLock",
+      "offset": "0x586310",
+      "size": 251
+    },
+    {
+      "id": 65,
+      "name": "ProcSleep",
+      "offset": "0x595350",
+      "size": 3001
+    },
+    {
+      "id": 66,
+      "name": "CommitTransaction",
+      "offset": "0x255bf0",
+      "size": 2658
+    },
+    {
+      "id": 67,
+      "name": "LockAcquireExtended",
+      "offset": "0x5890e0",
+      "size": 3593
+    }
+  ],
+  "unresolved": []
+}

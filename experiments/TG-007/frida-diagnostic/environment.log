@@ -1,0 +1,10 @@
+Linux f2c9e93dee2d 6.18.57 #1 SMP Tue Oct 20 21:56:04 UTC 2026 x86_64 GNU/Linux
+uid=0(root) gid=0(root) groups=0(root)
+CapEff:	00000000800405fb
+CapBnd:	00000000800405fb
+NoNewPrivs:	0
+Seccomp:	0
+
+yama: cat: /proc/sys/kernel/yama/ptrace_scope: No such file or directory
+
+server: oai         7410 postgres

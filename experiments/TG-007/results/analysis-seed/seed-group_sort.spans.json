@@ -1,0 +1,7203 @@
+{
+  "case": {
+    "wave": "seed",
+    "name": "group_sort",
+    "raw": "../seed/group_sort.raw.json",
+    "origin": [
+      5130,
+      334842997
+    ],
+    "events": 1096,
+    "entry_count": 548,
+    "closed_spans": 548,
+    "unclosed_entries": 0,
+    "non_lifo": 0,
+    "lost": 0,
+    "clock_errors": 0,
+    "node_count": 34,
+    "callee_count": 20,
+    "edge_count": 27,
+    "kind_counts": {
+      "direct_verified": 81,
+      "direct_other_target_or_tail": 5,
+      "indirect_call_continuation": 459,
+      "outside_kernel": 3
+    },
+    "edge_ids": [
+      "1f7614:0x1f6390",
+      "257565:0x255bf0",
+      "3381fb:0x397530",
+      "338203:0x398ba0",
+      "39226e:0x66e660",
+      "3973ab:0x39feb0",
+      "3973ab:0x3b0970",
+      "397f74:0x3a0000",
+      "3ad541:0x39feb0",
+      "3ad541:0x3d4690",
+      "3afe4b:0x391cd0",
+      "3b0eba:0x391cd0",
+      "3b0f65:0x391cd0",
+      "3b14c2:0x3a0000",
+      "3d2cd6:0x1e7830",
+      "3d2d1d:0x391cd0",
+      "3d2d95:0x1e72b0",
+      "3d48ea:0x39feb0",
+      "3d48ea:0x3d2c20",
+      "3d4a3d:0x3a0000",
+      "49a0ed:0x4996a0",
+      "5847f5:0x5890e0",
+      "5a1f26:0x5a1d60",
+      "5a2eca:0x5a1730",
+      "5a43b0:0x5a6790",
+      "5a51b8:0x397220",
+      "5a5f6b:0x397af0"
+    ],
+    "sql": "SELECT g,sum(amount) FROM tg007.t GROUP BY g ORDER BY g",
+    "outcome": [
+      [
+        "0",
+        "1100"
+      ],
+      [
+        "1",
+        "998"
+      ],
+      [
+        "2",
+        "1088"
+      ],
+      [
+        "3",
+        "1009"
+      ]
+    ],
+    "client_wall_ns": 4218660
+  },
+  "spans": [
+    {
+      "entry": 1,
+      "exit": 2,
+      "start_ns": 396200,
+      "end_ns": 410461,
+      "hook": 0,
+      "function": "pg_parse_query",
+      "node": 13268,
+      "return_offset": [
+        "postgres",
+        "0x5a2eca"
+      ]
+    },
+    {
+      "entry": 3,
+      "exit": 4,
+      "start_ns": 422008,
+      "end_ns": 425453,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 5,
+      "exit": 6,
+      "start_ns": 443390,
+      "end_ns": 446454,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 9,
+      "exit": 10,
+      "start_ns": 468497,
+      "end_ns": 471080,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 11,
+      "exit": 12,
+      "start_ns": 476438,
+      "end_ns": 479002,
+      "hook": 67,
+      "function": "LockAcquireExtended",
+      "node": 12933,
+      "return_offset": [
+        "postgres",
+        "0x5847f5"
+      ]
+    },
+    {
+      "entry": 8,
+      "exit": 13,
+      "start_ns": 457530,
+      "end_ns": 497119,
+      "hook": 2,
+      "function": "standard_planner",
+      "node": 8439,
+      "return_offset": [
+        "postgres",
+        "0x49a0ed"
+      ]
+    },
+    {
+      "entry": 7,
+      "exit": 14,
+      "start_ns": 452603,
+      "end_ns": 499793,
+      "hook": 1,
+      "function": "pg_plan_query",
+      "node": 13273,
+      "return_offset": [
+        "postgres",
+        "0x5a1f26"
+      ]
+    },
+    {
+      "entry": 18,
+      "exit": 19,
+      "start_ns": 520804,
+      "end_ns": 524830,
+      "hook": 8,
+      "function": "ExecInitNode",
+      "node": 4724,
+      "return_offset": [
+        "postgres",
+        "0x3d4a3d"
+      ]
+    },
+    {
+      "entry": 17,
+      "exit": 20,
+      "start_ns": 516958,
+      "end_ns": 527764,
+      "hook": 8,
+      "function": "ExecInitNode",
+      "node": 4724,
+      "return_offset": [
+        "postgres",
+        "0x3b14c2"
+      ]
+    },
+    {
+      "entry": 16,
+      "exit": 21,
+      "start_ns": 512562,
+      "end_ns": 533292,
+      "hook": 8,
+      "function": "ExecInitNode",
+      "node": 4724,
+      "return_offset": [
+        "postgres",
+        "0x397f74"
+      ]
+    },
+    {
+      "entry": 15,
+      "exit": 22,
+      "start_ns": 507324,
+      "end_ns": 535766,
+      "hook": 4,
+      "function": "standard_ExecutorStart",
+      "node": 4641,
+      "return_offset": [
+        "postgres",
+        "0x5a5f6b"
+      ]
+    },
+    {
+      "entry": 31,
+      "exit": 32,
+      "start_ns": 577558,
+      "end_ns": 581123,
+      "hook": 30,
+      "function": "heap_beginscan",
+      "node": 874,
+      "return_offset": [
+        "postgres",
+        "0x3d2d95"
+      ]
+    },
+    {
+      "entry": 34,
+      "exit": 35,
+      "start_ns": 624727,
+      "end_ns": 627772,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 36,
+      "exit": 37,
+      "start_ns": 631607,
+      "end_ns": 634101,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 38,
+      "exit": 39,
+      "start_ns": 637666,
+      "end_ns": 640100,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 40,
+      "exit": 41,
+      "start_ns": 643695,
+      "end_ns": 646169,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 42,
+      "exit": 43,
+      "start_ns": 649784,
+      "end_ns": 652047,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 44,
+      "exit": 45,
+      "start_ns": 655693,
+      "end_ns": 659038,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 46,
+      "exit": 47,
+      "start_ns": 662783,
+      "end_ns": 665127,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 48,
+      "exit": 49,
+      "start_ns": 668702,
+      "end_ns": 671025,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 50,
+      "exit": 51,
+      "start_ns": 674621,
+      "end_ns": 676864,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 52,
+      "exit": 53,
+      "start_ns": 680560,
+      "end_ns": 682893,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 54,
+      "exit": 55,
+      "start_ns": 686468,
+      "end_ns": 688812,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 56,
+      "exit": 57,
+      "start_ns": 692477,
+      "end_ns": 694710,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 58,
+      "exit": 59,
+      "start_ns": 698145,
+      "end_ns": 700409,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 60,
+      "exit": 61,
+      "start_ns": 704214,
+      "end_ns": 706608,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 62,
+      "exit": 63,
+      "start_ns": 710363,
+      "end_ns": 713188,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 64,
+      "exit": 65,
+      "start_ns": 717164,
+      "end_ns": 719477,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 66,
+      "exit": 67,
+      "start_ns": 723353,
+      "end_ns": 725696,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 68,
+      "exit": 69,
+      "start_ns": 729382,
+      "end_ns": 731825,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 70,
+      "exit": 71,
+      "start_ns": 735461,
+      "end_ns": 737824,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 72,
+      "exit": 73,
+      "start_ns": 741750,
+      "end_ns": 744063,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 74,
+      "exit": 75,
+      "start_ns": 747719,
+      "end_ns": 750052,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 76,
+      "exit": 77,
+      "start_ns": 753557,
+      "end_ns": 755891,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 78,
+      "exit": 79,
+      "start_ns": 759486,
+      "end_ns": 761829,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 80,
+      "exit": 81,
+      "start_ns": 765565,
+      "end_ns": 767948,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 82,
+      "exit": 83,
+      "start_ns": 771504,
+      "end_ns": 773837,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 84,
+      "exit": 85,
+      "start_ns": 777392,
+      "end_ns": 779746,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 86,
+      "exit": 87,
+      "start_ns": 783311,
+      "end_ns": 785645,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 88,
+      "exit": 89,
+      "start_ns": 790522,
+      "end_ns": 792865,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 90,
+      "exit": 91,
+      "start_ns": 796921,
+      "end_ns": 799245,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 92,
+      "exit": 93,
+      "start_ns": 803020,
+      "end_ns": 805364,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 94,
+      "exit": 95,
+      "start_ns": 809310,
+      "end_ns": 811763,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 96,
+      "exit": 97,
+      "start_ns": 816160,
+      "end_ns": 818713,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 98,
+      "exit": 99,
+      "start_ns": 824802,
+      "end_ns": 827486,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 100,
+      "exit": 101,
+      "start_ns": 832273,
+      "end_ns": 834937,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 102,
+      "exit": 103,
+      "start_ns": 838713,
+      "end_ns": 841046,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 104,
+      "exit": 105,
+      "start_ns": 844662,
+      "end_ns": 847015,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 106,
+      "exit": 107,
+      "start_ns": 850550,
+      "end_ns": 852904,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 108,
+      "exit": 109,
+      "start_ns": 856579,
+      "end_ns": 858903,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 110,
+      "exit": 111,
+      "start_ns": 862468,
+      "end_ns": 864691,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 112,
+      "exit": 113,
+      "start_ns": 868407,
+      "end_ns": 870770,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 114,
+      "exit": 115,
+      "start_ns": 874305,
+      "end_ns": 876679,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 116,
+      "exit": 117,
+      "start_ns": 880274,
+      "end_ns": 882608,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 118,
+      "exit": 119,
+      "start_ns": 886193,
+      "end_ns": 888436,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 120,
+      "exit": 121,
+      "start_ns": 892022,
+      "end_ns": 894345,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 122,
+      "exit": 123,
+      "start_ns": 897870,
+      "end_ns": 900274,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 124,
+      "exit": 125,
+      "start_ns": 904109,
+      "end_ns": 906473,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 126,
+      "exit": 127,
+      "start_ns": 911771,
+      "end_ns": 914144,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 128,
+      "exit": 129,
+      "start_ns": 918971,
+      "end_ns": 921896,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 130,
+      "exit": 131,
+      "start_ns": 926172,
+      "end_ns": 928475,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 132,
+      "exit": 133,
+      "start_ns": 932071,
+      "end_ns": 934274,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 134,
+      "exit": 135,
+      "start_ns": 937799,
+      "end_ns": 940163,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 136,
+      "exit": 137,
+      "start_ns": 943728,
+      "end_ns": 946051,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 138,
+      "exit": 139,
+      "start_ns": 951239,
+      "end_ns": 953673,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 140,
+      "exit": 141,
+      "start_ns": 957268,
+      "end_ns": 959491,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 142,
+      "exit": 143,
+      "start_ns": 963036,
+      "end_ns": 965270,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 144,
+      "exit": 145,
+      "start_ns": 968805,
+      "end_ns": 971018,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 146,
+      "exit": 147,
+      "start_ns": 975635,
+      "end_ns": 977858,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 148,
+      "exit": 149,
+      "start_ns": 981434,
+      "end_ns": 983677,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 150,
+      "exit": 151,
+      "start_ns": 987232,
+      "end_ns": 989425,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 152,
+      "exit": 153,
+      "start_ns": 993021,
+      "end_ns": 995214,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 154,
+      "exit": 155,
+      "start_ns": 998729,
+      "end_ns": 1000982,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 156,
+      "exit": 157,
+      "start_ns": 1004457,
+      "end_ns": 1006801,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 158,
+      "exit": 159,
+      "start_ns": 1010356,
+      "end_ns": 1012579,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 160,
+      "exit": 161,
+      "start_ns": 1016225,
+      "end_ns": 1018568,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 162,
+      "exit": 163,
+      "start_ns": 1022374,
+      "end_ns": 1024657,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 164,
+      "exit": 165,
+      "start_ns": 1028233,
+      "end_ns": 1030546,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 166,
+      "exit": 167,
+      "start_ns": 1034081,
+      "end_ns": 1036294,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 168,
+      "exit": 169,
+      "start_ns": 1039720,
+      "end_ns": 1041923,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 170,
+      "exit": 171,
+      "start_ns": 1045408,
+      "end_ns": 1047631,
+      "hook": 36,
+      "function": "HeapTupleSatisfiesMVCC",
+      "node": 994,
+      "return_offset": [
+        "postgres",
+        "0x1f7614"
+      ]
+    },
+    {
+      "entry": 33,
+      "exit": 172,
+      "start_ns": 584988,
+      "end_ns": 1050215,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 173,
+      "exit": 174,
+      "start_ns": 1054892,
+      "end_ns": 1057406,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 30,
+      "exit": 175,
+      "start_ns": 572520,
+      "end_ns": 1059859,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "other",
+        null
+      ]
+    },
+    {
+      "entry": 29,
+      "exit": 176,
+      "start_ns": 567863,
+      "end_ns": 1062213,
+      "hook": 9,
+      "function": "ExecProcNodeFirst",
+      "node": 4726,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 178,
+      "exit": 179,
+      "start_ns": 1071036,
+      "end_ns": 1073359,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 180,
+      "exit": 181,
+      "start_ns": 1077115,
+      "end_ns": 1079508,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 177,
+      "exit": 182,
+      "start_ns": 1066779,
+      "end_ns": 1081732,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 184,
+      "exit": 185,
+      "start_ns": 1089273,
+      "end_ns": 1091626,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 186,
+      "exit": 187,
+      "start_ns": 1095342,
+      "end_ns": 1097725,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 183,
+      "exit": 188,
+      "start_ns": 1085557,
+      "end_ns": 1099918,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 190,
+      "exit": 191,
+      "start_ns": 1109352,
+      "end_ns": 1111656,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 192,
+      "exit": 193,
+      "start_ns": 1115211,
+      "end_ns": 1117504,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 189,
+      "exit": 194,
+      "start_ns": 1103684,
+      "end_ns": 1119738,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 196,
+      "exit": 197,
+      "start_ns": 1127509,
+      "end_ns": 1129913,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 198,
+      "exit": 199,
+      "start_ns": 1133568,
+      "end_ns": 1135972,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 195,
+      "exit": 200,
+      "start_ns": 1123784,
+      "end_ns": 1138275,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 202,
+      "exit": 203,
+      "start_ns": 1145636,
+      "end_ns": 1148059,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 204,
+      "exit": 205,
+      "start_ns": 1151685,
+      "end_ns": 1154078,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 201,
+      "exit": 206,
+      "start_ns": 1141990,
+      "end_ns": 1191504,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 208,
+      "exit": 209,
+      "start_ns": 1200046,
+      "end_ns": 1202470,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 210,
+      "exit": 211,
+      "start_ns": 1206045,
+      "end_ns": 1208569,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 207,
+      "exit": 212,
+      "start_ns": 1196210,
+      "end_ns": 1210912,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 214,
+      "exit": 215,
+      "start_ns": 1219244,
+      "end_ns": 1221848,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 216,
+      "exit": 217,
+      "start_ns": 1225614,
+      "end_ns": 1228088,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 213,
+      "exit": 218,
+      "start_ns": 1214868,
+      "end_ns": 1231953,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 220,
+      "exit": 221,
+      "start_ns": 1239564,
+      "end_ns": 1241948,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 222,
+      "exit": 223,
+      "start_ns": 1245593,
+      "end_ns": 1247967,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 219,
+      "exit": 224,
+      "start_ns": 1235809,
+      "end_ns": 1250340,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 226,
+      "exit": 227,
+      "start_ns": 1257681,
+      "end_ns": 1260065,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 228,
+      "exit": 229,
+      "start_ns": 1264371,
+      "end_ns": 1266745,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 225,
+      "exit": 230,
+      "start_ns": 1254056,
+      "end_ns": 1269048,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 232,
+      "exit": 233,
+      "start_ns": 1276429,
+      "end_ns": 1278712,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 234,
+      "exit": 235,
+      "start_ns": 1282358,
+      "end_ns": 1284761,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 231,
+      "exit": 236,
+      "start_ns": 1272793,
+      "end_ns": 1287045,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 238,
+      "exit": 239,
+      "start_ns": 1294506,
+      "end_ns": 1296889,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 240,
+      "exit": 241,
+      "start_ns": 1300414,
+      "end_ns": 1302708,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 237,
+      "exit": 242,
+      "start_ns": 1290780,
+      "end_ns": 1304971,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 244,
+      "exit": 245,
+      "start_ns": 1312432,
+      "end_ns": 1314795,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 246,
+      "exit": 247,
+      "start_ns": 1318461,
+      "end_ns": 1320874,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 243,
+      "exit": 248,
+      "start_ns": 1308706,
+      "end_ns": 1323118,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 250,
+      "exit": 251,
+      "start_ns": 1330469,
+      "end_ns": 1332852,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 252,
+      "exit": 253,
+      "start_ns": 1337439,
+      "end_ns": 1339903,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 249,
+      "exit": 254,
+      "start_ns": 1326723,
+      "end_ns": 1342216,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 256,
+      "exit": 257,
+      "start_ns": 1349777,
+      "end_ns": 1352030,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 258,
+      "exit": 259,
+      "start_ns": 1355676,
+      "end_ns": 1358069,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 255,
+      "exit": 260,
+      "start_ns": 1346042,
+      "end_ns": 1360373,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 262,
+      "exit": 263,
+      "start_ns": 1368184,
+      "end_ns": 1370468,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 264,
+      "exit": 265,
+      "start_ns": 1374053,
+      "end_ns": 1376356,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 261,
+      "exit": 266,
+      "start_ns": 1364479,
+      "end_ns": 1378530,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 268,
+      "exit": 269,
+      "start_ns": 1385700,
+      "end_ns": 1387963,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 270,
+      "exit": 271,
+      "start_ns": 1391549,
+      "end_ns": 1393812,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 267,
+      "exit": 272,
+      "start_ns": 1382115,
+      "end_ns": 1395995,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 274,
+      "exit": 275,
+      "start_ns": 1403236,
+      "end_ns": 1405519,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 276,
+      "exit": 277,
+      "start_ns": 1409045,
+      "end_ns": 1411328,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 273,
+      "exit": 278,
+      "start_ns": 1399611,
+      "end_ns": 1413631,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 280,
+      "exit": 281,
+      "start_ns": 1420842,
+      "end_ns": 1423085,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 282,
+      "exit": 283,
+      "start_ns": 1426600,
+      "end_ns": 1428894,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 279,
+      "exit": 284,
+      "start_ns": 1417227,
+      "end_ns": 1431057,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 286,
+      "exit": 287,
+      "start_ns": 1438358,
+      "end_ns": 1440651,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 288,
+      "exit": 289,
+      "start_ns": 1444327,
+      "end_ns": 1446720,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 285,
+      "exit": 290,
+      "start_ns": 1434642,
+      "end_ns": 1449875,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 292,
+      "exit": 293,
+      "start_ns": 1457236,
+      "end_ns": 1459579,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 294,
+      "exit": 295,
+      "start_ns": 1463765,
+      "end_ns": 1466099,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 291,
+      "exit": 296,
+      "start_ns": 1453600,
+      "end_ns": 1468302,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 298,
+      "exit": 299,
+      "start_ns": 1475603,
+      "end_ns": 1477866,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 300,
+      "exit": 301,
+      "start_ns": 1481391,
+      "end_ns": 1483675,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 297,
+      "exit": 302,
+      "start_ns": 1471977,
+      "end_ns": 1486018,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 304,
+      "exit": 305,
+      "start_ns": 1494090,
+      "end_ns": 1496343,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 306,
+      "exit": 307,
+      "start_ns": 1499979,
+      "end_ns": 1502262,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 303,
+      "exit": 308,
+      "start_ns": 1490415,
+      "end_ns": 1504455,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 310,
+      "exit": 311,
+      "start_ns": 1511696,
+      "end_ns": 1513969,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 312,
+      "exit": 313,
+      "start_ns": 1517445,
+      "end_ns": 1520038,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 309,
+      "exit": 314,
+      "start_ns": 1508081,
+      "end_ns": 1522342,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 316,
+      "exit": 317,
+      "start_ns": 1529572,
+      "end_ns": 1531866,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 318,
+      "exit": 319,
+      "start_ns": 1535381,
+      "end_ns": 1537654,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 315,
+      "exit": 320,
+      "start_ns": 1525947,
+      "end_ns": 1539878,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 322,
+      "exit": 323,
+      "start_ns": 1547148,
+      "end_ns": 1549412,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 324,
+      "exit": 325,
+      "start_ns": 1552927,
+      "end_ns": 1555200,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 321,
+      "exit": 326,
+      "start_ns": 1543473,
+      "end_ns": 1559657,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 328,
+      "exit": 329,
+      "start_ns": 1568109,
+      "end_ns": 1570383,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 330,
+      "exit": 331,
+      "start_ns": 1573908,
+      "end_ns": 1576171,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 327,
+      "exit": 332,
+      "start_ns": 1564153,
+      "end_ns": 1578374,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 334,
+      "exit": 335,
+      "start_ns": 1586557,
+      "end_ns": 1589020,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 336,
+      "exit": 337,
+      "start_ns": 1593487,
+      "end_ns": 1595780,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 333,
+      "exit": 338,
+      "start_ns": 1582010,
+      "end_ns": 1597993,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 340,
+      "exit": 341,
+      "start_ns": 1605444,
+      "end_ns": 1607758,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 342,
+      "exit": 343,
+      "start_ns": 1611363,
+      "end_ns": 1613616,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 339,
+      "exit": 344,
+      "start_ns": 1601779,
+      "end_ns": 1615800,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 346,
+      "exit": 347,
+      "start_ns": 1623040,
+      "end_ns": 1625294,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 348,
+      "exit": 349,
+      "start_ns": 1628859,
+      "end_ns": 1631142,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 345,
+      "exit": 350,
+      "start_ns": 1619395,
+      "end_ns": 1633346,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 352,
+      "exit": 353,
+      "start_ns": 1640767,
+      "end_ns": 1643030,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 354,
+      "exit": 355,
+      "start_ns": 1646605,
+      "end_ns": 1648929,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 351,
+      "exit": 356,
+      "start_ns": 1636981,
+      "end_ns": 1651122,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 358,
+      "exit": 359,
+      "start_ns": 1658362,
+      "end_ns": 1660706,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 360,
+      "exit": 361,
+      "start_ns": 1664502,
+      "end_ns": 1666815,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 357,
+      "exit": 362,
+      "start_ns": 1654697,
+      "end_ns": 1669118,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 364,
+      "exit": 365,
+      "start_ns": 1677751,
+      "end_ns": 1680075,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 366,
+      "exit": 367,
+      "start_ns": 1683680,
+      "end_ns": 1685953,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 363,
+      "exit": 368,
+      "start_ns": 1672844,
+      "end_ns": 1688146,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 370,
+      "exit": 371,
+      "start_ns": 1695497,
+      "end_ns": 1697781,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 372,
+      "exit": 373,
+      "start_ns": 1701306,
+      "end_ns": 1703589,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 369,
+      "exit": 374,
+      "start_ns": 1691812,
+      "end_ns": 1705903,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 376,
+      "exit": 377,
+      "start_ns": 1713173,
+      "end_ns": 1715447,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 378,
+      "exit": 379,
+      "start_ns": 1719102,
+      "end_ns": 1721426,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 375,
+      "exit": 380,
+      "start_ns": 1709508,
+      "end_ns": 1723659,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 382,
+      "exit": 383,
+      "start_ns": 1731050,
+      "end_ns": 1733353,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 384,
+      "exit": 385,
+      "start_ns": 1738621,
+      "end_ns": 1740924,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 381,
+      "exit": 386,
+      "start_ns": 1727324,
+      "end_ns": 1743118,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 388,
+      "exit": 389,
+      "start_ns": 1750398,
+      "end_ns": 1752672,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 390,
+      "exit": 391,
+      "start_ns": 1756177,
+      "end_ns": 1758470,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 387,
+      "exit": 392,
+      "start_ns": 1746743,
+      "end_ns": 1760693,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 394,
+      "exit": 395,
+      "start_ns": 1768375,
+      "end_ns": 1770638,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 396,
+      "exit": 397,
+      "start_ns": 1774163,
+      "end_ns": 1776417,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 393,
+      "exit": 398,
+      "start_ns": 1764599,
+      "end_ns": 1778590,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 400,
+      "exit": 401,
+      "start_ns": 1786011,
+      "end_ns": 1788344,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 402,
+      "exit": 403,
+      "start_ns": 1793091,
+      "end_ns": 1795375,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 399,
+      "exit": 404,
+      "start_ns": 1782225,
+      "end_ns": 1797608,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 406,
+      "exit": 407,
+      "start_ns": 1804929,
+      "end_ns": 1807212,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 408,
+      "exit": 409,
+      "start_ns": 1810717,
+      "end_ns": 1813001,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 405,
+      "exit": 410,
+      "start_ns": 1801273,
+      "end_ns": 1815174,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 412,
+      "exit": 413,
+      "start_ns": 1822395,
+      "end_ns": 1824718,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 414,
+      "exit": 415,
+      "start_ns": 1828253,
+      "end_ns": 1831408,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 411,
+      "exit": 416,
+      "start_ns": 1818759,
+      "end_ns": 1833671,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 418,
+      "exit": 419,
+      "start_ns": 1840942,
+      "end_ns": 1843185,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 420,
+      "exit": 421,
+      "start_ns": 1846881,
+      "end_ns": 1849174,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 417,
+      "exit": 422,
+      "start_ns": 1837297,
+      "end_ns": 1851387,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 424,
+      "exit": 425,
+      "start_ns": 1858588,
+      "end_ns": 1860951,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 426,
+      "exit": 427,
+      "start_ns": 1865037,
+      "end_ns": 1867301,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 423,
+      "exit": 428,
+      "start_ns": 1854963,
+      "end_ns": 1869524,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 430,
+      "exit": 431,
+      "start_ns": 1877045,
+      "end_ns": 1879309,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 432,
+      "exit": 433,
+      "start_ns": 1882824,
+      "end_ns": 1885097,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 429,
+      "exit": 434,
+      "start_ns": 1873129,
+      "end_ns": 1887300,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 436,
+      "exit": 437,
+      "start_ns": 1895402,
+      "end_ns": 1897676,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 438,
+      "exit": 439,
+      "start_ns": 1901912,
+      "end_ns": 1904446,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 435,
+      "exit": 440,
+      "start_ns": 1891517,
+      "end_ns": 1906689,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 442,
+      "exit": 443,
+      "start_ns": 1914080,
+      "end_ns": 1916393,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 444,
+      "exit": 445,
+      "start_ns": 1920029,
+      "end_ns": 1922302,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 441,
+      "exit": 446,
+      "start_ns": 1910364,
+      "end_ns": 1924595,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 448,
+      "exit": 449,
+      "start_ns": 1931756,
+      "end_ns": 1934019,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 450,
+      "exit": 451,
+      "start_ns": 1937544,
+      "end_ns": 1939808,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 447,
+      "exit": 452,
+      "start_ns": 1928151,
+      "end_ns": 1942021,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 454,
+      "exit": 455,
+      "start_ns": 1949402,
+      "end_ns": 1951705,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 456,
+      "exit": 457,
+      "start_ns": 1955261,
+      "end_ns": 1957554,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 453,
+      "exit": 458,
+      "start_ns": 1945596,
+      "end_ns": 1959767,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 460,
+      "exit": 461,
+      "start_ns": 1967549,
+      "end_ns": 1969842,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 462,
+      "exit": 463,
+      "start_ns": 1973357,
+      "end_ns": 1975801,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 459,
+      "exit": 464,
+      "start_ns": 1963853,
+      "end_ns": 1978014,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 466,
+      "exit": 467,
+      "start_ns": 1985235,
+      "end_ns": 1987628,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 468,
+      "exit": 469,
+      "start_ns": 1991294,
+      "end_ns": 1993657,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 465,
+      "exit": 470,
+      "start_ns": 1981620,
+      "end_ns": 1995971,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 472,
+      "exit": 473,
+      "start_ns": 2003362,
+      "end_ns": 2005635,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 474,
+      "exit": 475,
+      "start_ns": 2009180,
+      "end_ns": 2011574,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 471,
+      "exit": 476,
+      "start_ns": 1999716,
+      "end_ns": 2014508,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 478,
+      "exit": 479,
+      "start_ns": 2022410,
+      "end_ns": 2024793,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 480,
+      "exit": 481,
+      "start_ns": 2028338,
+      "end_ns": 2030642,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 477,
+      "exit": 482,
+      "start_ns": 2018664,
+      "end_ns": 2032875,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 484,
+      "exit": 485,
+      "start_ns": 2040486,
+      "end_ns": 2042850,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 486,
+      "exit": 487,
+      "start_ns": 2046425,
+      "end_ns": 2048809,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 483,
+      "exit": 488,
+      "start_ns": 2036731,
+      "end_ns": 2054377,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 490,
+      "exit": 491,
+      "start_ns": 2061698,
+      "end_ns": 2064091,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 492,
+      "exit": 493,
+      "start_ns": 2067747,
+      "end_ns": 2070020,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 489,
+      "exit": 494,
+      "start_ns": 2058072,
+      "end_ns": 2072223,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 496,
+      "exit": 497,
+      "start_ns": 2079434,
+      "end_ns": 2081727,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 498,
+      "exit": 499,
+      "start_ns": 2085252,
+      "end_ns": 2087546,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 495,
+      "exit": 500,
+      "start_ns": 2075809,
+      "end_ns": 2089759,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 502,
+      "exit": 503,
+      "start_ns": 2097110,
+      "end_ns": 2099393,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 504,
+      "exit": 505,
+      "start_ns": 2102929,
+      "end_ns": 2105232,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 501,
+      "exit": 506,
+      "start_ns": 2093364,
+      "end_ns": 2107435,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 508,
+      "exit": 509,
+      "start_ns": 2114756,
+      "end_ns": 2117019,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 510,
+      "exit": 511,
+      "start_ns": 2120575,
+      "end_ns": 2122838,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 507,
+      "exit": 512,
+      "start_ns": 2111081,
+      "end_ns": 2125061,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 514,
+      "exit": 515,
+      "start_ns": 2132953,
+      "end_ns": 2135246,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 516,
+      "exit": 517,
+      "start_ns": 2138801,
+      "end_ns": 2141095,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 513,
+      "exit": 518,
+      "start_ns": 2128707,
+      "end_ns": 2143288,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 520,
+      "exit": 521,
+      "start_ns": 2150709,
+      "end_ns": 2153042,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 522,
+      "exit": 523,
+      "start_ns": 2156558,
+      "end_ns": 2158821,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 519,
+      "exit": 524,
+      "start_ns": 2146913,
+      "end_ns": 2161014,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 526,
+      "exit": 527,
+      "start_ns": 2184879,
+      "end_ns": 2187273,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 528,
+      "exit": 529,
+      "start_ns": 2191790,
+      "end_ns": 2194113,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 525,
+      "exit": 530,
+      "start_ns": 2164920,
+      "end_ns": 2196336,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 532,
+      "exit": 533,
+      "start_ns": 2203647,
+      "end_ns": 2205911,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 534,
+      "exit": 535,
+      "start_ns": 2209686,
+      "end_ns": 2211999,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 531,
+      "exit": 536,
+      "start_ns": 2199972,
+      "end_ns": 2214904,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 538,
+      "exit": 539,
+      "start_ns": 2401219,
+      "end_ns": 2404203,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 540,
+      "exit": 541,
+      "start_ns": 2408149,
+      "end_ns": 2410512,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 537,
+      "exit": 542,
+      "start_ns": 2218739,
+      "end_ns": 2412786,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 544,
+      "exit": 545,
+      "start_ns": 2420327,
+      "end_ns": 2422640,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 546,
+      "exit": 547,
+      "start_ns": 2426176,
+      "end_ns": 2428509,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 543,
+      "exit": 548,
+      "start_ns": 2416631,
+      "end_ns": 2430722,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 550,
+      "exit": 551,
+      "start_ns": 2439115,
+      "end_ns": 2441729,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 552,
+      "exit": 553,
+      "start_ns": 2445424,
+      "end_ns": 2447898,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3d2d1d"
+      ]
+    },
+    {
+      "entry": 549,
+      "exit": 554,
+      "start_ns": 2434498,
+      "end_ns": 2450151,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 556,
+      "exit": 557,
+      "start_ns": 2457692,
+      "end_ns": 2461147,
+      "hook": 31,
+      "function": "heap_getnextslot",
+      "node": 878,
+      "return_offset": [
+        "postgres",
+        "0x3d2cd6"
+      ]
+    },
+    {
+      "entry": 555,
+      "exit": 558,
+      "start_ns": 2453896,
+      "end_ns": 2463771,
+      "hook": 12,
+      "function": "ExecSeqScanWithProject",
+      "node": 5404,
+      "return_offset": [
+        "postgres",
+        "0x3d48ea"
+      ]
+    },
+    {
+      "entry": 28,
+      "exit": 559,
+      "start_ns": 563006,
+      "end_ns": 2468328,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "other",
+        null
+      ]
+    },
+    {
+      "entry": 27,
+      "exit": 560,
+      "start_ns": 559180,
+      "end_ns": 2470651,
+      "hook": 9,
+      "function": "ExecProcNodeFirst",
+      "node": 4726,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 562,
+      "exit": 563,
+      "start_ns": 2479604,
+      "end_ns": 2481998,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 561,
+      "exit": 564,
+      "start_ns": 2475588,
+      "end_ns": 2484191,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 565,
+      "exit": 566,
+      "start_ns": 2487877,
+      "end_ns": 2490170,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 567,
+      "exit": 568,
+      "start_ns": 2494026,
+      "end_ns": 2496529,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 570,
+      "exit": 571,
+      "start_ns": 2504020,
+      "end_ns": 2506354,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 569,
+      "exit": 572,
+      "start_ns": 2500155,
+      "end_ns": 2508537,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 573,
+      "exit": 574,
+      "start_ns": 2512152,
+      "end_ns": 2514436,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 575,
+      "exit": 576,
+      "start_ns": 2517981,
+      "end_ns": 2520335,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 578,
+      "exit": 579,
+      "start_ns": 2527525,
+      "end_ns": 2529778,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 577,
+      "exit": 580,
+      "start_ns": 2523790,
+      "end_ns": 2531962,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 581,
+      "exit": 582,
+      "start_ns": 2535527,
+      "end_ns": 2537800,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 583,
+      "exit": 584,
+      "start_ns": 2541346,
+      "end_ns": 2543679,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 586,
+      "exit": 587,
+      "start_ns": 2550840,
+      "end_ns": 2553093,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 585,
+      "exit": 588,
+      "start_ns": 2547154,
+      "end_ns": 2555296,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 589,
+      "exit": 590,
+      "start_ns": 2558871,
+      "end_ns": 2561225,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 591,
+      "exit": 592,
+      "start_ns": 2565932,
+      "end_ns": 2568315,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 594,
+      "exit": 595,
+      "start_ns": 2575556,
+      "end_ns": 2577829,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 593,
+      "exit": 596,
+      "start_ns": 2571861,
+      "end_ns": 2579983,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 597,
+      "exit": 598,
+      "start_ns": 2583668,
+      "end_ns": 2585971,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 599,
+      "exit": 600,
+      "start_ns": 2589507,
+      "end_ns": 2591870,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 602,
+      "exit": 603,
+      "start_ns": 2599091,
+      "end_ns": 2601344,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 601,
+      "exit": 604,
+      "start_ns": 2595375,
+      "end_ns": 2603547,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 605,
+      "exit": 606,
+      "start_ns": 2607083,
+      "end_ns": 2609426,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 607,
+      "exit": 608,
+      "start_ns": 2612961,
+      "end_ns": 2615305,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 610,
+      "exit": 611,
+      "start_ns": 2622595,
+      "end_ns": 2624849,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 609,
+      "exit": 612,
+      "start_ns": 2618840,
+      "end_ns": 2627032,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 613,
+      "exit": 614,
+      "start_ns": 2630577,
+      "end_ns": 2632861,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 615,
+      "exit": 616,
+      "start_ns": 2636456,
+      "end_ns": 2638829,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 618,
+      "exit": 619,
+      "start_ns": 2646040,
+      "end_ns": 2648283,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 617,
+      "exit": 620,
+      "start_ns": 2642365,
+      "end_ns": 2650467,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 621,
+      "exit": 622,
+      "start_ns": 2653972,
+      "end_ns": 2656365,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 623,
+      "exit": 624,
+      "start_ns": 2659910,
+      "end_ns": 2662705,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 626,
+      "exit": 627,
+      "start_ns": 2669815,
+      "end_ns": 2673010,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 625,
+      "exit": 628,
+      "start_ns": 2666210,
+      "end_ns": 2681052,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 629,
+      "exit": 630,
+      "start_ns": 2687401,
+      "end_ns": 2691808,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 631,
+      "exit": 632,
+      "start_ns": 2796482,
+      "end_ns": 2799787,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 634,
+      "exit": 635,
+      "start_ns": 2807699,
+      "end_ns": 2809992,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 633,
+      "exit": 636,
+      "start_ns": 2803703,
+      "end_ns": 2812235,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 637,
+      "exit": 638,
+      "start_ns": 2816151,
+      "end_ns": 2818755,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 639,
+      "exit": 640,
+      "start_ns": 2822811,
+      "end_ns": 2825184,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 642,
+      "exit": 643,
+      "start_ns": 2833296,
+      "end_ns": 2835600,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 641,
+      "exit": 644,
+      "start_ns": 2829631,
+      "end_ns": 2837833,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 645,
+      "exit": 646,
+      "start_ns": 2841448,
+      "end_ns": 2843842,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 647,
+      "exit": 648,
+      "start_ns": 2847437,
+      "end_ns": 2849751,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 650,
+      "exit": 651,
+      "start_ns": 2856921,
+      "end_ns": 2859215,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 649,
+      "exit": 652,
+      "start_ns": 2853346,
+      "end_ns": 2861438,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 653,
+      "exit": 654,
+      "start_ns": 2864983,
+      "end_ns": 2867367,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 655,
+      "exit": 656,
+      "start_ns": 2870972,
+      "end_ns": 2873406,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 658,
+      "exit": 659,
+      "start_ns": 2881317,
+      "end_ns": 2883601,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 657,
+      "exit": 660,
+      "start_ns": 2877502,
+      "end_ns": 2885844,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 661,
+      "exit": 662,
+      "start_ns": 2889519,
+      "end_ns": 2891823,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 663,
+      "exit": 664,
+      "start_ns": 2895428,
+      "end_ns": 2897721,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 666,
+      "exit": 667,
+      "start_ns": 2906314,
+      "end_ns": 2908668,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 665,
+      "exit": 668,
+      "start_ns": 2902318,
+      "end_ns": 2910931,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 669,
+      "exit": 670,
+      "start_ns": 2914626,
+      "end_ns": 2917140,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 671,
+      "exit": 672,
+      "start_ns": 2920695,
+      "end_ns": 2923059,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 674,
+      "exit": 675,
+      "start_ns": 2930420,
+      "end_ns": 2932663,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 673,
+      "exit": 676,
+      "start_ns": 2926734,
+      "end_ns": 2938952,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 677,
+      "exit": 678,
+      "start_ns": 2945111,
+      "end_ns": 2949328,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 679,
+      "exit": 680,
+      "start_ns": 2989607,
+      "end_ns": 2992421,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 682,
+      "exit": 683,
+      "start_ns": 2999882,
+      "end_ns": 3002316,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 681,
+      "exit": 684,
+      "start_ns": 2996077,
+      "end_ns": 3004499,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 685,
+      "exit": 686,
+      "start_ns": 3008174,
+      "end_ns": 3010548,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 687,
+      "exit": 688,
+      "start_ns": 3014153,
+      "end_ns": 3016577,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 689,
+      "exit": 690,
+      "start_ns": 3021013,
+      "end_ns": 3023717,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3afe4b"
+      ]
+    },
+    {
+      "entry": 26,
+      "exit": 691,
+      "start_ns": 555174,
+      "end_ns": 3026161,
+      "hook": 19,
+      "function": "ExecAgg",
+      "node": 4985,
+      "return_offset": [
+        "other",
+        null
+      ]
+    },
+    {
+      "entry": 25,
+      "exit": 692,
+      "start_ns": 551599,
+      "end_ns": 3028524,
+      "hook": 9,
+      "function": "ExecProcNodeFirst",
+      "node": 4726,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 695,
+      "exit": 696,
+      "start_ns": 3044278,
+      "end_ns": 3046561,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 694,
+      "exit": 697,
+      "start_ns": 3040422,
+      "end_ns": 3048744,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 698,
+      "exit": 699,
+      "start_ns": 3052430,
+      "end_ns": 3054723,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 700,
+      "exit": 701,
+      "start_ns": 3058328,
+      "end_ns": 3060642,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 703,
+      "exit": 704,
+      "start_ns": 3068784,
+      "end_ns": 3071217,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 702,
+      "exit": 705,
+      "start_ns": 3064217,
+      "end_ns": 3073481,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 706,
+      "exit": 707,
+      "start_ns": 3077246,
+      "end_ns": 3079570,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 708,
+      "exit": 709,
+      "start_ns": 3083265,
+      "end_ns": 3085699,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 711,
+      "exit": 712,
+      "start_ns": 3092859,
+      "end_ns": 3095103,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 710,
+      "exit": 713,
+      "start_ns": 3089244,
+      "end_ns": 3097346,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 714,
+      "exit": 715,
+      "start_ns": 3101051,
+      "end_ns": 3103355,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 716,
+      "exit": 717,
+      "start_ns": 3106940,
+      "end_ns": 3109314,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 719,
+      "exit": 720,
+      "start_ns": 3116444,
+      "end_ns": 3118728,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 718,
+      "exit": 721,
+      "start_ns": 3112829,
+      "end_ns": 3120861,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 722,
+      "exit": 723,
+      "start_ns": 3124556,
+      "end_ns": 3127170,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 724,
+      "exit": 725,
+      "start_ns": 3130805,
+      "end_ns": 3133149,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 727,
+      "exit": 728,
+      "start_ns": 3140289,
+      "end_ns": 3142673,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 726,
+      "exit": 729,
+      "start_ns": 3136644,
+      "end_ns": 3144886,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 730,
+      "exit": 731,
+      "start_ns": 3148492,
+      "end_ns": 3155752,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 732,
+      "exit": 733,
+      "start_ns": 3159348,
+      "end_ns": 3161671,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 735,
+      "exit": 736,
+      "start_ns": 3215711,
+      "end_ns": 3218054,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 734,
+      "exit": 737,
+      "start_ns": 3210633,
+      "end_ns": 3220257,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 738,
+      "exit": 739,
+      "start_ns": 3223833,
+      "end_ns": 3226156,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 740,
+      "exit": 741,
+      "start_ns": 3229862,
+      "end_ns": 3232245,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 743,
+      "exit": 744,
+      "start_ns": 3240107,
+      "end_ns": 3242420,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 742,
+      "exit": 745,
+      "start_ns": 3236421,
+      "end_ns": 3244693,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 746,
+      "exit": 747,
+      "start_ns": 3248419,
+      "end_ns": 3250963,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 748,
+      "exit": 749,
+      "start_ns": 3254608,
+      "end_ns": 3256972,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 751,
+      "exit": 752,
+      "start_ns": 3265264,
+      "end_ns": 3267627,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 750,
+      "exit": 753,
+      "start_ns": 3261268,
+      "end_ns": 3269851,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 754,
+      "exit": 755,
+      "start_ns": 3274307,
+      "end_ns": 3276691,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 756,
+      "exit": 757,
+      "start_ns": 3280777,
+      "end_ns": 3283110,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 759,
+      "exit": 760,
+      "start_ns": 3290291,
+      "end_ns": 3292534,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 758,
+      "exit": 761,
+      "start_ns": 3286655,
+      "end_ns": 3294717,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 762,
+      "exit": 763,
+      "start_ns": 3298303,
+      "end_ns": 3300626,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 764,
+      "exit": 765,
+      "start_ns": 3304191,
+      "end_ns": 3306505,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 767,
+      "exit": 768,
+      "start_ns": 3313595,
+      "end_ns": 3315848,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 766,
+      "exit": 769,
+      "start_ns": 3310010,
+      "end_ns": 3318032,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 770,
+      "exit": 771,
+      "start_ns": 3321567,
+      "end_ns": 3323820,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 772,
+      "exit": 773,
+      "start_ns": 3327406,
+      "end_ns": 3329739,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 775,
+      "exit": 776,
+      "start_ns": 3336890,
+      "end_ns": 3339143,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 774,
+      "exit": 777,
+      "start_ns": 3333284,
+      "end_ns": 3341386,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 778,
+      "exit": 779,
+      "start_ns": 3345602,
+      "end_ns": 3348146,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 780,
+      "exit": 781,
+      "start_ns": 3351782,
+      "end_ns": 3354135,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 783,
+      "exit": 784,
+      "start_ns": 3361316,
+      "end_ns": 3363619,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 782,
+      "exit": 785,
+      "start_ns": 3357690,
+      "end_ns": 3365822,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 786,
+      "exit": 787,
+      "start_ns": 3369387,
+      "end_ns": 3371661,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 788,
+      "exit": 789,
+      "start_ns": 3375226,
+      "end_ns": 3377830,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 791,
+      "exit": 792,
+      "start_ns": 3384970,
+      "end_ns": 3387244,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 790,
+      "exit": 793,
+      "start_ns": 3381405,
+      "end_ns": 3389417,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 794,
+      "exit": 795,
+      "start_ns": 3392922,
+      "end_ns": 3395206,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 796,
+      "exit": 797,
+      "start_ns": 3398751,
+      "end_ns": 3401064,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 799,
+      "exit": 800,
+      "start_ns": 3408095,
+      "end_ns": 3410348,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 798,
+      "exit": 801,
+      "start_ns": 3404529,
+      "end_ns": 3412561,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 802,
+      "exit": 803,
+      "start_ns": 3416187,
+      "end_ns": 3418450,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 804,
+      "exit": 805,
+      "start_ns": 3422045,
+      "end_ns": 3424379,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 807,
+      "exit": 808,
+      "start_ns": 3431509,
+      "end_ns": 3433752,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 806,
+      "exit": 809,
+      "start_ns": 3427894,
+      "end_ns": 3435956,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 810,
+      "exit": 811,
+      "start_ns": 3439501,
+      "end_ns": 3441764,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 812,
+      "exit": 813,
+      "start_ns": 3445300,
+      "end_ns": 3447593,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 815,
+      "exit": 816,
+      "start_ns": 3455424,
+      "end_ns": 3457708,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 814,
+      "exit": 817,
+      "start_ns": 3451148,
+      "end_ns": 3459881,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 818,
+      "exit": 819,
+      "start_ns": 3463466,
+      "end_ns": 3465750,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 820,
+      "exit": 821,
+      "start_ns": 3469315,
+      "end_ns": 3471688,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 822,
+      "exit": 823,
+      "start_ns": 3475724,
+      "end_ns": 3477988,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3afe4b"
+      ]
+    },
+    {
+      "entry": 693,
+      "exit": 824,
+      "start_ns": 3035715,
+      "end_ns": 3480211,
+      "hook": 19,
+      "function": "ExecAgg",
+      "node": 4985,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 827,
+      "exit": 828,
+      "start_ns": 3491948,
+      "end_ns": 3494212,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 826,
+      "exit": 829,
+      "start_ns": 3488283,
+      "end_ns": 3496435,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 830,
+      "exit": 831,
+      "start_ns": 3499990,
+      "end_ns": 3502284,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 832,
+      "exit": 833,
+      "start_ns": 3506049,
+      "end_ns": 3508383,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 835,
+      "exit": 836,
+      "start_ns": 3515413,
+      "end_ns": 3517676,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 834,
+      "exit": 837,
+      "start_ns": 3511828,
+      "end_ns": 3519880,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 838,
+      "exit": 839,
+      "start_ns": 3523435,
+      "end_ns": 3525718,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 840,
+      "exit": 841,
+      "start_ns": 3529243,
+      "end_ns": 3531567,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 843,
+      "exit": 844,
+      "start_ns": 3538677,
+      "end_ns": 3540981,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 842,
+      "exit": 845,
+      "start_ns": 3535082,
+      "end_ns": 3543154,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 846,
+      "exit": 847,
+      "start_ns": 3546709,
+      "end_ns": 3548983,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 848,
+      "exit": 849,
+      "start_ns": 3552638,
+      "end_ns": 3554961,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 851,
+      "exit": 852,
+      "start_ns": 3562032,
+      "end_ns": 3564325,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 850,
+      "exit": 853,
+      "start_ns": 3558446,
+      "end_ns": 3567400,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 854,
+      "exit": 855,
+      "start_ns": 3571005,
+      "end_ns": 3573819,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 856,
+      "exit": 857,
+      "start_ns": 3577535,
+      "end_ns": 3579818,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 859,
+      "exit": 860,
+      "start_ns": 3586939,
+      "end_ns": 3589172,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 858,
+      "exit": 861,
+      "start_ns": 3583313,
+      "end_ns": 3591375,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 862,
+      "exit": 863,
+      "start_ns": 3594890,
+      "end_ns": 3597174,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 864,
+      "exit": 865,
+      "start_ns": 3600729,
+      "end_ns": 3603022,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 867,
+      "exit": 868,
+      "start_ns": 3611124,
+      "end_ns": 3613398,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 866,
+      "exit": 869,
+      "start_ns": 3606567,
+      "end_ns": 3615691,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 870,
+      "exit": 871,
+      "start_ns": 3619296,
+      "end_ns": 3621600,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 872,
+      "exit": 873,
+      "start_ns": 3625145,
+      "end_ns": 3627518,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 875,
+      "exit": 876,
+      "start_ns": 3634619,
+      "end_ns": 3636912,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 874,
+      "exit": 877,
+      "start_ns": 3631044,
+      "end_ns": 3639085,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 878,
+      "exit": 879,
+      "start_ns": 3642731,
+      "end_ns": 3645004,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 880,
+      "exit": 881,
+      "start_ns": 3648539,
+      "end_ns": 3650853,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 883,
+      "exit": 884,
+      "start_ns": 3658003,
+      "end_ns": 3660247,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 882,
+      "exit": 885,
+      "start_ns": 3654398,
+      "end_ns": 3662420,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 886,
+      "exit": 887,
+      "start_ns": 3666005,
+      "end_ns": 3668299,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 888,
+      "exit": 889,
+      "start_ns": 3672164,
+      "end_ns": 3674478,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 891,
+      "exit": 892,
+      "start_ns": 3682890,
+      "end_ns": 3685163,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 890,
+      "exit": 893,
+      "start_ns": 3678634,
+      "end_ns": 3687407,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 894,
+      "exit": 895,
+      "start_ns": 3690962,
+      "end_ns": 3693265,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 896,
+      "exit": 897,
+      "start_ns": 3696821,
+      "end_ns": 3699094,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 899,
+      "exit": 900,
+      "start_ns": 3706275,
+      "end_ns": 3708548,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 898,
+      "exit": 901,
+      "start_ns": 3702639,
+      "end_ns": 3710751,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 902,
+      "exit": 903,
+      "start_ns": 3714306,
+      "end_ns": 3716600,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 904,
+      "exit": 905,
+      "start_ns": 3720165,
+      "end_ns": 3722489,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 907,
+      "exit": 908,
+      "start_ns": 3729509,
+      "end_ns": 3731742,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 906,
+      "exit": 909,
+      "start_ns": 3725954,
+      "end_ns": 3733966,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 910,
+      "exit": 911,
+      "start_ns": 3737541,
+      "end_ns": 3739934,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 912,
+      "exit": 913,
+      "start_ns": 3743620,
+      "end_ns": 3745913,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 915,
+      "exit": 916,
+      "start_ns": 3753044,
+      "end_ns": 3755297,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 914,
+      "exit": 917,
+      "start_ns": 3749408,
+      "end_ns": 3757490,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 918,
+      "exit": 919,
+      "start_ns": 3761055,
+      "end_ns": 3763319,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 920,
+      "exit": 921,
+      "start_ns": 3766864,
+      "end_ns": 3769648,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 923,
+      "exit": 924,
+      "start_ns": 3776799,
+      "end_ns": 3779062,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 922,
+      "exit": 925,
+      "start_ns": 3773163,
+      "end_ns": 3781255,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 926,
+      "exit": 927,
+      "start_ns": 3784821,
+      "end_ns": 3787114,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 928,
+      "exit": 929,
+      "start_ns": 3791510,
+      "end_ns": 3793864,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 931,
+      "exit": 932,
+      "start_ns": 3801135,
+      "end_ns": 3803408,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 930,
+      "exit": 933,
+      "start_ns": 3797549,
+      "end_ns": 3805611,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 934,
+      "exit": 935,
+      "start_ns": 3809207,
+      "end_ns": 3811500,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 936,
+      "exit": 937,
+      "start_ns": 3815085,
+      "end_ns": 3817389,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 939,
+      "exit": 940,
+      "start_ns": 3824439,
+      "end_ns": 3826682,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 938,
+      "exit": 941,
+      "start_ns": 3820854,
+      "end_ns": 3831710,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 942,
+      "exit": 943,
+      "start_ns": 3838650,
+      "end_ns": 3843317,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 944,
+      "exit": 945,
+      "start_ns": 3904487,
+      "end_ns": 3907952,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 947,
+      "exit": 948,
+      "start_ns": 3915984,
+      "end_ns": 3918318,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 946,
+      "exit": 949,
+      "start_ns": 3911928,
+      "end_ns": 3921102,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 950,
+      "exit": 951,
+      "start_ns": 3924967,
+      "end_ns": 3927321,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 952,
+      "exit": 953,
+      "start_ns": 3931367,
+      "end_ns": 3933860,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 954,
+      "exit": 955,
+      "start_ns": 3938928,
+      "end_ns": 3941311,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3afe4b"
+      ]
+    },
+    {
+      "entry": 825,
+      "exit": 956,
+      "start_ns": 3484397,
+      "end_ns": 3943635,
+      "hook": 19,
+      "function": "ExecAgg",
+      "node": 4985,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 959,
+      "exit": 960,
+      "start_ns": 3956223,
+      "end_ns": 3958487,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 958,
+      "exit": 961,
+      "start_ns": 3952518,
+      "end_ns": 3960750,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 962,
+      "exit": 963,
+      "start_ns": 3964376,
+      "end_ns": 3966719,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 964,
+      "exit": 965,
+      "start_ns": 3970645,
+      "end_ns": 3973098,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 967,
+      "exit": 968,
+      "start_ns": 3981290,
+      "end_ns": 3983584,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 966,
+      "exit": 969,
+      "start_ns": 3977605,
+      "end_ns": 3985767,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 970,
+      "exit": 971,
+      "start_ns": 3989382,
+      "end_ns": 3991726,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 972,
+      "exit": 973,
+      "start_ns": 3995211,
+      "end_ns": 3997554,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 975,
+      "exit": 976,
+      "start_ns": 4004685,
+      "end_ns": 4006938,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 974,
+      "exit": 977,
+      "start_ns": 4001090,
+      "end_ns": 4009102,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 978,
+      "exit": 979,
+      "start_ns": 4012677,
+      "end_ns": 4015010,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 980,
+      "exit": 981,
+      "start_ns": 4019367,
+      "end_ns": 4021700,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 983,
+      "exit": 984,
+      "start_ns": 4028831,
+      "end_ns": 4031084,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 982,
+      "exit": 985,
+      "start_ns": 4025205,
+      "end_ns": 4033277,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 986,
+      "exit": 987,
+      "start_ns": 4036893,
+      "end_ns": 4039576,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 988,
+      "exit": 989,
+      "start_ns": 4043102,
+      "end_ns": 4045415,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 991,
+      "exit": 992,
+      "start_ns": 4052506,
+      "end_ns": 4054769,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 990,
+      "exit": 993,
+      "start_ns": 4048920,
+      "end_ns": 4056972,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 994,
+      "exit": 995,
+      "start_ns": 4060557,
+      "end_ns": 4062831,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 996,
+      "exit": 997,
+      "start_ns": 4066366,
+      "end_ns": 4068659,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 999,
+      "exit": 1000,
+      "start_ns": 4075730,
+      "end_ns": 4077983,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 998,
+      "exit": 1001,
+      "start_ns": 4072165,
+      "end_ns": 4080206,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1002,
+      "exit": 1003,
+      "start_ns": 4084453,
+      "end_ns": 4086966,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1004,
+      "exit": 1005,
+      "start_ns": 4090622,
+      "end_ns": 4093055,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1007,
+      "exit": 1008,
+      "start_ns": 4100186,
+      "end_ns": 4102429,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1006,
+      "exit": 1009,
+      "start_ns": 4096611,
+      "end_ns": 4104592,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1010,
+      "exit": 1011,
+      "start_ns": 4108158,
+      "end_ns": 4110441,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1012,
+      "exit": 1013,
+      "start_ns": 4114046,
+      "end_ns": 4116360,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1015,
+      "exit": 1016,
+      "start_ns": 4123480,
+      "end_ns": 4126244,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1014,
+      "exit": 1017,
+      "start_ns": 4119885,
+      "end_ns": 4128588,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1018,
+      "exit": 1019,
+      "start_ns": 4132113,
+      "end_ns": 4134426,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1020,
+      "exit": 1021,
+      "start_ns": 4138492,
+      "end_ns": 4140776,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1023,
+      "exit": 1024,
+      "start_ns": 4147836,
+      "end_ns": 4150200,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1022,
+      "exit": 1025,
+      "start_ns": 4144281,
+      "end_ns": 4152383,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1026,
+      "exit": 1027,
+      "start_ns": 4155958,
+      "end_ns": 4158382,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1028,
+      "exit": 1029,
+      "start_ns": 4162017,
+      "end_ns": 4164311,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1031,
+      "exit": 1032,
+      "start_ns": 4198361,
+      "end_ns": 4202387,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1030,
+      "exit": 1033,
+      "start_ns": 4192282,
+      "end_ns": 4206473,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1034,
+      "exit": 1035,
+      "start_ns": 4211751,
+      "end_ns": 4215136,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1036,
+      "exit": 1037,
+      "start_ns": 4220403,
+      "end_ns": 4223808,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1039,
+      "exit": 1040,
+      "start_ns": 4232511,
+      "end_ns": 4234915,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1038,
+      "exit": 1041,
+      "start_ns": 4227985,
+      "end_ns": 4237178,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1042,
+      "exit": 1043,
+      "start_ns": 4240914,
+      "end_ns": 4243207,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1044,
+      "exit": 1045,
+      "start_ns": 4246772,
+      "end_ns": 4249146,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1047,
+      "exit": 1048,
+      "start_ns": 4256386,
+      "end_ns": 4258710,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1046,
+      "exit": 1049,
+      "start_ns": 4252751,
+      "end_ns": 4260903,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1050,
+      "exit": 1051,
+      "start_ns": 4264468,
+      "end_ns": 4266742,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1052,
+      "exit": 1053,
+      "start_ns": 4270447,
+      "end_ns": 4273241,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1055,
+      "exit": 1056,
+      "start_ns": 4280382,
+      "end_ns": 4282645,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1054,
+      "exit": 1057,
+      "start_ns": 4276767,
+      "end_ns": 4284848,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1058,
+      "exit": 1059,
+      "start_ns": 4288364,
+      "end_ns": 4290677,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1060,
+      "exit": 1061,
+      "start_ns": 4294272,
+      "end_ns": 4296656,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1063,
+      "exit": 1064,
+      "start_ns": 4303786,
+      "end_ns": 4306170,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1062,
+      "exit": 1065,
+      "start_ns": 4300151,
+      "end_ns": 4308393,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1066,
+      "exit": 1067,
+      "start_ns": 4311928,
+      "end_ns": 4314232,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1068,
+      "exit": 1069,
+      "start_ns": 4317897,
+      "end_ns": 4320221,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1071,
+      "exit": 1072,
+      "start_ns": 4327361,
+      "end_ns": 4329715,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1070,
+      "exit": 1073,
+      "start_ns": 4323766,
+      "end_ns": 4331928,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1074,
+      "exit": 1075,
+      "start_ns": 4335473,
+      "end_ns": 4337757,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1076,
+      "exit": 1077,
+      "start_ns": 4341472,
+      "end_ns": 4343836,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0f65"
+      ]
+    },
+    {
+      "entry": 1079,
+      "exit": 1080,
+      "start_ns": 4351767,
+      "end_ns": 4354001,
+      "hook": 54,
+      "function": "int4_sum",
+      "node": 16541,
+      "return_offset": [
+        "postgres",
+        "0x39226e"
+      ]
+    },
+    {
+      "entry": 1078,
+      "exit": 1081,
+      "start_ns": 4348142,
+      "end_ns": 4356244,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3b0eba"
+      ]
+    },
+    {
+      "entry": 1082,
+      "exit": 1083,
+      "start_ns": 4359819,
+      "end_ns": 4362183,
+      "hook": 18,
+      "function": "ExecSort",
+      "node": 5430,
+      "return_offset": [
+        "postgres",
+        "0x3ad541"
+      ]
+    },
+    {
+      "entry": 1084,
+      "exit": 1085,
+      "start_ns": 4366008,
+      "end_ns": 4368342,
+      "hook": 27,
+      "function": "ExecInterpExpr",
+      "node": 4530,
+      "return_offset": [
+        "postgres",
+        "0x3afe4b"
+      ]
+    },
+    {
+      "entry": 957,
+      "exit": 1086,
+      "start_ns": 3948192,
+      "end_ns": 4371166,
+      "hook": 19,
+      "function": "ExecAgg",
+      "node": 4985,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 1087,
+      "exit": 1088,
+      "start_ns": 4375362,
+      "end_ns": 4377685,
+      "hook": 19,
+      "function": "ExecAgg",
+      "node": 4985,
+      "return_offset": [
+        "postgres",
+        "0x3973ab"
+      ]
+    },
+    {
+      "entry": 24,
+      "exit": 1089,
+      "start_ns": 547263,
+      "end_ns": 4380960,
+      "hook": 5,
+      "function": "standard_ExecutorRun",
+      "node": 4643,
+      "return_offset": [
+        "postgres",
+        "0x5a51b8"
+      ]
+    },
+    {
+      "entry": 23,
+      "exit": 1090,
+      "start_ns": 542876,
+      "end_ns": 4383644,
+      "hook": 3,
+      "function": "PortalRun",
+      "node": 13332,
+      "return_offset": [
+        "postgres",
+        "0x5a43b0"
+      ]
+    },
+    {
+      "entry": 1092,
+      "exit": 1093,
+      "start_ns": 4393719,
+      "end_ns": 4396683,
+      "hook": 6,
+      "function": "standard_ExecutorFinish",
+      "node": 4645,
+      "return_offset": [
+        "postgres",
+        "0x3381fb"
+      ]
+    },
+    {
+      "entry": 1094,
+      "exit": 1095,
+      "start_ns": 4400569,
+      "end_ns": 4417264,
+      "hook": 7,
+      "function": "standard_ExecutorEnd",
+      "node": 4647,
+      "return_offset": [
+        "postgres",
+        "0x338203"
+      ]
+    },
+    {
+      "entry": 1091,
+      "exit": 1096,
+      "start_ns": 4389182,
+      "end_ns": 4425756,
+      "hook": 66,
+      "function": "CommitTransaction",
+      "node": 1994,
+      "return_offset": [
+        "postgres",
+        "0x257565"
+      ]
+    }
+  ],
+  "unclosed": []
+}

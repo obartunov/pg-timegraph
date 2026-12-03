@@ -1,0 +1,7 @@
+uid=0(root) gid=0(root) groups=0(root)
+uid=1000(oai) gid=1000(oai) groups=1000(oai),1001(oai_shared)
+Linux daa60105beb2 6.18.64 #1 SMP Fri Nov 20 00:21:14 UTC 2026 x86_64 GNU/Linux
+400000 100000
+4294967296
+64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd  /tmp/tg003-lab/pg-dev-kit/install/bin/postgres
+472d0d0c14632f96a3707fe535b411a5b16134d0943f9acec82a6eb15e1203a3  /mnt/data/tg007-inputs/frida-17.28.0-cp37-abi3-manylinux_2_5_x86_64.whl

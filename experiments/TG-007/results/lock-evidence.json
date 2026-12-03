@@ -1,0 +1,98 @@
+{
+  "waiter": 6933,
+  "owner": 6934,
+  "sql": "UPDATE tg007.lockrow SET balance=balance+10 WHERE id=1 AND balance<100 RETURNING balance",
+  "isolation": "read committed",
+  "samples": [
+    {
+      "start_ns": 5335613019402,
+      "end_ns": 5335618808989,
+      "activity": [
+        [
+          "Lock",
+          "transactionid",
+          "{6934}"
+        ]
+      ],
+      "locks": [
+        [
+          "6933",
+          "695",
+          "ShareLock",
+          "f"
+        ],
+        [
+          "6934",
+          "695",
+          "ExclusiveLock",
+          "t"
+        ],
+        [
+          "6933",
+          "696",
+          "ExclusiveLock",
+          "t"
+        ]
+      ]
+    },
+    {
+      "start_ns": 5335718979598,
+      "end_ns": 5335720604128,
+      "activity": [
+        [
+          "Lock",
+          "transactionid",
+          "{6934}"
+        ]
+      ],
+      "locks": [
+        [
+          "6933",
+          "695",
+          "ShareLock",
+          "f"
+        ],
+        [
+          "6934",
+          "695",
+          "ExclusiveLock",
+          "t"
+        ],
+        [
+          "6933",
+          "696",
+          "ExclusiveLock",
+          "t"
+        ]
+      ]
+    }
+  ],
+  "matching": [
+    [
+      5335613019402,
+      5335618808989,
+      "695"
+    ],
+    [
+      5335718979598,
+      5335720604128,
+      "695"
+    ]
+  ],
+  "commit_window_ns": [
+    5335721597275,
+    5335722927650
+  ],
+  "waiter_window_ns": [
+    5335612982918,
+    5335724311374
+  ],
+  "plain_outcome": [
+    [
+      "100"
+    ]
+  ],
+  "waiter_outcome": [],
+  "final_balance": "100",
+  "note": "Samples independently establish specific transactionid and blocker; function spans are instrumented wall durations, not exact scheduler wait. CLOCK_MONOTONIC on same host."
+}

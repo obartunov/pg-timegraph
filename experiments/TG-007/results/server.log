@@ -1,0 +1,13 @@
+2026-12-03 10:46:25.229 UTC [6501] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-03 10:46:25.232 UTC [6501] LOG:  listening on Unix socket "/tmp/tg007-lab/socket/.s.PGSQL.55707"
+2026-12-03 10:46:25.234 UTC [6506] LOG:  database system was shut down at 2026-12-03 10:46:24 UTC
+2026-12-03 10:46:25.236 UTC [6501] LOG:  database system is ready to accept connections
+2026-12-03 10:51:25.320 UTC [6504] LOG:  checkpoint starting: time
+2026-12-03 10:51:32.279 UTC [6504] LOG:  checkpoint complete: time: wrote 69 buffers (0.8%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=6.936 s, sync=0.014 s, total=6.961 s; sync files=56, longest=0.002 s, average=0.001 s; distance=360 kB, estimate=360 kB; lsn=0/017CA290, redo lsn=0/017CA1F8
+2026-12-03 10:54:27.737 UTC [6501] LOG:  received fast shutdown request
+2026-12-03 10:54:27.739 UTC [6501] LOG:  aborting any active transactions
+2026-12-03 10:54:27.742 UTC [6501] LOG:  background worker "logical replication launcher" (PID 6508) exited with exit code 1
+2026-12-03 10:54:27.743 UTC [6504] LOG:  shutting down
+2026-12-03 10:54:27.743 UTC [6504] LOG:  checkpoint starting: shutdown fast
+2026-12-03 10:54:27.748 UTC [6504] LOG:  checkpoint complete: shutdown fast: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.006 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=324 kB; lsn=0/017CA5D0, redo lsn=0/017CA5D0
+2026-12-03 10:54:27.755 UTC [6501] LOG:  database system is shut down

@@ -1,0 +1,11 @@
+Frida 17.28.0 client uid 1000
+SQL before: (('29169', 'oai'),)
+Unable to start idund: idund did not start listening
+attach: OK
+SQL: (('29169',),)
+SQL: (('29169',),)
+SQL: (('29169',),)
+observed calls: 3
+trace: PASS
+SQL after: PASS
+exit=0

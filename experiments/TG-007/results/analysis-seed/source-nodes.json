@@ -1,0 +1,674 @@
+[
+  {
+    "id": 175,
+    "file": "src/backend/access/common/detoast.c",
+    "line": 126,
+    "end_line": 201,
+    "function": "detoast_attr",
+    "usr": "c:@F@detoast_attr"
+  },
+  {
+    "id": 177,
+    "file": "src/backend/access/common/detoast.c",
+    "line": 358,
+    "end_line": 399,
+    "function": "toast_fetch_datum",
+    "usr": "c:detoast.c@F@toast_fetch_datum"
+  },
+  {
+    "id": 473,
+    "file": "src/backend/access/gin/ginget.c",
+    "line": 1928,
+    "end_line": 1979,
+    "function": "gingetbitmap",
+    "usr": "c:@F@gingetbitmap"
+  },
+  {
+    "id": 525,
+    "file": "src/backend/access/gin/ginscan.c",
+    "line": 26,
+    "end_line": 51,
+    "function": "ginbeginscan",
+    "usr": "c:@F@ginbeginscan"
+  },
+  {
+    "id": 874,
+    "file": "src/backend/access/heap/heapam.c",
+    "line": 1170,
+    "end_line": 1331,
+    "function": "heap_beginscan",
+    "usr": "c:@F@heap_beginscan"
+  },
+  {
+    "id": 878,
+    "file": "src/backend/access/heap/heapam.c",
+    "line": 1477,
+    "end_line": 1504,
+    "function": "heap_getnextslot",
+    "usr": "c:@F@heap_getnextslot"
+  },
+  {
+    "id": 896,
+    "file": "src/backend/access/heap/heapam.c",
+    "line": 3271,
+    "end_line": 4390,
+    "function": "heap_update",
+    "usr": "c:@F@heap_update"
+  },
+  {
+    "id": 937,
+    "file": "src/backend/access/heap/heapam.c",
+    "line": 9038,
+    "end_line": 9271,
+    "function": "log_heap_update",
+    "usr": "c:heapam.c@F@log_heap_update"
+  },
+  {
+    "id": 949,
+    "file": "src/backend/access/heap/heapam_handler.c",
+    "line": 218,
+    "end_line": 262,
+    "function": "heapam_tuple_update",
+    "usr": "c:heapam_handler.c@F@heapam_tuple_update"
+  },
+  {
+    "id": 970,
+    "file": "src/backend/access/heap/heapam_handler.c",
+    "line": 2499,
+    "end_line": 2649,
+    "function": "BitmapHeapScanNextBlock",
+    "usr": "c:heapam_handler.c@F@BitmapHeapScanNextBlock"
+  },
+  {
+    "id": 977,
+    "file": "src/backend/access/heap/heapam_indexscan.c",
+    "line": 147,
+    "end_line": 286,
+    "function": "heap_hot_search_buffer",
+    "usr": "c:@F@heap_hot_search_buffer"
+  },
+  {
+    "id": 978,
+    "file": "src/backend/access/heap/heapam_indexscan.c",
+    "line": 290,
+    "end_line": 298,
+    "function": "heapam_index_plain_tuple_getnext_slot",
+    "usr": "c:heapam_indexscan.c@F@heapam_index_plain_tuple_getnext_slot"
+  },
+  {
+    "id": 979,
+    "file": "src/backend/access/heap/heapam_indexscan.c",
+    "line": 302,
+    "end_line": 310,
+    "function": "heapam_index_only_tuple_getnext_slot",
+    "usr": "c:heapam_indexscan.c@F@heapam_index_only_tuple_getnext_slot"
+  },
+  {
+    "id": 980,
+    "file": "src/backend/access/heap/heapam_indexscan.c",
+    "line": 323,
+    "end_line": 407,
+    "function": "heapam_index_getnext_slot",
+    "usr": "c:heapam_indexscan.c@F@heapam_index_getnext_slot"
+  },
+  {
+    "id": 981,
+    "file": "src/backend/access/heap/heapam_indexscan.c",
+    "line": 427,
+    "end_line": 532,
+    "function": "heapam_index_heap_fetch",
+    "usr": "c:heapam_indexscan.c@F@heapam_index_heap_fetch"
+  },
+  {
+    "id": 982,
+    "file": "src/backend/access/heap/heapam_indexscan.c",
+    "line": 542,
+    "end_line": 547,
+    "function": "heapam_index_only_heap_fetch",
+    "usr": "c:heapam_indexscan.c@F@heapam_index_only_heap_fetch"
+  },
+  {
+    "id": 992,
+    "file": "src/backend/access/heap/heapam_visibility.c",
+    "line": 511,
+    "end_line": 736,
+    "function": "HeapTupleSatisfiesUpdate",
+    "usr": "c:@F@HeapTupleSatisfiesUpdate"
+  },
+  {
+    "id": 994,
+    "file": "src/backend/access/heap/heapam_visibility.c",
+    "line": 939,
+    "end_line": 1096,
+    "function": "HeapTupleSatisfiesMVCC",
+    "usr": "c:heapam_visibility.c@F@HeapTupleSatisfiesMVCC"
+  },
+  {
+    "id": 1002,
+    "file": "src/backend/access/heap/heapam_visibility.c",
+    "line": 1692,
+    "end_line": 1721,
+    "function": "HeapTupleSatisfiesMVCCBatch",
+    "usr": "c:@F@HeapTupleSatisfiesMVCCBatch"
+  },
+  {
+    "id": 1144,
+    "file": "src/backend/access/index/indexam.c",
+    "line": 313,
+    "end_line": 399,
+    "function": "index_beginscan_internal",
+    "usr": "c:indexam.c@F@index_beginscan_internal"
+  },
+  {
+    "id": 1153,
+    "file": "src/backend/access/index/indexam.c",
+    "line": 638,
+    "end_line": 656,
+    "function": "index_getbitmap",
+    "usr": "c:@F@index_getbitmap"
+  },
+  {
+    "id": 1311,
+    "file": "src/backend/access/nbtree/nbtree.c",
+    "line": 236,
+    "end_line": 291,
+    "function": "btgettuple",
+    "usr": "c:@F@btgettuple"
+  },
+  {
+    "id": 1313,
+    "file": "src/backend/access/nbtree/nbtree.c",
+    "line": 345,
+    "end_line": 388,
+    "function": "btbeginscan",
+    "usr": "c:@F@btbeginscan"
+  },
+  {
+    "id": 1338,
+    "file": "src/backend/access/nbtree/nbtsearch.c",
+    "line": 102,
+    "end_line": 210,
+    "function": "_bt_search",
+    "usr": "c:@F@_bt_search"
+  },
+  {
+    "id": 1344,
+    "file": "src/backend/access/nbtree/nbtsearch.c",
+    "line": 885,
+    "end_line": 1576,
+    "function": "_bt_first",
+    "usr": "c:@F@_bt_first"
+  },
+  {
+    "id": 1345,
+    "file": "src/backend/access/nbtree/nbtsearch.c",
+    "line": 1593,
+    "end_line": 1622,
+    "function": "_bt_next",
+    "usr": "c:@F@_bt_next"
+  },
+  {
+    "id": 1994,
+    "file": "src/backend/access/transam/xact.c",
+    "line": 2285,
+    "end_line": 2565,
+    "function": "CommitTransaction",
+    "usr": "c:xact.c@F@CommitTransaction"
+  },
+  {
+    "id": 2002,
+    "file": "src/backend/access/transam/xact.c",
+    "line": 3253,
+    "end_line": 3529,
+    "function": "CommitTransactionCommandInternal",
+    "usr": "c:xact.c@F@CommitTransactionCommandInternal"
+  },
+  {
+    "id": 2239,
+    "file": "src/backend/access/transam/xloginsert.c",
+    "line": 486,
+    "end_line": 544,
+    "function": "XLogInsert",
+    "usr": "c:@F@XLogInsert"
+  },
+  {
+    "id": 3823,
+    "file": "src/backend/commands/portalcmds.c",
+    "line": 274,
+    "end_line": 316,
+    "function": "PortalCleanup",
+    "usr": "c:@F@PortalCleanup"
+  },
+  {
+    "id": 4530,
+    "file": "src/backend/executor/execExprInterp.c",
+    "line": 470,
+    "end_line": 2289,
+    "function": "ExecInterpExpr",
+    "usr": "c:execExprInterp.c@F@ExecInterpExpr"
+  },
+  {
+    "id": 4611,
+    "file": "src/backend/executor/execExprInterp.c",
+    "line": 5953,
+    "end_line": 5981,
+    "function": "ExecAggPlainTransByVal",
+    "usr": "c:execExprInterp.c@F@ExecAggPlainTransByVal"
+  },
+  {
+    "id": 4641,
+    "file": "src/backend/executor/execMain.c",
+    "line": 143,
+    "end_line": 275,
+    "function": "standard_ExecutorStart",
+    "usr": "c:@F@standard_ExecutorStart"
+  },
+  {
+    "id": 4643,
+    "file": "src/backend/executor/execMain.c",
+    "line": 318,
+    "end_line": 400,
+    "function": "standard_ExecutorRun",
+    "usr": "c:@F@standard_ExecutorRun"
+  },
+  {
+    "id": 4645,
+    "file": "src/backend/executor/execMain.c",
+    "line": 426,
+    "end_line": 462,
+    "function": "standard_ExecutorFinish",
+    "usr": "c:@F@standard_ExecutorFinish"
+  },
+  {
+    "id": 4647,
+    "file": "src/backend/executor/execMain.c",
+    "line": 486,
+    "end_line": 537,
+    "function": "standard_ExecutorEnd",
+    "usr": "c:@F@standard_ExecutorEnd"
+  },
+  {
+    "id": 4653,
+    "file": "src/backend/executor/execMain.c",
+    "line": 847,
+    "end_line": 1046,
+    "function": "InitPlan",
+    "usr": "c:execMain.c@F@InitPlan"
+  },
+  {
+    "id": 4724,
+    "file": "src/backend/executor/execProcnode.c",
+    "line": 142,
+    "end_line": 420,
+    "function": "ExecInitNode",
+    "usr": "c:@F@ExecInitNode"
+  },
+  {
+    "id": 4726,
+    "file": "src/backend/executor/execProcnode.c",
+    "line": 448,
+    "end_line": 470,
+    "function": "ExecProcNodeFirst",
+    "usr": "c:execProcnode.c@F@ExecProcNodeFirst"
+  },
+  {
+    "id": 4985,
+    "file": "src/backend/executor/nodeAgg.c",
+    "line": 2258,
+    "end_line": 2288,
+    "function": "ExecAgg",
+    "usr": "c:nodeAgg.c@F@ExecAgg"
+  },
+  {
+    "id": 4998,
+    "file": "src/backend/executor/nodeAgg.c",
+    "line": 3292,
+    "end_line": 4142,
+    "function": "ExecInitAgg",
+    "usr": "c:@F@ExecInitAgg"
+  },
+  {
+    "id": 5040,
+    "file": "src/backend/executor/nodeBitmapHeapscan.c",
+    "line": 256,
+    "end_line": 263,
+    "function": "ExecBitmapHeapScan",
+    "usr": "c:nodeBitmapHeapscan.c@F@ExecBitmapHeapScan"
+  },
+  {
+    "id": 5043,
+    "file": "src/backend/executor/nodeBitmapHeapscan.c",
+    "line": 385,
+    "end_line": 461,
+    "function": "ExecInitBitmapHeapScan",
+    "usr": "c:@F@ExecInitBitmapHeapScan"
+  },
+  {
+    "id": 5139,
+    "file": "src/backend/executor/nodeHash.c",
+    "line": 399,
+    "end_line": 443,
+    "function": "ExecInitHash",
+    "usr": "c:@F@ExecInitHash"
+  },
+  {
+    "id": 5192,
+    "file": "src/backend/executor/nodeHashjoin.c",
+    "line": 818,
+    "end_line": 825,
+    "function": "ExecHashJoin",
+    "usr": "c:nodeHashjoin.c@F@ExecHashJoin"
+  },
+  {
+    "id": 5194,
+    "file": "src/backend/executor/nodeHashjoin.c",
+    "line": 850,
+    "end_line": 1069,
+    "function": "ExecInitHashJoin",
+    "usr": "c:@F@ExecInitHashJoin"
+  },
+  {
+    "id": 5223,
+    "file": "src/backend/executor/nodeIndexonlyscan.c",
+    "line": 172,
+    "end_line": 185,
+    "function": "ExecIndexOnlyScan",
+    "usr": "c:nodeIndexonlyscan.c@F@ExecIndexOnlyScan"
+  },
+  {
+    "id": 5245,
+    "file": "src/backend/executor/nodeIndexscan.c",
+    "line": 527,
+    "end_line": 545,
+    "function": "ExecIndexScan",
+    "usr": "c:nodeIndexscan.c@F@ExecIndexScan"
+  },
+  {
+    "id": 5296,
+    "file": "src/backend/executor/nodeMemoize.c",
+    "line": 990,
+    "end_line": 1129,
+    "function": "ExecInitMemoize",
+    "usr": "c:@F@ExecInitMemoize"
+  },
+  {
+    "id": 5346,
+    "file": "src/backend/executor/nodeModifyTable.c",
+    "line": 2206,
+    "end_line": 2349,
+    "function": "ExecUpdateAct",
+    "usr": "c:nodeModifyTable.c@F@ExecUpdateAct"
+  },
+  {
+    "id": 5349,
+    "file": "src/backend/executor/nodeModifyTable.c",
+    "line": 2502,
+    "end_line": 2759,
+    "function": "ExecUpdate",
+    "usr": "c:nodeModifyTable.c@F@ExecUpdate"
+  },
+  {
+    "id": 5362,
+    "file": "src/backend/executor/nodeModifyTable.c",
+    "line": 4425,
+    "end_line": 4845,
+    "function": "ExecModifyTable",
+    "usr": "c:nodeModifyTable.c@F@ExecModifyTable"
+  },
+  {
+    "id": 5364,
+    "file": "src/backend/executor/nodeModifyTable.c",
+    "line": 4907,
+    "end_line": 5513,
+    "function": "ExecInitModifyTable",
+    "usr": "c:@F@ExecInitModifyTable"
+  },
+  {
+    "id": 5372,
+    "file": "src/backend/executor/nodeNestloop.c",
+    "line": 61,
+    "end_line": 232,
+    "function": "ExecNestLoop",
+    "usr": "c:nodeNestloop.c@F@ExecNestLoop"
+  },
+  {
+    "id": 5373,
+    "file": "src/backend/executor/nodeNestloop.c",
+    "line": 239,
+    "end_line": 323,
+    "function": "ExecInitNestLoop",
+    "usr": "c:@F@ExecInitNestLoop"
+  },
+  {
+    "id": 5402,
+    "file": "src/backend/executor/nodeSeqscan.c",
+    "line": 119,
+    "end_line": 133,
+    "function": "ExecSeqScan",
+    "usr": "c:nodeSeqscan.c@F@ExecSeqScan"
+  },
+  {
+    "id": 5403,
+    "file": "src/backend/executor/nodeSeqscan.c",
+    "line": 139,
+    "end_line": 157,
+    "function": "ExecSeqScanWithQual",
+    "usr": "c:nodeSeqscan.c@F@ExecSeqScanWithQual"
+  },
+  {
+    "id": 5404,
+    "file": "src/backend/executor/nodeSeqscan.c",
+    "line": 163,
+    "end_line": 177,
+    "function": "ExecSeqScanWithProject",
+    "usr": "c:nodeSeqscan.c@F@ExecSeqScanWithProject"
+  },
+  {
+    "id": 5430,
+    "file": "src/backend/executor/nodeSort.c",
+    "line": 50,
+    "end_line": 198,
+    "function": "ExecSort",
+    "usr": "c:nodeSort.c@F@ExecSort"
+  },
+  {
+    "id": 5431,
+    "file": "src/backend/executor/nodeSort.c",
+    "line": 208,
+    "end_line": 279,
+    "function": "ExecInitSort",
+    "usr": "c:@F@ExecInitSort"
+  },
+  {
+    "id": 8438,
+    "file": "src/backend/optimizer/plan/planner.c",
+    "line": 339,
+    "end_line": 354,
+    "function": "planner",
+    "usr": "c:@F@planner"
+  },
+  {
+    "id": 8439,
+    "file": "src/backend/optimizer/plan/planner.c",
+    "line": 357,
+    "end_line": 742,
+    "function": "standard_planner",
+    "usr": "c:@F@standard_planner"
+  },
+  {
+    "id": 9206,
+    "file": "src/backend/parser/parse_coerce.c",
+    "line": 163,
+    "end_line": 552,
+    "function": "coerce_type",
+    "usr": "c:@F@coerce_type"
+  },
+  {
+    "id": 12873,
+    "file": "src/backend/storage/lmgr/lmgr.c",
+    "line": 107,
+    "end_line": 139,
+    "function": "LockRelationOid",
+    "usr": "c:@F@LockRelationOid"
+  },
+  {
+    "id": 12932,
+    "file": "src/backend/storage/lmgr/lock.c",
+    "line": 834,
+    "end_line": 841,
+    "function": "LockAcquire",
+    "usr": "c:@F@LockAcquire"
+  },
+  {
+    "id": 12933,
+    "file": "src/backend/storage/lmgr/lock.c",
+    "line": 861,
+    "end_line": 1316,
+    "function": "LockAcquireExtended",
+    "usr": "c:@F@LockAcquireExtended"
+  },
+  {
+    "id": 13268,
+    "file": "src/backend/tcop/postgres.c",
+    "line": 617,
+    "end_line": 671,
+    "function": "pg_parse_query",
+    "usr": "c:@F@pg_parse_query"
+  },
+  {
+    "id": 13273,
+    "file": "src/backend/tcop/postgres.c",
+    "line": 900,
+    "end_line": 977,
+    "function": "pg_plan_query",
+    "usr": "c:@F@pg_plan_query"
+  },
+  {
+    "id": 13274,
+    "file": "src/backend/tcop/postgres.c",
+    "line": 988,
+    "end_line": 1021,
+    "function": "pg_plan_queries",
+    "usr": "c:@F@pg_plan_queries"
+  },
+  {
+    "id": 13276,
+    "file": "src/backend/tcop/postgres.c",
+    "line": 1421,
+    "end_line": 1654,
+    "function": "exec_parse_message",
+    "usr": "c:postgres.c@F@exec_parse_message"
+  },
+  {
+    "id": 13278,
+    "file": "src/backend/tcop/postgres.c",
+    "line": 2155,
+    "end_line": 2433,
+    "function": "exec_execute_message",
+    "usr": "c:postgres.c@F@exec_execute_message"
+  },
+  {
+    "id": 13326,
+    "file": "src/backend/tcop/pquery.c",
+    "line": 241,
+    "end_line": 297,
+    "function": "ProcessQuery",
+    "usr": "c:pquery.c@F@ProcessQuery"
+  },
+  {
+    "id": 13330,
+    "file": "src/backend/tcop/pquery.c",
+    "line": 537,
+    "end_line": 714,
+    "function": "PortalStart",
+    "usr": "c:@F@PortalStart"
+  },
+  {
+    "id": 13332,
+    "file": "src/backend/tcop/pquery.c",
+    "line": 788,
+    "end_line": 946,
+    "function": "PortalRun",
+    "usr": "c:@F@PortalRun"
+  },
+  {
+    "id": 13333,
+    "file": "src/backend/tcop/pquery.c",
+    "line": 967,
+    "end_line": 1088,
+    "function": "PortalRunSelect",
+    "usr": "c:pquery.c@F@PortalRunSelect"
+  },
+  {
+    "id": 14350,
+    "file": "src/backend/utils/adt/cryptohashfuncs.c",
+    "line": 34,
+    "end_line": 53,
+    "function": "md5_text",
+    "usr": "c:@F@md5_text"
+  },
+  {
+    "id": 15347,
+    "file": "src/backend/utils/adt/int.c",
+    "line": 821,
+    "end_line": 832,
+    "function": "int4pl",
+    "usr": "c:@F@int4pl"
+  },
+  {
+    "id": 15592,
+    "file": "src/backend/utils/adt/jsonb_gin.c",
+    "line": 204,
+    "end_line": 227,
+    "function": "gin_compare_jsonb",
+    "usr": "c:@F@gin_compare_jsonb"
+  },
+  {
+    "id": 15689,
+    "file": "src/backend/utils/adt/jsonfuncs.c",
+    "line": 900,
+    "end_line": 919,
+    "function": "jsonb_object_field_text",
+    "usr": "c:@F@jsonb_object_field_text"
+  },
+  {
+    "id": 16541,
+    "file": "src/backend/utils/adt/numeric.c",
+    "line": 6385,
+    "end_line": 6412,
+    "function": "int4_sum",
+    "usr": "c:@F@int4_sum"
+  },
+  {
+    "id": 18343,
+    "file": "src/backend/utils/adt/varlena.c",
+    "line": 217,
+    "end_line": 232,
+    "function": "text_to_cstring",
+    "usr": "c:@F@text_to_cstring"
+  },
+  {
+    "id": 18875,
+    "file": "src/backend/utils/cache/lsyscache.c",
+    "line": 3548,
+    "end_line": 3651,
+    "function": "get_attstatsslot",
+    "usr": "c:@F@get_attstatsslot"
+  },
+  {
+    "id": 19316,
+    "file": "src/backend/utils/fmgr/fmgr.c",
+    "line": 1798,
+    "end_line": 1804,
+    "function": "pg_detoast_datum",
+    "usr": "c:@F@pg_detoast_datum"
+  },
+  {
+    "id": 19319,
+    "file": "src/backend/utils/fmgr/fmgr.c",
+    "line": 1830,
+    "end_line": 1836,
+    "function": "pg_detoast_datum_packed",
+    "usr": "c:@F@pg_detoast_datum_packed"
+  }
+]

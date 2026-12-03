@@ -1,0 +1,515 @@
+[
+  {
+    "case": {
+      "name": "point",
+      "sql": "SELECT amount FROM tg007.t WHERE id=5",
+      "expected": [
+        [
+          "-5"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "off",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "off",
+        "enable_bitmapscan": "off",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Index Scan"
+    },
+    "plan_nodes": [
+      "Index Scan"
+    ],
+    "baseline_ns": [
+      163412,
+      124083,
+      111805,
+      106086,
+      120508
+    ],
+    "attached_inactive_ns": [
+      393941,
+      195078,
+      171543
+    ],
+    "enabled_ns": 516952,
+    "outcome": [
+      [
+        "-5"
+      ]
+    ],
+    "events": 58,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "seq_aggregate",
+      "sql": "SELECT sum(amount) FROM tg007.t WHERE g=2",
+      "expected": [
+        [
+          "1088"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "on",
+        "enable_indexscan": "off",
+        "enable_indexonlyscan": "off",
+        "enable_bitmapscan": "off",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Seq Scan"
+    },
+    "plan_nodes": [
+      "Aggregate",
+      "Seq Scan"
+    ],
+    "baseline_ns": [
+      312121,
+      164733,
+      109862,
+      107238,
+      105105
+    ],
+    "attached_inactive_ns": [
+      422483,
+      392049,
+      383256
+    ],
+    "enabled_ns": 2216300,
+    "outcome": [
+      [
+        "1088"
+      ]
+    ],
+    "events": 540,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "group_sort",
+      "sql": "SELECT g,sum(amount) FROM tg007.t GROUP BY g ORDER BY g",
+      "expected": [
+        [
+          "0",
+          "1100"
+        ],
+        [
+          "1",
+          "998"
+        ],
+        [
+          "2",
+          "1088"
+        ],
+        [
+          "3",
+          "1009"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "on",
+        "enable_indexscan": "off",
+        "enable_indexonlyscan": "off",
+        "enable_bitmapscan": "off",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "off"
+      },
+      "rollback": false,
+      "expected_plan": "Aggregate"
+    },
+    "plan_nodes": [
+      "Aggregate",
+      "Sort",
+      "Seq Scan"
+    ],
+    "baseline_ns": [
+      269969,
+      203089,
+      253554,
+      258542,
+      157222
+    ],
+    "attached_inactive_ns": [
+      808788,
+      767503,
+      721034
+    ],
+    "enabled_ns": 4218660,
+    "outcome": [
+      [
+        "0",
+        "1100"
+      ],
+      [
+        "1",
+        "998"
+      ],
+      [
+        "2",
+        "1088"
+      ],
+      [
+        "3",
+        "1009"
+      ]
+    ],
+    "events": 1096,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "hash_join",
+      "sql": "SELECT sum(t.id) FROM tg007.t JOIN tg007.d USING(g)",
+      "expected": [
+        [
+          "2080"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "on",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "on",
+        "enable_bitmapscan": "on",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "off",
+        "enable_mergejoin": "off",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Hash Join"
+    },
+    "plan_nodes": [
+      "Aggregate",
+      "Hash Join",
+      "Seq Scan",
+      "Hash",
+      "Seq Scan"
+    ],
+    "baseline_ns": [
+      271631,
+      250600,
+      204792,
+      168269,
+      153467
+    ],
+    "attached_inactive_ns": [
+      940448,
+      662268,
+      623761
+    ],
+    "enabled_ns": 3597874,
+    "outcome": [
+      [
+        "2080"
+      ]
+    ],
+    "events": 1012,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "nested_join",
+      "sql": "SELECT sum(t.id) FROM tg007.t JOIN tg007.d USING(g)",
+      "expected": [
+        [
+          "2080"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "on",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "on",
+        "enable_bitmapscan": "on",
+        "enable_hashjoin": "off",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "off",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Nested Loop"
+    },
+    "plan_nodes": [
+      "Aggregate",
+      "Nested Loop",
+      "Seq Scan",
+      "Memoize",
+      "Index Only Scan"
+    ],
+    "baseline_ns": [
+      975389,
+      382695,
+      246274,
+      186184,
+      182209
+    ],
+    "attached_inactive_ns": [
+      892708,
+      793011,
+      831166
+    ],
+    "enabled_ns": 5452606,
+    "outcome": [
+      [
+        "2080"
+      ]
+    ],
+    "events": 1172,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "jsonb_field",
+      "sql": "SELECT doc->>'kind',doc->>'value' FROM tg007.t WHERE id=6",
+      "expected": [
+        [
+          "a",
+          "6"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "off",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "on",
+        "enable_bitmapscan": "off",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Index Scan"
+    },
+    "plan_nodes": [
+      "Index Scan"
+    ],
+    "baseline_ns": [
+      192264,
+      122180,
+      162520,
+      185644,
+      358800
+    ],
+    "attached_inactive_ns": [
+      330598,
+      193676,
+      1209975
+    ],
+    "enabled_ns": 504664,
+    "outcome": [
+      [
+        "a",
+        "6"
+      ]
+    ],
+    "events": 86,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "jsonb_gin",
+      "sql": "SELECT count(*) FROM tg007.t WHERE doc @> '{\"kind\":\"a\"}'::jsonb",
+      "expected": [
+        [
+          "32"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "off",
+        "enable_indexscan": "off",
+        "enable_indexonlyscan": "off",
+        "enable_bitmapscan": "on",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Bitmap Index Scan"
+    },
+    "plan_nodes": [
+      "Aggregate",
+      "Bitmap Heap Scan",
+      "Bitmap Index Scan"
+    ],
+    "baseline_ns": [
+      351238,
+      233444,
+      172204,
+      147178,
+      455642
+    ],
+    "attached_inactive_ns": [
+      813175,
+      594137,
+      616269
+    ],
+    "enabled_ns": 3396793,
+    "outcome": [
+      [
+        "32"
+      ]
+    ],
+    "events": 940,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "toast_read",
+      "sql": "SELECT md5(payload) FROM tg007.t WHERE id=1",
+      "expected": [
+        [
+          "928cd01e17db2d52805bc28731d85d2d"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "off",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "on",
+        "enable_bitmapscan": "off",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Index Scan"
+    },
+    "plan_nodes": [
+      "Index Scan"
+    ],
+    "baseline_ns": [
+      488701,
+      225263,
+      222528,
+      152815,
+      131624
+    ],
+    "attached_inactive_ns": [
+      266874,
+      219614,
+      206135
+    ],
+    "enabled_ns": 666323,
+    "outcome": [
+      [
+        "928cd01e17db2d52805bc28731d85d2d"
+      ]
+    ],
+    "events": 132,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "update",
+      "sql": "UPDATE tg007.t SET amount=amount+1 WHERE id=5 RETURNING amount",
+      "expected": [
+        [
+          "-4"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "off",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "on",
+        "enable_bitmapscan": "off",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": true,
+      "expected_plan": "ModifyTable"
+    },
+    "plan_nodes": [
+      "ModifyTable",
+      "Index Scan"
+    ],
+    "baseline_ns": [
+      200987,
+      146336,
+      147908,
+      125195,
+      153036
+    ],
+    "attached_inactive_ns": [
+      244091,
+      197341,
+      217441
+    ],
+    "enabled_ns": 517384,
+    "outcome": [
+      [
+        "-4"
+      ]
+    ],
+    "events": 88,
+    "lost": 0,
+    "clock_errors": 0
+  },
+  {
+    "case": {
+      "name": "native_sum_null",
+      "sql": "SELECT sum(x) FROM (VALUES (10::int),(NULL::int),(-10::int),(NULL::int),(7::int)) AS v(x)",
+      "expected": [
+        [
+          "7"
+        ]
+      ],
+      "settings": {
+        "enable_seqscan": "on",
+        "enable_indexscan": "on",
+        "enable_indexonlyscan": "on",
+        "enable_bitmapscan": "on",
+        "enable_hashjoin": "on",
+        "enable_nestloop": "on",
+        "enable_mergejoin": "on",
+        "enable_hashagg": "on"
+      },
+      "rollback": false,
+      "expected_plan": "Aggregate"
+    },
+    "plan_nodes": [
+      "Aggregate",
+      "Values Scan"
+    ],
+    "baseline_ns": [
+      143932,
+      113027,
+      223790,
+      192304,
+      103633
+    ],
+    "attached_inactive_ns": [
+      295767,
+      148129,
+      348664
+    ],
+    "enabled_ns": 385099,
+    "outcome": [
+      [
+        "7"
+      ]
+    ],
+    "events": 54,
+    "lost": 0,
+    "clock_errors": 0
+  }
+]

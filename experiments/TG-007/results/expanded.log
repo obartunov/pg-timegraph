@@ -1,0 +1,16 @@
+hooks 92 unresolved []
+backend 6835 uid 1000 Frida 17.28.0
+Error creating directory /run/oai: Permission denied
+Unable to start idund: Unable to start idund: exited early
+installed 92 failed []
+point ['Index Scan'] 92 loss 0 baseline_us 104.4 enabled_us 819.7
+seq_aggregate ['Aggregate', 'Seq Scan'] 620 loss 0 baseline_us 132.0 enabled_us 2748.2
+group_sort ['Aggregate', 'Sort', 'Seq Scan'] 1276 loss 0 baseline_us 172.7 enabled_us 4917.6
+hash_join ['Aggregate', 'Hash Join', 'Seq Scan', 'Hash', 'Seq Scan'] 1336 loss 0 baseline_us 174.9 enabled_us 5605.3
+nested_join ['Aggregate', 'Nested Loop', 'Seq Scan', 'Memoize', 'Index Only Scan'] 1500 loss 0 baseline_us 338.8 enabled_us 6089.3
+jsonb_field ['Index Scan'] 120 loss 0 baseline_us 129.0 enabled_us 782.2
+jsonb_gin ['Aggregate', 'Bitmap Heap Scan', 'Bitmap Index Scan'] 1386 loss 0 baseline_us 158.1 enabled_us 5220.4
+toast_read ['Index Scan'] 184 loss 0 baseline_us 124.0 enabled_us 1101.5
+update ['ModifyTable', 'Index Scan'] 130 loss 0 baseline_us 154.9 enabled_us 1095.4
+native_sum_null ['Aggregate', 'Values Scan'] 94 loss 0 baseline_us 107.6 enabled_us 541.5
+all query oracles PASS; rollback and SQL after detach PASS

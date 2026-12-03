@@ -1,0 +1,11 @@
+Frida 17.28.0 client uid 1000
+SQL before: (('6528', 'oai'),)
+Error creating directory /run/oai: Permission denied
+Unable to start idund: Unable to start idund: exited early
+attach: OK
+SQL: (('6528',),)
+SQL: (('6528',),)
+SQL: (('6528',),)
+observed calls: 3
+trace: PASS
+SQL after: PASS

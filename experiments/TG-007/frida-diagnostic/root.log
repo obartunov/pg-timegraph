@@ -1,0 +1,5 @@
+Frida 17.28.0 client uid 0
+SQL before: (('29208', 'oai'),)
+attach denied: unable to access process with pid 29208
+SQL after: PASS
+exit=0
