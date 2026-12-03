@@ -1,0 +1,1 @@
+PASS: embedded script parsed and executed; 12 views, 5 contrasts, actual observed edge counts, first violation, sample-only wait dependency, zoom, stepping, playback arithmetic. Stub DOM, not browser layout.
