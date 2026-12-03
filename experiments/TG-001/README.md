@@ -1,0 +1,31 @@
+# PGTraceKG-001 — phase and plan observation prototype
+
+Date: 2026-12-03 (conversation local date). Separate observability work, not a VR experiment or a change to research/jsonb-direct. The existing PostgreSQL developer kit f03a0f8 (20devel, debug/cassert) was verified by SHA256 4b784e158eaced17683a6f4c294505b0d2d6cc6fafc7b93ccb3ed59d4e6705b9. Installed executable ran in a newly initialized local cluster as oai, with a private Unix socket and no TCP, JIT and parallel gather disabled, autovacuum disabled. This is a distinct source snapshot from the PGKG 19beta1 graph; do not join their source anchors as if they were the same build. No source-branch mutation. Fast stop confirmed.
+
+## Actual results
+
+`pgtracekg.c` compiled using the kit's installed headers. A per-session LOAD installed ordinary planner/ExecutorStart/Run/Finish/End hooks. Each completed span records local identifiers, nesting, monotonic wall time, process CPU time, and deltas of shared and temporary buffer counters and WAL generation. These are inclusive, not exclusive measures; CPU and wall readings are not perfectly simultaneous. The module does not collect SQL text or parameters. It chains previous hooks, restores the nesting variable on error, and logs completed spans only. It does not provide a complete trace of errors, parser, utility commands, waits, parallel workers, individual functions, or physical block accesses. Logging can perturb execution; no overhead benchmark.
+
+Four EXPLAIN ANALYZE executions on a synthetic table of 50,000 rows, with phase spans from the same run. Separate ordinary SQL controls, with and without the module, matched independently calculated expected results (4/4), and final state after rollback of all update controls was unchanged. Actual Execution Time: point 0.256 ms, aggregate 3.781 ms, nested PL/pgSQL 0.828 ms, update 0.520 ms. Single observations, not a performance comparison. 25 phase spans across the four instrumented EXPLAIN runs; nested call has ten, including five contained within the top executor_run. Normal statement controls add other spans to raw log, not to these four graphs.
+
+Important: SELECT traces can generate WAL, e.g. the point run records 8257 bytes/one FPI. The aggregate run records 16140 bytes. The exact reason was not traced; do not label this as user data modification, or attribute it to hint bits without separate evidence. Plan buffers and WAL are inclusive and must not be summed across ancestor/child nodes. A plan relation/index name is a named plan target, not proof of each physical access. EXPLAIN actual node times and row counts are per-loop aggregates, not ordered events.
+
+## Artifacts
+
+- pgtracekg.c: executed hook source; build.log, initdb.log, start.log, fixture.log, stop.log.
+- fixture.sql and four query SQL files; plan_*.json: real EXPLAIN output. oracle_{plain,trace}_*.txt: separate result controls. results.json summary.
+- server.log: raw local server log; only synthetic lab inputs.
+- build_graph.py: tested converter with checks for span uniqueness, containment, clocks, top-level sequence, query identity and edge endpoints. corpus.jsonl: four typed graph records with raw evidence locators. Distinguishes observed span nesting, plan shape, and named targets. No claim of runtime function-level call graph or static source mapping.
+- binary-sha256.txt: binary identities observed in this run, not distributed binaries.
+
+## Reproduction (lab-only)
+
+Use the verified saved kit, extract installed binaries/headers into an isolated directory; compile the module for that exact server using `cc -Wall -Wextra -Wno-unused-parameter -O2 -shared -fPIC -I<install>/include/postgresql/server -I<install>/include/postgresql pgtracekg.c -o <lab>/pgtracekg.so`. Initialize a fresh non-root test cluster with private Unix socket, no TCP; compute_query_id=on, track_io_timing=on, max_parallel_workers_per_gather=0, jit=off, autovacuum=off, log_line_prefix='%p [%a] ', log_min_messages=log. Load fixture.sql. In a new connection per case with PGAPPNAME=plan_<case>, LOAD the module by its absolute path and run EXPLAIN (ANALYZE, VERBOSE, BUFFERS, WAL, FORMAT JSON) followed by the corresponding query. For update, use BEGIN and ROLLBACK. Capture JSON stdout in plan_<case>.json, save server log. Run separate uninstrumented and instrumented SQL controls and compare the output to a deterministic oracle; verify original row after rollback. Collect results.json from the actual run, with case names, query identifiers, plan roots, times, and control verdicts, then run `python build_graph.py . --out corpus.jsonl`. Test on fresh database only. Reproduction instructions reflect executed steps; a second full run was not performed.
+
+## Next design: multi-layer query evidence
+
+1. Join a source-version-matched static code graph to runtime function/probe identities. Existing pg_tracing and PostgreSQL dynamic probes should be reviewed first. Phase/plan instrumentation is the coarse layer; selected typed semantic events (plan candidate decisions, row/value representation transitions, buffer/WAL/lock/IO activity) and optional function-level tracing in a dedicated lab are deeper layers. Record actual event order and causal identities rather than infer dataflow from timestamps or call edges alone.
+2. Store immutable raw events, execution metadata, graph projections, and independently checked outcomes. Each edge records its origin (static possible, runtime observed, or derived), and each measurement records its unit, scope, and inclusive/exclusive semantics. Explicitly mark dropped/sampled events and unknown coverage.
+3. Build a corpus of controlled matched contrasts: query families, data/skew, indexes, statistics, settings, plans, and build versions. Split training/evaluation by query family, schema and version to prevent leakage. Compare model explanations and predicted behavior against a separate runtime oracle. Treat traces as evidence, not automatically as correct semantic explanations. Do not train on real customer query text/parameters without authorization.
+
+This prototype closes only the coarse trace-to-graph feasibility step. Source-level instrumentation, overhead quantification, full event correlation, failure/parallel coverage, and learning evaluation remain open. No changes to the existing VR/RCP gates.

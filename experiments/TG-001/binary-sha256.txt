@@ -1,0 +1,2 @@
+64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd  /tmp/pgtracekg.SMqUqB/pg-dev-kit/install/bin/postgres
+bad6647e8773e58d2bae633a4e76a95be543ad6d52f138ece9d6334a18240796  /tmp/pgtracekg.SMqUqB/pgtracekg.so

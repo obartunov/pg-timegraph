@@ -1,0 +1,34 @@
+[
+  {
+    "case": "point",
+    "query_identifier": 5998004734699398423,
+    "plan_root": "Index Scan",
+    "planning_ms": 0.297,
+    "execution_ms": 0.256,
+    "semantic_control": "PASS"
+  },
+  {
+    "case": "aggregate",
+    "query_identifier": -2292777244509687875,
+    "plan_root": "Sort",
+    "planning_ms": 0.316,
+    "execution_ms": 3.781,
+    "semantic_control": "PASS"
+  },
+  {
+    "case": "nested",
+    "query_identifier": -8072345971385157327,
+    "plan_root": "Result",
+    "planning_ms": 0.034,
+    "execution_ms": 0.828,
+    "semantic_control": "PASS"
+  },
+  {
+    "case": "update",
+    "query_identifier": -8963110612082514484,
+    "plan_root": "ModifyTable",
+    "planning_ms": 0.357,
+    "execution_ms": 0.52,
+    "semantic_control": "PASS"
+  }
+]

@@ -1,0 +1,4 @@
+point nodes 9 edges 8 spans 5
+aggregate nodes 10 edges 9 spans 5
+nested nodes 12 edges 11 spans 10
+update nodes 10 edges 10 spans 5
