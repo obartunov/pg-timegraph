@@ -29,3 +29,7 @@ TG-009b: exact lifecycle and statement/transaction/worker identity, explicit com
 ## Publication and continuity — PARTIAL
 
 Canonical remote parent 6d45c7c4ec8d1bcfd8bbbd594f58c0aa76d4ca15 contains TG-001–007. TG-008 local commit d1748669bbb0bb7c1a1b1c678dda0f25af46a1b8; TG-009a local commit 94a1135d358de7520edb072e73a0c12979079ff5. Full local history verified with git fsck and git bundle verify. Exact incremental backup `pg-timegraph-TG-009a-backup.gitbundle` SHA256 `4e6f173e11f4c4a2215f46f0435e84d82e2d5dc87a21350de09b985e2627f657`, prerequisite 6d45c7c. Direct git ls-remote fails DNS lookup for github.com in container; connector reads and supports individual Git objects but does not ingest local bundle paths. This remote checkpoint publishes reports and a subset of source, not the full original commit trees or raw results. Full raw evidence remains in the verified local bundle. Do not classify R8 full publication as complete until the missing objects are transferred and independently verified; preserve original local commits, no force push. Existing TG-008 HOLD/NEXT gates remain open. See docs/GIT-WORKFLOW.md.
+
+## 2026-12-04 — superseding NEXT and session handoff
+
+User confirmed independent server-side binary journal; libpq remains diagnostic only. Follow docs/HANDOFF-20261204.md for exact restoration, critical gates, and publication reconciliation. No new runtime results. Full local backup restored and git fsck passed; both bundles saved in Library. R8 remains PARTIAL.
