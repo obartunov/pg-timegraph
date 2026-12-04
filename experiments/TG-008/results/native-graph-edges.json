@@ -1,0 +1,2822 @@
+[
+  {
+    "fn": "0x3ad3d0",
+    "ret": "0x3a0162",
+    "count": 8,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "select_current_set"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitNode",
+        "file": "src/backend/executor/execProcnode.c",
+        "line": 341,
+        "node": 4724
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "select_current_set",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 459,
+        "node": 4954
+      }
+    ],
+    "caller_node": 4724,
+    "callee_node": 4954,
+    "static_pair": false,
+    "instruction": {
+      "start": 3801437,
+      "end": 3801442,
+      "asm": "call   3b2400 <ExecInitAgg>"
+    }
+  },
+  {
+    "fn": "0x3ad3d0",
+    "ret": "0x3b3bd8",
+    "count": 11,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "select_current_set"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2521,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "select_current_set",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 459,
+        "node": 4954
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4954,
+    "static_pair": true,
+    "instruction": {
+      "start": 3881939,
+      "end": 3881944,
+      "asm": "call   3b0d10 <initialize_aggregates>"
+    }
+  },
+  {
+    "fn": "0x3ad3d0",
+    "ret": "0x3b41c6",
+    "count": 11,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "select_current_set"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2279,
+        "node": 4985
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "select_current_set",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 459,
+        "node": 4954
+      }
+    ],
+    "caller_node": 4985,
+    "callee_node": 4954,
+    "static_pair": false,
+    "instruction": {
+      "start": 3883457,
+      "end": 3883462,
+      "asm": "call   3b3a20 <agg_retrieve_direct>"
+    }
+  },
+  {
+    "fn": "0x3ad440",
+    "ret": "0x664e90",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "AggCheckCallContext"
+    ],
+    "caller_frames": [
+      {
+        "function": "makeNumericAggState",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4794,
+        "node": 16493
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "AggCheckCallContext",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 4636,
+        "node": 5003
+      }
+    ],
+    "caller_node": 16493,
+    "callee_node": 5003,
+    "static_pair": true,
+    "instruction": {
+      "start": 6704779,
+      "end": 6704784,
+      "asm": "call   3ad440 <AggCheckCallContext>"
+    }
+  },
+  {
+    "fn": "0x3ad650",
+    "ret": "0x467145",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "hash_agg_entry_size"
+    ],
+    "caller_frames": [
+      {
+        "function": "cost_agg",
+        "file": "src/backend/optimizer/path/costsize.c",
+        "line": 2940,
+        "node": 8033
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "hash_agg_entry_size",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1712,
+        "node": 4974
+      }
+    ],
+    "caller_node": 8033,
+    "callee_node": 4974,
+    "static_pair": true,
+    "instruction": {
+      "start": 4616512,
+      "end": 4616517,
+      "asm": "call   3ad650 <hash_agg_entry_size>"
+    }
+  },
+  {
+    "fn": "0x3ad860",
+    "ret": "0x3b3d40",
+    "count": 8,
+    "category": "direct_verified",
+    "symbols": [
+      "fetch_input_tuple"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2464,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "fetch_input_tuple",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 551,
+        "node": 4956
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4956,
+    "static_pair": true,
+    "instruction": {
+      "start": 3882299,
+      "end": 3882304,
+      "asm": "call   3ad860 <fetch_input_tuple>"
+    }
+  },
+  {
+    "fn": "0x3ad860",
+    "ret": "0x3b3dd8",
+    "count": 4405,
+    "category": "direct_verified",
+    "symbols": [
+      "fetch_input_tuple"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2559,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "fetch_input_tuple",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 551,
+        "node": 4956
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4956,
+    "static_pair": true,
+    "instruction": {
+      "start": 3882451,
+      "end": 3882456,
+      "asm": "call   3ad860 <fetch_input_tuple>"
+    }
+  },
+  {
+    "fn": "0x3ae020",
+    "ret": "0x3b12cf",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "finalize_aggregate"
+    ],
+    "caller_frames": [
+      {
+        "function": "finalize_aggregates",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1373,
+        "node": 4967
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "finalize_aggregate",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1050,
+        "node": 4963
+      }
+    ],
+    "caller_node": 4967,
+    "callee_node": 4963,
+    "static_pair": true,
+    "instruction": {
+      "start": 3871434,
+      "end": 3871439,
+      "asm": "call   3ae020 <finalize_aggregate>"
+    }
+  },
+  {
+    "fn": "0x3ae6e0",
+    "ret": "0x3b2f30",
+    "count": 8,
+    "category": "direct_verified",
+    "symbols": [
+      "initialize_phase"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 3766,
+        "node": 4998
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "initialize_phase",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 481,
+        "node": 4955
+      }
+    ],
+    "caller_node": 4998,
+    "callee_node": 4955,
+    "static_pair": true,
+    "instruction": {
+      "start": 3878699,
+      "end": 3878704,
+      "asm": "call   3ae6e0 <initialize_phase>"
+    }
+  },
+  {
+    "fn": "0x3ae8a0",
+    "ret": "0x3b3829",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "GetAggInitVal"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 3996,
+        "node": 4998
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "GetAggInitVal",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 4407,
+        "node": 5000
+      }
+    ],
+    "caller_node": 4998,
+    "callee_node": 5000,
+    "static_pair": true,
+    "instruction": {
+      "start": 3880996,
+      "end": 3881001,
+      "asm": "call   3ae8a0 <GetAggInitVal>"
+    }
+  },
+  {
+    "fn": "0x3ae920",
+    "ret": "0x3b3691",
+    "count": 8,
+    "category": "direct_verified",
+    "symbols": [
+      "build_pertrans_for_aggref"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 4037,
+        "node": 4998
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "build_pertrans_for_aggref",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 4162,
+        "node": 4999
+      }
+    ],
+    "caller_node": 4998,
+    "callee_node": 4999,
+    "static_pair": true,
+    "instruction": {
+      "start": 3880588,
+      "end": 3880593,
+      "asm": "call   3ae920 <build_pertrans_for_aggref>"
+    }
+  },
+  {
+    "fn": "0x3af080",
+    "ret": "0x3af1f5",
+    "count": 8,
+    "category": "direct_verified",
+    "symbols": [
+      "hashagg_reset_spill_state"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecEndAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 4452,
+        "node": 5001
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "hashagg_reset_spill_state",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 3253,
+        "node": 4997
+      }
+    ],
+    "caller_node": 5001,
+    "callee_node": 4997,
+    "static_pair": true,
+    "instruction": {
+      "start": 3863024,
+      "end": 3863029,
+      "asm": "call   3af080 <hashagg_reset_spill_state>"
+    }
+  },
+  {
+    "fn": "0x3af150",
+    "ret": "0x398bce",
+    "count": 8,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "ExecEndAgg"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecEndPlan",
+        "file": "src/backend/executor/execMain.c",
+        "line": 1586,
+        "node": 4660
+      },
+      {
+        "function": "standard_ExecutorEnd",
+        "file": "src/backend/executor/execMain.c",
+        "line": 515,
+        "node": 4647
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecEndAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 4423,
+        "node": 5001
+      }
+    ],
+    "caller_node": 4660,
+    "callee_node": 5001,
+    "static_pair": false,
+    "instruction": {
+      "start": 3771337,
+      "end": 3771342,
+      "asm": "call   3a0500 <ExecEndNode>"
+    }
+  },
+  {
+    "fn": "0x3af810",
+    "ret": "0x3b0e02",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "initialize_aggregate"
+    ],
+    "caller_frames": [
+      {
+        "function": "initialize_aggregates",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 692,
+        "node": 4958
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "initialize_aggregate",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 583,
+        "node": 4957
+      }
+    ],
+    "caller_node": 4958,
+    "callee_node": 4957,
+    "static_pair": true,
+    "instruction": {
+      "start": 3870205,
+      "end": 3870210,
+      "asm": "call   3af810 <initialize_aggregate>"
+    }
+  },
+  {
+    "fn": "0x3afaf0",
+    "ret": "0x467187",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "hash_agg_set_limits"
+    ],
+    "caller_frames": [
+      {
+        "function": "cost_agg",
+        "file": "src/backend/optimizer/path/costsize.c",
+        "line": 2943,
+        "node": 8033
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "hash_agg_set_limits",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1822,
+        "node": 4976
+      }
+    ],
+    "caller_node": 8033,
+    "callee_node": 4976,
+    "static_pair": true,
+    "instruction": {
+      "start": 4616578,
+      "end": 4616583,
+      "asm": "call   3afaf0 <hash_agg_set_limits>"
+    }
+  },
+  {
+    "fn": "0x3b0110",
+    "ret": "0x3b3c0e",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "prepare_projection_slot"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2615,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "prepare_projection_slot",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1256,
+        "node": 4966
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4966,
+    "static_pair": true,
+    "instruction": {
+      "start": 3881993,
+      "end": 3881998,
+      "asm": "call   3b0110 <prepare_projection_slot>"
+    }
+  },
+  {
+    "fn": "0x3b0260",
+    "ret": "0x3b3dc6",
+    "count": 4405,
+    "category": "direct_verified",
+    "symbols": [
+      "advance_aggregates"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2554,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "advance_aggregates",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 820,
+        "node": 4960
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4960,
+    "static_pair": true,
+    "instruction": {
+      "start": 3882433,
+      "end": 3882438,
+      "asm": "call   3b0260 <advance_aggregates>"
+    }
+  },
+  {
+    "fn": "0x3b0d10",
+    "ret": "0x3b3bd8",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "initialize_aggregates"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2521,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "initialize_aggregates",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 671,
+        "node": 4958
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4958,
+    "static_pair": true,
+    "instruction": {
+      "start": 3881939,
+      "end": 3881944,
+      "asm": "call   3b0d10 <initialize_aggregates>"
+    }
+  },
+  {
+    "fn": "0x3b1190",
+    "ret": "0x3b3c72",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "finalize_aggregates"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2619,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "finalize_aggregates",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1310,
+        "node": 4967
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4967,
+    "static_pair": true,
+    "instruction": {
+      "start": 3882093,
+      "end": 3882098,
+      "asm": "call   3b1190 <finalize_aggregates>"
+    }
+  },
+  {
+    "fn": "0x3b1370",
+    "ret": "0x3b3c7a",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "project_aggregates"
+    ],
+    "caller_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2627,
+        "node": 4986
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "project_aggregates",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1385,
+        "node": 4968
+      }
+    ],
+    "caller_node": 4986,
+    "callee_node": 4968,
+    "static_pair": true,
+    "instruction": {
+      "start": 3882101,
+      "end": 3882106,
+      "asm": "call   3b1370 <project_aggregates>"
+    }
+  },
+  {
+    "fn": "0x3b2400",
+    "ret": "0x3a0162",
+    "count": 8,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecInitAgg"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitNode",
+        "file": "src/backend/executor/execProcnode.c",
+        "line": 341,
+        "node": 4724
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecInitAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 3293,
+        "node": 4998
+      }
+    ],
+    "caller_node": 4724,
+    "callee_node": 4998,
+    "static_pair": true,
+    "instruction": {
+      "start": 3801437,
+      "end": 3801442,
+      "asm": "call   3b2400 <ExecInitAgg>"
+    }
+  },
+  {
+    "fn": "0x3b3a20",
+    "ret": "0x3b41c6",
+    "count": 11,
+    "category": "direct_verified",
+    "symbols": [
+      "agg_retrieve_direct"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2279,
+        "node": 4985
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "agg_retrieve_direct",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2295,
+        "node": 4986
+      }
+    ],
+    "caller_node": 4985,
+    "callee_node": 4986,
+    "static_pair": true,
+    "instruction": {
+      "start": 3883457,
+      "end": 3883462,
+      "asm": "call   3b3a20 <agg_retrieve_direct>"
+    }
+  },
+  {
+    "fn": "0x3b4160",
+    "ret": "0x39736b",
+    "count": 19,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "ExecAgg"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecProcNode",
+        "file": "src/backend/executor/../../../src/include/executor/executor.h",
+        "line": 327,
+        "node": null
+      },
+      {
+        "function": "ExecutePlan",
+        "file": "src/backend/executor/execMain.c",
+        "line": 1766,
+        "node": 4664
+      },
+      {
+        "function": "standard_ExecutorRun",
+        "file": "src/backend/executor/execMain.c",
+        "line": 377,
+        "node": 4643
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecAgg",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 2259,
+        "node": 4985
+      }
+    ],
+    "caller_node": null,
+    "callee_node": 4985,
+    "static_pair": null,
+    "instruction": {
+      "start": 3765096,
+      "end": 3765099,
+      "asm": "call   *0x18(%rbx)"
+    }
+  },
+  {
+    "fn": "0x3c3940",
+    "ret": "0x3b65c2",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexAdvanceArrayKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "MultiExecBitmapIndexScan",
+        "file": "src/backend/executor/nodeBitmapIndexscan.c",
+        "line": 110,
+        "node": 5054
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexAdvanceArrayKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 749,
+        "node": 5249
+      }
+    ],
+    "caller_node": 5054,
+    "callee_node": 5249,
+    "static_pair": true,
+    "instruction": {
+      "start": 3892669,
+      "end": 3892674,
+      "asm": "call   3c3940 <ExecIndexAdvanceArrayKeys>"
+    }
+  },
+  {
+    "fn": "0x3c3cc0",
+    "ret": "0x3c30cd",
+    "count": 4,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexEvalRuntimeKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecReScanIndexOnlyScan",
+        "file": "src/backend/executor/nodeIndexonlyscan.c",
+        "line": 213,
+        "node": 5224
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexEvalRuntimeKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 609,
+        "node": 5247
+      }
+    ],
+    "caller_node": 5224,
+    "callee_node": 5247,
+    "static_pair": true,
+    "instruction": {
+      "start": 3944648,
+      "end": 3944653,
+      "asm": "call   3c3cc0 <ExecIndexEvalRuntimeKeys>"
+    }
+  },
+  {
+    "fn": "0x3c4000",
+    "ret": "0x398bce",
+    "count": 4,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "ExecEndIndexScan"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecEndPlan",
+        "file": "src/backend/executor/execMain.c",
+        "line": 1586,
+        "node": 4660
+      },
+      {
+        "function": "standard_ExecutorEnd",
+        "file": "src/backend/executor/execMain.c",
+        "line": 515,
+        "node": 4647
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecEndIndexScan",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 794,
+        "node": 5250
+      }
+    ],
+    "caller_node": 4660,
+    "callee_node": 5250,
+    "static_pair": false,
+    "instruction": {
+      "start": 3771337,
+      "end": 3771342,
+      "asm": "call   3a0500 <ExecEndNode>"
+    }
+  },
+  {
+    "fn": "0x3c4740",
+    "ret": "0x3a347c",
+    "count": 8,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "IndexNext"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecScanFetch",
+        "file": "src/backend/executor/../../../src/include/executor/execScan.h",
+        "line": 136,
+        "node": null
+      },
+      {
+        "function": "ExecScanExtended",
+        "file": "src/backend/executor/../../../src/include/executor/execScan.h",
+        "line": 197,
+        "node": null
+      },
+      {
+        "function": "ExecScan",
+        "file": "src/backend/executor/execScan.c",
+        "line": 59,
+        "node": 4759
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "IndexNext",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 83,
+        "node": 5237
+      }
+    ],
+    "caller_node": null,
+    "callee_node": 5237,
+    "static_pair": null,
+    "instruction": {
+      "start": 3814522,
+      "end": 3814524,
+      "asm": "call   *%rax"
+    }
+  },
+  {
+    "fn": "0x3c4b10",
+    "ret": "0x39736b",
+    "count": 6,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "ExecIndexScan"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecProcNode",
+        "file": "src/backend/executor/../../../src/include/executor/executor.h",
+        "line": 327,
+        "node": null
+      },
+      {
+        "function": "ExecutePlan",
+        "file": "src/backend/executor/execMain.c",
+        "line": 1766,
+        "node": 4664
+      },
+      {
+        "function": "standard_ExecutorRun",
+        "file": "src/backend/executor/execMain.c",
+        "line": 377,
+        "node": 4643
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexScan",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 528,
+        "node": 5245
+      }
+    ],
+    "caller_node": null,
+    "callee_node": 5245,
+    "static_pair": null,
+    "instruction": {
+      "start": 3765096,
+      "end": 3765099,
+      "asm": "call   *0x18(%rbx)"
+    }
+  },
+  {
+    "fn": "0x3c4b10",
+    "ret": "0x3cfd46",
+    "count": 2,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "ExecIndexScan"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecProcNode",
+        "file": "src/backend/executor/../../../src/include/executor/executor.h",
+        "line": 327,
+        "node": null
+      },
+      {
+        "function": "ExecModifyTable",
+        "file": "src/backend/executor/nodeModifyTable.c",
+        "line": 4530,
+        "node": 5362
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexScan",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 528,
+        "node": 5245
+      }
+    ],
+    "caller_node": null,
+    "callee_node": 5245,
+    "static_pair": null,
+    "instruction": {
+      "start": 3996994,
+      "end": 3996998,
+      "asm": "call   *0x18(%r13)"
+    }
+  },
+  {
+    "fn": "0x3c50f0",
+    "ret": "0x3b6940",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexBuildScanKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitBitmapIndexScan",
+        "file": "src/backend/executor/nodeBitmapIndexscan.c",
+        "line": 296,
+        "node": 5057
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexBuildScanKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1170,
+        "node": 5254
+      }
+    ],
+    "caller_node": 5057,
+    "callee_node": 5254,
+    "static_pair": true,
+    "instruction": {
+      "start": 3893563,
+      "end": 3893568,
+      "asm": "call   3c50f0 <ExecIndexBuildScanKeys>"
+    }
+  },
+  {
+    "fn": "0x3c50f0",
+    "ret": "0x3c33f4",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexBuildScanKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitIndexOnlyScan",
+        "file": "src/backend/executor/nodeIndexonlyscan.c",
+        "line": 446,
+        "node": 5228
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexBuildScanKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1170,
+        "node": 5254
+      }
+    ],
+    "caller_node": 5228,
+    "callee_node": 5254,
+    "static_pair": true,
+    "instruction": {
+      "start": 3945455,
+      "end": 3945460,
+      "asm": "call   3c50f0 <ExecIndexBuildScanKeys>"
+    }
+  },
+  {
+    "fn": "0x3c50f0",
+    "ret": "0x3c3425",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexBuildScanKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitIndexOnlyScan",
+        "file": "src/backend/executor/nodeIndexonlyscan.c",
+        "line": 460,
+        "node": 5228
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexBuildScanKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1170,
+        "node": 5254
+      }
+    ],
+    "caller_node": 5228,
+    "callee_node": 5254,
+    "static_pair": true,
+    "instruction": {
+      "start": 3945504,
+      "end": 3945509,
+      "asm": "call   3c50f0 <ExecIndexBuildScanKeys>"
+    }
+  },
+  {
+    "fn": "0x3c50f0",
+    "ret": "0x3c5f7a",
+    "count": 4,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexBuildScanKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitIndexScan",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1002,
+        "node": 5253
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexBuildScanKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1170,
+        "node": 5254
+      }
+    ],
+    "caller_node": 5253,
+    "callee_node": 5254,
+    "static_pair": true,
+    "instruction": {
+      "start": 3956597,
+      "end": 3956602,
+      "asm": "call   3c50f0 <ExecIndexBuildScanKeys>"
+    }
+  },
+  {
+    "fn": "0x3c50f0",
+    "ret": "0x3c5faf",
+    "count": 4,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecIndexBuildScanKeys"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitIndexScan",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1016,
+        "node": 5253
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecIndexBuildScanKeys",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 1170,
+        "node": 5254
+      }
+    ],
+    "caller_node": 5253,
+    "callee_node": 5254,
+    "static_pair": true,
+    "instruction": {
+      "start": 3956650,
+      "end": 3956655,
+      "asm": "call   3c50f0 <ExecIndexBuildScanKeys>"
+    }
+  },
+  {
+    "fn": "0x3c5de0",
+    "ret": "0x3a0345",
+    "count": 4,
+    "category": "direct_verified",
+    "symbols": [
+      "ExecInitIndexScan"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInitNode",
+        "file": "src/backend/executor/execProcnode.c",
+        "line": 220,
+        "node": 4724
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "ExecInitIndexScan",
+        "file": "src/backend/executor/nodeIndexscan.c",
+        "line": 917,
+        "node": 5253
+      }
+    ],
+    "caller_node": 4724,
+    "callee_node": 5253,
+    "static_pair": true,
+    "instruction": {
+      "start": 3801920,
+      "end": 3801925,
+      "asm": "call   3c5de0 <ExecInitIndexScan>"
+    }
+  },
+  {
+    "fn": "0x660900",
+    "ret": "0x673060",
+    "count": 1,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "is_valid_numeric_typmod"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_in",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 775,
+        "node": 16399
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "is_valid_numeric_typmod",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 900,
+        "node": 16405
+      }
+    ],
+    "caller_node": 16399,
+    "callee_node": 16405,
+    "static_pair": false,
+    "instruction": {
+      "start": 6762587,
+      "end": 6762592,
+      "asm": "call   6665d0 <apply_typmod>"
+    }
+  },
+  {
+    "fn": "0x6609c0",
+    "ret": "0x66214e",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "strip_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "set_var_from_str",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7014,
+        "node": 16553
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "strip_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11891,
+        "node": 16603
+      }
+    ],
+    "caller_node": 16553,
+    "callee_node": 16603,
+    "static_pair": true,
+    "instruction": {
+      "start": 6693193,
+      "end": 6693198,
+      "asm": "call   6609c0 <strip_var>"
+    }
+  },
+  {
+    "fn": "0x6609c0",
+    "ret": "0x663033",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "strip_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "sub_abs",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11711,
+        "node": 16600
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "strip_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11891,
+        "node": 16603
+      }
+    ],
+    "caller_node": 16600,
+    "callee_node": 16603,
+    "static_pair": true,
+    "instruction": {
+      "start": 6697006,
+      "end": 6697011,
+      "asm": "call   6609c0 <strip_var>"
+    }
+  },
+  {
+    "fn": "0x6609c0",
+    "ret": "0x663200",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "strip_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "add_abs",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11626,
+        "node": 16599
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "strip_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11891,
+        "node": 16603
+      }
+    ],
+    "caller_node": 16599,
+    "callee_node": 16603,
+    "static_pair": true,
+    "instruction": {
+      "start": 6697467,
+      "end": 6697472,
+      "asm": "call   6609c0 <strip_var>"
+    }
+  },
+  {
+    "fn": "0x6609c0",
+    "ret": "0x66b208",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "strip_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12193,
+        "node": 16608
+      },
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12152,
+        "node": 16608
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "strip_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11891,
+        "node": 16603
+      }
+    ],
+    "caller_node": 16608,
+    "callee_node": 16603,
+    "static_pair": true,
+    "instruction": {
+      "start": 6730243,
+      "end": 6730248,
+      "asm": "call   6609c0 <strip_var>"
+    }
+  },
+  {
+    "fn": "0x660ad0",
+    "ret": "0x66a71e",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "cmp_abs_common"
+    ],
+    "caller_frames": [
+      {
+        "function": "cmp_abs",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11479,
+        "node": 16597
+      },
+      {
+        "function": "add_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 8173,
+        "node": 16575
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "cmp_abs_common",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11493,
+        "node": 16598
+      }
+    ],
+    "caller_node": 16597,
+    "callee_node": 16598,
+    "static_pair": true,
+    "instruction": {
+      "start": 6727449,
+      "end": 6727454,
+      "asm": "call   660ad0 <cmp_abs_common>"
+    }
+  },
+  {
+    "fn": "0x660c40",
+    "ret": "0x66b200",
+    "count": 1,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "cmp_abs"
+    ],
+    "caller_frames": [
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12190,
+        "node": 16608
+      },
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12152,
+        "node": 16608
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "cmp_abs",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11478,
+        "node": 16597
+      }
+    ],
+    "caller_node": 16608,
+    "callee_node": 16597,
+    "static_pair": false,
+    "instruction": {
+      "start": 6730235,
+      "end": 6730240,
+      "asm": "call   66a5f0 <add_var>"
+    }
+  },
+  {
+    "fn": "0x660c90",
+    "ret": "0x663988",
+    "count": 2,
+    "category": "direct_verified",
+    "symbols": [
+      "init_var_from_num"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_out",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 821,
+        "node": 16400
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "init_var_from_num",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7275,
+        "node": 16557
+      }
+    ],
+    "caller_node": 16400,
+    "callee_node": 16557,
+    "static_pair": true,
+    "instruction": {
+      "start": 6699395,
+      "end": 6699400,
+      "asm": "call   660c90 <init_var_from_num>"
+    }
+  },
+  {
+    "fn": "0x660c90",
+    "ret": "0x669fb5",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "init_var_from_num"
+    ],
+    "caller_frames": [
+      {
+        "function": "do_numeric_accum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4847,
+        "node": 16495
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "init_var_from_num",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7275,
+        "node": 16557
+      }
+    ],
+    "caller_node": 16495,
+    "callee_node": 16557,
+    "static_pair": true,
+    "instruction": {
+      "start": 6725552,
+      "end": 6725557,
+      "asm": "call   660c90 <init_var_from_num>"
+    }
+  },
+  {
+    "fn": "0x660c90",
+    "ret": "0x6725fd",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "init_var_from_num"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_add_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2924,
+        "node": 16450
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "init_var_from_num",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7275,
+        "node": 16557
+      }
+    ],
+    "caller_node": 16450,
+    "callee_node": 16557,
+    "static_pair": true,
+    "instruction": {
+      "start": 6759928,
+      "end": 6759933,
+      "asm": "call   660c90 <init_var_from_num>"
+    }
+  },
+  {
+    "fn": "0x660c90",
+    "ret": "0x67260f",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "init_var_from_num"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_add_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2925,
+        "node": 16450
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "init_var_from_num",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7275,
+        "node": 16557
+      }
+    ],
+    "caller_node": 16450,
+    "callee_node": 16557,
+    "static_pair": true,
+    "instruction": {
+      "start": 6759946,
+      "end": 6759951,
+      "asm": "call   660c90 <init_var_from_num>"
+    }
+  },
+  {
+    "fn": "0x661830",
+    "ret": "0x66b146",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "accum_sum_carry"
+    ],
+    "caller_frames": [
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12165,
+        "node": 16608
+      },
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12152,
+        "node": 16608
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "accum_sum_carry",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11991,
+        "node": 16606
+      }
+    ],
+    "caller_node": 16608,
+    "callee_node": 16606,
+    "static_pair": true,
+    "instruction": {
+      "start": 6730049,
+      "end": 6730054,
+      "asm": "call   661830 <accum_sum_carry>"
+    }
+  },
+  {
+    "fn": "0x6619b0",
+    "ret": "0x663990",
+    "count": 2,
+    "category": "direct_verified",
+    "symbols": [
+      "get_str_from_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_out",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 823,
+        "node": 16400
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "get_str_from_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7318,
+        "node": 16559
+      }
+    ],
+    "caller_node": 16400,
+    "callee_node": 16559,
+    "static_pair": true,
+    "instruction": {
+      "start": 6699403,
+      "end": 6699408,
+      "asm": "call   6619b0 <get_str_from_var>"
+    }
+  },
+  {
+    "fn": "0x661cc0",
+    "ret": "0x3ae173",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "free_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "finalize_aggregate",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1119,
+        "node": 4963
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "free_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6793,
+        "node": 16551
+      }
+    ],
+    "caller_node": 4963,
+    "callee_node": 16551,
+    "static_pair": false,
+    "instruction": {
+      "start": 3858801,
+      "end": 3858803,
+      "asm": "call   *(%rsi)"
+    }
+  },
+  {
+    "fn": "0x661cc0",
+    "ret": "0x667296",
+    "count": 64,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "free_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "int4_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4375,
+        "node": 16478
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "free_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6793,
+        "node": 16551
+      }
+    ],
+    "caller_node": 16478,
+    "callee_node": 16551,
+    "static_pair": false,
+    "instruction": {
+      "start": 6714001,
+      "end": 6714006,
+      "asm": "call   6671b0 <int64_to_numeric>"
+    }
+  },
+  {
+    "fn": "0x661cc0",
+    "ret": "0x67278d",
+    "count": 64,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "free_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_add",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2875,
+        "node": 16449
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "free_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6793,
+        "node": 16551
+      }
+    ],
+    "caller_node": 16449,
+    "callee_node": 16551,
+    "static_pair": false,
+    "instruction": {
+      "start": 6760328,
+      "end": 6760333,
+      "asm": "call   672550 <numeric_add_safe>"
+    }
+  },
+  {
+    "fn": "0x661cc0",
+    "ret": "0x711e2f",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "free_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "DirectFunctionCall3Coll",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 851,
+        "node": 19277
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "free_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6793,
+        "node": 16551
+      }
+    ],
+    "caller_node": 19277,
+    "callee_node": 16551,
+    "static_pair": false,
+    "instruction": {
+      "start": 7413293,
+      "end": 7413295,
+      "asm": "call   *%rbx"
+    }
+  },
+  {
+    "fn": "0x661d10",
+    "ret": "0x6620b1",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "alloc_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "set_var_from_str",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6988,
+        "node": 16553
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "alloc_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6777,
+        "node": 16550
+      }
+    ],
+    "caller_node": 16553,
+    "callee_node": 16550,
+    "static_pair": true,
+    "instruction": {
+      "start": 6693036,
+      "end": 6693041,
+      "asm": "call   661d10 <alloc_var>"
+    }
+  },
+  {
+    "fn": "0x661d10",
+    "ret": "0x66326b",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "alloc_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "int64_to_numericvar",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7918,
+        "node": 16569
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "alloc_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6777,
+        "node": 16550
+      }
+    ],
+    "caller_node": 16569,
+    "callee_node": 16550,
+    "static_pair": true,
+    "instruction": {
+      "start": 6697574,
+      "end": 6697579,
+      "asm": "call   661d10 <alloc_var>"
+    }
+  },
+  {
+    "fn": "0x661d80",
+    "ret": "0x672d89",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "set_var_from_str"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_in",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 753,
+        "node": 16399
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "set_var_from_str",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6838,
+        "node": 16553
+      }
+    ],
+    "caller_node": 16399,
+    "callee_node": 16553,
+    "static_pair": true,
+    "instruction": {
+      "start": 6761860,
+      "end": 6761865,
+      "asm": "call   661d80 <set_var_from_str>"
+    }
+  },
+  {
+    "fn": "0x662ec0",
+    "ret": "0x66a747",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "sub_abs"
+    ],
+    "caller_frames": [
+      {
+        "function": "add_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 8191,
+        "node": 16575
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "sub_abs",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11641,
+        "node": 16600
+      }
+    ],
+    "caller_node": 16575,
+    "callee_node": 16600,
+    "static_pair": true,
+    "instruction": {
+      "start": 6727490,
+      "end": 6727495,
+      "asm": "call   662ec0 <sub_abs>"
+    }
+  },
+  {
+    "fn": "0x663070",
+    "ret": "0x66a63c",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "add_abs"
+    ],
+    "caller_frames": [
+      {
+        "function": "add_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 8165,
+        "node": 16575
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "add_abs",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11556,
+        "node": 16599
+      }
+    ],
+    "caller_node": 16575,
+    "callee_node": 16599,
+    "static_pair": true,
+    "instruction": {
+      "start": 6727223,
+      "end": 6727228,
+      "asm": "call   663070 <add_abs>"
+    }
+  },
+  {
+    "fn": "0x663240",
+    "ret": "0x6671f0",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "int64_to_numericvar"
+    ],
+    "caller_frames": [
+      {
+        "function": "int64_to_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4284,
+        "node": 16476
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "int64_to_numericvar",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7911,
+        "node": 16569
+      }
+    ],
+    "caller_node": 16476,
+    "callee_node": 16569,
+    "static_pair": true,
+    "instruction": {
+      "start": 6713835,
+      "end": 6713840,
+      "asm": "call   663240 <int64_to_numericvar>"
+    }
+  },
+  {
+    "fn": "0x663360",
+    "ret": "0x667207",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "make_result_safe"
+    ],
+    "caller_frames": [
+      {
+        "function": "make_result",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7700,
+        "node": 16565
+      },
+      {
+        "function": "int64_to_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4286,
+        "node": 16476
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "make_result_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7603,
+        "node": 16564
+      }
+    ],
+    "caller_node": 16565,
+    "callee_node": 16564,
+    "static_pair": true,
+    "instruction": {
+      "start": 6713858,
+      "end": 6713863,
+      "asm": "call   663360 <make_result_safe>"
+    }
+  },
+  {
+    "fn": "0x663360",
+    "ret": "0x66cd47",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "make_result_safe"
+    ],
+    "caller_frames": [
+      {
+        "function": "make_result",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7700,
+        "node": 16565
+      },
+      {
+        "function": "numeric_sum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6053,
+        "node": 16529
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "make_result_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7603,
+        "node": 16564
+      }
+    ],
+    "caller_node": 16565,
+    "callee_node": 16564,
+    "static_pair": true,
+    "instruction": {
+      "start": 6737218,
+      "end": 6737223,
+      "asm": "call   663360 <make_result_safe>"
+    }
+  },
+  {
+    "fn": "0x663360",
+    "ret": "0x672636",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "make_result_safe"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_add_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2930,
+        "node": 16450
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "make_result_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7603,
+        "node": 16564
+      }
+    ],
+    "caller_node": 16450,
+    "callee_node": 16564,
+    "static_pair": true,
+    "instruction": {
+      "start": 6759985,
+      "end": 6759990,
+      "asm": "call   663360 <make_result_safe>"
+    }
+  },
+  {
+    "fn": "0x663360",
+    "ret": "0x67307a",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "make_result_safe"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_in",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 778,
+        "node": 16399
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "make_result_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7603,
+        "node": 16564
+      }
+    ],
+    "caller_node": 16399,
+    "callee_node": 16564,
+    "static_pair": true,
+    "instruction": {
+      "start": 6762613,
+      "end": 6762618,
+      "asm": "call   663360 <make_result_safe>"
+    }
+  },
+  {
+    "fn": "0x6636c0",
+    "ret": "0x3ae173",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "make_result"
+    ],
+    "caller_frames": [
+      {
+        "function": "finalize_aggregate",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1119,
+        "node": 4963
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "make_result",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7699,
+        "node": 16565
+      }
+    ],
+    "caller_node": 4963,
+    "callee_node": 16565,
+    "static_pair": false,
+    "instruction": {
+      "start": 3858801,
+      "end": 3858803,
+      "asm": "call   *(%rsi)"
+    }
+  },
+  {
+    "fn": "0x6636c0",
+    "ret": "0x667296",
+    "count": 64,
+    "category": "other_direct_target_or_inline_or_tail",
+    "symbols": [
+      "make_result"
+    ],
+    "caller_frames": [
+      {
+        "function": "int4_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4375,
+        "node": 16478
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "make_result",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7699,
+        "node": 16565
+      }
+    ],
+    "caller_node": 16478,
+    "callee_node": 16565,
+    "static_pair": false,
+    "instruction": {
+      "start": 6714001,
+      "end": 6714006,
+      "asm": "call   6671b0 <int64_to_numeric>"
+    }
+  },
+  {
+    "fn": "0x663910",
+    "ret": "0x711d6b",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "numeric_out"
+    ],
+    "caller_frames": [
+      {
+        "function": "DirectFunctionCall1Coll",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 804,
+        "node": 19275
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_out",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 800,
+        "node": 16400
+      }
+    ],
+    "caller_node": 19275,
+    "callee_node": 16400,
+    "static_pair": false,
+    "instruction": {
+      "start": 7413097,
+      "end": 7413099,
+      "asm": "call   *%rbx"
+    }
+  },
+  {
+    "fn": "0x663910",
+    "ret": "0x712f54",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "numeric_out"
+    ],
+    "caller_frames": [
+      {
+        "function": "FunctionCall1Coll",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 1141,
+        "node": 19287
+      },
+      {
+        "function": "OutputFunctionCall",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 1686,
+        "node": 19309
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_out",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 800,
+        "node": 16400
+      }
+    ],
+    "caller_node": 19287,
+    "callee_node": 16400,
+    "static_pair": false,
+    "instruction": {
+      "start": 7417682,
+      "end": 7417684,
+      "asm": "call   *(%rbx)"
+    }
+  },
+  {
+    "fn": "0x664e60",
+    "ret": "0x66a1a2",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "makeNumericAggState"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_avg_accum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 5099,
+        "node": 16499
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "makeNumericAggState",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4789,
+        "node": 16493
+      }
+    ],
+    "caller_node": 16499,
+    "callee_node": 16493,
+    "static_pair": true,
+    "instruction": {
+      "start": 6726045,
+      "end": 6726050,
+      "asm": "call   664e60 <makeNumericAggState>"
+    }
+  },
+  {
+    "fn": "0x664f80",
+    "ret": "0x665166",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "accum_sum_rescale"
+    ],
+    "caller_frames": [
+      {
+        "function": "accum_sum_add",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11967,
+        "node": 16605
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "accum_sum_rescale",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12064,
+        "node": 16607
+      }
+    ],
+    "caller_node": 16605,
+    "callee_node": 16607,
+    "static_pair": true,
+    "instruction": {
+      "start": 6705505,
+      "end": 6705510,
+      "asm": "call   664f80 <accum_sum_rescale>"
+    }
+  },
+  {
+    "fn": "0x665130",
+    "ret": "0x669ff1",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "accum_sum_add"
+    ],
+    "caller_frames": [
+      {
+        "function": "do_numeric_accum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4874,
+        "node": 16495
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "accum_sum_add",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 11948,
+        "node": 16605
+      }
+    ],
+    "caller_node": 16495,
+    "callee_node": 16605,
+    "static_pair": true,
+    "instruction": {
+      "start": 6725612,
+      "end": 6725617,
+      "asm": "call   665130 <accum_sum_add>"
+    }
+  },
+  {
+    "fn": "0x6656e0",
+    "ret": "0x39222e",
+    "count": 4309,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "int4_sum"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecAggPlainTransByVal",
+        "file": "src/backend/executor/execExprInterp.c",
+        "line": 5975,
+        "node": 4611
+      },
+      {
+        "function": "ExecInterpExpr",
+        "file": "src/backend/executor/execExprInterp.c",
+        "line": 2176,
+        "node": 4530
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "int4_sum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6386,
+        "node": 16541
+      }
+    ],
+    "caller_node": 4611,
+    "callee_node": 16541,
+    "static_pair": false,
+    "instruction": {
+      "start": 3744300,
+      "end": 3744302,
+      "asm": "call   *(%rax)"
+    }
+  },
+  {
+    "fn": "0x6665d0",
+    "ret": "0x673060",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "apply_typmod"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_in",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 775,
+        "node": 16399
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "apply_typmod",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 7715,
+        "node": 16566
+      }
+    ],
+    "caller_node": 16399,
+    "callee_node": 16566,
+    "static_pair": true,
+    "instruction": {
+      "start": 6762587,
+      "end": 6762592,
+      "asm": "call   6665d0 <apply_typmod>"
+    }
+  },
+  {
+    "fn": "0x6671b0",
+    "ret": "0x667296",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "int64_to_numeric"
+    ],
+    "caller_frames": [
+      {
+        "function": "int4_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4375,
+        "node": 16478
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "int64_to_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4278,
+        "node": 16476
+      }
+    ],
+    "caller_node": 16478,
+    "callee_node": 16476,
+    "static_pair": true,
+    "instruction": {
+      "start": 6714001,
+      "end": 6714006,
+      "asm": "call   6671b0 <int64_to_numeric>"
+    }
+  },
+  {
+    "fn": "0x667270",
+    "ret": "0x393603",
+    "count": 64,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "int4_numeric"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInterpExpr",
+        "file": "src/backend/executor/execExprInterp.c",
+        "line": 987,
+        "node": 4530
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "int4_numeric",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4372,
+        "node": 16478
+      }
+    ],
+    "caller_node": 4530,
+    "callee_node": 16478,
+    "static_pair": false,
+    "instruction": {
+      "start": 3749376,
+      "end": 3749379,
+      "asm": "call   *0x28(%rbx)"
+    }
+  },
+  {
+    "fn": "0x669f70",
+    "ret": "0x66a1c2",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "do_numeric_accum"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_avg_accum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 5102,
+        "node": 16499
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "do_numeric_accum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 4829,
+        "node": 16495
+      }
+    ],
+    "caller_node": 16499,
+    "callee_node": 16495,
+    "static_pair": true,
+    "instruction": {
+      "start": 6726077,
+      "end": 6726082,
+      "asm": "call   669f70 <do_numeric_accum>"
+    }
+  },
+  {
+    "fn": "0x66a140",
+    "ret": "0x39222e",
+    "count": 64,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "numeric_avg_accum"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecAggPlainTransByVal",
+        "file": "src/backend/executor/execExprInterp.c",
+        "line": 5975,
+        "node": 4611
+      },
+      {
+        "function": "ExecInterpExpr",
+        "file": "src/backend/executor/execExprInterp.c",
+        "line": 2176,
+        "node": 4530
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_avg_accum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 5092,
+        "node": 16499
+      }
+    ],
+    "caller_node": 4611,
+    "callee_node": 16499,
+    "static_pair": false,
+    "instruction": {
+      "start": 3744300,
+      "end": 3744302,
+      "asm": "call   *(%rax)"
+    }
+  },
+  {
+    "fn": "0x66a5f0",
+    "ret": "0x66b200",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "add_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12190,
+        "node": 16608
+      },
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12152,
+        "node": 16608
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "add_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 8154,
+        "node": 16575
+      }
+    ],
+    "caller_node": 16608,
+    "callee_node": 16575,
+    "static_pair": true,
+    "instruction": {
+      "start": 6730235,
+      "end": 6730240,
+      "asm": "call   66a5f0 <add_var>"
+    }
+  },
+  {
+    "fn": "0x66a5f0",
+    "ret": "0x67262b",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "add_var"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_add_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2928,
+        "node": 16450
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "add_var",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 8154,
+        "node": 16575
+      }
+    ],
+    "caller_node": 16450,
+    "callee_node": 16575,
+    "static_pair": true,
+    "instruction": {
+      "start": 6759974,
+      "end": 6759979,
+      "asm": "call   66a5f0 <add_var>"
+    }
+  },
+  {
+    "fn": "0x66b110",
+    "ret": "0x66cd30",
+    "count": 1,
+    "category": "direct_verified",
+    "symbols": [
+      "accum_sum_final"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_sum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6052,
+        "node": 16529
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "accum_sum_final",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 12153,
+        "node": 16608
+      }
+    ],
+    "caller_node": 16529,
+    "callee_node": 16608,
+    "static_pair": true,
+    "instruction": {
+      "start": 6737195,
+      "end": 6737200,
+      "asm": "call   66b110 <accum_sum_final>"
+    }
+  },
+  {
+    "fn": "0x66cc00",
+    "ret": "0x3ae173",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "numeric_sum"
+    ],
+    "caller_frames": [
+      {
+        "function": "finalize_aggregate",
+        "file": "src/backend/executor/nodeAgg.c",
+        "line": 1119,
+        "node": 4963
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_sum",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 6029,
+        "node": 16529
+      }
+    ],
+    "caller_node": 4963,
+    "callee_node": 16529,
+    "static_pair": false,
+    "instruction": {
+      "start": 3858801,
+      "end": 3858803,
+      "asm": "call   *(%rsi)"
+    }
+  },
+  {
+    "fn": "0x672550",
+    "ret": "0x67278d",
+    "count": 64,
+    "category": "direct_verified",
+    "symbols": [
+      "numeric_add_safe"
+    ],
+    "caller_frames": [
+      {
+        "function": "numeric_add",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2875,
+        "node": 16449
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_add_safe",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2887,
+        "node": 16450
+      }
+    ],
+    "caller_node": 16449,
+    "callee_node": 16450,
+    "static_pair": true,
+    "instruction": {
+      "start": 6760328,
+      "end": 6760333,
+      "asm": "call   672550 <numeric_add_safe>"
+    }
+  },
+  {
+    "fn": "0x672750",
+    "ret": "0x393677",
+    "count": 64,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "numeric_add"
+    ],
+    "caller_frames": [
+      {
+        "function": "ExecInterpExpr",
+        "file": "src/backend/executor/execExprInterp.c",
+        "line": 1011,
+        "node": 4530
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_add",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 2870,
+        "node": 16449
+      }
+    ],
+    "caller_node": 4530,
+    "callee_node": 16449,
+    "static_pair": false,
+    "instruction": {
+      "start": 3749492,
+      "end": 3749495,
+      "asm": "call   *0x28(%rbx)"
+    }
+  },
+  {
+    "fn": "0x672c80",
+    "ret": "0x711e2f",
+    "count": 1,
+    "category": "indirect_continuation_candidate",
+    "symbols": [
+      "numeric_in"
+    ],
+    "caller_frames": [
+      {
+        "function": "DirectFunctionCall3Coll",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 851,
+        "node": 19277
+      }
+    ],
+    "callee_frames": [
+      {
+        "function": "numeric_in",
+        "file": "src/backend/utils/adt/numeric.c",
+        "line": 627,
+        "node": 16399
+      }
+    ],
+    "caller_node": 19277,
+    "callee_node": 16399,
+    "static_pair": false,
+    "instruction": {
+      "start": 7413293,
+      "end": 7413295,
+      "asm": "call   *%rbx"
+    }
+  }
+]

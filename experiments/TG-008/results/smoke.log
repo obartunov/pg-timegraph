@@ -1,0 +1,17 @@
+CREATE FUNCTION
+CREATE FUNCTION
+ tg008_start 
+-------------
+ 
+(1 row)
+
+ sum 
+-----
+   7
+(1 row)
+
+ octet_length 
+--------------
+         2168
+(1 row)
+

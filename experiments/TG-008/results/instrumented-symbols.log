@@ -1,0 +1,13 @@
+/tmp/tg008-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.o
+                 U __cyg_profile_func_enter
+                 U __cyg_profile_func_exit
+/tmp/tg008-lab/pg-dev-kit/src/src/backend/executor/nodeAgg.o
+                 U __cyg_profile_func_enter
+                 U __cyg_profile_func_exit
+/tmp/tg008-lab/pg-dev-kit/src/src/backend/executor/nodeIndexscan.o
+                 U __cyg_profile_func_enter
+                 U __cyg_profile_func_exit
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0e8448 0x0e8448 R   0x1000
+  LOAD           0x0e9000 0x00000000000e9000 0x00000000000e9000 0x682e09 0x682e09 R E 0x1000
+  LOAD           0x76c000 0x000000000076c000 0x000000000076c000 0x3770e0 0x3770e0 R   0x1000
+  LOAD           0xae3b50 0x0000000000ae4b50 0x0000000000ae4b50 0x0433c8 0x287250 RW  0x1000

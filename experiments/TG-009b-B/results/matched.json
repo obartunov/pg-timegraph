@@ -1,0 +1,134 @@
+[
+  {
+    "case": "point",
+    "tx": 10,
+    "count": 16,
+    "explicit_count": 16,
+    "exact_native_equal": true,
+    "selected": 8,
+    "frida_count": 8,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "seq_aggregate",
+    "tx": 19,
+    "count": 132,
+    "explicit_count": 132,
+    "exact_native_equal": true,
+    "selected": 74,
+    "frida_count": 74,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "group_sort",
+    "tx": 28,
+    "count": 480,
+    "explicit_count": 484,
+    "exact_native_equal": false,
+    "selected": 278,
+    "frida_count": 278,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "hash_join",
+    "tx": 37,
+    "count": 420,
+    "explicit_count": 420,
+    "exact_native_equal": true,
+    "selected": 266,
+    "frida_count": 266,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "nested_join",
+    "tx": 46,
+    "count": 432,
+    "explicit_count": 432,
+    "exact_native_equal": true,
+    "selected": 266,
+    "frida_count": 266,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "jsonb_field",
+    "tx": 55,
+    "count": 22,
+    "explicit_count": 22,
+    "exact_native_equal": true,
+    "selected": 8,
+    "frida_count": 8,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "jsonb_gin",
+    "tx": 64,
+    "count": 170,
+    "explicit_count": 170,
+    "exact_native_equal": true,
+    "selected": 74,
+    "frida_count": 74,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "toast_read",
+    "tx": 73,
+    "count": 16,
+    "explicit_count": 16,
+    "exact_native_equal": true,
+    "selected": 8,
+    "frida_count": 8,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "update",
+    "tx": 82,
+    "count": 16,
+    "explicit_count": 16,
+    "exact_native_equal": true,
+    "selected": 8,
+    "frida_count": 8,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "native_sum_null",
+    "tx": 91,
+    "count": 66,
+    "explicit_count": 66,
+    "exact_native_equal": true,
+    "selected": 30,
+    "frida_count": 30,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  },
+  {
+    "case": "numeric",
+    "tx": 100,
+    "count": 3014,
+    "explicit_count": 3030,
+    "exact_native_equal": false,
+    "selected": 266,
+    "frida_count": 268,
+    "frida_order_equal": false,
+    "frida_return_equal": false
+  },
+  {
+    "case": "big_sum",
+    "tx": 109,
+    "count": 24612,
+    "explicit_count": 24612,
+    "exact_native_equal": true,
+    "selected": 16394,
+    "frida_count": 16394,
+    "frida_order_equal": true,
+    "frida_return_equal": true
+  }
+]

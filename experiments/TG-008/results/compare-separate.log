@@ -1,0 +1,14 @@
+Error creating directory /run/oai: Permission denied
+Unable to start idund: Unable to start idund: exited early
+{'case': 'point', 'native_events': 16, 'selected_events': 8, 'frida_events': 8, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 4, 'frida_kernel_entries': 4, 'common_return_pairs': 4}
+{'case': 'seq_aggregate', 'native_events': 132, 'selected_events': 74, 'frida_events': 74, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 37, 'frida_kernel_entries': 37, 'common_return_pairs': 37}
+{'case': 'group_sort', 'native_events': 484, 'selected_events': 278, 'frida_events': 278, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 139, 'frida_kernel_entries': 139, 'common_return_pairs': 139}
+{'case': 'hash_join', 'native_events': 420, 'selected_events': 266, 'frida_events': 266, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 133, 'frida_kernel_entries': 133, 'common_return_pairs': 133}
+{'case': 'nested_join', 'native_events': 432, 'selected_events': 266, 'frida_events': 266, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 133, 'frida_kernel_entries': 133, 'common_return_pairs': 133}
+{'case': 'jsonb_field', 'native_events': 22, 'selected_events': 8, 'frida_events': 8, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 4, 'frida_kernel_entries': 4, 'common_return_pairs': 4}
+{'case': 'jsonb_gin', 'native_events': 170, 'selected_events': 74, 'frida_events': 74, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 37, 'frida_kernel_entries': 37, 'common_return_pairs': 37}
+{'case': 'toast_read', 'native_events': 16, 'selected_events': 8, 'frida_events': 8, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 4, 'frida_kernel_entries': 4, 'common_return_pairs': 4}
+{'case': 'update', 'native_events': 16, 'selected_events': 8, 'frida_events': 8, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 4, 'frida_kernel_entries': 4, 'common_return_pairs': 4}
+{'case': 'native_sum_null', 'native_events': 66, 'selected_events': 30, 'frida_events': 30, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 15, 'frida_kernel_entries': 15, 'common_return_pairs': 15}
+{'case': 'numeric', 'native_events': 3030, 'selected_events': 268, 'frida_events': 268, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 134, 'frida_kernel_entries': 134, 'common_return_pairs': 134}
+{'case': 'big_sum', 'native_events': 24612, 'selected_events': 16394, 'frida_events': 16394, 'ordered_equal': True, 'return_pairs_equal': True, 'native_entries': 8197, 'frida_kernel_entries': 8197, 'common_return_pairs': 8197}

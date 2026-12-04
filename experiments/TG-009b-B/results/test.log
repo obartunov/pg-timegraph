@@ -1,0 +1,15 @@
+Error creating directory /run/oai: Permission denied
+Unable to start idund: Unable to start idund: exited early
+{'case': 'point', 'tx': 10, 'count': 16, 'explicit_count': 16, 'exact_native_equal': True, 'selected': 8, 'frida_count': 8, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'seq_aggregate', 'tx': 19, 'count': 132, 'explicit_count': 132, 'exact_native_equal': True, 'selected': 74, 'frida_count': 74, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'group_sort', 'tx': 28, 'count': 480, 'explicit_count': 484, 'exact_native_equal': False, 'selected': 278, 'frida_count': 278, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'hash_join', 'tx': 37, 'count': 420, 'explicit_count': 420, 'exact_native_equal': True, 'selected': 266, 'frida_count': 266, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'nested_join', 'tx': 46, 'count': 432, 'explicit_count': 432, 'exact_native_equal': True, 'selected': 266, 'frida_count': 266, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'jsonb_field', 'tx': 55, 'count': 22, 'explicit_count': 22, 'exact_native_equal': True, 'selected': 8, 'frida_count': 8, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'jsonb_gin', 'tx': 64, 'count': 170, 'explicit_count': 170, 'exact_native_equal': True, 'selected': 74, 'frida_count': 74, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'toast_read', 'tx': 73, 'count': 16, 'explicit_count': 16, 'exact_native_equal': True, 'selected': 8, 'frida_count': 8, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'update', 'tx': 82, 'count': 16, 'explicit_count': 16, 'exact_native_equal': True, 'selected': 8, 'frida_count': 8, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'native_sum_null', 'tx': 91, 'count': 66, 'explicit_count': 66, 'exact_native_equal': True, 'selected': 30, 'frida_count': 30, 'frida_order_equal': True, 'frida_return_equal': True}
+{'case': 'numeric', 'tx': 100, 'count': 3014, 'explicit_count': 3030, 'exact_native_equal': False, 'selected': 266, 'frida_count': 268, 'frida_order_equal': False, 'frida_return_equal': False}
+{'case': 'big_sum', 'tx': 109, 'count': 24612, 'explicit_count': 24612, 'exact_native_equal': True, 'selected': 16394, 'frida_count': 16394, 'frida_order_equal': True, 'frida_return_equal': True}
+{'error_sqlstate': '22012', 'error_open_spans': 5, 'error_events': 95, 'error_mismatch': 0, 'overflow_count': 5, 'overflow_lost': 24607, 'after_overflow_count': 0, 'corrupt_rejected': 4, 'rollback_oracle': '-5', 'subsequent_sum': '8390656'}

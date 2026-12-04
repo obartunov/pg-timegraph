@@ -1,0 +1,12 @@
+{
+  "error_sqlstate": "22012",
+  "error_open_spans": 5,
+  "error_events": 95,
+  "error_mismatch": 0,
+  "overflow_count": 5,
+  "overflow_lost": 24607,
+  "after_overflow_count": 0,
+  "corrupt_rejected": 4,
+  "rollback_oracle": "-5",
+  "subsequent_sum": "8390656"
+}

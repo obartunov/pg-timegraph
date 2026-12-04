@@ -1,0 +1,80 @@
+{
+  "scope_flags": [
+    1,
+    2,
+    0
+  ],
+  "overlap_processes": [
+    [
+      5940,
+      849735017351552
+    ],
+    [
+      5941,
+      849735017353569
+    ]
+  ],
+  "overlap_both_open": true,
+  "overlap_sql_result": 55,
+  "crash": {
+    "bytes": 672,
+    "same_bytes": true,
+    "open_capture": true,
+    "unclosed_tx": true,
+    "frames": [
+      {
+        "seq": 1,
+        "tx": 1,
+        "stmt": 0,
+        "kind": 4,
+        "flags": 0
+      },
+      {
+        "seq": 2,
+        "tx": 2,
+        "stmt": 1,
+        "kind": 1,
+        "flags": 0
+      },
+      {
+        "seq": 3,
+        "tx": 2,
+        "stmt": 1,
+        "kind": 2,
+        "flags": 0
+      },
+      {
+        "seq": 4,
+        "tx": 2,
+        "stmt": 1,
+        "kind": 4,
+        "flags": 0
+      },
+      {
+        "seq": 5,
+        "tx": 3,
+        "stmt": 1,
+        "kind": 1,
+        "flags": 0
+      },
+      {
+        "seq": 6,
+        "tx": 3,
+        "stmt": 1,
+        "kind": 2,
+        "flags": 0
+      },
+      {
+        "seq": 7,
+        "tx": 3,
+        "stmt": 2,
+        "kind": 1,
+        "flags": 0
+      }
+    ],
+    "recovered_sum": 11,
+    "stop": "waiting for server to shut down.... done\nserver stopped\n",
+    "start": "waiting for server to start.... done\nserver started\n",
+    "contract": "immediate local cluster stop, OS cache retained, no fsync/power-loss guarantee"
+  }
+}

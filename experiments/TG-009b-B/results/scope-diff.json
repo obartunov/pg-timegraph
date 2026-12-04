@@ -1,0 +1,156 @@
+[
+  {
+    "case": "group_sort",
+    "missing_prefix_events": 4,
+    "executor_suffix_exact": true,
+    "prefix": [
+      {
+        "kind": 1,
+        "function": "hash_agg_entry_size",
+        "offset": "0x3ad650",
+        "continuation": "0x467145",
+        "continuation_source": "cost_agg\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/optimizer/path/costsize.c:2940 (discriminator 1)"
+      },
+      {
+        "kind": 2,
+        "function": "hash_agg_entry_size",
+        "offset": "0x3ad650",
+        "continuation": "0x467145",
+        "continuation_source": "cost_agg\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/optimizer/path/costsize.c:2940 (discriminator 1)"
+      },
+      {
+        "kind": 1,
+        "function": "hash_agg_set_limits",
+        "offset": "0x3afaf0",
+        "continuation": "0x467187",
+        "continuation_source": "cost_agg\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/optimizer/path/costsize.c:2943"
+      },
+      {
+        "kind": 2,
+        "function": "hash_agg_set_limits",
+        "offset": "0x3afaf0",
+        "continuation": "0x467187",
+        "continuation_source": "cost_agg\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/optimizer/path/costsize.c:2943"
+      }
+    ]
+  },
+  {
+    "case": "numeric",
+    "missing_prefix_events": 16,
+    "executor_suffix_exact": true,
+    "prefix": [
+      {
+        "kind": 1,
+        "function": "numeric_in",
+        "offset": "0x672c80",
+        "continuation": "0x711e2f",
+        "continuation_source": "DirectFunctionCall3Coll\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/fmgr/fmgr.c:851"
+      },
+      {
+        "kind": 1,
+        "function": "set_var_from_str",
+        "offset": "0x661d80",
+        "continuation": "0x672d89",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:753"
+      },
+      {
+        "kind": 1,
+        "function": "alloc_var",
+        "offset": "0x661d10",
+        "continuation": "0x6620b1",
+        "continuation_source": "set_var_from_str\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:6988"
+      },
+      {
+        "kind": 2,
+        "function": "alloc_var",
+        "offset": "0x661d10",
+        "continuation": "0x6620b1",
+        "continuation_source": "set_var_from_str\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:6988"
+      },
+      {
+        "kind": 1,
+        "function": "strip_var",
+        "offset": "0x6609c0",
+        "continuation": "0x66214e",
+        "continuation_source": "set_var_from_str\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:7014"
+      },
+      {
+        "kind": 2,
+        "function": "strip_var",
+        "offset": "0x6609c0",
+        "continuation": "0x66214e",
+        "continuation_source": "set_var_from_str\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:7014"
+      },
+      {
+        "kind": 2,
+        "function": "set_var_from_str",
+        "offset": "0x661d80",
+        "continuation": "0x672d89",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:753"
+      },
+      {
+        "kind": 1,
+        "function": "apply_typmod",
+        "offset": "0x6665d0",
+        "continuation": "0x673060",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:775"
+      },
+      {
+        "kind": 1,
+        "function": "is_valid_numeric_typmod",
+        "offset": "0x660900",
+        "continuation": "0x673060",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:775"
+      },
+      {
+        "kind": 2,
+        "function": "is_valid_numeric_typmod",
+        "offset": "0x660900",
+        "continuation": "0x673060",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:775"
+      },
+      {
+        "kind": 2,
+        "function": "apply_typmod",
+        "offset": "0x6665d0",
+        "continuation": "0x673060",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:775"
+      },
+      {
+        "kind": 1,
+        "function": "make_result_safe",
+        "offset": "0x663360",
+        "continuation": "0x67307a",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:778"
+      },
+      {
+        "kind": 2,
+        "function": "make_result_safe",
+        "offset": "0x663360",
+        "continuation": "0x67307a",
+        "continuation_source": "numeric_in\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/adt/numeric.c:778"
+      },
+      {
+        "kind": 1,
+        "function": "free_var",
+        "offset": "0x661cc0",
+        "continuation": "0x711e2f",
+        "continuation_source": "DirectFunctionCall3Coll\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/fmgr/fmgr.c:851"
+      },
+      {
+        "kind": 2,
+        "function": "free_var",
+        "offset": "0x661cc0",
+        "continuation": "0x711e2f",
+        "continuation_source": "DirectFunctionCall3Coll\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/fmgr/fmgr.c:851"
+      },
+      {
+        "kind": 2,
+        "function": "numeric_in",
+        "offset": "0x672c80",
+        "continuation": "0x711e2f",
+        "continuation_source": "DirectFunctionCall3Coll\n/mnt/data/tg-lab/pg-dev-kit/src/src/backend/utils/fmgr/fmgr.c:851"
+      }
+    ]
+  }
+]

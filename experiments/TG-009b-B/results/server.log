@@ -1,0 +1,25 @@
+2026-12-04 21:27:11.768 UTC [5698] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-04 21:27:11.769 UTC [5698] LOG:  listening on Unix socket "/mnt/data/tg-lab/gateB/socket/.s.PGSQL.55910"
+2026-12-04 21:27:11.771 UTC [5703] LOG:  database system was shut down at 2026-12-04 21:27:11 UTC
+2026-12-04 21:27:11.773 UTC [5698] LOG:  database system is ready to accept connections
+2026-12-04 21:28:16.698 UTC [5820] ERROR:  division by zero
+2026-12-04 21:28:16.698 UTC [5820] STATEMENT:  SELECT sum(1::numeric/(x-2)::numeric) FROM generate_series(1,3) x
+2026-12-04 21:30:17.626 UTC [5698] LOG:  received immediate shutdown request
+2026-12-04 21:30:17.631 UTC [5698] LOG:  database system is shut down
+2026-12-04 21:30:17.759 UTC [5947] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-04 21:30:17.760 UTC [5947] LOG:  listening on Unix socket "/mnt/data/tg-lab/gateB/socket/.s.PGSQL.55910"
+2026-12-04 21:30:17.765 UTC [5952] LOG:  database system was interrupted; last known up at 2026-12-04 21:27:11 UTC
+2026-12-04 21:30:17.835 UTC [5952] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 21:30:17.837 UTC [5952] LOG:  redo starts at 0/01770098
+2026-12-04 21:30:17.840 UTC [5952] LOG:  invalid record length at 0/017D6A60: expected at least 24, got 0
+2026-12-04 21:30:17.840 UTC [5952] LOG:  redo done at 0/017D6A38 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-04 21:30:17.842 UTC [5950] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-04 21:30:17.859 UTC [5950] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 78 buffers (1.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.014 s, total=0.018 s; sync files=61, longest=0.002 s, average=0.001 s; distance=410 kB, estimate=410 kB; lsn=0/017D6A60, redo lsn=0/017D6A60
+2026-12-04 21:30:17.860 UTC [5947] LOG:  database system is ready to accept connections
+2026-12-04 21:31:22.053 UTC [5947] LOG:  received fast shutdown request
+2026-12-04 21:31:22.054 UTC [5947] LOG:  aborting any active transactions
+2026-12-04 21:31:22.057 UTC [5947] LOG:  background worker "logical replication launcher" (PID 5954) exited with exit code 1
+2026-12-04 21:31:22.057 UTC [5950] LOG:  shutting down
+2026-12-04 21:31:22.057 UTC [5950] LOG:  checkpoint starting: shutdown fast
+2026-12-04 21:31:22.063 UTC [5950] LOG:  checkpoint complete: shutdown fast: wrote 10 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.002 s, total=0.007 s; sync files=5, longest=0.001 s, average=0.001 s; distance=55 kB, estimate=375 kB; lsn=0/017E46C8, redo lsn=0/017E46C8
+2026-12-04 21:31:22.069 UTC [5947] LOG:  database system is shut down

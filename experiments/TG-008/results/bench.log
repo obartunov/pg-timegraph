@@ -1,0 +1,8 @@
+Error creating directory /run/oai: Permission denied
+Unable to start idund: Unable to start idund: exited early
+point [('original', 261.7, 263.2, 0.0), ('inactive', 165.8, 167.9, 0.0), ('timestamp', 109.5, 392.4, 16.0), ('frida', 289.1, 1368.8, 8.0), ('sequence', 128.7, 387.0, 16.0)]
+seq_aggregate [('sequence', 167.3, 590.8, 132.0), ('original', 225.4, 227.4, 0.0), ('inactive', 190.5, 192.7, 0.0), ('frida', 526.1, 1917.4, 74.0), ('timestamp', 178.6, 675.7, 132.0)]
+group_sort [('sequence', 196.1, 747.3, 484.0), ('original', 311.3, 313.9, 0.0), ('timestamp', 200.1, 872.3, 484.0), ('inactive', 226.5, 228.7, 0.0), ('frida', 1240.5, 3511.2, 278.0)]
+hash_join [('inactive', 215.7, 217.7, 0.0), ('sequence', 193.6, 698.4, 420.0), ('frida', 1192.8, 3437.3, 266.0), ('timestamp', 210.0, 799.9, 420.0), ('original', 307.5, 309.9, 0.0)]
+numeric [('frida', 1191.1, 3348.1, 268.0), ('timestamp', 234.1, 2586.6, 3030.0), ('inactive', 213.4, 215.9, 0.0), ('original', 302.2, 304.8, 0.0), ('sequence', 160.8, 2070.6, 3030.0)]
+big_sum [('sequence', 613.9, 13160.6, 24612.0), ('original', 1006.1, 1011.1, 0.0), ('frida', 56630.1, 134669.7, 16394.0), ('timestamp', 1152.6, 18636.9, 24612.0), ('inactive', 940.6, 947.0, 0.0)]

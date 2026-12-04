@@ -1,0 +1,157 @@
+{
+  "control_frames": [
+    {
+      "tx": 1,
+      "first": 1,
+      "count": 0,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": []
+    },
+    {
+      "tx": 2,
+      "first": 1,
+      "count": 6,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "tx": 3,
+      "first": 7,
+      "count": 6,
+      "lost": 0,
+      "terminal": 2,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "tx": 4,
+      "first": 13,
+      "count": 9,
+      "lost": 0,
+      "terminal": 2,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "tx": 5,
+      "first": 22,
+      "count": 6,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "tx": 6,
+      "first": 28,
+      "count": 16,
+      "lost": 8,
+      "terminal": 1,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "tx": 7,
+      "first": 52,
+      "count": 6,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "tx": 8,
+      "first": 58,
+      "count": 0,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": []
+    }
+  ],
+  "benchmark": {
+    "0": {
+      "n": 300,
+      "median_us": 523.315,
+      "sum_ns": 172892204
+    },
+    "1": {
+      "n": 300,
+      "median_us": 539.7745,
+      "sum_ns": 171572165
+    },
+    "2": {
+      "n": 300,
+      "median_us": 529.875,
+      "sum_ns": 171371647
+    }
+  },
+  "validated_benchmark_observations": 300,
+  "validated_hook_events": 1800,
+  "journal_bytes_including_warmups": 71840,
+  "validation_ns": 4526900,
+  "join_ns": 45670451,
+  "anchors": {
+    "1": 4641,
+    "2": 4641,
+    "3": 4643,
+    "4": 4643,
+    "5": 4647,
+    "6": 4647
+  },
+  "observations_per_sec_query_only": 1750.5812965665202,
+  "observations_per_sec_conservative_serial": 1353.9800365031213,
+  "reference": "3 hook pairs, separate run",
+  "torn_tail_controls": "3 rejected"
+}

@@ -1,0 +1,2 @@
+a94f634ee06a9ef8a07d760df3bc6db53b77c93284bb641f30c3307b16b48ff0  /tmp/tg008-lab/instrumented/bin/postgres
+88c5b980078ce15c531566bfee35cbbb8707710ee98ce7cf66c2ffebba6494ed  /tmp/tg008-lab/run/control.so

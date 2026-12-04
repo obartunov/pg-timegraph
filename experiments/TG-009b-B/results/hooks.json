@@ -1,0 +1,74 @@
+[
+  {
+    "id": 0,
+    "name": "ExecAgg",
+    "offset": "0x3b4160",
+    "size": 303
+  },
+  {
+    "id": 1,
+    "name": "ExecInitAgg",
+    "offset": "0x3b2400",
+    "size": 5649
+  },
+  {
+    "id": 2,
+    "name": "ExecEndAgg",
+    "offset": "0x3af150",
+    "size": 442
+  },
+  {
+    "id": 3,
+    "name": "ExecIndexScan",
+    "offset": "0x3c4b10",
+    "size": 186
+  },
+  {
+    "id": 4,
+    "name": "ExecInitIndexScan",
+    "offset": "0x3c5de0",
+    "size": 1150
+  },
+  {
+    "id": 5,
+    "name": "ExecEndIndexScan",
+    "offset": "0x3c4000",
+    "size": 191
+  },
+  {
+    "id": 6,
+    "name": "int4_sum",
+    "offset": "0x6656e0",
+    "size": 130
+  },
+  {
+    "id": 7,
+    "name": "int8_sum",
+    "offset": "0x667340",
+    "size": 148
+  },
+  {
+    "id": 8,
+    "name": "numeric_add",
+    "offset": "0x672750",
+    "size": 85
+  },
+  {
+    "id": 9,
+    "name": "numeric_in",
+    "offset": "0x672c80",
+    "size": 1394
+  },
+  {
+    "id": 10,
+    "name": "advance_aggregates",
+    "offset": "0x3b0260",
+    "size": 128
+  },
+  {
+    "id": 11,
+    "name": "agg_retrieve_direct",
+    "offset": "0x3b3a20",
+    "size": 1853
+  }
+]

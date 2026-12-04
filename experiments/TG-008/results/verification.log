@@ -1,0 +1,4 @@
+PASS: 12 native/Frida traces; 29416 native events; 17682 projected ordered matches; 8841 exact return/function matches
+PASS: overflow and SQL error, three open spans preserved
+PASS: graph pair occurrence accounting
+PASS: 900 performance observations; 6 cases × 5 modes × 30 repetitions

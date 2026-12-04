@@ -1,0 +1,87 @@
+{
+  "rows": 300,
+  "modes": {
+    "0": {
+      "sum_null": {
+        "n": 20,
+        "median_us": 135.874
+      },
+      "all_null": {
+        "n": 20,
+        "median_us": 135.6735
+      },
+      "empty_sum": {
+        "n": 20,
+        "median_us": 116.83
+      },
+      "numeric": {
+        "n": 20,
+        "median_us": 169.2185
+      },
+      "sum256": {
+        "n": 20,
+        "median_us": 151.8325
+      }
+    },
+    "1": {
+      "sum_null": {
+        "n": 20,
+        "median_us": 195.338
+      },
+      "all_null": {
+        "n": 20,
+        "median_us": 167.4865
+      },
+      "empty_sum": {
+        "n": 20,
+        "median_us": 180.3105
+      },
+      "numeric": {
+        "n": 20,
+        "median_us": 280.8155
+      },
+      "sum256": {
+        "n": 20,
+        "median_us": 216.8505
+      }
+    },
+    "2": {
+      "sum_null": {
+        "n": 20,
+        "median_us": 192.1785
+      },
+      "all_null": {
+        "n": 20,
+        "median_us": 183.0395
+      },
+      "empty_sum": {
+        "n": 20,
+        "median_us": 185.223
+      },
+      "numeric": {
+        "n": 20,
+        "median_us": 527.701
+      },
+      "sum256": {
+        "n": 20,
+        "median_us": 378.8135
+      }
+    }
+  },
+  "e2e": {
+    "observations": 100,
+    "events": 94720,
+    "bytes": 3060720,
+    "query_ns": 27535439,
+    "read_validate_save_ns": 352726061,
+    "cached_join_ns": 8353008,
+    "wall_ns": 388614508,
+    "client_cpu_ns": 366702409,
+    "observations_per_sec": 257.32441260273276,
+    "cold_map_ns": 1096882622,
+    "unique_function_offsets": 44,
+    "mapped_offsets": 44,
+    "unmapped_events": 0,
+    "unknown_offsets": 0
+  }
+}

@@ -1,0 +1,27 @@
+2026-12-04 21:03:43.976 UTC [580] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-04 21:03:43.977 UTC [580] LOG:  listening on Unix socket "/mnt/data/tg-lab/socket/.s.PGSQL.55909"
+2026-12-04 21:03:43.979 UTC [585] LOG:  database system was shut down at 2026-12-04 21:03:43 UTC
+2026-12-04 21:03:43.981 UTC [580] LOG:  database system is ready to accept connections
+2026-12-04 21:04:39.058 UTC [711] ERROR:  division by zero
+2026-12-04 21:04:39.058 UTC [711] STATEMENT:  SELECT 10/(x-1) FROM tg009b_t;
+2026-12-04 21:05:25.471 UTC [785] ERROR:  division by zero
+2026-12-04 21:05:25.471 UTC [785] STATEMENT:  SELECT 10/(x-1) FROM tg009b_t;
+2026-12-04 21:07:10.567 UTC [580] LOG:  received immediate shutdown request
+2026-12-04 21:07:10.577 UTC [580] LOG:  database system is shut down
+2026-12-04 21:07:10.723 UTC [1100] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-04 21:07:10.724 UTC [1100] LOG:  listening on Unix socket "/mnt/data/tg-lab/socket/.s.PGSQL.55909"
+2026-12-04 21:07:10.728 UTC [1105] LOG:  database system was interrupted; last known up at 2026-12-04 21:03:43 UTC
+2026-12-04 21:07:10.789 UTC [1105] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-04 21:07:10.791 UTC [1105] LOG:  redo starts at 0/01770098
+2026-12-04 21:07:10.793 UTC [1105] LOG:  invalid record length at 0/01799150: expected at least 24, got 0
+2026-12-04 21:07:10.793 UTC [1105] LOG:  redo done at 0/01799128 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-04 21:07:10.795 UTC [1103] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-04 21:07:10.803 UTC [1103] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 29 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.005 s, total=0.008 s; sync files=27, longest=0.001 s, average=0.001 s; distance=164 kB, estimate=164 kB; lsn=0/01799150, redo lsn=0/01799150
+2026-12-04 21:07:10.804 UTC [1100] LOG:  database system is ready to accept connections
+2026-12-04 21:07:11.094 UTC [1100] LOG:  received fast shutdown request
+2026-12-04 21:07:11.094 UTC [1100] LOG:  aborting any active transactions
+2026-12-04 21:07:11.095 UTC [1100] LOG:  background worker "logical replication launcher" (PID 1107) exited with exit code 1
+2026-12-04 21:07:11.095 UTC [1103] LOG:  shutting down
+2026-12-04 21:07:11.095 UTC [1103] LOG:  checkpoint starting: shutdown fast
+2026-12-04 21:07:11.098 UTC [1103] LOG:  checkpoint complete: shutdown fast: wrote 5 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.004 s; sync files=3, longest=0.001 s, average=0.001 s; distance=19 kB, estimate=149 kB; lsn=0/0179E0C8, redo lsn=0/0179E0C8
+2026-12-04 21:07:11.102 UTC [1100] LOG:  database system is shut down

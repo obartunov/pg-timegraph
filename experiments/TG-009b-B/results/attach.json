@@ -1,0 +1,21 @@
+{
+  "installed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "failed": [],
+  "base": "0x563d42d9a000",
+  "size": 14073248,
+  "path": "/mnt/data/tg-lab/gateB/install/bin/postgres",
+  "pid": 5804
+}

@@ -1,0 +1,45 @@
+{
+  "count": 5,
+  "lost": 61,
+  "clock_errors": 0,
+  "mode": 1,
+  "base": 94413002276864,
+  "origin": 500409204948,
+  "events": [
+    {
+      "seq": 1,
+      "function": 3875840,
+      "ret": 3801442,
+      "tick": 178269,
+      "kind": 1
+    },
+    {
+      "seq": 2,
+      "function": 3860192,
+      "ret": 3878704,
+      "tick": 180472,
+      "kind": 1
+    },
+    {
+      "seq": 3,
+      "function": 3860192,
+      "ret": 3878704,
+      "tick": 180533,
+      "kind": 2
+    },
+    {
+      "seq": 4,
+      "function": 3855312,
+      "ret": 3801442,
+      "tick": 180553,
+      "kind": 1
+    },
+    {
+      "seq": 5,
+      "function": 3855312,
+      "ret": 3801442,
+      "tick": 180573,
+      "kind": 2
+    }
+  ]
+}
