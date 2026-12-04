@@ -1,0 +1,21 @@
+CREATE TABLE
+LOAD
+BEGIN
+INSERT 0 1
+COMMIT
+BEGIN
+INSERT 0 1
+ROLLBACK
+BEGIN
+INSERT 0 1
+psql:/mnt/data/tg/experiments/TG-009b/workload.sql:13: ERROR:  division by zero
+error_state 22012
+ROLLBACK
+1
+BEGIN
+1
+2
+3
+4
+COMMIT
+1

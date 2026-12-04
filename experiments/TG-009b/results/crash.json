@@ -1,0 +1,36 @@
+{
+  "pid": 1095,
+  "frames": [
+    {
+      "tx": 1,
+      "first": 1,
+      "count": 0,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": []
+    },
+    {
+      "tx": 2,
+      "first": 1,
+      "count": 6,
+      "lost": 0,
+      "terminal": 1,
+      "kinds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "bytes_before": 304,
+  "bytes_after": 304,
+  "same_bytes": true,
+  "open_transaction_expected_missing": true,
+  "recovered_sum": 11,
+  "stop": "waiting for server to shut down.... done\nserver stopped\n",
+  "start": "waiting for server to start.... done\nserver started\n",
+  "contract": "process/cluster immediate shutdown, OS cache retained; no power-loss or fsync guarantee"
+}
