@@ -1,0 +1,30 @@
+2026-12-05 07:59:07.916 UTC [900] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 07:59:07.918 UTC [900] LOG:  listening on Unix socket "/mnt/data/tg-restore/c-lab/socket/.s.PGSQL.55911"
+2026-12-05 07:59:07.920 UTC [905] LOG:  database system was shut down at 2026-12-05 07:59:07 UTC
+2026-12-05 07:59:07.921 UTC [900] LOG:  database system is ready to accept connections
+2026-12-05 08:00:08.245 UTC [903] LOG:  checkpoint starting: fast force wait
+2026-12-05 08:00:08.259 UTC [903] LOG:  checkpoint complete: fast force wait: wrote 40 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.010 s, total=0.014 s; sync files=46, longest=0.001 s, average=0.001 s; distance=226 kB, estimate=226 kB; lsn=0/017A8B48, redo lsn=0/017A8AE8
+2026-12-05 08:00:08.277 UTC [903] LOG:  checkpoint starting: fast force wait
+2026-12-05 08:00:08.283 UTC [903] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.007 s; sync files=7, longest=0.001 s, average=0.001 s; distance=22 kB, estimate=206 kB; lsn=0/017AE3A8, redo lsn=0/017AE348
+2026-12-05 08:00:08.298 UTC [903] LOG:  checkpoint starting: fast force wait
+2026-12-05 08:00:08.304 UTC [903] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.004 s, total=0.006 s; sync files=7, longest=0.001 s, average=0.001 s; distance=22 kB, estimate=187 kB; lsn=0/017B3DE0, redo lsn=0/017B3D80
+2026-12-05 08:00:08.319 UTC [903] LOG:  checkpoint starting: fast force wait
+2026-12-05 08:00:08.325 UTC [903] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.003 s, total=0.006 s; sync files=7, longest=0.001 s, average=0.001 s; distance=23 kB, estimate=171 kB; lsn=0/017B9A20, redo lsn=0/017B99C0
+2026-12-05 08:03:30.657 UTC [900] LOG:  received fast shutdown request
+2026-12-05 08:03:30.659 UTC [900] LOG:  aborting any active transactions
+2026-12-05 08:03:30.660 UTC [900] LOG:  background worker "logical replication launcher" (PID 907) exited with exit code 1
+2026-12-05 08:03:30.660 UTC [903] LOG:  shutting down
+2026-12-05 08:03:30.661 UTC [903] LOG:  checkpoint starting: shutdown fast
+2026-12-05 08:03:30.666 UTC [903] LOG:  checkpoint complete: shutdown fast: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.003 s, total=0.006 s; sync files=13, longest=0.001 s, average=0.001 s; distance=28 kB, estimate=157 kB; lsn=0/017C0B00, redo lsn=0/017C0B00
+2026-12-05 08:03:30.674 UTC [900] LOG:  database system is shut down
+2026-12-05 08:04:53.527 UTC [2867] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 08:04:53.528 UTC [2867] LOG:  listening on Unix socket "/mnt/data/tg-restore/c-lab/socket/.s.PGSQL.55911"
+2026-12-05 08:04:53.531 UTC [2872] LOG:  database system was shut down at 2026-12-05 08:03:30 UTC
+2026-12-05 08:04:53.533 UTC [2867] LOG:  database system is ready to accept connections
+2026-12-05 08:04:57.558 UTC [2867] LOG:  received fast shutdown request
+2026-12-05 08:04:57.559 UTC [2867] LOG:  aborting any active transactions
+2026-12-05 08:04:57.559 UTC [2867] LOG:  background worker "logical replication launcher" (PID 2874) exited with exit code 1
+2026-12-05 08:04:57.560 UTC [2870] LOG:  shutting down
+2026-12-05 08:04:57.560 UTC [2870] LOG:  checkpoint starting: shutdown fast
+2026-12-05 08:04:57.566 UTC [2870] LOG:  checkpoint complete: shutdown fast: wrote 8 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.004 s, total=0.007 s; sync files=15, longest=0.001 s, average=0.001 s; distance=34 kB, estimate=34 kB; lsn=0/017C93E8, redo lsn=0/017C93E8
+2026-12-05 08:04:57.577 UTC [2867] LOG:  database system is shut down

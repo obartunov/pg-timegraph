@@ -1,0 +1,56 @@
+[
+  {
+    "isolation": "read-committed",
+    "events": [
+      26,
+      26
+    ],
+    "structural_equal": true,
+    "return_enriched_equal": false,
+    "visibility_outcomes": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "sql_values": [
+      "20",
+      "10"
+    ],
+    "transaction_status": [
+      "committed",
+      "aborted"
+    ]
+  },
+  {
+    "isolation": "repeatable-read",
+    "events": [
+      16,
+      16
+    ],
+    "structural_equal": true,
+    "return_enriched_equal": true,
+    "visibility_outcomes": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "sql_values": [
+      "10",
+      "10"
+    ],
+    "transaction_status": [
+      "committed",
+      "aborted"
+    ]
+  }
+]

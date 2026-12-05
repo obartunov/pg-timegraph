@@ -1,0 +1,8 @@
+[
+ {"id":"C1.1","edge":"transaction terminal + reader isolation -> visible value/version","status":"green","scope":"RC/RR x commit/rollback, one-row synthetic fixture, exact baseline","oracle":"independent expected values, xmin/ctid and fresh read","evidence":"results/mvcc-wal.json"},
+ {"id":"C1.2","edge":"selected normalized reader call projection -> returned value","status":"red","scope":"RC commit vs rollback, five function symbols, 26 events","oracle":"SQL result 20 vs 10","evidence":"results/read-committed-commit.frida.json, results/read-committed-rollback.frida.json"},
+ {"id":"C1.3","edge":"selected reader projection plus three boolean results -> RC contrast","status":"green","scope":"two RC cases only, no general sufficiency claim","oracle":"SQL result and visibility bool order","evidence":"results/return-values/return-contrast.json"},
+ {"id":"C1.4","edge":"selected boolean-enriched reader projection -> writer status","status":"red","scope":"RR commit/rollback, 16 normalized events identical","oracle":"pg_xact_status committed vs aborted","evidence":"results/return-values/return-contrast.json, raw traces"},
+ {"id":"C1.5","edge":"ROLLBACK terminal -> immediate WAL flush progress","status":"red","scope":"two observed rollbacks, synchronous_commit on","oracle":"separate SQL LSN samples and pg_waldump after CHECKPOINT","evidence":"initial-failed/NOTE.md, results/mvcc-wal.json, results/*.wal.txt"},
+ {"id":"C1.6","edge":"semantic relations -> sufficient cross-backend causal graph","status":"yellow","scope":"no unified correlated event graph yet","oracle":"future independent semantic contrast","evidence":"STATE.md NEXT"}
+]

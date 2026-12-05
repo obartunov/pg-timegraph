@@ -1,0 +1,356 @@
+{
+  "binary_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+  "frida": "17.28.0",
+  "uid": 1000,
+  "hooks": [
+    {
+      "id": 0,
+      "name": "GetTransactionSnapshot",
+      "offset": "0x743640"
+    },
+    {
+      "id": 1,
+      "name": "GetSnapshotData",
+      "offset": "0x575f10"
+    },
+    {
+      "id": 2,
+      "name": "HeapTupleSatisfiesMVCC",
+      "offset": "0x1f6390"
+    },
+    {
+      "id": 3,
+      "name": "XidInMVCCSnapshot",
+      "offset": "0x744dd0"
+    },
+    {
+      "id": 4,
+      "name": "TransactionIdDidCommit",
+      "offset": "0x24e160"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "GetTransactionSnapshot",
+      "node_id": 20380,
+      "file": "src/backend/utils/time/snapmgr.c",
+      "line": 272
+    },
+    {
+      "name": "GetSnapshotData",
+      "node_id": 12650,
+      "file": "src/backend/storage/ipc/procarray.c",
+      "line": 2114
+    },
+    {
+      "name": "HeapTupleSatisfiesMVCC",
+      "node_id": 994,
+      "file": "src/backend/access/heap/heapam_visibility.c",
+      "line": 939
+    },
+    {
+      "name": "XidInMVCCSnapshot",
+      "node_id": 20426,
+      "file": "src/backend/utils/time/snapmgr.c",
+      "line": 1933
+    },
+    {
+      "name": "TransactionIdDidCommit",
+      "node_id": 1878,
+      "file": "src/backend/access/transam/transam.c",
+      "line": 126
+    }
+  ],
+  "contrasts": [
+    {
+      "projection": [
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "read-committed-commit",
+        "read-committed-rollback"
+      ],
+      "events": 4,
+      "values": [
+        "20",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "read-committed-commit",
+        "repeatable-read-commit"
+      ],
+      "events": 4,
+      "values": [
+        "20",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "committed"
+      ]
+    },
+    {
+      "projection": [
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "read-committed-commit",
+        "repeatable-read-rollback"
+      ],
+      "events": 4,
+      "values": [
+        "20",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "read-committed-rollback",
+        "repeatable-read-commit"
+      ],
+      "events": 4,
+      "values": [
+        "10",
+        "10"
+      ],
+      "writer_status": [
+        "aborted",
+        "committed"
+      ]
+    },
+    {
+      "projection": [
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "read-committed-rollback",
+        "repeatable-read-rollback"
+      ],
+      "events": 4,
+      "values": [
+        "10",
+        "10"
+      ],
+      "writer_status": [
+        "aborted",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "repeatable-read-commit",
+        "repeatable-read-rollback"
+      ],
+      "events": 4,
+      "values": [
+        "10",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "GetTransactionSnapshot",
+        "GetSnapshotData",
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "read-committed-commit",
+        "read-committed-rollback"
+      ],
+      "events": 16,
+      "values": [
+        "20",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "GetTransactionSnapshot",
+        "GetSnapshotData",
+        "HeapTupleSatisfiesMVCC"
+      ],
+      "cases": [
+        "repeatable-read-commit",
+        "repeatable-read-rollback"
+      ],
+      "events": 10,
+      "values": [
+        "10",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "GetTransactionSnapshot",
+        "GetSnapshotData",
+        "HeapTupleSatisfiesMVCC",
+        "XidInMVCCSnapshot",
+        "TransactionIdDidCommit"
+      ],
+      "cases": [
+        "read-committed-commit",
+        "read-committed-rollback"
+      ],
+      "events": 26,
+      "values": [
+        "20",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    },
+    {
+      "projection": [
+        "GetTransactionSnapshot",
+        "GetSnapshotData",
+        "HeapTupleSatisfiesMVCC",
+        "XidInMVCCSnapshot",
+        "TransactionIdDidCommit"
+      ],
+      "cases": [
+        "repeatable-read-commit",
+        "repeatable-read-rollback"
+      ],
+      "events": 16,
+      "values": [
+        "10",
+        "10"
+      ],
+      "writer_status": [
+        "committed",
+        "aborted"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case": "read-committed-commit",
+      "before": {
+        "v": "10",
+        "xmin": "692",
+        "ctid": "(0,1)",
+        "snapshot": "693:693:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "20",
+        "xmin": "693",
+        "ctid": "(0,2)",
+        "snapshot": "694:694:",
+        "reader_xid": null
+      },
+      "status": "committed",
+      "counts": {
+        "GetTransactionSnapshot": 3,
+        "GetSnapshotData": 3,
+        "HeapTupleSatisfiesMVCC": 2,
+        "XidInMVCCSnapshot": 3,
+        "TransactionIdDidCommit": 2
+      }
+    },
+    {
+      "case": "read-committed-rollback",
+      "before": {
+        "v": "10",
+        "xmin": "695",
+        "ctid": "(0,1)",
+        "snapshot": "696:696:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "10",
+        "xmin": "695",
+        "ctid": "(0,1)",
+        "snapshot": "697:697:",
+        "reader_xid": null
+      },
+      "status": "aborted",
+      "counts": {
+        "GetTransactionSnapshot": 3,
+        "GetSnapshotData": 3,
+        "HeapTupleSatisfiesMVCC": 2,
+        "XidInMVCCSnapshot": 3,
+        "TransactionIdDidCommit": 2
+      }
+    },
+    {
+      "case": "repeatable-read-commit",
+      "before": {
+        "v": "10",
+        "xmin": "698",
+        "ctid": "(0,1)",
+        "snapshot": "699:699:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "10",
+        "xmin": "698",
+        "ctid": "(0,1)",
+        "snapshot": "699:699:",
+        "reader_xid": null
+      },
+      "status": "committed",
+      "counts": {
+        "GetTransactionSnapshot": 3,
+        "HeapTupleSatisfiesMVCC": 2,
+        "XidInMVCCSnapshot": 3
+      }
+    },
+    {
+      "case": "repeatable-read-rollback",
+      "before": {
+        "v": "10",
+        "xmin": "701",
+        "ctid": "(0,1)",
+        "snapshot": "702:702:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "10",
+        "xmin": "701",
+        "ctid": "(0,1)",
+        "snapshot": "702:702:",
+        "reader_xid": null
+      },
+      "status": "aborted",
+      "counts": {
+        "GetTransactionSnapshot": 3,
+        "HeapTupleSatisfiesMVCC": 2,
+        "XidInMVCCSnapshot": 3
+      }
+    }
+  ]
+}

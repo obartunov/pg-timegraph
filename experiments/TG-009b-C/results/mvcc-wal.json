@@ -1,0 +1,174 @@
+{
+  "version": "PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "settings": {
+    "server_version": "20devel",
+    "debug_assertions": "on",
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "wal_level": "replica",
+    "full_page_writes": "on",
+    "autovacuum": "off",
+    "max_parallel_workers_per_gather": "0"
+  },
+  "trials": [
+    {
+      "case": "read-committed-commit",
+      "isolation": "READ COMMITTED",
+      "terminal": "COMMIT",
+      "writer_pid": 1011,
+      "reader_pid": 1012,
+      "writer_xid": "681",
+      "old_xmin": "680",
+      "new_xmin": "681",
+      "new_ctid": "(0,2)",
+      "before": {
+        "v": "10",
+        "xmin": "680",
+        "ctid": "(0,1)",
+        "snapshot": "681:681:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "20",
+        "xmin": "681",
+        "ctid": "(0,2)",
+        "snapshot": "682:682:",
+        "reader_xid": null
+      },
+      "fresh": {
+        "v": "20",
+        "xmin": "681",
+        "ctid": "(0,2)",
+        "snapshot": "682:682:",
+        "reader_xid": null
+      },
+      "status": "committed",
+      "wal_start": "0/017A8A78",
+      "wal_insert_at_terminal": "0/017A8AE8",
+      "wal_flush_at_terminal": "0/017A8AE8",
+      "wal_flush_after_checkpoint": "0/017A8BD0",
+      "sql_oracle": "PASS",
+      "wal_record_oracle": "PASS"
+    },
+    {
+      "case": "read-committed-rollback",
+      "isolation": "READ COMMITTED",
+      "terminal": "ROLLBACK",
+      "writer_pid": 1015,
+      "reader_pid": 1016,
+      "writer_xid": "684",
+      "old_xmin": "683",
+      "new_xmin": "684",
+      "new_ctid": "(0,2)",
+      "before": {
+        "v": "10",
+        "xmin": "683",
+        "ctid": "(0,1)",
+        "snapshot": "684:684:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "10",
+        "xmin": "683",
+        "ctid": "(0,1)",
+        "snapshot": "685:685:",
+        "reader_xid": null
+      },
+      "fresh": {
+        "v": "10",
+        "xmin": "683",
+        "ctid": "(0,1)",
+        "snapshot": "685:685:",
+        "reader_xid": null
+      },
+      "status": "aborted",
+      "wal_start": "0/017AE2D8",
+      "wal_insert_at_terminal": "0/017AE348",
+      "wal_flush_at_terminal": "0/017AE2D8",
+      "wal_flush_after_checkpoint": "0/017AE430",
+      "sql_oracle": "PASS",
+      "wal_record_oracle": "PASS"
+    },
+    {
+      "case": "repeatable-read-commit",
+      "isolation": "REPEATABLE READ",
+      "terminal": "COMMIT",
+      "writer_pid": 1019,
+      "reader_pid": 1020,
+      "writer_xid": "687",
+      "old_xmin": "686",
+      "new_xmin": "687",
+      "new_ctid": "(0,2)",
+      "before": {
+        "v": "10",
+        "xmin": "686",
+        "ctid": "(0,1)",
+        "snapshot": "687:687:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "10",
+        "xmin": "686",
+        "ctid": "(0,1)",
+        "snapshot": "687:687:",
+        "reader_xid": null
+      },
+      "fresh": {
+        "v": "20",
+        "xmin": "687",
+        "ctid": "(0,2)",
+        "snapshot": "688:688:",
+        "reader_xid": null
+      },
+      "status": "committed",
+      "wal_start": "0/017B3D10",
+      "wal_insert_at_terminal": "0/017B3D80",
+      "wal_flush_at_terminal": "0/017B3D80",
+      "wal_flush_after_checkpoint": "0/017B3E68",
+      "sql_oracle": "PASS",
+      "wal_record_oracle": "PASS"
+    },
+    {
+      "case": "repeatable-read-rollback",
+      "isolation": "REPEATABLE READ",
+      "terminal": "ROLLBACK",
+      "writer_pid": 1023,
+      "reader_pid": 1024,
+      "writer_xid": "690",
+      "old_xmin": "689",
+      "new_xmin": "690",
+      "new_ctid": "(0,2)",
+      "before": {
+        "v": "10",
+        "xmin": "689",
+        "ctid": "(0,1)",
+        "snapshot": "690:690:",
+        "reader_xid": null
+      },
+      "after": {
+        "v": "10",
+        "xmin": "689",
+        "ctid": "(0,1)",
+        "snapshot": "690:690:",
+        "reader_xid": null
+      },
+      "fresh": {
+        "v": "10",
+        "xmin": "689",
+        "ctid": "(0,1)",
+        "snapshot": "691:691:",
+        "reader_xid": null
+      },
+      "status": "aborted",
+      "wal_start": "0/017B9950",
+      "wal_insert_at_terminal": "0/017B99C0",
+      "wal_flush_at_terminal": "0/017B9950",
+      "wal_flush_after_checkpoint": "0/017B9AA8",
+      "sql_oracle": "PASS",
+      "wal_record_oracle": "PASS"
+    }
+  ],
+  "projection": "UPDATE,READ,terminal,READ,READ; ignores values, isolation, snapshots and identities; not a measured native graph",
+  "commit_collision": true,
+  "rollback_negative_control": true
+}
