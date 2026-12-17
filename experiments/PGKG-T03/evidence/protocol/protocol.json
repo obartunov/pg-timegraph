@@ -1,0 +1,104 @@
+{
+  "schema": "pgkg-t03-protocol-v1",
+  "experiment": "PGKG-T03",
+  "title": "GIN context completeness: pending rows, lossy pages, consistency shims and composite keys",
+  "mode": "preregistered_bounded_transfer_and_context_contrast",
+  "parent_experiment": "PGKG-T02",
+  "automatic_open_world_discovery": false,
+  "blinding_executed": false,
+  "known_outcome_disclosure": "Source inspection was used to select reachable contexts. No T03 runtime observation existed when predictions and extraction outcomes were registered. This is transfer testing, not blind Discovery.",
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+    "tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "observer_contract": {
+    "raw_values": "Preserve callback bytes as integers and declare check_domain=boolean or ternary. Never use a nonzero-to-bool projection.",
+    "wrapper_boundary": "Record directBoolConsistentFn/directTriConsistentFn/shimBoolConsistentFn/shimTriConsistentFn separately. Wrapper enter preserves original entryRes before shim enumeration; inner callbacks preserve their actual substituted inputs.",
+    "caller": "Record immediate caller, wrapper_path and outer scan caller. Resolve outer module-relative addresses with addr2line after collection.",
+    "pending": "scanPendingInsert plus collectMatchesForHeapRow supplies pending_heap_row phase and exact pending ItemPointer. Pending rows rejected before boolConsistent are not fabricated as callbacks.",
+    "main_index": "startScanKey is scan_organization with tid=null. keyGetItem line 1201 is candidate_lossy_precheck; line 1249 is candidate_exact_or_page.",
+    "composition": "Each GinScanKey pointer is retained. scanGetItem leave records the final combined item and recheck, separately from per-key callbacks.",
+    "scope": "Bounded symbols, one backend, fresh cluster and fixed workloads. Activation is not necessity; non-activation is not refutation outside the observed mechanism."
+  },
+  "workloads": {
+    "pending-direct": {
+      "rows": {"0": "postgres", "1": "postgresql", "2": "post", "3": "other"},
+      "main_ids": [0], "pending_ids": [1, 2, 3], "opclass": "gin_trgm_ops", "fastupdate": true,
+      "predicate": "s LIKE '%postgres%'", "expected_seq": [0, 1], "expected_gin": [0, 1]
+    },
+    "pending-tri-only": {
+      "rows": {"0": "postgres", "1": "postgresql", "2": "post", "3": "other"},
+      "main_ids": [0], "pending_ids": [1, 2, 3], "opclass": "t03_tri_only_ops", "fastupdate": true,
+      "predicate": "s LIKE '%postgres%'", "expected_seq": [0, 1], "expected_gin": [0, 1]
+    },
+    "main-bool-only-shim": {
+      "rows": {"0": "postgres", "1": "postgresql", "2": "post", "3": "other"},
+      "main_ids": [0, 1, 2, 3], "pending_ids": [], "opclass": "t03_bool_only_ops", "fastupdate": false,
+      "predicate": "s LIKE '%postgres%'", "expected_seq": [0, 1], "expected_gin": [0, 1]
+    },
+    "composite": {
+      "rows": {"0": "postgres", "1": "post", "2": "gres", "3": "other"},
+      "main_ids": [0, 1, 2, 3], "pending_ids": [], "opclass": "gin_trgm_ops", "fastupdate": false,
+      "predicate": "s LIKE '%post%' AND s LIKE '%gres%'", "expected_seq": [0], "expected_gin": [0]
+    },
+    "lossy-tsvector": {
+      "row_count": 20000, "fillfactor": 10, "opclass": "tsvector_ops", "work_mem_kb": 64,
+      "document_expression": "'post' || id", "query": "to_tsquery('simple','post:*')",
+      "expected_seq_count": 20000, "expected_gin_count": 20000
+    }
+  },
+  "negative_controls": {
+    "standard-pg-trgm-lossy": "Standard gin_trgm_ops entries observed in pending-direct and composite must have isPartialMatch=false. No candidate_lossy_precheck is predicted for those exact-entry workloads; this is mechanism-specific non-activation, not a universal impossibility claim.",
+    "extractor-t01": "T01 bool-only traces must still return insufficient_evidence.",
+    "extractor-boolean-functions": "Boolean-only inner callbacks cannot satisfy the raw-2 scan-organization contrast merely because their wrapper received MAYBE."
+  },
+  "predictions": {
+    "pending-direct-bool-context": {
+      "statement": "In pending-direct, gin_trgm_consistent is called through directBoolConsistentFn from scanPendingInsert for pending IDs 1 and 2 with exact TIDs and boolean inputs; ID 1 returns true and ID 2 returns false. ID 3 is eliminated before the callback.",
+      "oracle": "Pending enter/leave pairs identify IDs {1,2}, wrapper path and scanPendingInsert caller; results are 1/0 respectively; no pending callback maps to ID 3; SQL oracles and main-index ID 0 candidate hold."
+    },
+    "pending-shim-bool-maybe": {
+      "statement": "In pending-tri-only, shimBoolConsistentFn calls gin_trgm_triconsistent for pending IDs 1 and 2. ID 1 produces raw GIN_MAYBE=2 and the wrapper returns boolean true with recheck=true; ID 2 produces GIN_FALSE=0 and wrapper false.",
+      "oracle": "Outer caller is scanPendingInsert, pending TIDs are exact, callback and wrapper result pairs satisfy (2,true,recheck) for ID 1 and (0,false) for ID 2."
+    },
+    "main-shim-tri-preserves-two-level-evidence": {
+      "statement": "In main-bool-only-shim, shimTriConsistentFn observes original ternary entryRes including MAYBE during scan organization and exact candidate contexts, while inner gin_trgm_consistent calls observe only boolean combinations through shimTriConsistentFn/directBoolConsistentFn.",
+      "oracle": "At least one shim enter has scan_organization/raw2/tid=null and one has exact candidate TID; at least two inner boolean calls share a shim invocation; inner raw values are only 0/1 and outer callers resolve to startScanKey or keyGetItem."
+    },
+    "lossy-precheck-is-page-context": {
+      "statement": "The tsvector prefix workload with work_mem=64kB activates keyGetItem lossy precheck. At least one gin_tsquery_triconsistent call has raw MAYBE and a lossy page ItemPointer (offset 65535, exact=false), and a non-FALSE precheck produces a lossy keyGetItem result requiring recheck.",
+      "oracle": "Source resolves to keyGetItem line 1201; at least one precheck enter contains 2 and lossy TID; matching keyGetItem leave has lossy curItem, curItemMatches=1 and recheckCurItem=1; seq/GIN counts both equal 20000."
+    },
+    "exact-trgm-does-not-activate-lossy-precheck": {
+      "statement": "The fixed standard pg_trgm workloads use exact rather than partial-match entries and produce no lossy-precheck callback.",
+      "oracle": "Every observed standard gin_trgm_ops scan entry has isPartialMatch=false and no event tagged pending-direct-gin or composite-gin has phase candidate_lossy_precheck; this is not generalized beyond exact-entry scans."
+    },
+    "composite-keys-remain-distinct": {
+      "statement": "The composite workload forms two distinct GinScanKey contexts, each organized and evaluated separately, before scanGetItem returns their AND composition.",
+      "oracle": "Two distinct key pointers occur at startScanKey leave and in candidate callbacks; at least one scanGetItem leave returns exact ID 0; SQL seq/GIN results are both [0]."
+    },
+    "frozen-extractor-transfers-and-finds-wrapper-context": {
+      "statement": "The unchanged T02 extractor applied to the combined T03 trace emits the known gin_trgm_triconsistent obligation and a previously unregistered shimTriConsistentFn obligation; T01 remains insufficient evidence.",
+      "oracle": "Candidate IDs are exactly obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1 and obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1; both are absent from the pre-extraction T03 graph; extractor SHA equals T02 and no extractor edit occurs."
+    }
+  },
+  "extraction_contract": {
+    "name": "callback-context-contrast-v1",
+    "implementation": "../PGKG-T02/extract_obligation.py copied byte-for-byte",
+    "semantic_seed": "Inherited T02 external review; T03 tests transfer. Wrapper candidates are a mechanical consequence of the frozen rule, not autonomous open-world Discovery.",
+    "input": "Combined enriched T03 trace with raw callback/wrapper events and negative-control T01 traces.",
+    "transfer_supported": "Known gin_trgm_triconsistent candidate is emitted unchanged.",
+    "new_obligation": "A different candidate ID is emitted under the same frozen rule and checked for pre-extraction absence.",
+    "unknown_in": "No candidate is emitted, required raw/context fields are missing, or the frozen oracle cannot decide; do not repair the extractor after observations.",
+    "registration_boundary": "Both expected candidate IDs are checked absent before extraction. Pre/post graph exports and extractor SHA are retained."
+  },
+  "limits": [
+    "No whole-system tracing and no universal statement about all GIN opclasses.",
+    "Lossy activation is established on built-in tsvector_ops prefix search, not falsely attributed to standard pg_trgm exact entries.",
+    "Custom pg_trgm operator classes change catalog support-function availability, not PostgreSQL or extension source code.",
+    "Absence of a callback is scoped to the observed path and is not universal refutation.",
+    "No emails or patches will be sent to the community."
+  ]
+}

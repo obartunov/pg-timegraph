@@ -1,0 +1,19 @@
+{
+  "commit_seq": 6,
+  "exact_t02_binary_reproduction": true,
+  "head": "974a27779f21301883dc3ad157b5bfc1736008abb889fc40e1e134cbc200555e",
+  "predictions": {
+    "composite-keys-remain-distinct": "claim:pgkg-t03:prediction:composite-keys-remain-distinct:v1",
+    "exact-trgm-does-not-activate-lossy-precheck": "claim:pgkg-t03:prediction:exact-trgm-does-not-activate-lossy-precheck:v1",
+    "frozen-extractor-transfers-and-finds-wrapper-context": "claim:pgkg-t03:prediction:frozen-extractor-transfers-and-finds-wrapper-context:v1",
+    "lossy-precheck-is-page-context": "claim:pgkg-t03:prediction:lossy-precheck-is-page-context:v1",
+    "main-shim-tri-preserves-two-level-evidence": "claim:pgkg-t03:prediction:main-shim-tri-preserves-two-level-evidence:v1",
+    "pending-direct-bool-context": "claim:pgkg-t03:prediction:pending-direct-bool-context:v1",
+    "pending-shim-bool-maybe": "claim:pgkg-t03:prediction:pending-shim-bool-maybe:v1"
+  },
+  "preextraction_candidates_absent": [
+    "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+    "obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1"
+  ],
+  "runtime_observations_recorded": 0
+}

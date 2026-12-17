@@ -1,0 +1,56 @@
+{
+  "base_manifest_sha256": "0ac5ad97956daae78da31fecb2d41ac8241bfca0f8dfb56771d6288f1780fc00",
+  "build": {
+    "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+    "path": "build/postgres",
+    "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "size": 37079160
+  },
+  "configuration": "default",
+  "errors": [],
+  "interval": {
+    "ended_at": "2026-12-16T06:06:54.441681Z",
+    "started_at": "2026-12-16T06:06:24.404019Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-pg-install/bin/postgres",
+    "exe_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "packaged_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "postmaster_pid": 24068
+  },
+  "metrics": {
+    "background_writer_writes": 0.0,
+    "bgwriter_buffers_clean": 0,
+    "buffers_alloc": 1657,
+    "checkpointer_writes": 0.0,
+    "checkpoints_done": 0,
+    "client_backend_evictions": 0.0,
+    "client_backend_reads": 1506.0,
+    "client_backend_write_time_ms": 0.0,
+    "client_backend_writes": 0.0,
+    "disk_io_ms": 10680,
+    "disk_read_ios": 17867,
+    "disk_read_ms": 7655,
+    "disk_utilization": 0.35555568247251085,
+    "disk_write_ios": 631367,
+    "disk_write_ms": 18241,
+    "elapsed_seconds": 30.037489277999953,
+    "maxwritten_clean": 0,
+    "mean_latency_us": null,
+    "p50_us": null,
+    "p95_us": null,
+    "total_relation_normal_writes": 0.0,
+    "tps": 0.0,
+    "transaction_count": 0,
+    "wal_bytes": 65377341,
+    "wal_fpi": 1431,
+    "wal_records": 1058607
+  },
+  "pgbench_returncode": 0,
+  "repetition": 1,
+  "run_id": "r1-hot-default",
+  "schema": "pgkg-b03-run-v1",
+  "script": "\\set id random(1, 10000)\nUPDATE tg_b03_hot SET counter = counter + 1 WHERE id = :id;\n",
+  "valid": false,
+  "workload": "hot-reuse"
+}

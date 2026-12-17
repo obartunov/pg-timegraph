@@ -1,0 +1,10 @@
+{
+  "configure": "'--prefix=/tmp/tg-trgm-history-before-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+  "pg_trgm": "/tmp/tg-trgm-history-before-install/lib/postgresql/pg_trgm.so",
+  "pg_trgm_sha256": "59a8172744e8ecd202fb4827f8bb71728a3c0db97ca2c53fab5e678c1480a423",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "postgres": "/tmp/tg-trgm-history-before-install/bin/postgres",
+  "postgres_sha256": "2f5310137016c6af3b322e2421ef1da6146bd50956efa3486ec62d99223c46a8",
+  "variant": "history-before",
+  "version": "postgres (PostgreSQL) 18devel"
+}

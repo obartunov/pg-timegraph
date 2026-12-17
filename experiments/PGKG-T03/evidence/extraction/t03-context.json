@@ -1,0 +1,144 @@
+{
+  "automatic_open_world_discovery": false,
+  "candidates": [
+    {
+      "automatic_open_world_discovery": false,
+      "extraction": "callback-context-contrast-v1",
+      "function": "gin_trgm_triconsistent",
+      "id": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+      "kind": "ObligationCandidate",
+      "provenance": {
+        "candidate": {
+          "call_id": 14,
+          "caller": {
+            "address": "0x557b336f6c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x557b336f6c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tag": "pending-direct-gin",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,1)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 1
+          }
+        },
+        "scan_organization": {
+          "call_id": 10,
+          "caller": {
+            "address": "0x557b336f5782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x557b336f5782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "tag": "pending-direct-gin"
+        }
+      },
+      "semantic_seed": "external human review",
+      "statement": "Interpretation of gin_trgm_triconsistent entryRes and its verdict requires caller/source context. GIN_MAYBE=2 is not document presence; scan_organization has no document identity and must not be reported as a per-TID rejection."
+    },
+    {
+      "automatic_open_world_discovery": false,
+      "extraction": "callback-context-contrast-v1",
+      "function": "shimTriConsistentFn",
+      "id": "obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1",
+      "kind": "ObligationCandidate",
+      "provenance": {
+        "candidate": {
+          "call_id": 87,
+          "caller": {
+            "address": "0x557b336f6c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x557b336f6c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tag": "main-bool-only-shim-gin",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,1)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 1
+          }
+        },
+        "scan_organization": {
+          "call_id": 49,
+          "caller": {
+            "address": "0x557b336f5782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x557b336f5782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            0,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "tag": "main-bool-only-shim-gin"
+        }
+      },
+      "semantic_seed": "external human review",
+      "statement": "Interpretation of shimTriConsistentFn entryRes and its verdict requires caller/source context. GIN_MAYBE=2 is not document presence; scan_organization has no document identity and must not be reported as a per-TID rejection."
+    }
+  ],
+  "guided_by_external_review": true,
+  "insufficient": [],
+  "negative_controls": [
+    {
+      "function": "gin_trgm_consistent",
+      "reason": "no scan-organization/candidate contrast satisfying the frozen rule"
+    },
+    {
+      "function": "gin_tsquery_triconsistent",
+      "reason": "no scan-organization/candidate contrast satisfying the frozen rule"
+    },
+    {
+      "function": "shimBoolConsistentFn",
+      "reason": "no scan-organization/candidate contrast satisfying the frozen rule"
+    }
+  ],
+  "schema": "callback-context-contrast-v1",
+  "status": "candidate_emitted",
+  "trace": "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T03/evidence/runs/gin-contexts/trace.enriched.jsonl"
+}

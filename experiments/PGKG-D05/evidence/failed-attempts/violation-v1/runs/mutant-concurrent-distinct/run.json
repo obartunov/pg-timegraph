@@ -1,0 +1,214 @@
+{
+  "build": {
+    "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+    "sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4"
+  },
+  "build_name": "mutant",
+  "completed_before_first_commit": true,
+  "errors": [
+    "RuntimeError: psql exited before D05_A_COMMITTED: WARNING:  57P02: terminating connection because of crash of another server process\nDETAIL:  The postmaster has commanded this server process to roll back the current transaction and exit, because another server process exited abnormally and possibly corrupted shared memory.\nHINT:  In a moment you should be able to reconnect to the database and repeat your command.\nLOCATION:  quickdie, postgres.c:3091\nserver closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request.\n"
+  ],
+  "final_rows": null,
+  "first_commit_sent": true,
+  "interval": {
+    "ended_at": "2026-12-16T16:43:32.965139Z",
+    "started_at": "2026-12-16T16:43:32.902382Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+    "exe_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+    "packaged_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+    "postmaster_pid": 21491
+  },
+  "result": {
+    "completion": "exited-without-sqlstate",
+    "raw_psql_lines": [],
+    "returned_ids": [],
+    "sqlstate": null,
+    "stderr": "server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request.\nconnection to server was lost\n",
+    "success": false
+  },
+  "run_id": "mutant-concurrent-distinct",
+  "schema": "pgkg-d05-run-v1",
+  "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+  "second_insert": "INSERT INTO tg_d05 VALUES (2, 'second') RETURNING id;",
+  "second_returncode": 2,
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "trace": {
+    "agent_errors": [
+      {
+        "error": "Error: unable to intercept function at 0x5625d477be10; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_insertonpg"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d477ee87; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_pgaddtup"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4780cea; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_getroot"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d47820b5; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_lockbuf"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4783226; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_leftsib_splitflag"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d47866c3; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_fix_scankey_strategy"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d47871bd; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_saoparray_shrink"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4788f67; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_preprocess_array_keys_final"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4789782; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_find_extreme_element"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478a7ad; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_readpage"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478b5a0; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_start_array_keys"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478b713; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_set_startikey"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478c64e; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_checkkeys"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478e7bf; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_array_increment"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478f051; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_skiparray_set_element"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478f1b6; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_skiparray_set_isnull"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d478fb4f; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_verify_keys_with_arraykeys"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4791ba2; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_parallel_release"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4795aeb; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_returnitem"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d47960c6; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_readnextpage"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4796bdc; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_endpoint"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d47982cb; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_sortaddtup"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d479b6ef; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_afternewitemoff"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d479b98f; please file a bug",
+        "kind": "attach-error",
+        "target": "_bt_adjacenthtid"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d479c139; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_split_lastleft"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d479d81b; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_vacuum_cycleid"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d479ddb3; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_truncate"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d479e0f5; no instruction could be decoded there",
+        "kind": "attach-error",
+        "target": "_bt_keep_natts"
+      },
+      {
+        "error": "Error: unable to intercept function at 0x5625d4cf5db1; please file a bug",
+        "kind": "attach-error",
+        "target": "WaitOnLock"
+      }
+    ],
+    "attached_count": 167,
+    "backend_pid": 21504,
+    "candidate_count": 196,
+    "entry_count": 0,
+    "frida_version": "17.31.1",
+    "leave_count": 0,
+    "raw_messages": {
+      "path": "frida-messages.json",
+      "sha256": "30d5c6e6c59e181edf579a7382bc7a5a8c6c70d9e7b77507f4b8e557740048a5"
+    },
+    "ready": true,
+    "target_entry_counts": {},
+    "whole_system_trace": false
+  },
+  "valid": false,
+  "validity_checks": {
+    "all_candidates_attached": false,
+    "causal_ordering_valid": true,
+    "final_rows_observed": false,
+    "first_inserter_succeeded": false,
+    "loaded_binary_matches": true,
+    "no_agent_errors": false,
+    "no_collection_errors": false,
+    "observer_ready": true,
+    "setup_succeeded": true,
+    "sql_result_observed": false
+  },
+  "wait_guard": false,
+  "workload": "concurrent-distinct"
+}

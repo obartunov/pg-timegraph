@@ -1,0 +1,14 @@
+{
+  "defect": "one-shot psql was resolved under install root instead of install root/bin",
+  "failed_run": "failed-attempts/collect-v2-psql-path",
+  "new_collector_sha256": "1c48ea959e1065c6dd3ad401a4b7a81b5bd523f78f2474cbb6b7485029721170",
+  "observer_changed": false,
+  "old_collector_sha256": "6e9ae0eef246f218ffaf92b837834a71f87343a69b2513cf0ea1dd204f6a5489",
+  "predictions_changed": false,
+  "previous_revision": "harness-revision-v2.json",
+  "protocol_changed": false,
+  "runtime_observations_in_failed_run": 0,
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "before_any_sql_observation"
+}

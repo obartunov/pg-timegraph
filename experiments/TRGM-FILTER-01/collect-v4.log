@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 382, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 245, in main
+    start(baseline, "postmaster-baseline.log")
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 226, in start
+    run([str(bindir / "bin/pg_ctl"), "-D", str(cluster), "-l", str(out / log_name), "-w", "start"], env=env, log=setup_log)
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 40, in run
+    raise RuntimeError(f"command failed ({result.returncode}): {argv}; see {log}")
+RuntimeError: command failed (1): ['/tmp/tg-trgm-base-install/bin/pg_ctl', '-D', '/tmp/tg-filter-old-55461', '-l', '/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/evidence/runs/old-index/postmaster-baseline.log', '-w', 'start']; see /mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/evidence/runs/old-index/setup.log

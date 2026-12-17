@@ -1,0 +1,9 @@
+Looking in indexes: https://pypi.mirrors.msh.team/simple/
+Collecting frida
+  Downloading https://pypi.mirrors.msh.team/pypi/packages/39/97/cbfb4d2e075df1b723e530ec8c924cf485a3a603803dcc1a47d78e73c1f1/frida-17.32.0-cp37-abi3-manylinux_2_5_x86_64.whl (53.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.3/53.3 MB 17.6 MB/s eta 0:00:00
+Installing collected packages: frida
+Successfully installed frida-17.32.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip

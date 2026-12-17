@@ -1,0 +1,28 @@
+2026-12-16 16:46:41.469 GMT [22576] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 16:46:41.471 GMT [22576] LOG:  listening on Unix socket "/tmp/tg-d05-violation-work-v2/socket-mutant-concurrent-unique/.s.PGSQL.55440"
+2026-12-16 16:46:41.475 GMT [22583] LOG:  database system was shut down at 2026-12-16 16:46:41 GMT
+2026-12-16 16:46:41.477 GMT [22576] LOG:  database system is ready to accept connections
+TRAP: failed Assert("insertstate->bounds_valid"), File: "nbtinsert.c", Line: 886, PID: 22592
+postgres: kimi postgres [local] INSERT(ExceptionalCondition+0xa8)[0x55ca2ebd9ddc]
+postgres: kimi postgres [local] INSERT(+0x1908f3)[0x55ca2e4408f3]
+[0x55ca2f0c521e]
+2026-12-16 16:46:42.370 GMT [22576] LOG:  client backend (PID 22592) was terminated by signal 6: Aborted
+2026-12-16 16:46:42.370 GMT [22576] DETAIL:  Failed process was running: INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;
+2026-12-16 16:46:42.370 GMT [22576] LOG:  terminating any other active server processes
+2026-12-16 16:46:42.373 GMT [22576] LOG:  all server processes terminated; reinitializing
+2026-12-16 16:46:42.405 GMT [22608] LOG:  database system was interrupted; last known up at 2026-12-16 16:46:41 GMT
+2026-12-16 16:46:42.406 GMT [22611] FATAL:  the database system is in recovery mode
+2026-12-16 16:46:42.417 GMT [22608] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-16 16:46:42.418 GMT [22608] LOG:  redo starts at 0/016FE6E0
+2026-12-16 16:46:42.419 GMT [22608] LOG:  invalid record length at 0/01730310: expected at least 24, got 0
+2026-12-16 16:46:42.419 GMT [22608] LOG:  redo done at 0/017302E8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-16 16:46:42.420 GMT [22609] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-16 16:46:42.423 GMT [22609] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 38 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.003 s; sync files=39, longest=0.001 s, average=0.001 s; distance=199 kB, estimate=199 kB; lsn=0/01730310, redo lsn=0/01730310
+2026-12-16 16:46:42.423 GMT [22576] LOG:  database system is ready to accept connections
+2026-12-16 16:46:42.511 GMT [22576] LOG:  received fast shutdown request
+2026-12-16 16:46:42.511 GMT [22576] LOG:  aborting any active transactions
+2026-12-16 16:46:42.512 GMT [22576] LOG:  background worker "logical replication launcher" (PID 22613) exited with exit code 1
+2026-12-16 16:46:42.512 GMT [22609] LOG:  shutting down
+2026-12-16 16:46:42.512 GMT [22609] LOG:  checkpoint starting: shutdown fast
+2026-12-16 16:46:42.513 GMT [22609] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=179 kB; lsn=0/01730398, redo lsn=0/01730398
+2026-12-16 16:46:42.517 GMT [22576] LOG:  database system is shut down

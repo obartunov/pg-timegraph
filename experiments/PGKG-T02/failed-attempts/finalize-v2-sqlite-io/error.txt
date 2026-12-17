@@ -1,0 +1,1 @@
+sqlite3.OperationalError: disk I/O error during prediction assessments after runtime/extraction commits. Partial append-only graph is preserved. Resume uses a SQLite backup on local storage and does not repeat preregistration.

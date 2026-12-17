@@ -1,0 +1,68 @@
+{
+  "build": {
+    "build_id": "0c9b34e38b9e11f0cd80dce47dc73d23c6e4b039",
+    "elf_type": "ET_DYN",
+    "machine": "EM_X86_64",
+    "sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+  },
+  "build_name": "mutant",
+  "errors": [
+    "RuntimeError: psql exited before D03_B_UPDATE_END: ERROR:  PGKG-D03 calibration requires a SeqScan EPQ plan\n",
+    "result parse: ValueError: second UPDATE markers are missing or ambiguous"
+  ],
+  "final_row": null,
+  "first_commit_sent_after_wait_guard": true,
+  "interval": {
+    "ended_at": "2026-12-16T10:10:54.859014Z",
+    "started_at": "2026-12-16T10:10:54.794791Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-d03-mutant-install/bin/postgres",
+    "exe_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+    "packaged_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+    "postmaster_pid": 39049
+  },
+  "result": null,
+  "run_id": "mutant-concurrent-invalidated",
+  "schema": "pgkg-d03-run-v1",
+  "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+  "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "trace": {
+    "agent_errors": [
+      {
+        "description": "script is destroyed",
+        "type": "unload-error"
+      }
+    ],
+    "backend_pid": 39062,
+    "entry_count": 1,
+    "frida_version": "17.31.1",
+    "leave_count": 0,
+    "observer": "Frida Interceptor entry/exit in the second updater backend only",
+    "raw_messages": {
+      "path": "frida-messages.json",
+      "sha256": "cfe78ceb6676aa88990fee090e8add2047a65f0ba7f9707c2504a0c00ed5e594"
+    },
+    "ready": true,
+    "target": "EvalPlanQual",
+    "target_rva": 4312550,
+    "whole_system_trace": false
+  },
+  "valid": false,
+  "validity_checks": {
+    "balanced_target_events": false,
+    "concurrency_guard": true,
+    "final_row_observed": false,
+    "first_updater_succeeded": true,
+    "frida_ready": true,
+    "loaded_binary_matches": true,
+    "no_agent_errors": false,
+    "no_collection_errors": false,
+    "second_updater_succeeded": false,
+    "setup_succeeded": true,
+    "update_result_parsed": false
+  },
+  "wait_guard": true,
+  "workload": "concurrent-invalidated"
+}

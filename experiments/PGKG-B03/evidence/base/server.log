@@ -1,0 +1,15 @@
+2026-12-16 06:06:17.583 GMT [24027] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 06:06:17.583 GMT [24027] LOG:  listening on Unix socket "/tmp/tg-b03-work/base-socket/.s.PGSQL.55433"
+2026-12-16 06:06:17.585 GMT [24032] LOG:  database system was shut down at 2026-12-16 06:06:17 GMT
+2026-12-16 06:06:17.587 GMT [24027] LOG:  database system is ready to accept connections
+2026-12-16 06:06:17.674 GMT [24036] NOTICE:  table "tg_b03_hot" does not exist, skipping
+2026-12-16 06:06:17.675 GMT [24036] NOTICE:  table "tg_b03_churn" does not exist, skipping
+2026-12-16 06:06:22.230 GMT [24030] LOG:  checkpoint starting: fast force wait
+2026-12-16 06:06:22.381 GMT [24030] LOG:  checkpoint complete: fast force wait: wrote 15597 buffers (95.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 16 recycled; write=0.125 s, sync=0.024 s, total=0.151 s; sync files=52, longest=0.023 s, average=0.001 s; distance=268396 kB, estimate=268396 kB; lsn=0/11D19980, redo lsn=0/11D19920
+2026-12-16 06:06:22.604 GMT [24027] LOG:  received fast shutdown request
+2026-12-16 06:06:22.605 GMT [24027] LOG:  aborting any active transactions
+2026-12-16 06:06:22.607 GMT [24027] LOG:  background worker "logical replication launcher" (PID 24034) exited with exit code 1
+2026-12-16 06:06:22.609 GMT [24030] LOG:  shutting down
+2026-12-16 06:06:22.609 GMT [24030] LOG:  checkpoint starting: shutdown fast
+2026-12-16 06:06:22.611 GMT [24030] LOG:  checkpoint complete: shutdown fast: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=1, longest=0.001 s, average=0.001 s; distance=6 kB, estimate=241557 kB; lsn=0/11D1B410, redo lsn=0/11D1B410
+2026-12-16 06:06:22.645 GMT [24027] LOG:  database system is shut down

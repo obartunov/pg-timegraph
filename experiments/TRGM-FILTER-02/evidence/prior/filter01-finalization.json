@@ -1,0 +1,73 @@
+{
+  "all_predictions_supported": false,
+  "assessments": {
+    "baseline-and-base-mode-preserve-known-results": "assessment:trgm-filter-01:baseline-and-base-mode-preserve-known-results:k2",
+    "boolean-alternative-is-a-valid-narrow-witness": "assessment:trgm-filter-01:boolean-alternative-is-a-valid-narrow-witness:k2",
+    "fallback-cost-is-complete-candidate-stream": "assessment:trgm-filter-01:fallback-cost-is-complete-candidate-stream:k2",
+    "fallback-repairs-covered-strategies-without-reindex": "assessment:trgm-filter-01:fallback-repairs-covered-strategies-without-reindex:k2",
+    "old-index-bytes-and-identity-are-unchanged": "assessment:trgm-filter-01:old-index-bytes-and-identity-are-unchanged:k2",
+    "safe-ascii-is-correct-and-selective": "assessment:trgm-filter-01:safe-ascii-is-correct-and-selective:k2",
+    "uncertified-syntax-falls-back": "assessment:trgm-filter-01:uncertified-syntax-falls-back:k2",
+    "unsupported-similarity-is-unchanged": "assessment:trgm-filter-01:unsupported-similarity-is-unchanged:k2"
+  },
+  "automatic_open_world_discovery": false,
+  "certificate_assessment": "assessment:trgm-filter-01:conservative-filter-certificate:k2",
+  "certificate_claim": "claim:trgm-filter-01:conservative-filter-certificate:v1",
+  "diagnostic_assessments": [
+    "assessment:trgm-filter-01:diagnostic:safe-actual:k2",
+    "assessment:trgm-filter-01:diagnostic:boolean-invalid:k2"
+  ],
+  "diagnostic_observation": "observation:trgm-filter-01:refutation-diagnostics",
+  "evaluation_valid": true,
+  "failed_attempts": 10,
+  "head": "a69614667874c17b80c34cddd4489a1e0b0024f4a25688ed15f8f95615bfb873",
+  "invalid_observations": {
+    "collect-v3": "observation:trgm-filter-01:invalid:collect-v3",
+    "collect-v5": "observation:trgm-filter-01:invalid:collect-v5",
+    "collect-v6": "observation:trgm-filter-01:invalid:collect-v6",
+    "collect-v7": "observation:trgm-filter-01:invalid:collect-v7"
+  },
+  "knowledge": "knowledge:trgm-filter-01:k2",
+  "observation": "observation:trgm-filter-01:old-index:v8",
+  "previous_knowledge": "knowledge:trgm-filter-01:k1",
+  "refuted_predictions": 2,
+  "schema": "trgm-filter-01-finalization-v1",
+  "store_summary": {
+    "commits": 27,
+    "object_kinds": {
+      "Assessment": 12,
+      "BuildArtifact": 2,
+      "ChangeSet": 1,
+      "ClaimVersion": 12,
+      "EvaluatorRevision": 3,
+      "Evidence": 124,
+      "Excitation": 7,
+      "FailedAttempt": 10,
+      "HarnessRevision": 7,
+      "KnowledgeVersion": 2,
+      "Observation": 6,
+      "ObserverRevision": 1,
+      "ProofCertificate": 1,
+      "SourceRevision": 1,
+      "StateEstimate": 1,
+      "StructuralModel": 1
+    },
+    "objects": 191,
+    "relation_kinds": {
+      "affects": 1,
+      "applies_to": 10,
+      "assesses": 12,
+      "built_from": 2,
+      "contains": 12,
+      "depends_on": 16,
+      "derived_from": 51,
+      "generated_by": 6,
+      "models": 1,
+      "supersedes": 1,
+      "supported_by": 17,
+      "uses": 11
+    },
+    "relations": 140
+  },
+  "supported_predictions": 6
+}

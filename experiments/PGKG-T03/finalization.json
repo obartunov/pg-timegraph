@@ -1,0 +1,61 @@
+{
+  "all_predictions_supported": true,
+  "assessments": {
+    "composite-keys-remain-distinct": "assessment:pgkg-t03:composite-keys-remain-distinct:k2",
+    "exact-trgm-does-not-activate-lossy-precheck": "assessment:pgkg-t03:exact-trgm-does-not-activate-lossy-precheck:k2",
+    "frozen-extractor-transfers-and-finds-wrapper-context": "assessment:pgkg-t03:frozen-extractor-transfers-and-finds-wrapper-context:k2",
+    "lossy-precheck-is-page-context": "assessment:pgkg-t03:lossy-precheck-is-page-context:k2",
+    "main-shim-tri-preserves-two-level-evidence": "assessment:pgkg-t03:main-shim-tri-preserves-two-level-evidence:k2",
+    "pending-direct-bool-context": "assessment:pgkg-t03:pending-direct-bool-context:k2",
+    "pending-shim-bool-maybe": "assessment:pgkg-t03:pending-shim-bool-maybe:k2"
+  },
+  "automatic_open_world_discovery": false,
+  "evaluation_valid": true,
+  "extraction_observation": "observation:pgkg-t03:frozen-extraction",
+  "failed_attempts": 4,
+  "head": "bcfb11be21bbf8aef16369e10412e92eec372a2804e6169dcecb72dd71bc2602",
+  "invalid_observation": "observation:pgkg-t03:invalid-observer:v1",
+  "knowledge": "knowledge:pgkg-t03:k2",
+  "known_claim": "claim:pgkg-t03:transfer:callback-context:v1",
+  "known_obligation": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+  "new_obligation": "obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1",
+  "observation": "observation:pgkg-t03:gin-contexts:v2",
+  "observer_revision": "observer-revision:pgkg-t03:return-byte:v2",
+  "packaging_repair": "packaging-repair:pgkg-t03:preregistration-index:v1",
+  "previous_knowledge": "knowledge:pgkg-t03:k1",
+  "schema": "pgkg-t03-finalization-v1",
+  "store_summary": {
+    "commits": 20,
+    "object_kinds": {
+      "Assessment": 10,
+      "BuildArtifact": 1,
+      "ClaimVersion": 10,
+      "Evidence": 70,
+      "Excitation": 8,
+      "KnowledgeVersion": 2,
+      "ObligationCandidate": 2,
+      "Observation": 3,
+      "ObserverRevision": 1,
+      "PackagingRepair": 1,
+      "SourceRevision": 1,
+      "StateEstimate": 1,
+      "StructuralModel": 1
+    },
+    "objects": 111,
+    "relation_kinds": {
+      "applies_to": 12,
+      "assesses": 10,
+      "built_from": 1,
+      "contains": 10,
+      "depends_on": 9,
+      "derived_from": 26,
+      "generated_by": 3,
+      "models": 1,
+      "supersedes": 1,
+      "supported_by": 14,
+      "uses": 41
+    },
+    "relations": 128
+  },
+  "wrapper_claim": "claim:pgkg-t03:extracted:shim-context:v1"
+}

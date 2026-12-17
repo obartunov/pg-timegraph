@@ -1,0 +1,2198 @@
+{
+  "build": {
+    "binary": {
+      "build_id": "44bf481f32bc781f9357984412f9e174a0edeeae",
+      "elf_type": "ET_DYN",
+      "path": "build/postgres",
+      "pie": true,
+      "sha256": "bdc60fc0c37aa0e4b77c402a143f246deb7a4d881eb393855b17f7ae7e28c227",
+      "stripped": false
+    },
+    "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+    "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "configure": [
+      "--prefix=/tmp/tg-pg-install",
+      "--without-readline",
+      "--without-zlib",
+      "--without-icu",
+      "--enable-debug",
+      "--enable-cassert"
+    ],
+    "machine": "x86_64",
+    "note": "The exact loaded executable and both byte-identical target objects are included. CFG generation did not change the target object bytes.",
+    "objdump": "GNU objdump (GNU Binutils for Debian) 2.40",
+    "object_rebuild_byte_identical": true,
+    "rebuilt_object": {
+      "additional_cflags": "-fdump-tree-cfg",
+      "path": "build/gindatapage-rebuilt.o",
+      "sha256": "61417993a2e3e94626700aeab3813cef32b67f7dd6bad6a5a08d8bb8e0748952"
+    },
+    "schema": "pgkg-b02-build-v1",
+    "static_evidence": {
+      "cfg": "static/gindatapage-rebuilt.c.015t.cfg",
+      "disassembly": "static/computeLeafRecompressWALData.disassembly.txt"
+    },
+    "target": {
+      "name": "computeLeafRecompressWALData",
+      "rva": 1162390,
+      "size": 717
+    },
+    "target_object": {
+      "path": "build/gindatapage.o",
+      "sha256": "61417993a2e3e94626700aeab3813cef32b67f7dd6bad6a5a08d8bb8e0748952"
+    },
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "caller_contexts": [
+    {
+      "caller": "dataBeginPlaceToPageLeaf",
+      "guard": "if (RelationNeedsWAL(btree->index) && !btree->isBuild)",
+      "line": 600,
+      "statement": "computeLeafRecompressWALData(leaf);",
+      "status": "static-source-context"
+    },
+    {
+      "caller": "ginVacuumPostingTreeLeaf",
+      "guard": "if (RelationNeedsWAL(indexrel))",
+      "line": 842,
+      "statement": "computeLeafRecompressWALData(leaf);",
+      "status": "static-source-context"
+    }
+  ],
+  "candidates": [
+    {
+      "assignment": {
+        "block": 3,
+        "constant_names": [],
+        "expression": "iter.end",
+        "statement": "_4 = iter.end;"
+      },
+      "guards": [
+        {
+          "block": 2,
+          "expression": "_3 != 0B",
+          "false_target": 4,
+          "left": "_3",
+          "left_expansion": "((iter.end)->next)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "0B",
+          "right_expansion": "0B",
+          "true_target": 3
+        }
+      ],
+      "id": "guarded-assignment:2-3:_4:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        2,
+        3
+      ],
+      "variable": "_4"
+    },
+    {
+      "assignment": {
+        "block": 6,
+        "constant_names": [],
+        "expression": "iter.cur",
+        "statement": "seginfo = iter.cur;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-6:seginfo:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        6
+      ],
+      "variable": "seginfo"
+    },
+    {
+      "assignment": {
+        "block": 6,
+        "constant_names": [],
+        "expression": "seginfo->action",
+        "statement": "_5 = seginfo->action;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-6:_5:1",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        6
+      ],
+      "variable": "_5"
+    },
+    {
+      "assignment": {
+        "block": 7,
+        "constant_names": [],
+        "expression": "nmodified + 1",
+        "statement": "nmodified = nmodified + 1;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        },
+        {
+          "block": 6,
+          "expression": "_5 != 0",
+          "false_target": 8,
+          "left": "_5",
+          "left_expansion": "(seginfo->action)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 7
+        }
+      ],
+      "id": "guarded-assignment:9-6-7:nmodified:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        6,
+        7
+      ],
+      "variable": "nmodified"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "nmodified * 2",
+        "statement": "_10 = nmodified * 2;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_10:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_10"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "(long unsigned int) _10",
+        "statement": "_11 = (long unsigned int) _10;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_11:1",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_11"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "_11 + 8194",
+        "statement": "_12 = _11 + 8194;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_12:2",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_12"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "palloc (_12)",
+        "statement": "walbufbegin = palloc (_12);"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:walbufbegin:3",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "walbufbegin"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "walbufbegin",
+        "statement": "walbufend = walbufbegin;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:walbufend:4",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "walbufend"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "walbufend",
+        "statement": "recompress_xlog = walbufend;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:recompress_xlog:5",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "recompress_xlog"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "walbufend + 2",
+        "statement": "walbufend = walbufend + 2;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:walbufend:6",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "walbufend"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "(short unsigned int) nmodified",
+        "statement": "_13 = (short unsigned int) nmodified;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_13:7",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_13"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [
+          "GIN_SEGMENT_UNMODIFIED"
+        ],
+        "expression": "0",
+        "statement": "segno = 0;"
+      },
+      "guards": [
+        {
+          "assigned_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:segno:9",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "segno"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "&leaf->segments.head",
+        "statement": "_14 = &leaf->segments.head;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_14:10",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_14"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "iter.end",
+        "statement": "_15 = iter.end;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_15:12",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_15"
+    },
+    {
+      "assignment": {
+        "block": 10,
+        "constant_names": [],
+        "expression": "_15->next",
+        "statement": "_16 = _15->next;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        }
+      ],
+      "id": "guarded-assignment:9-10:_16:13",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10
+      ],
+      "variable": "_16"
+    },
+    {
+      "assignment": {
+        "block": 11,
+        "constant_names": [],
+        "expression": "iter.end",
+        "statement": "_17 = iter.end;"
+      },
+      "guards": [
+        {
+          "block": 9,
+          "expression": "_8 != _9",
+          "false_target": 10,
+          "left": "_8",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_9",
+          "right_expansion": "(iter.end)",
+          "true_target": 6
+        },
+        {
+          "block": 10,
+          "expression": "_16 != 0B",
+          "false_target": 12,
+          "left": "_16",
+          "left_expansion": "((iter.end)->next)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "0B",
+          "right_expansion": "0B",
+          "true_target": 11
+        }
+      ],
+      "id": "guarded-assignment:9-10-11:_17:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        9,
+        10,
+        11
+      ],
+      "variable": "_17"
+    },
+    {
+      "assignment": {
+        "block": 14,
+        "constant_names": [],
+        "expression": "iter.cur",
+        "statement": "seginfo = iter.cur;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-14:seginfo:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14
+      ],
+      "variable": "seginfo"
+    },
+    {
+      "assignment": {
+        "block": 14,
+        "constant_names": [
+          "GIN_SEGMENT_UNMODIFIED"
+        ],
+        "expression": "0",
+        "statement": "segsize = 0;"
+      },
+      "guards": [
+        {
+          "assigned_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-14:segsize:1",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14
+      ],
+      "variable": "segsize"
+    },
+    {
+      "assignment": {
+        "block": 14,
+        "constant_names": [],
+        "expression": "seginfo->action",
+        "statement": "_18 = seginfo->action;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-14:_18:2",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14
+      ],
+      "variable": "_18"
+    },
+    {
+      "assignment": {
+        "block": 14,
+        "constant_names": [],
+        "expression": "(uint8) _18",
+        "statement": "action = (uint8) _18;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-14:action:3",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14
+      ],
+      "variable": "action"
+    },
+    {
+      "assignment": {
+        "block": 15,
+        "constant_names": [],
+        "expression": "segno + 1",
+        "statement": "segno = segno + 1;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        }
+      ],
+      "id": "guarded-assignment:31-14-15:segno:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        15
+      ],
+      "variable": "segno"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "seginfo->seg",
+        "statement": "_19 = seginfo->seg;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:_19:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "_19"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "_19->nbytes",
+        "statement": "_20 = _19->nbytes;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:_20:1",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "_20"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "(unsigned int) _20",
+        "statement": "_21 = (unsigned int) _20;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:_21:2",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "_21"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "_21 + 1",
+        "statement": "_22 = _21 + 1;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:_22:3",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "_22"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "_22 & 4294967294",
+        "statement": "_23 = _22 & 4294967294;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:_23:4",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "_23"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "_23 + 8",
+        "statement": "_24 = _23 + 8;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:_24:5",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "_24"
+    },
+    {
+      "assignment": {
+        "block": 17,
+        "constant_names": [],
+        "expression": "(int) _24",
+        "statement": "segsize = (int) _24;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        },
+        {
+          "block": 14,
+          "expression": "action == 0",
+          "false_target": 16,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": false,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 15
+        },
+        {
+          "block": 16,
+          "expression": "action != 1",
+          "false_target": 18,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "1",
+          "right_constant_names": [
+            "GIN_SEGMENT_DELETE"
+          ],
+          "right_expansion": "1",
+          "true_target": 17
+        }
+      ],
+      "id": "guarded-assignment:31-14-16-17:segsize:6",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        14,
+        16,
+        17
+      ],
+      "variable": "segsize"
+    },
+    {
+      "assignment": {
+        "block": 19,
+        "constant_names": [],
+        "expression": "seginfo->nmodifieditems",
+        "statement": "_25 = seginfo->nmodifieditems;"
+      },
+      "guards": [
+        {
+          "block": 18,
+          "expression": "action == 4",
+          "false_target": 21,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "4",
+          "right_constant_names": [
+            "GIN_SEGMENT_ADDITEMS"
+          ],
+          "right_expansion": "4",
+          "true_target": 19
+        }
+      ],
+      "id": "guarded-assignment:18-19:_25:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        18,
+        19
+      ],
+      "variable": "_25"
+    },
+    {
+      "assignment": {
+        "block": 19,
+        "constant_names": [],
+        "expression": "(long unsigned int) _25",
+        "statement": "_26 = (long unsigned int) _25;"
+      },
+      "guards": [
+        {
+          "block": 18,
+          "expression": "action == 4",
+          "false_target": 21,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "4",
+          "right_constant_names": [
+            "GIN_SEGMENT_ADDITEMS"
+          ],
+          "right_expansion": "4",
+          "true_target": 19
+        }
+      ],
+      "id": "guarded-assignment:18-19:_26:1",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        18,
+        19
+      ],
+      "variable": "_26"
+    },
+    {
+      "assignment": {
+        "block": 19,
+        "constant_names": [],
+        "expression": "_26 * 6",
+        "statement": "_27 = _26 * 6;"
+      },
+      "guards": [
+        {
+          "block": 18,
+          "expression": "action == 4",
+          "false_target": 21,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "4",
+          "right_constant_names": [
+            "GIN_SEGMENT_ADDITEMS"
+          ],
+          "right_expansion": "4",
+          "true_target": 19
+        }
+      ],
+      "id": "guarded-assignment:18-19:_27:2",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        18,
+        19
+      ],
+      "variable": "_27"
+    },
+    {
+      "assignment": {
+        "block": 19,
+        "constant_names": [],
+        "expression": "(long unsigned int) segsize",
+        "statement": "_28 = (long unsigned int) segsize;"
+      },
+      "guards": [
+        {
+          "block": 18,
+          "expression": "action == 4",
+          "false_target": 21,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "4",
+          "right_constant_names": [
+            "GIN_SEGMENT_ADDITEMS"
+          ],
+          "right_expansion": "4",
+          "true_target": 19
+        }
+      ],
+      "id": "guarded-assignment:18-19:_28:3",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        18,
+        19
+      ],
+      "variable": "_28"
+    },
+    {
+      "assignment": {
+        "block": 20,
+        "constant_names": [
+          "GIN_SEGMENT_REPLACE"
+        ],
+        "expression": "3",
+        "statement": "action = 3;"
+      },
+      "guards": [
+        {
+          "assigned_constant_names": [
+            "GIN_SEGMENT_REPLACE"
+          ],
+          "block": 18,
+          "expression": "action == 4",
+          "false_target": 21,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "4",
+          "right_constant_names": [
+            "GIN_SEGMENT_ADDITEMS"
+          ],
+          "right_expansion": "4",
+          "true_target": 19
+        },
+        {
+          "assigned_constant_names": [
+            "GIN_SEGMENT_REPLACE"
+          ],
+          "block": 19,
+          "expression": "_27 > _28",
+          "false_target": 21,
+          "left": "_27",
+          "left_expansion": "(((long unsigned int) (seginfo->nmodifieditems)) * 6)",
+          "operator": ">",
+          "required_outcome": true,
+          "right": "_28",
+          "right_expansion": "((long unsigned int) segsize)",
+          "true_target": 20
+        }
+      ],
+      "id": "guarded-assignment:18-19-20:action:0",
+      "kind": "local-guarded-assignment",
+      "machine": {
+        "comparison": {
+          "block_start_rva": 1162688,
+          "mnemonic": "cmp",
+          "operands": "%rdx,%rax",
+          "rva": 1162719,
+          "source_line": 926,
+          "source_text": "if (action == GIN_SEGMENT_ADDITEMS &&"
+        },
+        "effect": {
+          "block_start_rva": 1162724,
+          "mnemonic": "movb",
+          "operands": "$0x3,-0x1d(%rbp)",
+          "rva": 1162724,
+          "source_line": 929,
+          "source_text": "action = GIN_SEGMENT_REPLACE;"
+        },
+        "guard": {
+          "block_start_rva": 1162655,
+          "mnemonic": "cmpb",
+          "operands": "$0x4,-0x1d(%rbp)",
+          "rva": 1162682,
+          "source_line": 926,
+          "source_text": "if (action == GIN_SEGMENT_ADDITEMS &&"
+        }
+      },
+      "machine_path_rvas": [
+        1162655,
+        1162688,
+        1162724
+      ],
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "source_lines": {
+        "comparison": 926,
+        "effect": 929,
+        "guard": 926
+      },
+      "status": "structural-candidate",
+      "structural_path": [
+        18,
+        19,
+        20
+      ],
+      "variable": "action"
+    },
+    {
+      "assignment": {
+        "block": 26,
+        "constant_names": [],
+        "expression": "(int) action",
+        "statement": "_49 = (int) action;"
+      },
+      "guards": [
+        {
+          "block": 25,
+          "expression": "_48 != 0",
+          "false_target": 27,
+          "left": "_48",
+          "left_expansion": "(errstart_cold (21, 0B))",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "0",
+          "right_constant_names": [
+            "GIN_SEGMENT_UNMODIFIED"
+          ],
+          "right_expansion": "0",
+          "true_target": 26
+        }
+      ],
+      "id": "guarded-assignment:25-26:_49:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        25,
+        26
+      ],
+      "variable": "_49"
+    },
+    {
+      "assignment": {
+        "block": 29,
+        "constant_names": [],
+        "expression": "segno + 1",
+        "statement": "segno = segno + 1;"
+      },
+      "guards": [
+        {
+          "block": 28,
+          "expression": "action != 2",
+          "false_target": 30,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "!=",
+          "required_outcome": true,
+          "right": "2",
+          "right_constant_names": [
+            "GIN_SEGMENT_INSERT"
+          ],
+          "right_expansion": "2",
+          "true_target": 29
+        }
+      ],
+      "id": "guarded-assignment:28-29:segno:0",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        28,
+        29
+      ],
+      "variable": "segno"
+    },
+    {
+      "assignment": {
+        "block": 32,
+        "constant_names": [],
+        "expression": "walbufend - walbufbegin",
+        "statement": "_55 = walbufend - walbufbegin;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-32:_55:1",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        32
+      ],
+      "variable": "_55"
+    },
+    {
+      "assignment": {
+        "block": 32,
+        "constant_names": [],
+        "expression": "(int) _55",
+        "statement": "_56 = (int) _55;"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-32:_56:2",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        32
+      ],
+      "variable": "_56"
+    },
+    {
+      "assignment": {
+        "block": 32,
+        "constant_names": [],
+        "expression": "{CLOBBER(eol)}",
+        "statement": "iter = {CLOBBER(eol)};"
+      },
+      "guards": [
+        {
+          "block": 31,
+          "expression": "_53 != _54",
+          "false_target": 32,
+          "left": "_53",
+          "left_expansion": "(iter.cur)",
+          "operator": "!=",
+          "required_outcome": false,
+          "right": "_54",
+          "right_expansion": "(iter.end)",
+          "true_target": 14
+        }
+      ],
+      "id": "guarded-assignment:31-32:iter:4",
+      "kind": "local-guarded-assignment",
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "status": "structural-candidate",
+      "structural_path": [
+        31,
+        32
+      ],
+      "variable": "iter"
+    }
+  ],
+  "cfg": {
+    "blocks": [
+      {
+        "id": 2,
+        "statements": [
+          "nmodified = 0;",
+          "_1 = &leaf->segments.head;",
+          "iter.end = _1;",
+          "_2 = iter.end;",
+          "_3 = _2->next;",
+          "if (_3 != 0B)",
+          "goto <bb 3>; [INV]",
+          "else",
+          "goto <bb 4>; [INV]"
+        ],
+        "successors": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": 3,
+        "statements": [
+          "_4 = iter.end;",
+          "iftmp.39 = _4->next;",
+          "goto <bb 5>; [INV]"
+        ],
+        "successors": [
+          5
+        ]
+      },
+      {
+        "id": 4,
+        "statements": [
+          "iftmp.39 = iter.end;"
+        ],
+        "successors": [
+          5
+        ]
+      },
+      {
+        "id": 5,
+        "statements": [
+          "iter.cur = iftmp.39;",
+          "goto <bb 9>; [INV]"
+        ],
+        "successors": [
+          9
+        ]
+      },
+      {
+        "id": 6,
+        "statements": [
+          "seginfo = iter.cur;",
+          "_5 = seginfo->action;",
+          "if (_5 != 0)",
+          "goto <bb 7>; [INV]",
+          "else",
+          "goto <bb 8>; [INV]"
+        ],
+        "successors": [
+          7,
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "statements": [
+          "nmodified = nmodified + 1;"
+        ],
+        "successors": [
+          8
+        ]
+      },
+      {
+        "id": 8,
+        "statements": [
+          "_6 = iter.cur;",
+          "_7 = _6->next;",
+          "iter.cur = _7;"
+        ],
+        "successors": [
+          9
+        ]
+      },
+      {
+        "id": 9,
+        "statements": [
+          "_8 = iter.cur;",
+          "_9 = iter.end;",
+          "if (_8 != _9)",
+          "goto <bb 6>; [INV]",
+          "else",
+          "goto <bb 10>; [INV]"
+        ],
+        "successors": [
+          6,
+          10
+        ]
+      },
+      {
+        "id": 10,
+        "statements": [
+          "_10 = nmodified * 2;",
+          "_11 = (long unsigned int) _10;",
+          "_12 = _11 + 8194;",
+          "walbufbegin = palloc (_12);",
+          "walbufend = walbufbegin;",
+          "recompress_xlog = walbufend;",
+          "walbufend = walbufend + 2;",
+          "_13 = (short unsigned int) nmodified;",
+          "recompress_xlog->nactions = _13;",
+          "segno = 0;",
+          "_14 = &leaf->segments.head;",
+          "iter.end = _14;",
+          "_15 = iter.end;",
+          "_16 = _15->next;",
+          "if (_16 != 0B)",
+          "goto <bb 11>; [INV]",
+          "else",
+          "goto <bb 12>; [INV]"
+        ],
+        "successors": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "statements": [
+          "_17 = iter.end;",
+          "iftmp.40 = _17->next;",
+          "goto <bb 13>; [INV]"
+        ],
+        "successors": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "statements": [
+          "iftmp.40 = iter.end;"
+        ],
+        "successors": [
+          13
+        ]
+      },
+      {
+        "id": 13,
+        "statements": [
+          "iter.cur = iftmp.40;",
+          "goto <bb 31>; [INV]"
+        ],
+        "successors": [
+          31
+        ]
+      },
+      {
+        "id": 14,
+        "statements": [
+          "seginfo = iter.cur;",
+          "segsize = 0;",
+          "_18 = seginfo->action;",
+          "action = (uint8) _18;",
+          "if (action == 0)",
+          "goto <bb 15>; [INV]",
+          "else",
+          "goto <bb 16>; [INV]"
+        ],
+        "successors": [
+          15,
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "statements": [
+          "segno = segno + 1;",
+          "// predicted unlikely by continue predictor.",
+          "goto <bb 30>; [INV]"
+        ],
+        "successors": [
+          30
+        ]
+      },
+      {
+        "id": 16,
+        "statements": [
+          "if (action != 1)",
+          "goto <bb 17>; [INV]",
+          "else",
+          "goto <bb 18>; [INV]"
+        ],
+        "successors": [
+          17,
+          18
+        ]
+      },
+      {
+        "id": 17,
+        "statements": [
+          "_19 = seginfo->seg;",
+          "_20 = _19->nbytes;",
+          "_21 = (unsigned int) _20;",
+          "_22 = _21 + 1;",
+          "_23 = _22 & 4294967294;",
+          "_24 = _23 + 8;",
+          "segsize = (int) _24;"
+        ],
+        "successors": [
+          18
+        ]
+      },
+      {
+        "id": 18,
+        "statements": [
+          "if (action == 4)",
+          "goto <bb 19>; [INV]",
+          "else",
+          "goto <bb 21>; [INV]"
+        ],
+        "successors": [
+          19,
+          21
+        ]
+      },
+      {
+        "id": 19,
+        "statements": [
+          "_25 = seginfo->nmodifieditems;",
+          "_26 = (long unsigned int) _25;",
+          "_27 = _26 * 6;",
+          "_28 = (long unsigned int) segsize;",
+          "if (_27 > _28)",
+          "goto <bb 20>; [INV]",
+          "else",
+          "goto <bb 21>; [INV]"
+        ],
+        "successors": [
+          20,
+          21
+        ]
+      },
+      {
+        "id": 20,
+        "statements": [
+          "action = 3;"
+        ],
+        "successors": [
+          21
+        ]
+      },
+      {
+        "id": 21,
+        "statements": [
+          "walbufend.41_29 = walbufend;",
+          "walbufend = walbufend.41_29 + 1;",
+          "_30 = (unsigned char) segno;",
+          "MEM[(uint8 *)walbufend.41_29] = _30;",
+          "walbufend.42_31 = walbufend;",
+          "walbufend = walbufend.42_31 + 1;",
+          "action.43_32 = (char) action;",
+          "*walbufend.42_31 = action.43_32;",
+          "_33 = (int) action;",
+          "switch (_33) <default: <L24> [INV], case 1: <L20> [INV], case 2 ... 3: <L22> [INV], case 4: <L21> [INV]>"
+        ],
+        "successors": [
+          25,
+          22,
+          24,
+          23
+        ]
+      },
+      {
+        "id": 22,
+        "statements": [
+          "<L20>:",
+          "datalen = 0;",
+          "goto <bb 28>; [INV]"
+        ],
+        "successors": [
+          28
+        ]
+      },
+      {
+        "id": 23,
+        "statements": [
+          "<L21>:",
+          "_34 = seginfo->nmodifieditems;",
+          "_35 = (unsigned int) _34;",
+          "_36 = _35 * 6;",
+          "datalen = (int) _36;",
+          "_37 = &seginfo->nmodifieditems;",
+          "D.17590 = MEM <unsigned short> [(char * {ref-all})_37];",
+          "MEM <unsigned short> [(char * {ref-all})walbufend] = D.17590;",
+          "_38 = (long unsigned int) datalen;",
+          "_39 = seginfo->modifieditems;",
+          "_40 = walbufend + 2;",
+          "memcpy (_40, _39, _38);",
+          "datalen.44_41 = (unsigned int) datalen;",
+          "_42 = datalen.44_41 + 2;",
+          "datalen = (int) _42;",
+          "goto <bb 28>; [INV]"
+        ],
+        "successors": [
+          28
+        ]
+      },
+      {
+        "id": 24,
+        "statements": [
+          "<L22>:",
+          "segsize.45_43 = (unsigned int) segsize;",
+          "_44 = segsize.45_43 + 1;",
+          "_45 = (int) _44;",
+          "datalen = _45 & -2;",
+          "_46 = (long unsigned int) segsize;",
+          "_47 = seginfo->seg;",
+          "memcpy (walbufend, _47, _46);",
+          "goto <bb 28>; [INV]"
+        ],
+        "successors": [
+          28
+        ]
+      },
+      {
+        "id": 25,
+        "statements": [
+          "<L24>:",
+          "_48 = errstart_cold (21, 0B);",
+          "if (_48 != 0)",
+          "goto <bb 26>; [INV]",
+          "else",
+          "goto <bb 27>; [INV]"
+        ],
+        "successors": [
+          26,
+          27
+        ]
+      },
+      {
+        "id": 26,
+        "statements": [
+          "_49 = (int) action;",
+          "errmsg_internal (\"unexpected GIN leaf action %d\", _49);",
+          "errfinish (\"/tmp/postgres-master/src/backend/access/gin/gindatapage.c\", 955, &__func__);"
+        ],
+        "successors": [
+          27
+        ]
+      },
+      {
+        "id": 27,
+        "statements": [
+          "abort ();"
+        ],
+        "successors": []
+      },
+      {
+        "id": 28,
+        "statements": [
+          "_50 = (sizetype) datalen;",
+          "walbufend = walbufend + _50;",
+          "if (action != 2)",
+          "goto <bb 29>; [INV]",
+          "else",
+          "goto <bb 30>; [INV]"
+        ],
+        "successors": [
+          29,
+          30
+        ]
+      },
+      {
+        "id": 29,
+        "statements": [
+          "segno = segno + 1;"
+        ],
+        "successors": [
+          30
+        ]
+      },
+      {
+        "id": 30,
+        "statements": [
+          "_51 = iter.cur;",
+          "_52 = _51->next;",
+          "iter.cur = _52;"
+        ],
+        "successors": [
+          31
+        ]
+      },
+      {
+        "id": 31,
+        "statements": [
+          "_53 = iter.cur;",
+          "_54 = iter.end;",
+          "if (_53 != _54)",
+          "goto <bb 14>; [INV]",
+          "else",
+          "goto <bb 32>; [INV]"
+        ],
+        "successors": [
+          14,
+          32
+        ]
+      },
+      {
+        "id": 32,
+        "statements": [
+          "leaf->walinfo = walbufbegin;",
+          "_55 = walbufend - walbufbegin;",
+          "_56 = (int) _55;",
+          "leaf->walinfolen = _56;",
+          "iter = {CLOBBER(eol)};",
+          "return;",
+          "}"
+        ],
+        "successors": []
+      }
+    ],
+    "conditions": [
+      {
+        "block": 2,
+        "expression": "_3 != 0B",
+        "false_target": 4,
+        "left": "_3",
+        "operator": "!=",
+        "right": "0B",
+        "true_target": 3
+      },
+      {
+        "block": 6,
+        "expression": "_5 != 0",
+        "false_target": 8,
+        "left": "_5",
+        "operator": "!=",
+        "right": "0",
+        "true_target": 7
+      },
+      {
+        "block": 9,
+        "expression": "_8 != _9",
+        "false_target": 10,
+        "left": "_8",
+        "operator": "!=",
+        "right": "_9",
+        "true_target": 6
+      },
+      {
+        "block": 10,
+        "expression": "_16 != 0B",
+        "false_target": 12,
+        "left": "_16",
+        "operator": "!=",
+        "right": "0B",
+        "true_target": 11
+      },
+      {
+        "block": 14,
+        "expression": "action == 0",
+        "false_target": 16,
+        "left": "action",
+        "operator": "==",
+        "right": "0",
+        "true_target": 15
+      },
+      {
+        "block": 16,
+        "expression": "action != 1",
+        "false_target": 18,
+        "left": "action",
+        "operator": "!=",
+        "right": "1",
+        "true_target": 17
+      },
+      {
+        "block": 18,
+        "expression": "action == 4",
+        "false_target": 21,
+        "left": "action",
+        "operator": "==",
+        "right": "4",
+        "true_target": 19
+      },
+      {
+        "block": 19,
+        "expression": "_27 > _28",
+        "false_target": 21,
+        "left": "_27",
+        "operator": ">",
+        "right": "_28",
+        "true_target": 20
+      },
+      {
+        "block": 25,
+        "expression": "_48 != 0",
+        "false_target": 27,
+        "left": "_48",
+        "operator": "!=",
+        "right": "0",
+        "true_target": 26
+      },
+      {
+        "block": 28,
+        "expression": "action != 2",
+        "false_target": 30,
+        "left": "action",
+        "operator": "!=",
+        "right": "2",
+        "true_target": 29
+      },
+      {
+        "block": 31,
+        "expression": "_53 != _54",
+        "false_target": 32,
+        "left": "_53",
+        "operator": "!=",
+        "right": "_54",
+        "true_target": 14
+      }
+    ],
+    "edge_count": 43
+  },
+  "constants": {
+    "GIN_SEGMENT_ADDITEMS": 4,
+    "GIN_SEGMENT_DELETE": 1,
+    "GIN_SEGMENT_INSERT": 2,
+    "GIN_SEGMENT_REPLACE": 3,
+    "GIN_SEGMENT_UNMODIFIED": 0
+  },
+  "limitations": [
+    "Target function selection is manual; candidate enumeration is local to that function.",
+    "This is not open-world obligation discovery.",
+    "A structural CFG path is not proof of feasibility or execution.",
+    "Enum names are recovered by numeric value from the packaged GIN header.",
+    "Machine blocks are derived from exact-build disassembly and DWARF, independently of Frida traces."
+  ],
+  "machine_instruction_count": 201,
+  "schema": "pgkg-b02-static-v1",
+  "source": {
+    "author": "Heikki Linnakangas",
+    "branch": "master",
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "committed_at": "2026-12-15T17:30:25+02:00",
+    "constants_sha256": "f0756c3d5318cdfbe0b2295713a4f163111490d8192460949470956b91cebe08",
+    "files": {
+      "constants": "source/ginxlog.h",
+      "relation_wal": "source/rel.h",
+      "target": "source/gindatapage.c",
+      "xlog": "source/xlog.h"
+    },
+    "relation_wal_sha256": "dd770e0990ec9c93d05694b67210b055474c24a84f1560cf6d04d89f87a77f47",
+    "repository": "https://github.com/postgres/postgres.git",
+    "schema": "pgkg-b02-source-revision-v1",
+    "scope": "Selected files are packaged for offline verification; this is not a full PostgreSQL source tree.",
+    "source_tree_clean_at_build": true,
+    "subject": "basebackup: Retry short reads gracefully",
+    "target_sha256": "37a0c23b609c0a20bf9173f039beb91bc75fd4b55a3aedd862a51553df17b2b6",
+    "tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+    "xlog_sha256": "7fa3d74d11ce8cc350ba189380f8da5f285cc3a7ad3b7730acbdbd6da238529f"
+  },
+  "wal_prerequisite_macros": {
+    "RelationIsPermanent": "#define RelationIsPermanent(relation) \\\n\t((relation)->rd_rel->relpersistence == RELPERSISTENCE_PERMANENT)",
+    "RelationNeedsWAL": "#define RelationNeedsWAL(relation)\t\t\t\t\t\t\t\t\t\t\\\n\t(RelationIsPermanent(relation) && (XLogIsNeeded() ||\t\t\t\t\\\n\t  (relation->rd_createSubid == InvalidSubTransactionId &&\t\t\t\\\n\t   relation->rd_firstRelfilelocatorSubid == InvalidSubTransactionId)))",
+    "XLogIsNeeded": "#define XLogIsNeeded() (wal_level >= WAL_LEVEL_REPLICA)"
+  }
+}

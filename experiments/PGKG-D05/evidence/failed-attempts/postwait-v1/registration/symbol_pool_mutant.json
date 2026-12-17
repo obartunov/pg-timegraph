@@ -1,0 +1,1583 @@
+{
+  "binary": "postgres",
+  "build_id": "dd30f0b94ea67c8528e75e62841ef9015ff1df90",
+  "limitations": [
+    "Availability in the ELF symbol table does not establish activation or necessity.",
+    "Aliases sharing one RVA are observed at one address.",
+    "The pool is broad but not whole-system or whole-executor coverage."
+  ],
+  "named_function_count": 11,
+  "schema": "pgkg-d05-symbol-pool-v1",
+  "selection": "all available _bt_* functions plus a registered generic executor/index/locking set",
+  "target_count": 196,
+  "targets": [
+    {
+      "aliases": [
+        "heap_insert"
+      ],
+      "name": "heap_insert",
+      "rva": 1427579,
+      "size": 1590
+    },
+    {
+      "aliases": [
+        "index_insert"
+      ],
+      "name": "index_insert",
+      "rva": 1610358,
+      "size": 464
+    },
+    {
+      "aliases": [
+        "_bt_dedup_pass"
+      ],
+      "name": "_bt_dedup_pass",
+      "rva": 1625524,
+      "size": 1541
+    },
+    {
+      "aliases": [
+        "_bt_bottomupdel_pass"
+      ],
+      "name": "_bt_bottomupdel_pass",
+      "rva": 1627065,
+      "size": 831
+    },
+    {
+      "aliases": [
+        "_bt_dedup_start_pending"
+      ],
+      "name": "_bt_dedup_start_pending",
+      "rva": 1627896,
+      "size": 444
+    },
+    {
+      "aliases": [
+        "_bt_dedup_save_htid"
+      ],
+      "name": "_bt_dedup_save_htid",
+      "rva": 1628340,
+      "size": 393
+    },
+    {
+      "aliases": [
+        "_bt_dedup_finish_pending"
+      ],
+      "name": "_bt_dedup_finish_pending",
+      "rva": 1628733,
+      "size": 921
+    },
+    {
+      "aliases": [
+        "_bt_bottomupdel_finish_pending"
+      ],
+      "name": "_bt_bottomupdel_finish_pending",
+      "rva": 1629654,
+      "size": 1041
+    },
+    {
+      "aliases": [
+        "_bt_do_singleval"
+      ],
+      "name": "_bt_do_singleval",
+      "rva": 1630695,
+      "size": 220
+    },
+    {
+      "aliases": [
+        "_bt_singleval_fillfactor"
+      ],
+      "name": "_bt_singleval_fillfactor",
+      "rva": 1630915,
+      "size": 180
+    },
+    {
+      "aliases": [
+        "_bt_form_posting"
+      ],
+      "name": "_bt_form_posting",
+      "rva": 1631095,
+      "size": 652
+    },
+    {
+      "aliases": [
+        "_bt_update_posting"
+      ],
+      "name": "_bt_update_posting",
+      "rva": 1631747,
+      "size": 833
+    },
+    {
+      "aliases": [
+        "_bt_swap_posting"
+      ],
+      "name": "_bt_swap_posting",
+      "rva": 1632580,
+      "size": 534
+    },
+    {
+      "aliases": [
+        "_bt_posting_valid"
+      ],
+      "name": "_bt_posting_valid",
+      "rva": 1633114,
+      "size": 254
+    },
+    {
+      "aliases": [
+        "_bt_doinsert"
+      ],
+      "name": "_bt_doinsert",
+      "rva": 1636297,
+      "size": 650
+    },
+    {
+      "aliases": [
+        "_bt_search_insert"
+      ],
+      "name": "_bt_search_insert",
+      "rva": 1636947,
+      "size": 566
+    },
+    {
+      "aliases": [
+        "_bt_check_unique"
+      ],
+      "name": "_bt_check_unique",
+      "rva": 1637513,
+      "size": 2630
+    },
+    {
+      "aliases": [
+        "_bt_findinsertloc"
+      ],
+      "name": "_bt_findinsertloc",
+      "rva": 1640143,
+      "size": 1452
+    },
+    {
+      "aliases": [
+        "_bt_stepright"
+      ],
+      "name": "_bt_stepright",
+      "rva": 1641595,
+      "size": 435
+    },
+    {
+      "aliases": [
+        "_bt_insertonpg"
+      ],
+      "name": "_bt_insertonpg",
+      "rva": 1642030,
+      "size": 3090
+    },
+    {
+      "aliases": [
+        "_bt_split"
+      ],
+      "name": "_bt_split",
+      "rva": 1645120,
+      "size": 5185
+    },
+    {
+      "aliases": [
+        "_bt_insert_parent"
+      ],
+      "name": "_bt_insert_parent",
+      "rva": 1650305,
+      "size": 952
+    },
+    {
+      "aliases": [
+        "_bt_finish_split"
+      ],
+      "name": "_bt_finish_split",
+      "rva": 1651257,
+      "size": 532
+    },
+    {
+      "aliases": [
+        "_bt_getstackbuf"
+      ],
+      "name": "_bt_getstackbuf",
+      "rva": 1651789,
+      "size": 629
+    },
+    {
+      "aliases": [
+        "_bt_freestack"
+      ],
+      "name": "_bt_freestack",
+      "rva": 1652418,
+      "size": 57
+    },
+    {
+      "aliases": [
+        "_bt_newlevel"
+      ],
+      "name": "_bt_newlevel",
+      "rva": 1652475,
+      "size": 1962
+    },
+    {
+      "aliases": [
+        "_bt_pgaddtup"
+      ],
+      "name": "_bt_pgaddtup",
+      "rva": 1654437,
+      "size": 153
+    },
+    {
+      "aliases": [
+        "_bt_delete_or_dedup_one_page"
+      ],
+      "name": "_bt_delete_or_dedup_one_page",
+      "rva": 1654590,
+      "size": 968
+    },
+    {
+      "aliases": [
+        "_bt_simpledel_pass"
+      ],
+      "name": "_bt_simpledel_pass",
+      "rva": 1655558,
+      "size": 1019
+    },
+    {
+      "aliases": [
+        "_bt_deadblocks"
+      ],
+      "name": "_bt_deadblocks",
+      "rva": 1656577,
+      "size": 660
+    },
+    {
+      "aliases": [
+        "_bt_blk_cmp"
+      ],
+      "name": "_bt_blk_cmp",
+      "rva": 1657237,
+      "size": 51
+    },
+    {
+      "aliases": [
+        "_bt_initmetapage"
+      ],
+      "name": "_bt_initmetapage",
+      "rva": 1660557,
+      "size": 225
+    },
+    {
+      "aliases": [
+        "_bt_upgrademetapage"
+      ],
+      "name": "_bt_upgrademetapage",
+      "rva": 1660782,
+      "size": 308
+    },
+    {
+      "aliases": [
+        "_bt_getmeta"
+      ],
+      "name": "_bt_getmeta",
+      "rva": 1661090,
+      "size": 355
+    },
+    {
+      "aliases": [
+        "_bt_vacuum_needs_cleanup"
+      ],
+      "name": "_bt_vacuum_needs_cleanup",
+      "rva": 1661445,
+      "size": 194
+    },
+    {
+      "aliases": [
+        "_bt_set_cleanup_info"
+      ],
+      "name": "_bt_set_cleanup_info",
+      "rva": 1661639,
+      "size": 577
+    },
+    {
+      "aliases": [
+        "_bt_getroot"
+      ],
+      "name": "_bt_getroot",
+      "rva": 1662216,
+      "size": 1964
+    },
+    {
+      "aliases": [
+        "_bt_gettrueroot"
+      ],
+      "name": "_bt_gettrueroot",
+      "rva": 1664180,
+      "size": 506
+    },
+    {
+      "aliases": [
+        "_bt_getrootheight"
+      ],
+      "name": "_bt_getrootheight",
+      "rva": 1664686,
+      "size": 445
+    },
+    {
+      "aliases": [
+        "_bt_metaversion"
+      ],
+      "name": "_bt_metaversion",
+      "rva": 1665131,
+      "size": 507
+    },
+    {
+      "aliases": [
+        "_bt_checkpage"
+      ],
+      "name": "_bt_checkpage",
+      "rva": 1665638,
+      "size": 336
+    },
+    {
+      "aliases": [
+        "_bt_getbuf"
+      ],
+      "name": "_bt_getbuf",
+      "rva": 1665974,
+      "size": 127
+    },
+    {
+      "aliases": [
+        "_bt_allocbuf"
+      ],
+      "name": "_bt_allocbuf",
+      "rva": 1666101,
+      "size": 931
+    },
+    {
+      "aliases": [
+        "_bt_relandgetbuf"
+      ],
+      "name": "_bt_relandgetbuf",
+      "rva": 1667032,
+      "size": 223
+    },
+    {
+      "aliases": [
+        "_bt_relbuf"
+      ],
+      "name": "_bt_relbuf",
+      "rva": 1667255,
+      "size": 28
+    },
+    {
+      "aliases": [
+        "_bt_lockbuf"
+      ],
+      "name": "_bt_lockbuf",
+      "rva": 1667283,
+      "size": 36
+    },
+    {
+      "aliases": [
+        "_bt_unlockbuf"
+      ],
+      "name": "_bt_unlockbuf",
+      "rva": 1667319,
+      "size": 33
+    },
+    {
+      "aliases": [
+        "_bt_conditionallockbuf"
+      ],
+      "name": "_bt_conditionallockbuf",
+      "rva": 1667352,
+      "size": 46
+    },
+    {
+      "aliases": [
+        "_bt_upgradelockbufcleanup"
+      ],
+      "name": "_bt_upgradelockbufcleanup",
+      "rva": 1667398,
+      "size": 43
+    },
+    {
+      "aliases": [
+        "_bt_pageinit"
+      ],
+      "name": "_bt_pageinit",
+      "rva": 1667441,
+      "size": 43
+    },
+    {
+      "aliases": [
+        "_bt_delitems_vacuum"
+      ],
+      "name": "_bt_delitems_vacuum",
+      "rva": 1667484,
+      "size": 1023
+    },
+    {
+      "aliases": [
+        "_bt_delitems_delete"
+      ],
+      "name": "_bt_delitems_delete",
+      "rva": 1668507,
+      "size": 1006
+    },
+    {
+      "aliases": [
+        "_bt_delitems_update"
+      ],
+      "name": "_bt_delitems_update",
+      "rva": 1669513,
+      "size": 393
+    },
+    {
+      "aliases": [
+        "_bt_delitems_cmp"
+      ],
+      "name": "_bt_delitems_cmp",
+      "rva": 1669906,
+      "size": 114
+    },
+    {
+      "aliases": [
+        "_bt_delitems_delete_check"
+      ],
+      "name": "_bt_delitems_delete_check",
+      "rva": 1670020,
+      "size": 1728
+    },
+    {
+      "aliases": [
+        "_bt_leftsib_splitflag"
+      ],
+      "name": "_bt_leftsib_splitflag",
+      "rva": 1671748,
+      "size": 181
+    },
+    {
+      "aliases": [
+        "_bt_rightsib_halfdeadflag"
+      ],
+      "name": "_bt_rightsib_halfdeadflag",
+      "rva": 1671929,
+      "size": 235
+    },
+    {
+      "aliases": [
+        "_bt_pagedel"
+      ],
+      "name": "_bt_pagedel",
+      "rva": 1672164,
+      "size": 1352
+    },
+    {
+      "aliases": [
+        "_bt_mark_page_halfdead"
+      ],
+      "name": "_bt_mark_page_halfdead",
+      "rva": 1673516,
+      "size": 2006
+    },
+    {
+      "aliases": [
+        "_bt_unlink_halfdead_page"
+      ],
+      "name": "_bt_unlink_halfdead_page",
+      "rva": 1675522,
+      "size": 4218
+    },
+    {
+      "aliases": [
+        "_bt_lock_subtree_parent"
+      ],
+      "name": "_bt_lock_subtree_parent",
+      "rva": 1679740,
+      "size": 609
+    },
+    {
+      "aliases": [
+        "_bt_pendingfsm_init"
+      ],
+      "name": "_bt_pendingfsm_init",
+      "rva": 1680349,
+      "size": 185
+    },
+    {
+      "aliases": [
+        "_bt_pendingfsm_finalize"
+      ],
+      "name": "_bt_pendingfsm_finalize",
+      "rva": 1680534,
+      "size": 347
+    },
+    {
+      "aliases": [
+        "_bt_pendingfsm_add"
+      ],
+      "name": "_bt_pendingfsm_add",
+      "rva": 1680881,
+      "size": 410
+    },
+    {
+      "aliases": [
+        "_bt_preprocess_keys"
+      ],
+      "name": "_bt_preprocess_keys",
+      "rva": 1681712,
+      "size": 3505
+    },
+    {
+      "aliases": [
+        "_bt_fix_scankey_strategy"
+      ],
+      "name": "_bt_fix_scankey_strategy",
+      "rva": 1685217,
+      "size": 582
+    },
+    {
+      "aliases": [
+        "_bt_mark_scankey_required"
+      ],
+      "name": "_bt_mark_scankey_required",
+      "rva": 1685799,
+      "size": 462
+    },
+    {
+      "aliases": [
+        "_bt_compare_scankey_args"
+      ],
+      "name": "_bt_compare_scankey_args",
+      "rva": 1686261,
+      "size": 1462
+    },
+    {
+      "aliases": [
+        "_bt_compare_array_scankey_args"
+      ],
+      "name": "_bt_compare_array_scankey_args",
+      "rva": 1687723,
+      "size": 304
+    },
+    {
+      "aliases": [
+        "_bt_saoparray_shrink"
+      ],
+      "name": "_bt_saoparray_shrink",
+      "rva": 1688027,
+      "size": 949
+    },
+    {
+      "aliases": [
+        "_bt_skiparray_shrink"
+      ],
+      "name": "_bt_skiparray_shrink",
+      "rva": 1688976,
+      "size": 455
+    },
+    {
+      "aliases": [
+        "_bt_skiparray_strat_adjust"
+      ],
+      "name": "_bt_skiparray_strat_adjust",
+      "rva": 1689431,
+      "size": 287
+    },
+    {
+      "aliases": [
+        "_bt_skiparray_strat_decrement"
+      ],
+      "name": "_bt_skiparray_strat_decrement",
+      "rva": 1689718,
+      "size": 393
+    },
+    {
+      "aliases": [
+        "_bt_skiparray_strat_increment"
+      ],
+      "name": "_bt_skiparray_strat_increment",
+      "rva": 1690111,
+      "size": 393
+    },
+    {
+      "aliases": [
+        "_bt_unmark_keys"
+      ],
+      "name": "_bt_unmark_keys",
+      "rva": 1690504,
+      "size": 2009
+    },
+    {
+      "aliases": [
+        "_bt_reorder_array_cmp"
+      ],
+      "name": "_bt_reorder_array_cmp",
+      "rva": 1692513,
+      "size": 55
+    },
+    {
+      "aliases": [
+        "_bt_preprocess_array_keys"
+      ],
+      "name": "_bt_preprocess_array_keys",
+      "rva": 1692568,
+      "size": 3053
+    },
+    {
+      "aliases": [
+        "_bt_preprocess_array_keys_final"
+      ],
+      "name": "_bt_preprocess_array_keys_final",
+      "rva": 1695621,
+      "size": 1280
+    },
+    {
+      "aliases": [
+        "_bt_num_array_keys"
+      ],
+      "name": "_bt_num_array_keys",
+      "rva": 1696901,
+      "size": 795
+    },
+    {
+      "aliases": [
+        "_bt_find_extreme_element"
+      ],
+      "name": "_bt_find_extreme_element",
+      "rva": 1697696,
+      "size": 585
+    },
+    {
+      "aliases": [
+        "_bt_setup_array_cmp"
+      ],
+      "name": "_bt_setup_array_cmp",
+      "rva": 1698281,
+      "size": 718
+    },
+    {
+      "aliases": [
+        "_bt_sort_array_elements"
+      ],
+      "name": "_bt_sort_array_elements",
+      "rva": 1698999,
+      "size": 147
+    },
+    {
+      "aliases": [
+        "_bt_merge_arrays"
+      ],
+      "name": "_bt_merge_arrays",
+      "rva": 1699146,
+      "size": 564
+    },
+    {
+      "aliases": [
+        "_bt_compare_array_elements"
+      ],
+      "name": "_bt_compare_array_elements",
+      "rva": 1699710,
+      "size": 129
+    },
+    {
+      "aliases": [
+        "_bt_readpage"
+      ],
+      "name": "_bt_readpage",
+      "rva": 1701835,
+      "size": 3571
+    },
+    {
+      "aliases": [
+        "_bt_start_array_keys"
+      ],
+      "name": "_bt_start_array_keys",
+      "rva": 1705406,
+      "size": 371
+    },
+    {
+      "aliases": [
+        "_bt_set_startikey"
+      ],
+      "name": "_bt_set_startikey",
+      "rva": 1705777,
+      "size": 2585
+    },
+    {
+      "aliases": [
+        "_bt_scanbehind_checkkeys"
+      ],
+      "name": "_bt_scanbehind_checkkeys",
+      "rva": 1708362,
+      "size": 268
+    },
+    {
+      "aliases": [
+        "_bt_oppodir_checkkeys"
+      ],
+      "name": "_bt_oppodir_checkkeys",
+      "rva": 1708630,
+      "size": 286
+    },
+    {
+      "aliases": [
+        "_bt_saveitem"
+      ],
+      "name": "_bt_saveitem",
+      "rva": 1708916,
+      "size": 279
+    },
+    {
+      "aliases": [
+        "_bt_setuppostingitems"
+      ],
+      "name": "_bt_setuppostingitems",
+      "rva": 1709195,
+      "size": 354
+    },
+    {
+      "aliases": [
+        "_bt_savepostingitem"
+      ],
+      "name": "_bt_savepostingitem",
+      "rva": 1709549,
+      "size": 127
+    },
+    {
+      "aliases": [
+        "_bt_checkkeys"
+      ],
+      "name": "_bt_checkkeys",
+      "rva": 1709676,
+      "size": 944
+    },
+    {
+      "aliases": [
+        "_bt_check_compare"
+      ],
+      "name": "_bt_check_compare",
+      "rva": 1710620,
+      "size": 1263
+    },
+    {
+      "aliases": [
+        "_bt_check_rowcompare"
+      ],
+      "name": "_bt_check_rowcompare",
+      "rva": 1711883,
+      "size": 897
+    },
+    {
+      "aliases": [
+        "_bt_rowcompare_cmpresult"
+      ],
+      "name": "_bt_rowcompare_cmpresult",
+      "rva": 1712780,
+      "size": 242
+    },
+    {
+      "aliases": [
+        "_bt_tuple_before_array_skeys"
+      ],
+      "name": "_bt_tuple_before_array_skeys",
+      "rva": 1713022,
+      "size": 1202
+    },
+    {
+      "aliases": [
+        "_bt_checkkeys_look_ahead"
+      ],
+      "name": "_bt_checkkeys_look_ahead",
+      "rva": 1714224,
+      "size": 539
+    },
+    {
+      "aliases": [
+        "_bt_advance_array_keys"
+      ],
+      "name": "_bt_advance_array_keys",
+      "rva": 1714763,
+      "size": 3176
+    },
+    {
+      "aliases": [
+        "_bt_advance_array_keys_increment"
+      ],
+      "name": "_bt_advance_array_keys_increment",
+      "rva": 1717939,
+      "size": 298
+    },
+    {
+      "aliases": [
+        "_bt_array_increment"
+      ],
+      "name": "_bt_array_increment",
+      "rva": 1718237,
+      "size": 862
+    },
+    {
+      "aliases": [
+        "_bt_array_decrement"
+      ],
+      "name": "_bt_array_decrement",
+      "rva": 1719099,
+      "size": 853
+    },
+    {
+      "aliases": [
+        "_bt_array_set_low_or_high"
+      ],
+      "name": "_bt_array_set_low_or_high",
+      "rva": 1719952,
+      "size": 479
+    },
+    {
+      "aliases": [
+        "_bt_skiparray_set_element"
+      ],
+      "name": "_bt_skiparray_set_element",
+      "rva": 1720431,
+      "size": 357
+    },
+    {
+      "aliases": [
+        "_bt_skiparray_set_isnull"
+      ],
+      "name": "_bt_skiparray_set_isnull",
+      "rva": 1720788,
+      "size": 282
+    },
+    {
+      "aliases": [
+        "_bt_compare_array_skey"
+      ],
+      "name": "_bt_compare_array_skey",
+      "rva": 1721070,
+      "size": 317
+    },
+    {
+      "aliases": [
+        "_bt_binsrch_array_skey"
+      ],
+      "name": "_bt_binsrch_array_skey",
+      "rva": 1721387,
+      "size": 850
+    },
+    {
+      "aliases": [
+        "_bt_binsrch_skiparray_skey"
+      ],
+      "name": "_bt_binsrch_skiparray_skey",
+      "rva": 1722237,
+      "size": 1008
+    },
+    {
+      "aliases": [
+        "_bt_verify_keys_with_arraykeys"
+      ],
+      "name": "_bt_verify_keys_with_arraykeys",
+      "rva": 1723245,
+      "size": 417
+    },
+    {
+      "aliases": [
+        "_bt_start_prim_scan"
+      ],
+      "name": "_bt_start_prim_scan",
+      "rva": 1729175,
+      "size": 142
+    },
+    {
+      "aliases": [
+        "_bt_parallel_serialize_arrays"
+      ],
+      "name": "_bt_parallel_serialize_arrays",
+      "rva": 1729317,
+      "size": 457
+    },
+    {
+      "aliases": [
+        "_bt_parallel_restore_arrays"
+      ],
+      "name": "_bt_parallel_restore_arrays",
+      "rva": 1729774,
+      "size": 899
+    },
+    {
+      "aliases": [
+        "_bt_parallel_seize"
+      ],
+      "name": "_bt_parallel_seize",
+      "rva": 1730920,
+      "size": 600
+    },
+    {
+      "aliases": [
+        "_bt_parallel_release"
+      ],
+      "name": "_bt_parallel_release",
+      "rva": 1731520,
+      "size": 185
+    },
+    {
+      "aliases": [
+        "_bt_parallel_done"
+      ],
+      "name": "_bt_parallel_done",
+      "rva": 1731705,
+      "size": 342
+    },
+    {
+      "aliases": [
+        "_bt_parallel_primscan_schedule"
+      ],
+      "name": "_bt_parallel_primscan_schedule",
+      "rva": 1732047,
+      "size": 233
+    },
+    {
+      "aliases": [
+        "_bt_drop_lock_and_maybe_pin"
+      ],
+      "name": "_bt_drop_lock_and_maybe_pin",
+      "rva": 1738686,
+      "size": 110
+    },
+    {
+      "aliases": [
+        "_bt_search"
+      ],
+      "name": "_bt_search",
+      "rva": 1738796,
+      "size": 723
+    },
+    {
+      "aliases": [
+        "_bt_moveright"
+      ],
+      "name": "_bt_moveright",
+      "rva": 1739519,
+      "size": 530
+    },
+    {
+      "aliases": [
+        "_bt_binsrch"
+      ],
+      "name": "_bt_binsrch",
+      "rva": 1740049,
+      "size": 496
+    },
+    {
+      "aliases": [
+        "_bt_binsrch_insert"
+      ],
+      "name": "_bt_binsrch_insert",
+      "rva": 1740545,
+      "size": 850
+    },
+    {
+      "aliases": [
+        "_bt_binsrch_posting"
+      ],
+      "name": "_bt_binsrch_posting",
+      "rva": 1741395,
+      "size": 364
+    },
+    {
+      "aliases": [
+        "_bt_compare"
+      ],
+      "name": "_bt_compare",
+      "rva": 1741759,
+      "size": 1183
+    },
+    {
+      "aliases": [
+        "_bt_first"
+      ],
+      "name": "_bt_first",
+      "rva": 1742942,
+      "size": 4447
+    },
+    {
+      "aliases": [
+        "_bt_next"
+      ],
+      "name": "_bt_next",
+      "rva": 1747389,
+      "size": 332
+    },
+    {
+      "aliases": [
+        "_bt_returnitem"
+      ],
+      "name": "_bt_returnitem",
+      "rva": 1747721,
+      "size": 356
+    },
+    {
+      "aliases": [
+        "_bt_steppage"
+      ],
+      "name": "_bt_steppage",
+      "rva": 1748077,
+      "size": 716
+    },
+    {
+      "aliases": [
+        "_bt_readfirstpage"
+      ],
+      "name": "_bt_readfirstpage",
+      "rva": 1748793,
+      "size": 427
+    },
+    {
+      "aliases": [
+        "_bt_readnextpage"
+      ],
+      "name": "_bt_readnextpage",
+      "rva": 1749220,
+      "size": 1252
+    },
+    {
+      "aliases": [
+        "_bt_lock_and_validate_left"
+      ],
+      "name": "_bt_lock_and_validate_left",
+      "rva": 1750472,
+      "size": 797
+    },
+    {
+      "aliases": [
+        "_bt_get_endpoint"
+      ],
+      "name": "_bt_get_endpoint",
+      "rva": 1751269,
+      "size": 789
+    },
+    {
+      "aliases": [
+        "_bt_endpoint"
+      ],
+      "name": "_bt_endpoint",
+      "rva": 1752058,
+      "size": 707
+    },
+    {
+      "aliases": [
+        "_bt_spools_heapscan"
+      ],
+      "name": "_bt_spools_heapscan",
+      "rva": 1755903,
+      "size": 820
+    },
+    {
+      "aliases": [
+        "_bt_spooldestroy"
+      ],
+      "name": "_bt_spooldestroy",
+      "rva": 1756723,
+      "size": 42
+    },
+    {
+      "aliases": [
+        "_bt_spool"
+      ],
+      "name": "_bt_spool",
+      "rva": 1756765,
+      "size": 65
+    },
+    {
+      "aliases": [
+        "_bt_leafbuild"
+      ],
+      "name": "_bt_leafbuild",
+      "rva": 1756830,
+      "size": 205
+    },
+    {
+      "aliases": [
+        "_bt_build_callback"
+      ],
+      "name": "_bt_build_callback",
+      "rva": 1757035,
+      "size": 160
+    },
+    {
+      "aliases": [
+        "_bt_blnewpage"
+      ],
+      "name": "_bt_blnewpage",
+      "rva": 1757195,
+      "size": 181
+    },
+    {
+      "aliases": [
+        "_bt_blwritepage"
+      ],
+      "name": "_bt_blwritepage",
+      "rva": 1757376,
+      "size": 50
+    },
+    {
+      "aliases": [
+        "_bt_pagestate"
+      ],
+      "name": "_bt_pagestate",
+      "rva": 1757426,
+      "size": 324
+    },
+    {
+      "aliases": [
+        "_bt_slideleft"
+      ],
+      "name": "_bt_slideleft",
+      "rva": 1757750,
+      "size": 179
+    },
+    {
+      "aliases": [
+        "_bt_sortaddtup"
+      ],
+      "name": "_bt_sortaddtup",
+      "rva": 1757929,
+      "size": 207
+    },
+    {
+      "aliases": [
+        "_bt_buildadd"
+      ],
+      "name": "_bt_buildadd",
+      "rva": 1758136,
+      "size": 2003
+    },
+    {
+      "aliases": [
+        "_bt_sort_dedup_finish_pending"
+      ],
+      "name": "_bt_sort_dedup_finish_pending",
+      "rva": 1760139,
+      "size": 270
+    },
+    {
+      "aliases": [
+        "_bt_uppershutdown"
+      ],
+      "name": "_bt_uppershutdown",
+      "rva": 1760409,
+      "size": 717
+    },
+    {
+      "aliases": [
+        "_bt_load"
+      ],
+      "name": "_bt_load",
+      "rva": 1761126,
+      "size": 1950
+    },
+    {
+      "aliases": [
+        "_bt_begin_parallel"
+      ],
+      "name": "_bt_begin_parallel",
+      "rva": 1763076,
+      "size": 1769
+    },
+    {
+      "aliases": [
+        "_bt_end_parallel"
+      ],
+      "name": "_bt_end_parallel",
+      "rva": 1764845,
+      "size": 172
+    },
+    {
+      "aliases": [
+        "_bt_parallel_estimate_shared"
+      ],
+      "name": "_bt_parallel_estimate_shared",
+      "rva": 1765017,
+      "size": 50
+    },
+    {
+      "aliases": [
+        "_bt_parallel_heapscan"
+      ],
+      "name": "_bt_parallel_heapscan",
+      "rva": 1765067,
+      "size": 217
+    },
+    {
+      "aliases": [
+        "_bt_leader_participate_as_worker"
+      ],
+      "name": "_bt_leader_participate_as_worker",
+      "rva": 1765284,
+      "size": 281
+    },
+    {
+      "aliases": [
+        "_bt_parallel_build_main"
+      ],
+      "name": "_bt_parallel_build_main",
+      "rva": 1765565,
+      "size": 790
+    },
+    {
+      "aliases": [
+        "_bt_parallel_scan_and_sort"
+      ],
+      "name": "_bt_parallel_scan_and_sort",
+      "rva": 1766355,
+      "size": 800
+    },
+    {
+      "aliases": [
+        "_bt_findsplitloc"
+      ],
+      "name": "_bt_findsplitloc",
+      "rva": 1768327,
+      "size": 1879
+    },
+    {
+      "aliases": [
+        "_bt_recsplitloc"
+      ],
+      "name": "_bt_recsplitloc",
+      "rva": 1770206,
+      "size": 746
+    },
+    {
+      "aliases": [
+        "_bt_deltasortsplits"
+      ],
+      "name": "_bt_deltasortsplits",
+      "rva": 1770952,
+      "size": 264
+    },
+    {
+      "aliases": [
+        "_bt_splitcmp"
+      ],
+      "name": "_bt_splitcmp",
+      "rva": 1771216,
+      "size": 61
+    },
+    {
+      "aliases": [
+        "_bt_afternewitemoff"
+      ],
+      "name": "_bt_afternewitemoff",
+      "rva": 1771277,
+      "size": 672
+    },
+    {
+      "aliases": [
+        "_bt_adjacenthtid"
+      ],
+      "name": "_bt_adjacenthtid",
+      "rva": 1771949,
+      "size": 104
+    },
+    {
+      "aliases": [
+        "_bt_bestsplitloc"
+      ],
+      "name": "_bt_bestsplitloc",
+      "rva": 1772053,
+      "size": 314
+    },
+    {
+      "aliases": [
+        "_bt_defaultinterval"
+      ],
+      "name": "_bt_defaultinterval",
+      "rva": 1772367,
+      "size": 301
+    },
+    {
+      "aliases": [
+        "_bt_strategy"
+      ],
+      "name": "_bt_strategy",
+      "rva": 1772668,
+      "size": 431
+    },
+    {
+      "aliases": [
+        "_bt_interval_edges"
+      ],
+      "name": "_bt_interval_edges",
+      "rva": 1773099,
+      "size": 600
+    },
+    {
+      "aliases": [
+        "_bt_split_penalty"
+      ],
+      "name": "_bt_split_penalty",
+      "rva": 1773699,
+      "size": 212
+    },
+    {
+      "aliases": [
+        "_bt_split_lastleft"
+      ],
+      "name": "_bt_split_lastleft",
+      "rva": 1773911,
+      "size": 121
+    },
+    {
+      "aliases": [
+        "_bt_split_firstright"
+      ],
+      "name": "_bt_split_firstright",
+      "rva": 1774032,
+      "size": 121
+    },
+    {
+      "aliases": [
+        "_bt_mkscankey"
+      ],
+      "name": "_bt_mkscankey",
+      "rva": 1777345,
+      "size": 671
+    },
+    {
+      "aliases": [
+        "_bt_compare_int"
+      ],
+      "name": "_bt_compare_int",
+      "rva": 1778016,
+      "size": 51
+    },
+    {
+      "aliases": [
+        "_bt_killitems"
+      ],
+      "name": "_bt_killitems",
+      "rva": 1778067,
+      "size": 1702
+    },
+    {
+      "aliases": [
+        "_bt_vacuum_cycleid"
+      ],
+      "name": "_bt_vacuum_cycleid",
+      "rva": 1779769,
+      "size": 185
+    },
+    {
+      "aliases": [
+        "_bt_start_vacuum"
+      ],
+      "name": "_bt_start_vacuum",
+      "rva": 1779954,
+      "size": 549
+    },
+    {
+      "aliases": [
+        "_bt_end_vacuum"
+      ],
+      "name": "_bt_end_vacuum",
+      "rva": 1780503,
+      "size": 246
+    },
+    {
+      "aliases": [
+        "_bt_end_vacuum_callback"
+      ],
+      "name": "_bt_end_vacuum_callback",
+      "rva": 1780749,
+      "size": 38
+    },
+    {
+      "aliases": [
+        "_bt_truncate"
+      ],
+      "name": "_bt_truncate",
+      "rva": 1781201,
+      "size": 834
+    },
+    {
+      "aliases": [
+        "_bt_keep_natts"
+      ],
+      "name": "_bt_keep_natts",
+      "rva": 1782035,
+      "size": 333
+    },
+    {
+      "aliases": [
+        "_bt_keep_natts_fast"
+      ],
+      "name": "_bt_keep_natts_fast",
+      "rva": 1782368,
+      "size": 247
+    },
+    {
+      "aliases": [
+        "_bt_check_natts"
+      ],
+      "name": "_bt_check_natts",
+      "rva": 1782615,
+      "size": 841
+    },
+    {
+      "aliases": [
+        "_bt_check_third_page"
+      ],
+      "name": "_bt_check_third_page",
+      "rva": 1783456,
+      "size": 528
+    },
+    {
+      "aliases": [
+        "_bt_allequalimage"
+      ],
+      "name": "_bt_allequalimage",
+      "rva": 1783984,
+      "size": 469
+    },
+    {
+      "aliases": [
+        "_bt_restore_page"
+      ],
+      "name": "_bt_restore_page",
+      "rva": 1789304,
+      "size": 360
+    },
+    {
+      "aliases": [
+        "_bt_restore_meta"
+      ],
+      "name": "_bt_restore_meta",
+      "rva": 1789664,
+      "size": 501
+    },
+    {
+      "aliases": [
+        "_bt_clear_incomplete_split"
+      ],
+      "name": "_bt_clear_incomplete_split",
+      "rva": 1790165,
+      "size": 233
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 1914649,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 3277686,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 3329587,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 3580705,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 3657621,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 3769969,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "ExecInsertIndexTuples"
+      ],
+      "name": "ExecInsertIndexTuples",
+      "rva": 4283514,
+      "size": 1137
+    },
+    {
+      "aliases": [
+        "table_tuple_insert"
+      ],
+      "name": "table_tuple_insert",
+      "rva": 4614520,
+      "size": 74
+    },
+    {
+      "aliases": [
+        "ExecInsert"
+      ],
+      "name": "ExecInsert",
+      "rva": 4620747,
+      "size": 3700
+    },
+    {
+      "aliases": [
+        "WaitForLockers"
+      ],
+      "name": "WaitForLockers",
+      "rva": 7370425,
+      "size": 104
+    },
+    {
+      "aliases": [
+        "LockAcquire"
+      ],
+      "name": "LockAcquire",
+      "rva": 7376222,
+      "size": 70
+    },
+    {
+      "aliases": [
+        "WaitOnLock"
+      ],
+      "name": "WaitOnLock",
+      "rva": 7384527,
+      "size": 293
+    },
+    {
+      "aliases": [
+        "ProcSleep"
+      ],
+      "name": "ProcSleep",
+      "rva": 7466411,
+      "size": 2889
+    },
+    {
+      "aliases": [
+        "CheckDeadLock"
+      ],
+      "name": "CheckDeadLock",
+      "rva": 7469824,
+      "size": 275
+    }
+  ]
+}

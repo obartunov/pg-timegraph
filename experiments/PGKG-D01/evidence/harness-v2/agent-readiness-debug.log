@@ -1,0 +1,2 @@
+{"type": "send", "payload": {"kind": "ready", "target": "EvalPlanQual", "module": {"name": "postgres", "base": "0x557c3fbcb000", "path": "/tmp/tg-pg-install/bin/postgres"}, "scope": "entry/exit only in the attached backend; no whole-system trace"}}
+READY True PID 25848 RVA 4312550

@@ -1,0 +1,80 @@
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_gin WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_gin WHERE s ILIKE '%istanbul%'"]
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN(ANALYZE,COSTS OFF) SELECT id FROM t01_gin WHERE s ILIKE '%istanbul%'"]
+Bitmap Heap Scan on t01_gin (actual time=0.040..0.041 rows=1.00 loops=1)
+  Recheck Cond: (s ~~* '%istanbul%'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=8
+  ->  Bitmap Index Scan on t01_gin_idx (actual time=0.023..0.023 rows=1.00 loops=1)
+        Index Cond: (s ~~* '%istanbul%'::text)
+        Index Searches: 1
+        Buffers: shared hit=7
+Planning:
+  Buffers: shared hit=90
+Planning Time: 0.662 ms
+Execution Time: 0.159 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_gist WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_gist WHERE s ILIKE '%istanbul%'"]
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN(ANALYZE,COSTS OFF) SELECT id FROM t01_gist WHERE s ILIKE '%istanbul%'"]
+Index Scan using t01_gist_idx on t01_gist (actual time=0.156..0.157 rows=1.00 loops=1)
+  Index Cond: (s ~~* '%istanbul%'::text)
+  Index Searches: 1
+  Buffers: shared hit=26
+Planning:
+  Buffers: shared hit=86
+Planning Time: 0.638 ms
+Execution Time: 0.201 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "REINDEX TABLE t01_gin; REINDEX TABLE t01_gist"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_gin WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_gin WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN(ANALYZE,COSTS OFF) SELECT id FROM t01_gin WHERE s ILIKE '%istanbul%'"]
+Bitmap Heap Scan on t01_gin (actual time=0.033..0.035 rows=2.00 loops=1)
+  Recheck Cond: (s ~~* '%istanbul%'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=8
+  ->  Bitmap Index Scan on t01_gin_idx (actual time=0.018..0.018 rows=2.00 loops=1)
+        Index Cond: (s ~~* '%istanbul%'::text)
+        Index Searches: 1
+        Buffers: shared hit=7
+Planning:
+  Buffers: shared hit=90
+Planning Time: 0.651 ms
+Execution Time: 0.154 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_gist WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_gist WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN(ANALYZE,COSTS OFF) SELECT id FROM t01_gist WHERE s ILIKE '%istanbul%'"]
+Index Scan using t01_gist_idx on t01_gist (actual time=0.144..0.146 rows=2.00 loops=1)
+  Index Cond: (s ~~* '%istanbul%'::text)
+  Index Searches: 1
+  Buffers: shared hit=26
+Planning:
+  Buffers: shared hit=86
+Planning Time: 0.571 ms
+Execution Time: 0.196 ms
+exit=0

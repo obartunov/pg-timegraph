@@ -1,0 +1,15 @@
+{
+  "defect": "Baseline Frida attachment prevented a clean shutdown snapshot; the observer also required an explicit decoder revision boundary",
+  "failed_run": "failed-attempts/collect-v6-varlena-and-dirty-snapshot",
+  "new_collector_sha256": "858fe86b1da8ce73fb6df40ae1980c70b63e837cbf9505033f9384aff620fb44",
+  "observations_preserved_as_invalid": true,
+  "old_collector_sha256": "4edf0cbea090f8c38209a8c66d0ae2b42b7b754f4dde44a70694bfd53b069d80",
+  "patch_changed": false,
+  "predictions_changed": false,
+  "previous_revision": "harness-revision-v6.json",
+  "protocol_changed": false,
+  "repair": "Keep baseline as an uninstrumented SQL control; observe every patched mode and accept only the registered observer decoder revision",
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "after_invalid_observations"
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "trgm-filter-01-failed-attempts-v1",
+  "attempts": [
+    {
+      "id": "build-v1-enum-declaration",
+      "path": "build-v1-enum-declaration",
+      "stage": "build",
+      "valid": false,
+      "defect": "config_enum_entry was declared without struct, so the first patch did not compile.",
+      "semantic_use": "none",
+      "repair": "Declare trgm_filter_mode_options as static const struct config_enum_entry and rebuild.",
+      "runtime_observations": 0
+    },
+    {
+      "id": "collect-v1-pgctl-path",
+      "path": "collect-v1-pgctl-path",
+      "stage": "setup_before_sql_observation",
+      "valid": false,
+      "defect": "pg_ctl was resolved under the install root instead of install root/bin.",
+      "semantic_use": "none",
+      "repair": "Use bin/pg_ctl for start and stop; retain the original collector in preregistration Evidence and record harness-revision-v2.",
+      "runtime_observations": 0
+    },
+    {
+      "id": "collect-v2-psql-path",
+      "path": "collect-v2-psql-path",
+      "stage": "setup_before_sql_observation",
+      "valid": false,
+      "defect": "One-shot psql was resolved under the install root instead of install root/bin.",
+      "semantic_use": "none",
+      "repair": "Use bin/psql; retain the intermediate collector hash in harness-revision-v3.",
+      "runtime_observations": 0
+    },
+    {
+      "id": "collect-v3-plan-record-projection",
+      "path": "collect-v3-plan-record-projection",
+      "stage": "summary_after_observations",
+      "valid": false,
+      "defect": "Boolean witness metadata was included among plan records and subscripted as a plan dictionary.",
+      "semantic_use": "none; the complete trace is preserved as an invalid run",
+      "repair": "Restrict plan records to dictionaries containing plan_uses_required_index; retain the collector hash in harness-revision-v4.",
+      "observations_preserved_as_invalid": true
+    },
+    {
+      "id": "collect-v4-stale-postmaster",
+      "path": "collect-v4-stale-postmaster",
+      "stage": "setup_before_sql_observation",
+      "valid": false,
+      "defect": "The previous patched postmaster was still shutting down after an ignored pg_ctl timeout and held the socket lock.",
+      "semantic_use": "none",
+      "repair": "Wait up to 180 seconds for shutdown and never remove the data directory after a failed stop; record harness-revision-v5.",
+      "runtime_observations": 0
+    },
+    {
+      "id": "collect-v5-frida-shutdown",
+      "path": "collect-v5-frida-shutdown",
+      "stage": "shutdown_after_observations",
+      "valid": false,
+      "defect": "Instrumented idle backends ignored fast shutdown after psql exit and kept the patched postmaster alive.",
+      "semantic_use": "none; the full run is preserved as invalid",
+      "repair": "Record fast shutdown and use an explicit immediate fallback; never remove a live cluster. Manual immediate shutdown succeeded before archival.",
+      "observations_preserved_as_invalid": true
+    },
+    {
+      "id": "collect-v6-varlena-and-dirty-snapshot",
+      "path": "collect-v6-varlena-and-dirty-snapshot",
+      "stage": "observation_and_old_index_integrity",
+      "valid": false,
+      "defect": "The observer missed the two-bit shift in four-byte varlena lengths, and an immediate baseline shutdown made the old-index snapshot dirty.",
+      "semantic_use": "none; all index hashes differed and observer errors were recorded",
+      "repair": "Register observer-revision-v2, use an uninstrumented baseline SQL control with clean shutdown, and retain full observers for patched modes.",
+      "observations_preserved_as_invalid": true
+    },
+    {
+      "id": "collect-v7-repeated-attach",
+      "path": "collect-v7-repeated-attach",
+      "stage": "patched_observation_lifecycle",
+      "valid": false,
+      "defect": "Repeated Frida attach/detach cycles on one patched postmaster ended in a backend SIG11 during a later attach.",
+      "semantic_use": "none; partial base/fallback observations remain invalid",
+      "repair": "Use one observed backend per database for all patched modes and switch GUC modes inside those sessions.",
+      "observations_preserved_as_invalid": true
+    },
+    {
+      "id": "analysis-v1-null-item",
+      "path": "analysis-v1-null-item",
+      "stage": "evaluation_projection",
+      "valid": false,
+      "defect": "The lossy-event projection dereferenced item=null for terminal scanGetItem(found=false) events.",
+      "semantic_use": "none; no evaluation.json was produced",
+      "repair": "Use an empty dictionary for null item projection; record evaluator-revision-v3 without changing oracles.",
+      "observations_preserved_as_invalid": false
+    },
+    {
+      "id": "analysis-v2-eager-default",
+      "path": "analysis-v2-eager-default",
+      "stage": "evaluation_projection",
+      "valid": false,
+      "defect": "dict.get eagerly evaluated fallback_candidates for ASCII specs that register only safe_candidates.",
+      "semantic_use": "none; no evaluation.json was produced",
+      "repair": "Select the registered candidate array with an explicit conditional; record evaluator-revision-v4.",
+      "observations_preserved_as_invalid": false
+    }
+  ]
+}

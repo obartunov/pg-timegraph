@@ -1,0 +1,118 @@
+{
+  "schema": "pgkg-d02-protocol-v2",
+  "experiment": "PGKG-D02 / refined synthetic violation calibration",
+  "discovery_status": "Refinement after D01 established activation but the first synthetic violation crashed on an unmaterialized slot; EvalPlanQual remains a known positive control, not a new discovery.",
+  "blinding_executed": false,
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "target": {
+    "candidate_id": "CAND-EPQ-REEVALUATE-002",
+    "symbol": "EvalPlanQual",
+    "mechanism": "re-run plan qualification for a concurrently changed target row",
+    "synthetic_violation": "In ExecUpdate TM_Updated/TM_Ok only, replace EvalPlanQual(...) with materialized inputslot; newest-row fetching remains intact, while plan and WHERE re-evaluation are skipped."
+  },
+  "external_oracle": {
+    "document": "PostgreSQL source doc/src/sgml/mvcc.sgml, Read Committed",
+    "statement": "If the first updater commits, the second updater re-evaluates WHERE on the updated row version and proceeds only if it still matches.",
+    "independence": "Expected SQL outcome is derived from documented semantics, not from the observed function call"
+  },
+  "workloads": {
+    "sequential": {
+      "initial": "id=1, eligible=true, v=0",
+      "first_updater": null,
+      "first_update_sql": null,
+      "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "documented_result": "one returned row with v=10; final eligible=true, v=10"
+    },
+    "concurrent-retained": {
+      "initial": "id=1, eligible=true, v=0",
+      "first_updater": "BEGIN; UPDATE tg_d02 SET v=1 WHERE id=1; hold until second updater waits; COMMIT",
+      "first_update_sql": "UPDATE tg_d02 SET v=1 WHERE id=1;",
+      "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "documented_result": "one returned row with v=11; final eligible=true, v=11"
+    },
+    "concurrent-invalidated": {
+      "initial": "id=1, eligible=true, v=0",
+      "first_updater": "BEGIN; UPDATE tg_d02 SET eligible=false, v=1 WHERE id=1; hold until second updater waits; COMMIT",
+      "first_update_sql": "UPDATE tg_d02 SET eligible=false, v=1 WHERE id=1;",
+      "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "documented_result": "zero returned rows; final eligible=false, v=1"
+    }
+  },
+  "run_order": [
+    {
+      "run_id": "intact-sequential",
+      "build": "intact",
+      "workload": "sequential"
+    },
+    {
+      "run_id": "intact-concurrent-retained",
+      "build": "intact",
+      "workload": "concurrent-retained"
+    },
+    {
+      "run_id": "intact-concurrent-invalidated",
+      "build": "intact",
+      "workload": "concurrent-invalidated"
+    },
+    {
+      "run_id": "mutant-sequential",
+      "build": "mutant",
+      "workload": "sequential"
+    },
+    {
+      "run_id": "mutant-concurrent-retained",
+      "build": "mutant",
+      "workload": "concurrent-retained"
+    },
+    {
+      "run_id": "mutant-concurrent-invalidated",
+      "build": "mutant",
+      "workload": "concurrent-invalidated"
+    }
+  ],
+  "predictions": {
+    "activation-conditions": {
+      "statement": "Intact sequential produces zero EvalPlanQual entries; both concurrent intact workloads produce at least one entry.",
+      "supported_in": "All three intact traces satisfy these activation predicates and the second updater was observed waiting before the first updater committed.",
+      "unknown_in": "A required run is invalid or concurrency was not established",
+      "refuted_in": "Valid applicable intact observations contradict the predicates"
+    },
+    "retained-control": {
+      "statement": "Concurrent-retained produces v=11 in both builds; concurrency alone does not demonstrate that plan re-evaluation is necessary.",
+      "supported_in": "Both builds return one row with v=11 and final v=11; both concurrent intact activation guards hold",
+      "unknown_in": "A run or activation guard is invalid",
+      "refuted_in": "Valid runs contradict the expected retained control"
+    },
+    "invalidated-semantics": {
+      "statement": "In concurrent-invalidated, intact returns zero rows and preserves v=1, while the synthetic violation returns one row with v=11 and leaves eligible=false.",
+      "supported_in": "All six runs are valid, intact semantics and activation hold, and mutant exhibits exactly this documented-semantics violation",
+      "unknown_in": "Any required control is invalid or intact activation/semantics fails",
+      "refuted_in": "All controls are valid but mutant does not exhibit the predicted violation"
+    },
+    "obligation-candidate": {
+      "statement": "Within this exact scope, plan re-evaluation is necessary to prevent an UPDATE from acting on a concurrently changed row version that no longer satisfies WHERE.",
+      "supported_in": "The invalidated-semantics prediction is supported, retained and sequential controls match documented semantics, intact EvalPlanQual activation is observed, and mutant skips it",
+      "unknown_in": "Activation or control evidence is insufficient; activation alone is not necessity evidence",
+      "refuted_in": "Applicable controls show that skipping re-evaluation does not change the documented outcome",
+      "quantifier": "scoped-synthetic-violation-witness; not a universal proof and not a newly discovered PostgreSQL mechanism"
+    }
+  },
+  "fixed_configuration": {
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "autovacuum": "off",
+    "default_transaction_isolation": "read committed",
+    "listen_addresses": "",
+    "max_connections": "20"
+  },
+  "prior_experiment": {
+    "experiment": "PGKG-D01",
+    "final_head": "be2da321cc71ddb708023f5fd34aa745026b9d33dfb6dc31ddd67e260200432c",
+    "obligation_status": "unknown_in",
+    "reason": "D01 concurrent mutant aborted in ExecGetUpdateNewTuple before SQL semantics could be observed."
+  }
+}

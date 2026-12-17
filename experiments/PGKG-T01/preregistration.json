@@ -1,0 +1,110 @@
+{
+  "build": {
+    "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "configure": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+    "icu": {
+      "caution": "icu_unicode_version() and collation versions are not ICU release identifiers",
+      "elf_needed": [
+        "libicui18n.so.72",
+        "libicuuc.so.72"
+      ],
+      "headers_release": "72.1",
+      "runtime_package": "72.1-3+deb12u1"
+    },
+    "id": "build:pgkg-t01:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "machine": "x86_64",
+    "pg_trgm": {
+      "path": "build/base/pg_trgm.so.bin",
+      "sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+      "size": 401568
+    },
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+    "postgres": {
+      "packaged_copy": false,
+      "packaging_limit": "portal mount large-executable copy failure",
+      "path": "/tmp/tg-trgm-base-install/bin/postgres",
+      "sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "size": 41468360
+    },
+    "schema": "pgkg-t01-build-v1",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+    "source_tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+    "tracked_tree_dirty": false,
+    "variant": "base",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "commit_seq": 3,
+  "evidence": {
+    "build/base/build.json": "evidence:pgkg-t01:7ab4ef566f8e50e9040fdd41b8434a4cd120f91bddec319621880d9c47891bf6:build/base/build.json",
+    "build/base/logs/configure.log": "evidence:pgkg-t01:31e0f4bd810a7ebd91d0002418102d3a2ca2a1dd31998b58a793664d5f070f9e:build/base/logs/configure.log",
+    "build/base/logs/install.log": "evidence:pgkg-t01:e9adf842251a93f786b8488fa64236b545b680ea92f56038badfb19857fecfc0:build/base/logs/install.log",
+    "build/base/logs/pg_trgm-install.log": "evidence:pgkg-t01:b351a6c681ecdf4c886896803fa9378b46cd025912e763e60d2c596ddca2cf10:build/base/logs/pg_trgm-install.log",
+    "build/base/logs/source-provenance.txt": "evidence:pgkg-t01:6e3961a9036e1c94d9f568f98d2e565a733cb4173ce902d7f1c66139590a6164:build/base/logs/source-provenance.txt",
+    "build/base/pg_trgm.so.bin": "evidence:pgkg-t01:791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18:build/base/pg_trgm.so.bin",
+    "host.json": "evidence:pgkg-t01:53fb211dcfaaca6753fd314c3354ea72a423523678ab3f45e842fb4f5b2784aa:host.json",
+    "protocol/preregister.py": "evidence:pgkg-t01:df903c2522892d10df4b0d7f88281a90d017133547321854a553dc47af6e76f2:protocol/preregister.py",
+    "protocol/protocol.json": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json",
+    "source/contrib/pg_trgm/trgm.h": "evidence:pgkg-t01:af0751ff82ddf21bffec9ec32aafe673b817bfaf7a98440c80269206bdb5baa9:source/contrib/pg_trgm/trgm.h",
+    "source/contrib/pg_trgm/trgm_gin.c": "evidence:pgkg-t01:7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb:source/contrib/pg_trgm/trgm_gin.c",
+    "source/contrib/pg_trgm/trgm_gist.c": "evidence:pgkg-t01:984ba638b61fbacb480c10b15aeaec5866ee951a1cf0f74a07499deae3ef7423:source/contrib/pg_trgm/trgm_gist.c",
+    "source/contrib/pg_trgm/trgm_op.c": "evidence:pgkg-t01:761b5eb6b4d35d6c4cb99d75d7a4bfa34cc048d805aab58661fdaecb2eb88fab:source/contrib/pg_trgm/trgm_op.c",
+    "source/contrib/pg_trgm/trgm_regexp.c": "evidence:pgkg-t01:e697d0fdf3481fcdadc946cfcfbdeb27261f8bf1b489b9a1a6dd4dd7773972ba:source/contrib/pg_trgm/trgm_regexp.c",
+    "source/src/backend/tsearch/ts_locale.c": "evidence:pgkg-t01:5085893f6bfc150cde7cbae9fe5095c68d912b74607d5d672bb2badf5568c8c3:source/src/backend/tsearch/ts_locale.c",
+    "source/src/backend/utils/adt/like.c": "evidence:pgkg-t01:c15b699d7498d5d7261d3672e25dab182f062e3e6e554b3506ba089d02ae82be:source/src/backend/utils/adt/like.c",
+    "source/src/backend/utils/adt/pg_locale.c": "evidence:pgkg-t01:523769853ea94b3a1ff57a57f6b25b1a685931899b37b4dade0396aa3fbb8820:source/src/backend/utils/adt/pg_locale.c",
+    "source/src/backend/utils/adt/pg_locale_icu.c": "evidence:pgkg-t01:4fbfc6525de960fe809835c982a222e4a7d34f78e527a0a00ae156f2ca604547:source/src/backend/utils/adt/pg_locale_icu.c",
+    "source/src/backend/utils/adt/pg_locale_libc.c": "evidence:pgkg-t01:b02a15d841ca5b5f27c1a93b4ff78c5ff04ac87a807606443b5f8edf7c7b1956:source/src/backend/utils/adt/pg_locale_libc.c",
+    "upstream/v10-0001-Use-correct-collation-for-lowercasing.patch": "evidence:pgkg-t01:dd59e8ccb39c8bc8c110e9a75cd8eac42619c65fbf1f6a3857e7853aad650548:upstream/v10-0001-Use-correct-collation-for-lowercasing.patch",
+    "upstream/v10-0002-Use-correct-collation-for-finding-word-boundarie.patch": "evidence:pgkg-t01:d460c9f4db02bb4b3f4131b421ac25916c795a0d8da84f3d08b2bdb01f82185b:upstream/v10-0002-Use-correct-collation-for-finding-word-boundarie.patch"
+  },
+  "head": "5dadf8b835f9f11568fd5b5c9f03048a7d3936b411ba29a17d00f929e69fc806",
+  "model": "structure:pgkg-t01:trgm-collation-paths:v1",
+  "obligation": "obligation:pgkg-t01:index-no-false-negative:v1",
+  "planned_workloads": {
+    "0001+0002:nondeterministic-equality": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality",
+    "0001+0002:sigma": "activity:pgkg-t01:planned:0001+0002:sigma",
+    "0001+0002:turkish-column": "activity:pgkg-t01:planned:0001+0002:turkish-column",
+    "0001:nondeterministic-equality": "activity:pgkg-t01:planned:0001:nondeterministic-equality",
+    "0001:sigma": "activity:pgkg-t01:planned:0001:sigma",
+    "0001:turkish-column": "activity:pgkg-t01:planned:0001:turkish-column",
+    "base:nondeterministic-equality": "activity:pgkg-t01:planned:base:nondeterministic-equality",
+    "base:sigma": "activity:pgkg-t01:planned:base:sigma",
+    "base:turkish-column": "activity:pgkg-t01:planned:base:turkish-column",
+    "history-fb1a": "activity:pgkg-t01:planned:history-fb1a"
+  },
+  "predictions": {
+    "cf-0001-not-universal": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+    "cf-0001-turkish-column": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+    "history-fb1a-boundary": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+    "icu-runtime-identity": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+    "sigma-base-like": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+    "sigma-base-regex": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+    "sigma-lowercase": "claim:pgkg-t01:prediction:sigma-lowercase:v1"
+  },
+  "protocol_sha256": "4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89",
+  "runtime_observations_recorded": 0,
+  "schema": "pgkg-t01-preregistration-v1",
+  "source": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+  "store_summary": {
+    "commits": 3,
+    "object_kinds": {
+      "BuildArtifact": 1,
+      "ClaimVersion": 7,
+      "Evidence": 21,
+      "Excitation": 10,
+      "ObligationCandidate": 1,
+      "SourceRevision": 1,
+      "StructuralModel": 1
+    },
+    "objects": 42,
+    "relation_kinds": {
+      "applies_to": 18,
+      "built_from": 1,
+      "depends_on": 15,
+      "derived_from": 13,
+      "models": 1,
+      "uses": 79
+    },
+    "relations": 127
+  }
+}

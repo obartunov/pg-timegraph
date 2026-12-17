@@ -1,0 +1,29 @@
+{
+  "build-gin": [],
+  "build-gist": [],
+  "drop-gin": [],
+  "like-gin": [
+    "0"
+  ],
+  "like-gist": [
+    "0"
+  ],
+  "operator-like": [
+    "0",
+    "1"
+  ],
+  "operator-regex": [
+    "0",
+    "1"
+  ],
+  "regex-gin": [
+    "1"
+  ],
+  "regex-gist": [
+    "1"
+  ],
+  "show-trgm": [
+    "0|{0x8ccf41,0x91b88a,0x1aba19,0x1c1ae0,0x713c7a}|{0x8ccf41,0x91b88a,0x1aba19,0x1c1ae0,0x713c7a}",
+    "1|{0x8a2ae7,0x8ccf41,0x91b88a,0xae2455,0x1aba19,0x34e5ac}|{0x8a2ae7,0x8ccf41,0x91b88a,0xae2455,0x1aba19,0x34e5ac}"
+  ]
+}

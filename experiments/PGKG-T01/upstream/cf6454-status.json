@@ -1,0 +1,20 @@
+{
+  "schema": "pgkg-t01-cf-status-v1",
+  "url": "https://commitfest.postgresql.org/58/6454/",
+  "retrieved_on": "2026-12-17",
+  "title": "Use correct collation in pg_trgm",
+  "status": "PG20-4 (2027-01-01 – 2027-01-31): Ready for Committer",
+  "target_version": 19,
+  "patch_version": "v10",
+  "patch_count": 2,
+  "all_patches_stat": "+214−67",
+  "latest_email": "2026-11-24 13:45:59",
+  "last_modified": "2026-12-09 16:19:00",
+  "committer": "Peter Eisentraut",
+  "authors": ["David Geier"],
+  "reviewers": ["Zsolt Parragi", "solai v"],
+  "patch_sha256": {
+    "v10-0001": "dd59e8ccb39c8bc8c110e9a75cd8eac42619c65fbf1f6a3857e7853aad650548",
+    "v10-0002": "d460c9f4db02bb4b3f4131b421ac25916c795a0d8da84f3d08b2bdb01f82185b"
+  }
+}

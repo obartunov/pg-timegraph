@@ -1,0 +1,9 @@
+{
+  "new_collector_sha256": "7930a8df1bd7fc8a1a6db4d93ea47920f829bc93b15ae22a2eeca1d4a64822a0",
+  "old_collector_sha256": "476d66462abc2fd08971f55fb55eba5f23ad074b81c60bbc503be7384946ef74",
+  "oracles_changed": false,
+  "predictions_changed": false,
+  "protocol_changed": false,
+  "reason": "Persistent log reopen and early cleanup only; no query, observer, measurement or oracle change.",
+  "schema": "trgm-filter-02-harness-revision-v1"
+}

@@ -1,0 +1,3 @@
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE EXTENSION pg_trgm; CREATE EXTENSION pageinspect"]
+psql: error: connection to server on socket "/tmp/.s.PGSQL.55439" failed: FATAL:  database "k_und" does not exist
+exit=2

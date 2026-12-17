@@ -1,0 +1,62 @@
+{
+  "build": {
+    "observer_sha256": "fc87a6331c2e251c6b6be35ae2a39e8a49a93ccdd1df9a7eac09668b4895e933",
+    "offsets_sha256": "ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d",
+    "pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+  },
+  "error": "RuntimeError: observer errors: [{'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at readItemPointerValue (/script1.js:94:29)\\n    at enter (/script1.js:167:44)\\n    at call (native)\\n    at onEnter (/script1.js:44:48)', 'fileName': '/script1.js', 'lineNumber': 94, 'columnNumber': 29}, {'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at readItemPointerValue (/script1.js:94:29)\\n    at enter (/script1.js:167:44)\\n    at call (native)\\n    at onEnter (/script1.js:44:48)', 'fileName': '/script1.js', 'lineNumber': 94, 'columnNumber': 29}, {'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at readItemPointerValue (/script1.js:94:29)\\n    at enter (/script1.js:167:44)\\n    at call (native)\\n    at onEnter (/script1.js:44:48)', 'fileName': '/script1.js', 'lineNumber': 94, 'columnNumber': 29}, {'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at readItemPointerValue (/script1.js:94:29)\\n    at enter (/script1.js:167:44)\\n    at call (native)\\n    at onEnter (/script1.js:44:48)', 'fileName': '/script1.js', 'lineNumber': 94, 'columnNumber': 29}, {'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at readItemPointerValue (/script1.js:94:29)\\n    at enter (/script1.js:167:44)\\n    at call (native)\\n    at onEnter (/script1.js:44:48)', 'fileName': '/script1.js', 'lineNumber': 94, 'columnNumber': 29}, {'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at readItemPointerValue (/script1.js:94:29)\\n    at enter (/script1.js:167:44)\\n    at call (native)\\n    at onEnter (/script1.js:44:48)', 'fileName': '/script1.js', 'lineNumber': 94, 'columnNumber': 29}]",
+  "observer_errors": [
+    {
+      "columnNumber": 29,
+      "description": "TypeError: not a function",
+      "fileName": "/script1.js",
+      "lineNumber": 94,
+      "stack": "TypeError: not a function\n    at readItemPointerValue (/script1.js:94:29)\n    at enter (/script1.js:167:44)\n    at call (native)\n    at onEnter (/script1.js:44:48)",
+      "type": "error"
+    },
+    {
+      "columnNumber": 29,
+      "description": "TypeError: not a function",
+      "fileName": "/script1.js",
+      "lineNumber": 94,
+      "stack": "TypeError: not a function\n    at readItemPointerValue (/script1.js:94:29)\n    at enter (/script1.js:167:44)\n    at call (native)\n    at onEnter (/script1.js:44:48)",
+      "type": "error"
+    },
+    {
+      "columnNumber": 29,
+      "description": "TypeError: not a function",
+      "fileName": "/script1.js",
+      "lineNumber": 94,
+      "stack": "TypeError: not a function\n    at readItemPointerValue (/script1.js:94:29)\n    at enter (/script1.js:167:44)\n    at call (native)\n    at onEnter (/script1.js:44:48)",
+      "type": "error"
+    },
+    {
+      "columnNumber": 29,
+      "description": "TypeError: not a function",
+      "fileName": "/script1.js",
+      "lineNumber": 94,
+      "stack": "TypeError: not a function\n    at readItemPointerValue (/script1.js:94:29)\n    at enter (/script1.js:167:44)\n    at call (native)\n    at onEnter (/script1.js:44:48)",
+      "type": "error"
+    },
+    {
+      "columnNumber": 29,
+      "description": "TypeError: not a function",
+      "fileName": "/script1.js",
+      "lineNumber": 94,
+      "stack": "TypeError: not a function\n    at readItemPointerValue (/script1.js:94:29)\n    at enter (/script1.js:167:44)\n    at call (native)\n    at onEnter (/script1.js:44:48)",
+      "type": "error"
+    },
+    {
+      "columnNumber": 29,
+      "description": "TypeError: not a function",
+      "fileName": "/script1.js",
+      "lineNumber": 94,
+      "stack": "TypeError: not a function\n    at readItemPointerValue (/script1.js:94:29)\n    at enter (/script1.js:167:44)\n    at call (native)\n    at onEnter (/script1.js:44:48)",
+      "type": "error"
+    }
+  ],
+  "schema": "pgkg-t02-run-v1",
+  "valid": false
+}

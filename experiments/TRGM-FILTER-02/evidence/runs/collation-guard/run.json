@@ -1,0 +1,123 @@
+{
+  "baseline_clean_shutdown": true,
+  "build": {
+    "baseline_pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "baseline_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "observer_sha256": "a07f26f1ef989871e0aad5daaea1f5f2e7096769f665b4b73e044d86ed0810ac",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+    "v1_pg_trgm_sha256": "7d6cdf045a01e60f6e63bf5b3e9617b1e333fcaa7402c0c35d7d1a5a5848e9ff",
+    "v2_pg_trgm_sha256": "1ec13a5582bfd66ab2851737ba370c2373aeccc4e5fc888a9587ca1517495d18"
+  },
+  "events": 1182,
+  "index_bytes_unchanged": true,
+  "limits": [
+    "Separate loaded pg_trgm images in persistent backends on one old data directory.",
+    "Bounded fixed workloads and symbols; not whole-system tracing.",
+    "Known counterexample correction, not blind Discovery or production benchmarking."
+  ],
+  "loaded_images": [
+    {
+      "backend": 18690,
+      "database": "k_und",
+      "expected_library": "/tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+      "image": "baseline",
+      "maps": [
+        "7f3e448e4000-7f3e448e7000 r--p 00000000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448e7000-7f3e448f2000 r-xp 00003000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f2000-7f3e448f5000 r--p 0000e000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f5000-7f3e448f6000 r--p 00010000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f6000-7f3e448f7000 rw-p 00011000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18692,
+      "database": "k_libc",
+      "expected_library": "/tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+      "image": "baseline",
+      "maps": [
+        "7f3e448e4000-7f3e448e7000 r--p 00000000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448e7000-7f3e448f2000 r-xp 00003000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f2000-7f3e448f5000 r--p 0000e000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f5000-7f3e448f6000 r--p 00010000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f6000-7f3e448f7000 rw-p 00011000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18706,
+      "database": "k_und",
+      "expected_library": "/tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+      "image": "v1",
+      "maps": [
+        "7efc6cb9e000-7efc6cba1000 r--p 00000000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cba1000-7efc6cbad000 r-xp 00003000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbad000-7efc6cbb0000 r--p 0000f000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb0000-7efc6cbb1000 r--p 00011000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb1000-7efc6cbb2000 rw-p 00012000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18738,
+      "database": "k_libc",
+      "expected_library": "/tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+      "image": "v1",
+      "maps": [
+        "7efc6cb9e000-7efc6cba1000 r--p 00000000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cba1000-7efc6cbad000 r-xp 00003000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbad000-7efc6cbb0000 r--p 0000f000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb0000-7efc6cbb1000 r--p 00011000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb1000-7efc6cbb2000 rw-p 00012000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18749,
+      "database": "k_und",
+      "expected_library": "/tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+      "image": "v2",
+      "maps": [
+        "7efc6cc1f000-7efc6cc22000 r--p 00000000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc22000-7efc6cc2e000 r-xp 00003000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc2e000-7efc6cc31000 r--p 0000f000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc31000-7efc6cc32000 r--p 00011000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc32000-7efc6cc33000 rw-p 00012000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18757,
+      "database": "k_libc",
+      "expected_library": "/tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+      "image": "v2",
+      "maps": [
+        "7efc6cc1f000-7efc6cc22000 r--p 00000000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc22000-7efc6cc2e000 r-xp 00003000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc2e000-7efc6cc31000 r--p 0000f000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc31000-7efc6cc32000 r--p 00011000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc32000-7efc6cc33000 rw-p 00012000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so"
+      ]
+    }
+  ],
+  "loaded_images_valid": true,
+  "observer_errors": [],
+  "plans_valid": true,
+  "schema": "trgm-filter-02-run-v1",
+  "shutdowns": [
+    {
+      "fast_returncode": 0,
+      "mode": "fast"
+    },
+    {
+      "fast_returncode": 0,
+      "mode": "fast"
+    }
+  ],
+  "sql_log_contains_reindex": false,
+  "stages": [
+    "baseline",
+    "v1-base",
+    "v1-fallback",
+    "v1-safe_ascii",
+    "v2-base",
+    "v2-fallback",
+    "v2-safe_ascii"
+  ],
+  "valid": true
+}

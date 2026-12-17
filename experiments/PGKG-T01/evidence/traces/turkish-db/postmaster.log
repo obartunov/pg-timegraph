@@ -1,0 +1,11 @@
+2026-12-17 01:55:19.933 CST [55678] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-17 01:55:19.934 CST [55678] LOG:  listening on Unix socket "/tmp/.s.PGSQL.55438"
+2026-12-17 01:55:19.936 CST [55683] LOG:  database system was shut down at 2026-12-17 01:55:19 CST
+2026-12-17 01:55:19.937 CST [55678] LOG:  database system is ready to accept connections
+2026-12-17 01:55:21.094 CST [55678] LOG:  received fast shutdown request
+2026-12-17 01:55:21.095 CST [55678] LOG:  aborting any active transactions
+2026-12-17 01:55:21.097 CST [55678] LOG:  background worker "logical replication launcher" (PID 55686) exited with exit code 1
+2026-12-17 01:55:21.102 CST [55681] LOG:  shutting down
+2026-12-17 01:55:21.102 CST [55681] LOG:  checkpoint starting: shutdown fast
+2026-12-17 01:55:21.126 CST [55681] LOG:  checkpoint complete: shutdown fast: wrote 962 buffers (5.9%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.019 s, sync=0.005 s, total=0.025 s; sync files=309, longest=0.001 s, average=0.001 s; distance=4550 kB, estimate=4550 kB; lsn=0/01BD5540, redo lsn=0/01BD5540
+2026-12-17 01:55:21.157 CST [55678] LOG:  database system is shut down

@@ -1,0 +1,15 @@
+{
+  "defect": "Repeated Frida attach/detach cycles on one patched postmaster ended in a backend SIG11 during a later attach",
+  "failed_run": "failed-attempts/collect-v7-repeated-attach",
+  "new_collector_sha256": "28dc534f19b70c1b457aad6479d797a0236890cf586ee42be61cfb64e0b28183",
+  "observations_preserved_as_invalid": true,
+  "observer_changed": false,
+  "old_collector_sha256": "858fe86b1da8ce73fb6df40ae1980c70b63e837cbf9505033f9384aff620fb44",
+  "predictions_changed": false,
+  "previous_revision": "harness-revision-v7.json",
+  "protocol_changed": false,
+  "repair": "Use one observed backend per database for all patched modes and switch the experimental GUC inside those sessions",
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "after_invalid_observations"
+}

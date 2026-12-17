@@ -1,0 +1,63 @@
+{
+  "automatic_open_world_discovery": false,
+  "candidates": [
+    {
+      "automatic_open_world_discovery": false,
+      "extraction": "callback-context-contrast-v1",
+      "function": "gin_trgm_triconsistent",
+      "id": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+      "kind": "ObligationCandidate",
+      "provenance": {
+        "candidate": {
+          "call_id": 9,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1
+          ],
+          "tag": "sigma-like-gin",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,1)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 1
+          }
+        },
+        "scan_organization": {
+          "call_id": 5,
+          "caller": {
+            "address": "0x558d5d0cf782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            2,
+            0
+          ],
+          "tag": "sigma-like-gin"
+        }
+      },
+      "semantic_seed": "external human review",
+      "statement": "Interpretation of gin_trgm_triconsistent entryRes and its verdict requires caller/source context. GIN_MAYBE=2 is not document presence; scan_organization has no document identity and must not be reported as a per-TID rejection."
+    }
+  ],
+  "guided_by_external_review": true,
+  "insufficient": [],
+  "negative_controls": [],
+  "schema": "callback-context-contrast-v1",
+  "status": "candidate_emitted",
+  "trace": "experiments/PGKG-T02/evidence/runs/base-gin-context/trace.enriched.jsonl"
+}

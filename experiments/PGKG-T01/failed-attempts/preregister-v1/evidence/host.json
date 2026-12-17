@@ -1,0 +1,14 @@
+{
+  "available_locales": [
+    "C",
+    "C.utf8",
+    "POSIX"
+  ],
+  "limitations": [
+    "One Linux host; glibc tr_TR.UTF-8 is not initially available.",
+    "No production or cross-version generalization."
+  ],
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "python": "3.12.12",
+  "schema": "pgkg-t01-host-v1"
+}

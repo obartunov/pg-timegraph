@@ -1,0 +1,73 @@
+{
+  "build": {
+    "build_id": "0c9b34e38b9e11f0cd80dce47dc73d23c6e4b039",
+    "elf_type": "ET_DYN",
+    "machine": "EM_X86_64",
+    "sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+  },
+  "build_name": "mutant",
+  "errors": [],
+  "final_row": {
+    "eligible": true,
+    "id": 1,
+    "v": 10
+  },
+  "first_commit_sent_after_wait_guard": false,
+  "interval": {
+    "ended_at": "2026-12-16T10:10:45.787163Z",
+    "started_at": "2026-12-16T10:10:45.734639Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-d03-mutant-install/bin/postgres",
+    "exe_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+    "packaged_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+    "postmaster_pid": 38937
+  },
+  "result": {
+    "raw_psql_lines": [
+      "10",
+      "UPDATE 1"
+    ],
+    "returned_row_count": 1,
+    "returned_v": [
+      10
+    ]
+  },
+  "run_id": "mutant-sequential",
+  "schema": "pgkg-d03-run-v1",
+  "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+  "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "trace": {
+    "agent_errors": [],
+    "backend_pid": 38950,
+    "entry_count": 0,
+    "frida_version": "17.31.1",
+    "leave_count": 0,
+    "observer": "Frida Interceptor entry/exit in the second updater backend only",
+    "raw_messages": {
+      "path": "frida-messages.json",
+      "sha256": "95c1e04275a648d8f7b53bf1da804d668daa8b86b193b5360b963e1b691cac9a"
+    },
+    "ready": true,
+    "target": "EvalPlanQual",
+    "target_rva": 4312550,
+    "whole_system_trace": false
+  },
+  "valid": true,
+  "validity_checks": {
+    "balanced_target_events": true,
+    "concurrency_guard": true,
+    "final_row_observed": true,
+    "first_updater_succeeded": true,
+    "frida_ready": true,
+    "loaded_binary_matches": true,
+    "no_agent_errors": true,
+    "no_collection_errors": true,
+    "second_updater_succeeded": true,
+    "setup_succeeded": true,
+    "update_result_parsed": true
+  },
+  "wait_guard": false,
+  "workload": "sequential"
+}

@@ -1,0 +1,45 @@
+{
+  "attempts": [
+    {
+      "error": "ModuleNotFoundError: No module named frida",
+      "id": "collect-v1-missing-frida",
+      "kind": "environment_acquisition_failure",
+      "oracles_changed": false,
+      "path": "collect-v1-missing-frida",
+      "predictions_changed": false,
+      "remedy": "Installed frida 17.32.0 into persistent PYTHONPATH; collector source unchanged.",
+      "semantic_use": "none"
+    },
+    {
+      "error": "FileNotFoundError while reopening setup.log after pg_ctl; early finally then exposed uninitialized close_sessions",
+      "id": "collect-v2-log-and-cleanup",
+      "kind": "persistent_log_io_and_early_cleanup_failure",
+      "oracles_changed": false,
+      "path": "collect-v2-log-and-cleanup",
+      "predictions_changed": false,
+      "remedy": "Collector v3 recreates log parent, initializes cleanup before try, and preserves a cluster with postmaster.pid.",
+      "semantic_use": "none"
+    },
+    {
+      "error": "Postmaster started successfully, but reopening persistent setup.log still returned ENOENT; postmaster.pid guard preserved the live cluster.",
+      "id": "collect-v3-postmaster-started-log-reopen",
+      "kind": "persistent_log_io_failure",
+      "oracles_changed": false,
+      "path": "collect-v3-postmaster-started-log-reopen",
+      "predictions_changed": false,
+      "remedy": "Manually stopped the preserved postmaster; collector v4 uses local run logs and archives the finished directory into Evidence.",
+      "semantic_use": "none"
+    },
+    {
+      "error": "Compared hexadecimal GIN keys such as 0x677265 with printable show_trgm ASCII keys such as gre, producing a false refutation despite correct candidates and heap removal.",
+      "id": "evaluator-v1-ascii-representation",
+      "kind": "evidence_interpretation_failure",
+      "oracles_changed": false,
+      "path": "evaluator-v1-ascii-representation",
+      "predictions_changed": false,
+      "remedy": "Evaluator v2 decodes the three ASCII bytes for show_trgm comparison while retaining hexadecimal keys in diagnostics.",
+      "semantic_use": "preserved as an evaluator error; not a semantic refutation of the frozen prediction"
+    }
+  ],
+  "schema": "trgm-filter-02-failed-attempts-v1"
+}

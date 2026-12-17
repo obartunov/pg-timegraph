@@ -1,0 +1,37 @@
+{
+  "backends": {
+    "k_libc": 14773,
+    "k_und": 14746
+  },
+  "build": {
+    "observer_sha256": "b4eef180cf596fa8f762ce5837c163683f974b3123167304cc74424d6a126212",
+    "offsets_sha256": "ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d",
+    "pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+  },
+  "candidate_callsite_lines": {
+    "1201": "candidate_lossy_precheck",
+    "1249": "candidate_exact_or_page"
+  },
+  "events": 78,
+  "limits": [
+    "Bounded symbols and one backend per database; no whole-system trace.",
+    "Fresh non-lossy main-index scans only; pending-list and lossy scans are separate contexts.",
+    "External review supplied the semantic hypothesis; this is targeted repair, not blind Discovery."
+  ],
+  "observer_errors": [],
+  "resolved_callsites": {
+    "0x125782": {
+      "resolved_function": "startScanKey",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569"
+    },
+    "0x126c8d": {
+      "resolved_function": "keyGetItem",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249"
+    }
+  },
+  "schema": "pgkg-t02-run-v1",
+  "sql_valid": true,
+  "valid": true
+}

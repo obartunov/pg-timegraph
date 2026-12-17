@@ -1,0 +1,25 @@
+{
+  "binary": {
+    "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+    "path": "builds/intact/postgres",
+    "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "size": 37079160
+  },
+  "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+  "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "configure": [
+    "--prefix=/tmp/tg-pg-install",
+    "--without-readline",
+    "--without-zlib",
+    "--without-icu",
+    "--enable-debug",
+    "--enable-cassert"
+  ],
+  "machine": "x86_64",
+  "name": "intact",
+  "schema": "pgkg-d02-build-v1",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "source_tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+  "synthetic_violation": false,
+  "version": "postgres (PostgreSQL) 20devel"
+}

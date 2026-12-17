@@ -1,0 +1,93 @@
+{
+  "nondet-equality": {
+    "ctid_to_id": {
+      "(0,1)": 15,
+      "(0,2)": 16,
+      "(0,3)": 17
+    },
+    "gin": [
+      16,
+      17
+    ],
+    "lost_id": 15,
+    "plan": "Bitmap Heap Scan on t02_ci\n  Recheck Cond: (s = 'file'::text)\n  ->  Bitmap Index Scan on t02_ci_gin\n        Index Cond: (s = 'file'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s = 'file'",
+    "seq": [
+      15,
+      16,
+      17
+    ]
+  },
+  "nondet-like": {
+    "ctid_to_id": {
+      "(0,1)": 15,
+      "(0,2)": 16,
+      "(0,3)": 17
+    },
+    "gin": [
+      16,
+      17
+    ],
+    "lost_id": 15,
+    "plan": "Bitmap Heap Scan on t02_ci\n  Recheck Cond: (s ~~ '%file%'::text)\n  ->  Bitmap Index Scan on t02_ci_gin\n        Index Cond: (s ~~ '%file%'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s LIKE '%file%'",
+    "seq": [
+      15,
+      16,
+      17
+    ]
+  },
+  "sigma-like": {
+    "ctid_to_id": {
+      "(0,1)": 0,
+      "(0,2)": 1
+    },
+    "gin": [
+      0
+    ],
+    "lost_id": 1,
+    "plan": "Bitmap Heap Scan on t02_sigma\n  Recheck Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  ->  Bitmap Index Scan on t02_sigma_gin\n        Index Cond: (s ~~ '%ΟΔΟΣ%'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s LIKE '%ΟΔΟΣ%'",
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "sigma-regex": {
+    "ctid_to_id": {
+      "(0,1)": 0,
+      "(0,2)": 1
+    },
+    "gin": [
+      1
+    ],
+    "lost_id": 0,
+    "plan": "Bitmap Heap Scan on t02_sigma\n  Recheck Cond: (s ~ 'ΟΔΟΣ'::text)\n  ->  Bitmap Index Scan on t02_sigma_gin\n        Index Cond: (s ~ 'ΟΔΟΣ'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s ~ 'ΟΔΟΣ'",
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "turkish-ilike": {
+    "ctid_to_id": {
+      "(0,1)": 8,
+      "(0,2)": 9
+    },
+    "gin": [
+      9
+    ],
+    "lost_id": 8,
+    "plan": "Bitmap Heap Scan on t02_tr\n  Recheck Cond: (s ~~* '%istanbul%'::text)\n  ->  Bitmap Index Scan on t02_tr_gin\n        Index Cond: (s ~~* '%istanbul%'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s ILIKE '%istanbul%'",
+    "seq": [
+      8,
+      9
+    ]
+  }
+}

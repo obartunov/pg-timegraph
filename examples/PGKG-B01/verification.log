@@ -1,0 +1,3 @@
+PASS: expected branches, short circuit, static call graph, three conditional CFG blocks
+PASS: expected branches, short circuit, static call graph, three conditional CFG blocks
+O0/O2 exported graphs identical (source-level observations)

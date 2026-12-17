@@ -1,0 +1,19 @@
+{
+  "valid": true,
+  "output": "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B02/evidence/verification.json",
+  "error": null,
+  "controls": {
+    "mixed": {
+      "assessment": "not-observed-not-refuted",
+      "hits": 0
+    },
+    "add-only-large": {
+      "assessment": "not-observed-not-refuted",
+      "hits": 0
+    },
+    "add-only-small": {
+      "assessment": "observed-execution",
+      "hits": 1
+    }
+  }
+}

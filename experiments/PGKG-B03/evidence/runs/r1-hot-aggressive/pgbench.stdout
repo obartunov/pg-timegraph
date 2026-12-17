@@ -1,0 +1,14 @@
+pgbench (20devel)
+transaction type: /mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B03/evidence/runs/r1-hot-aggressive/pgbench.script
+scaling factor: 1
+query mode: prepared
+number of clients: 2
+number of threads: 2
+maximum number of tries: 1
+duration: 30 s
+number of transactions actually processed: 351200
+number of failed transactions: 0 (0.000%)
+latency average = 0.159 ms
+latency stddev = 0.493 ms
+initial connection time = 2.968 ms
+tps = 11707.084610 (without initial connection time)

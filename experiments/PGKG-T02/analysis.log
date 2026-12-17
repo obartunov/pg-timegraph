@@ -1,0 +1,81 @@
+{
+  "candidate_ids": {
+    "nondet-equality": [
+      16,
+      17
+    ],
+    "nondet-like": [
+      16,
+      17
+    ],
+    "sigma-like": [
+      0
+    ],
+    "sigma-regex": [
+      1
+    ],
+    "turkish-ilike": [
+      9
+    ]
+  },
+  "derived_not_observed": {
+    "nondet-equality": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "nondet-like": [
+      0,
+      0
+    ],
+    "sigma-like": [
+      1,
+      0
+    ],
+    "sigma-regex": [
+      0,
+      1
+    ],
+    "turkish-ilike": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "predictions": {
+    "candidate-maps-are-exact-in-this-scope": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "lost-row-never-reaches-candidate-consistent": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "required-additional-partition-is-observable": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "scan-organization-is-not-document-check": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "t01-bool-traces-cannot-support-new-ternary-extraction": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "t01-per-tid-gin-claims-require-retraction": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "t02-contrast-extracts-unregistered-obligation": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    }
+  },
+  "valid": true
+}

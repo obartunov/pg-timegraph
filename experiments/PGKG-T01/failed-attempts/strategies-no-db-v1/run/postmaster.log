@@ -1,0 +1,12 @@
+2026-12-17 01:59:38.878 CST [56890] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-17 01:59:38.879 CST [56890] LOG:  listening on Unix socket "/tmp/.s.PGSQL.55439"
+2026-12-17 01:59:38.881 CST [56895] LOG:  database system was shut down at 2026-12-17 01:59:38 CST
+2026-12-17 01:59:38.883 CST [56890] LOG:  database system is ready to accept connections
+2026-12-17 01:59:38.953 CST [56900] FATAL:  database "k_und" does not exist
+2026-12-17 01:59:38.955 CST [56890] LOG:  received fast shutdown request
+2026-12-17 01:59:38.955 CST [56890] LOG:  aborting any active transactions
+2026-12-17 01:59:38.957 CST [56890] LOG:  background worker "logical replication launcher" (PID 56898) exited with exit code 1
+2026-12-17 01:59:38.957 CST [56893] LOG:  shutting down
+2026-12-17 01:59:38.957 CST [56893] LOG:  checkpoint starting: shutdown fast
+2026-12-17 01:59:38.959 CST [56893] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/01763BE0, redo lsn=0/01763BE0
+2026-12-17 01:59:38.964 CST [56890] LOG:  database system is shut down

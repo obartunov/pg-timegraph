@@ -1,0 +1,15 @@
+{
+  "commit_seq": 3,
+  "head": "5dadf8b835f9f11568fd5b5c9f03048a7d3936b411ba29a17d00f929e69fc806",
+  "mode": "reconstruction_with_known_outcome",
+  "predictions": {
+    "cf-0001-not-universal": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+    "cf-0001-turkish-column": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+    "history-fb1a-boundary": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+    "icu-runtime-identity": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+    "sigma-base-like": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+    "sigma-base-regex": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+    "sigma-lowercase": "claim:pgkg-t01:prediction:sigma-lowercase:v1"
+  },
+  "runtime_observations_recorded": 0
+}

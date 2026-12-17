@@ -1,0 +1,814 @@
+{
+  "evaluation": {
+    "all_runs_valid": true,
+    "candidate_necessity": {
+      "clauses": {
+        "exact_postwait_recheck_contrast": true,
+        "mutation_scope_supported": true,
+        "synthetic_violation_supported": true
+      },
+      "reason": "Candidate necessity follows only from intact semantics, preserved mutation shape and the synthetic SQL violation.",
+      "status": "supported_in"
+    },
+    "observed_runs": {
+      "mutant-concurrent-distinct": {
+        "check_unique_entries": 1,
+        "final_rows": [
+          {
+            "id": 1,
+            "note": "first"
+          },
+          {
+            "id": 2,
+            "note": "second"
+          }
+        ],
+        "insertonpg_entries": 1,
+        "result": {
+          "completion": "success",
+          "raw_psql_lines": [
+            "2",
+            "INSERT 0 1"
+          ],
+          "returned_ids": [
+            2
+          ],
+          "sqlstate": null,
+          "stderr": "",
+          "success": true
+        },
+        "trace_entries": 1346,
+        "valid": true,
+        "wait_guard": false,
+        "wait_on_lock_entries": 0
+      },
+      "mutant-concurrent-unique": {
+        "check_unique_entries": 1,
+        "final_rows": [
+          {
+            "id": 1,
+            "note": "first"
+          },
+          {
+            "id": 1,
+            "note": "second"
+          }
+        ],
+        "insertonpg_entries": 1,
+        "result": {
+          "completion": "success",
+          "raw_psql_lines": [
+            "1",
+            "INSERT 0 1"
+          ],
+          "returned_ids": [
+            1
+          ],
+          "sqlstate": null,
+          "stderr": "",
+          "success": true
+        },
+        "trace_entries": 1367,
+        "valid": true,
+        "wait_guard": true,
+        "wait_on_lock_entries": 1
+      },
+      "mutant-sequential-duplicate": {
+        "check_unique_entries": 1,
+        "final_rows": [
+          {
+            "id": 1,
+            "note": "existing"
+          }
+        ],
+        "insertonpg_entries": 0,
+        "result": {
+          "completion": "error",
+          "raw_psql_lines": [],
+          "returned_ids": [],
+          "sqlstate": "23505",
+          "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:679\n",
+          "success": false
+        },
+        "trace_entries": 1478,
+        "valid": true,
+        "wait_guard": false,
+        "wait_on_lock_entries": 0
+      }
+    },
+    "predictions": {
+      "mutation-scope": {
+        "clauses": {
+          "concurrent_only_initial_check": true,
+          "concurrent_wait_guard": true,
+          "concurrent_wait_preserved": true,
+          "distinct_initial_check": true,
+          "postwait_insertion_reached": true,
+          "sequential_initial_check": true
+        },
+        "reason": "Valid broad traces are compared with the frozen mutation-shape predicates.",
+        "status": "supported_in"
+      },
+      "synthetic-violation": {
+        "clauses": {
+          "concurrent_duplicate_incorrectly_succeeds": true,
+          "distinct_still_succeeds": true,
+          "intact_semantics_remain_supported": true,
+          "sequential_still_rejects": true,
+          "two_committed_duplicate_rows": true
+        },
+        "reason": "Valid SQL outcomes are compared with the frozen synthetic-violation matrix.",
+        "status": "supported_in"
+      }
+    },
+    "protocol_sha256": "7cbb8f209b10f8e69ceee31d5076a2a347660f26f556e19ebf6db1009b85ae69",
+    "run_count": 3,
+    "schema": "pgkg-d05-violation-assessment-input-v1"
+  },
+  "harness_registration": {
+    "commit_seq": 24,
+    "evidence": {
+      "build/mutant-v2-build.json": "evidence-pgkg-d05:f69a9b087140e8f2984d338c",
+      "build/postgres-mutant-v2": "evidence-pgkg-d05:fdbb0ccf48de8d1b30273d80",
+      "failed-attempts/postwait-v1/last-collection.json": "evidence-pgkg-d05:faa8438a7e9b528059145b08",
+      "failed-attempts/postwait-v1/registration/skip-postwait-unique-recheck.patch": "evidence-pgkg-d05:4b255f5748ca4ef9026851ce",
+      "failed-attempts/postwait-v1/registration/symbol_pool_mutant.json": "evidence-pgkg-d05:6e3f12d2b48f15a18c8a8bf8",
+      "failed-attempts/postwait-v1/registration/violation-collection-registration.json": "evidence-pgkg-d05:7a541fba262b0b1450db6f0e",
+      "failed-attempts/postwait-v1/registration/violation-preregistration.json": "evidence-pgkg-d05:efb75c0de178d123f807a32d",
+      "failed-attempts/postwait-v1/registration/violation-protocol.json": "evidence-pgkg-d05:41c494a1e81d1e163d21665b",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/final-rows.json": "evidence-pgkg-d05:8aa6d94b1ff87de398d54310",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/first-inserter.stderr": "evidence-pgkg-d05:736e0f92b3e3a3b673e5d551",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/first-inserter.stdout": "evidence-pgkg-d05:721b85e9474b73be25e04002",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/frida-messages.json": "evidence-pgkg-d05:d10c2bd8c29fb73245954636",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/initdb.stderr": "evidence-pgkg-d05:0d240fc3c59c9f4f1597ea43",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/initdb.stdout": "evidence-pgkg-d05:4ae855b4d46abab19091b1ce",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/loaded-image.json": "evidence-pgkg-d05:f8b85ee881aecc2dfb15497f",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/pg_settings-after.json": "evidence-pgkg-d05:a10c75ef2fcc313b80962d84",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/pg_settings-before.json": "evidence-pgkg-d05:bbfcb0610c0f486857ebfeba",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/postgresql.conf": "evidence-pgkg-d05:885552e1a03e94673cad3641",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/run.json": "evidence-pgkg-d05:37635dde5abaadfe488a4b9f",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/second-insert.sql": "evidence-pgkg-d05:ac6a24589b2a708e558afc7d",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/second-inserter.stderr": "evidence-pgkg-d05:a4635b86a406711d55c39498",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/second-inserter.stdout": "evidence-pgkg-d05:8c302ed29cb82cc27a7c1d78",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/server.log": "evidence-pgkg-d05:a6f9b242eedc544143a68341",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/setup.sql": "evidence-pgkg-d05:30ee96349ff4f7856982c773",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/setup.stderr": "evidence-pgkg-d05:37f72ba09031d0204d56a877",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/setup.stdout": "evidence-pgkg-d05:f9bc6885f503336a83d8d685",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/first-inserter.stderr": "evidence-pgkg-d05:10b6f14cb03378b9bb1b9027",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/first-inserter.stdout": "evidence-pgkg-d05:d6ce6ab42d31b909a5864702",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/frida-messages.json": "evidence-pgkg-d05:76d0d3fe25238abf94e718ec",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/initdb.stderr": "evidence-pgkg-d05:ffaa70884b33311bf3e967ce",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/initdb.stdout": "evidence-pgkg-d05:4061d8822067015a85d2cd81",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/loaded-image.json": "evidence-pgkg-d05:19630e390f0206b90aae466e",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/pg_settings-before.json": "evidence-pgkg-d05:86327675dddac93150a4525a",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/postgresql.conf": "evidence-pgkg-d05:07a09546b2dec2c6658ee199",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/run.json": "evidence-pgkg-d05:e72b4c045b2818b16ec44892",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/second-insert.sql": "evidence-pgkg-d05:a396449ffc0248d21d5ec500",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/second-inserter.stderr": "evidence-pgkg-d05:38f79e0f8ee79f79ac70856d",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/second-inserter.stdout": "evidence-pgkg-d05:23ecf621523eea9720b7d894",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/server.log": "evidence-pgkg-d05:f259a5a06eba9689727e8012",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/setup.sql": "evidence-pgkg-d05:e4fb565a7975e94ad4cdb9c5",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/setup.stderr": "evidence-pgkg-d05:b08872f3f5ae2cc7b42177c5",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/setup.stdout": "evidence-pgkg-d05:a367c5efbc85bd9261e8e585",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/wait-observation.json": "evidence-pgkg-d05:579e30f735e3f4500c562fb8",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/final-rows.json": "evidence-pgkg-d05:111b063fa64bf66cf58ab4ff",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/frida-messages.json": "evidence-pgkg-d05:3db71339190f9be99151ea71",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/initdb.stderr": "evidence-pgkg-d05:109184c1b8db4952ce2ccd32",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/initdb.stdout": "evidence-pgkg-d05:5c5f43aa35bbce0e7d9f8445",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/loaded-image.json": "evidence-pgkg-d05:f9d8b836137af96c7be9f1b4",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/pg_settings-after.json": "evidence-pgkg-d05:79d3a74e343976652deb7a84",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/pg_settings-before.json": "evidence-pgkg-d05:7871552d10c79888bfbbd644",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/postgresql.conf": "evidence-pgkg-d05:da25ae78708df5b4f56da944",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/run.json": "evidence-pgkg-d05:f4876829c0437ecf25f75f91",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/second-insert.sql": "evidence-pgkg-d05:59051fcf5b54f7d69cfe4b7c",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/second-inserter.stderr": "evidence-pgkg-d05:5a3ee318034954aa55d28a39",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/second-inserter.stdout": "evidence-pgkg-d05:d1c030583bc040b208771e3a",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/server.log": "evidence-pgkg-d05:814068f86f91e0129086c85e",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/setup.sql": "evidence-pgkg-d05:b291ba897c19c2bff2b3ecc5",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/setup.stderr": "evidence-pgkg-d05:2871189ce8c0689c331ae140",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/setup.stdout": "evidence-pgkg-d05:efacd702c487dde057fc1bd7",
+      "source/mutant-v2/src/backend/access/nbtree/nbtinsert.c": "evidence-pgkg-d05:45645d8aad97c96a7d7a5cda",
+      "violation-v2/analysis_violation.py": "evidence-pgkg-d05:2fc5cd189fb476d8c864ada6",
+      "violation-v2/collect.py": "evidence-pgkg-d05:01a3d83ddc6193a23f8612c9",
+      "violation-v2/collect_violation.py": "evidence-pgkg-d05:4889df2977c351b6d48a9990",
+      "violation-v2/finalize_violation.py": "evidence-pgkg-d05:e3c8fb57a81daf36f1ff1ba7",
+      "violation-v2/pgkg_d05_violation_adapter.py": "evidence-pgkg-d05:7bec1212cdbdb33e8d47d6f3",
+      "violation-v2/revise_violation.py": "evidence-pgkg-d05:3d600d283e7b086575cedb60",
+      "violation-v2/skip-postwait-unique-recheck.patch": "evidence-pgkg-d05:c0ab35961b307ff7bec29c23",
+      "violation-v2/symbol_pool_mutant.json": "evidence-pgkg-d05:b54ae968053108b0dfce1b5b",
+      "violation-v2/verify_violation.py": "evidence-pgkg-d05:bcd148c793032fee59cb17fc",
+      "violation-v2/violation-protocol.json": "evidence-pgkg-d05:bda7440c7dd90f9605b8f58f"
+    },
+    "failed_attempt_observations": {
+      "mutant-concurrent-unique": "observation:pgkg-d05:mutant-contract-failure:mutant-concurrent-unique"
+    },
+    "harness_commit_seq": 23,
+    "harness_head": "ad148ac424828ac7ceb28eab7c53f18368a2a56ecdcd02d0e30e16fe897d5d8a",
+    "harness_revision": "harness:pgkg-d05:bounds-contract-v2",
+    "head": "9fb0e35c94c7f49a02f85589db823867a579fc1b3f8d93bf387456dca11054d1",
+    "predictions_modified": false,
+    "protocol_sha256": "7cbb8f209b10f8e69ceee31d5076a2a347660f26f556e19ebf6db1009b85ae69",
+    "record_result": {
+      "commit_hash": "ad148ac424828ac7ceb28eab7c53f18368a2a56ecdcd02d0e30e16fe897d5d8a",
+      "new_objects": 75,
+      "new_relations": 11,
+      "seq": 23
+    },
+    "schema": "pgkg-d05-violation-collection-registration-v2",
+    "symbol_pool_path": "symbol_pool_mutant.json",
+    "symbol_pool_sha256": "4c5c56bd25a7b10b8b5d10f4831b7c99057b0f32914f6b86c1083bab1bf94084",
+    "valid_mutant_observations_imported_before_registration": 0
+  },
+  "import": {
+    "observations": {
+      "mutant-concurrent-distinct": {
+        "configuration": "observation:pgkg-d05:mutant:mutant-concurrent-distinct:configuration",
+        "runtime": "observation:pgkg-d05:mutant:mutant-concurrent-distinct:runtime"
+      },
+      "mutant-concurrent-unique": {
+        "configuration": "observation:pgkg-d05:mutant:mutant-concurrent-unique:configuration",
+        "runtime": "observation:pgkg-d05:mutant:mutant-concurrent-unique:runtime"
+      },
+      "mutant-sequential-duplicate": {
+        "configuration": "observation:pgkg-d05:mutant:mutant-sequential-duplicate:configuration",
+        "runtime": "observation:pgkg-d05:mutant:mutant-sequential-duplicate:runtime"
+      }
+    },
+    "state_estimates": {
+      "mutant-concurrent-distinct": "state-estimate:pgkg-d05:mutant:mutant-concurrent-distinct",
+      "mutant-concurrent-unique": "state-estimate:pgkg-d05:mutant:mutant-concurrent-unique",
+      "mutant-sequential-duplicate": "state-estimate:pgkg-d05:mutant:mutant-sequential-duplicate"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "mutation-scope": "assessment:pgkg-d05:violation:mutation-scope:k3",
+      "synthetic-violation": "assessment:pgkg-d05:violation:synthetic-violation:k3"
+    },
+    "candidate_assessment": "assessment:pgkg-d05:postwait-unique-recheck:k3",
+    "knowledge": "knowledge:pgkg-d05:k3"
+  },
+  "preregistration": {
+    "build": {
+      "binary_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+      "id": "build:5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b"
+    },
+    "candidate": "mechanism:pgkg-d05:postwait-unique-recheck:v1",
+    "candidate_claim": "claim:pgkg-d05:postwait-unique-recheck:v1",
+    "change": "change:pgkg-d05:skip-postwait-unique-recheck:v2",
+    "commit_seq": 24,
+    "evidence": {
+      "build/mutant-v2-build.json": "evidence-pgkg-d05:f69a9b087140e8f2984d338c",
+      "build/postgres-mutant-v2": "evidence-pgkg-d05:fdbb0ccf48de8d1b30273d80",
+      "failed-attempts/postwait-v1/last-collection.json": "evidence-pgkg-d05:faa8438a7e9b528059145b08",
+      "failed-attempts/postwait-v1/registration/skip-postwait-unique-recheck.patch": "evidence-pgkg-d05:4b255f5748ca4ef9026851ce",
+      "failed-attempts/postwait-v1/registration/symbol_pool_mutant.json": "evidence-pgkg-d05:6e3f12d2b48f15a18c8a8bf8",
+      "failed-attempts/postwait-v1/registration/violation-collection-registration.json": "evidence-pgkg-d05:7a541fba262b0b1450db6f0e",
+      "failed-attempts/postwait-v1/registration/violation-preregistration.json": "evidence-pgkg-d05:efb75c0de178d123f807a32d",
+      "failed-attempts/postwait-v1/registration/violation-protocol.json": "evidence-pgkg-d05:41c494a1e81d1e163d21665b",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/final-rows.json": "evidence-pgkg-d05:8aa6d94b1ff87de398d54310",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/first-inserter.stderr": "evidence-pgkg-d05:736e0f92b3e3a3b673e5d551",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/first-inserter.stdout": "evidence-pgkg-d05:721b85e9474b73be25e04002",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/frida-messages.json": "evidence-pgkg-d05:d10c2bd8c29fb73245954636",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/initdb.stderr": "evidence-pgkg-d05:0d240fc3c59c9f4f1597ea43",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/initdb.stdout": "evidence-pgkg-d05:4ae855b4d46abab19091b1ce",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/loaded-image.json": "evidence-pgkg-d05:f8b85ee881aecc2dfb15497f",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/pg_settings-after.json": "evidence-pgkg-d05:a10c75ef2fcc313b80962d84",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/pg_settings-before.json": "evidence-pgkg-d05:bbfcb0610c0f486857ebfeba",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/postgresql.conf": "evidence-pgkg-d05:885552e1a03e94673cad3641",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/run.json": "evidence-pgkg-d05:37635dde5abaadfe488a4b9f",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/second-insert.sql": "evidence-pgkg-d05:ac6a24589b2a708e558afc7d",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/second-inserter.stderr": "evidence-pgkg-d05:a4635b86a406711d55c39498",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/second-inserter.stdout": "evidence-pgkg-d05:8c302ed29cb82cc27a7c1d78",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/server.log": "evidence-pgkg-d05:a6f9b242eedc544143a68341",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/setup.sql": "evidence-pgkg-d05:30ee96349ff4f7856982c773",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/setup.stderr": "evidence-pgkg-d05:37f72ba09031d0204d56a877",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-distinct/setup.stdout": "evidence-pgkg-d05:f9bc6885f503336a83d8d685",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/first-inserter.stderr": "evidence-pgkg-d05:10b6f14cb03378b9bb1b9027",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/first-inserter.stdout": "evidence-pgkg-d05:d6ce6ab42d31b909a5864702",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/frida-messages.json": "evidence-pgkg-d05:76d0d3fe25238abf94e718ec",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/initdb.stderr": "evidence-pgkg-d05:ffaa70884b33311bf3e967ce",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/initdb.stdout": "evidence-pgkg-d05:4061d8822067015a85d2cd81",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/loaded-image.json": "evidence-pgkg-d05:19630e390f0206b90aae466e",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/pg_settings-before.json": "evidence-pgkg-d05:86327675dddac93150a4525a",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/postgresql.conf": "evidence-pgkg-d05:07a09546b2dec2c6658ee199",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/run.json": "evidence-pgkg-d05:e72b4c045b2818b16ec44892",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/second-insert.sql": "evidence-pgkg-d05:a396449ffc0248d21d5ec500",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/second-inserter.stderr": "evidence-pgkg-d05:38f79e0f8ee79f79ac70856d",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/second-inserter.stdout": "evidence-pgkg-d05:23ecf621523eea9720b7d894",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/server.log": "evidence-pgkg-d05:f259a5a06eba9689727e8012",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/setup.sql": "evidence-pgkg-d05:e4fb565a7975e94ad4cdb9c5",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/setup.stderr": "evidence-pgkg-d05:b08872f3f5ae2cc7b42177c5",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/setup.stdout": "evidence-pgkg-d05:a367c5efbc85bd9261e8e585",
+      "failed-attempts/postwait-v1/runs/mutant-concurrent-unique/wait-observation.json": "evidence-pgkg-d05:579e30f735e3f4500c562fb8",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/final-rows.json": "evidence-pgkg-d05:111b063fa64bf66cf58ab4ff",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/frida-messages.json": "evidence-pgkg-d05:3db71339190f9be99151ea71",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/initdb.stderr": "evidence-pgkg-d05:109184c1b8db4952ce2ccd32",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/initdb.stdout": "evidence-pgkg-d05:5c5f43aa35bbce0e7d9f8445",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/loaded-image.json": "evidence-pgkg-d05:f9d8b836137af96c7be9f1b4",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/pg_settings-after.json": "evidence-pgkg-d05:79d3a74e343976652deb7a84",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/pg_settings-before.json": "evidence-pgkg-d05:7871552d10c79888bfbbd644",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/postgresql.conf": "evidence-pgkg-d05:da25ae78708df5b4f56da944",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/run.json": "evidence-pgkg-d05:f4876829c0437ecf25f75f91",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/second-insert.sql": "evidence-pgkg-d05:59051fcf5b54f7d69cfe4b7c",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/second-inserter.stderr": "evidence-pgkg-d05:5a3ee318034954aa55d28a39",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/second-inserter.stdout": "evidence-pgkg-d05:d1c030583bc040b208771e3a",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/server.log": "evidence-pgkg-d05:814068f86f91e0129086c85e",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/setup.sql": "evidence-pgkg-d05:b291ba897c19c2bff2b3ecc5",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/setup.stderr": "evidence-pgkg-d05:2871189ce8c0689c331ae140",
+      "failed-attempts/postwait-v1/runs/mutant-sequential-duplicate/setup.stdout": "evidence-pgkg-d05:efacd702c487dde057fc1bd7",
+      "source/mutant-v2/src/backend/access/nbtree/nbtinsert.c": "evidence-pgkg-d05:45645d8aad97c96a7d7a5cda",
+      "violation-v2/analysis_violation.py": "evidence-pgkg-d05:2fc5cd189fb476d8c864ada6",
+      "violation-v2/collect.py": "evidence-pgkg-d05:01a3d83ddc6193a23f8612c9",
+      "violation-v2/collect_violation.py": "evidence-pgkg-d05:4889df2977c351b6d48a9990",
+      "violation-v2/finalize_violation.py": "evidence-pgkg-d05:e3c8fb57a81daf36f1ff1ba7",
+      "violation-v2/pgkg_d05_violation_adapter.py": "evidence-pgkg-d05:7bec1212cdbdb33e8d47d6f3",
+      "violation-v2/revise_violation.py": "evidence-pgkg-d05:3d600d283e7b086575cedb60",
+      "violation-v2/skip-postwait-unique-recheck.patch": "evidence-pgkg-d05:c0ab35961b307ff7bec29c23",
+      "violation-v2/symbol_pool_mutant.json": "evidence-pgkg-d05:b54ae968053108b0dfce1b5b",
+      "violation-v2/verify_violation.py": "evidence-pgkg-d05:bcd148c793032fee59cb17fc",
+      "violation-v2/violation-protocol.json": "evidence-pgkg-d05:bda7440c7dd90f9605b8f58f"
+    },
+    "head": "9fb0e35c94c7f49a02f85589db823867a579fc1b3f8d93bf387456dca11054d1",
+    "identity_record_result": {
+      "commit_hash": "ad148ac424828ac7ceb28eab7c53f18368a2a56ecdcd02d0e30e16fe897d5d8a",
+      "new_objects": 75,
+      "new_relations": 11,
+      "seq": 23
+    },
+    "mutant_observations_recorded": 0,
+    "mutant_source_evidence": "source/mutant-v2/src/backend/access/nbtree/nbtinsert.c",
+    "observer_failure": "intact symbol pool initially applied to mutant RVAs",
+    "patch_evidence": "violation-v2/skip-postwait-unique-recheck.patch",
+    "planned_configuration": "config:pgkg-d05:mutant-v2:planned",
+    "planned_workloads": {
+      "concurrent-distinct": "activity:pgkg-d05:mutant-v2:concurrent-distinct:planned",
+      "concurrent-unique": "activity:pgkg-d05:mutant-v2:concurrent-unique:planned",
+      "sequential-duplicate": "activity:pgkg-d05:mutant-v2:sequential-duplicate:planned"
+    },
+    "predictions": {
+      "mutation-scope": "claim:pgkg-d05:violation:mutation-scope:v2",
+      "synthetic-violation": "claim:pgkg-d05:violation:synthetic-violation:v2"
+    },
+    "previous_failed_attempts": 3,
+    "previous_harness_head": "708cf46f4d5de1b3f4de165d46093f947015766eff182e2e79179cea4d31a72c",
+    "previous_preregistration_head": "abd899b5dedea9f38a9d0ae9a441423f42fa13efeaa88ed04ba9b5abe89cc162",
+    "prior_knowledge": "knowledge:pgkg-d05:k2",
+    "protocol_evidence": "violation-v2/violation-protocol.json",
+    "protocol_sha256": "7cbb8f209b10f8e69ceee31d5076a2a347660f26f556e19ebf6db1009b85ae69",
+    "schema": "pgkg-d05-violation-preregistration-v2",
+    "source": "source:pgkg-d05:skip-postwait-unique-recheck:v2",
+    "symbol_pool_sha256": "4c5c56bd25a7b10b8b5d10f4831b7c99057b0f32914f6b86c1083bab1bf94084"
+  },
+  "runs": [
+    {
+      "build": {
+        "build_id": "912f6eefd613835f4f5bb90032c614e0965ed3a7",
+        "sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b"
+      },
+      "build_name": "mutant",
+      "completed_before_first_commit": false,
+      "errors": [],
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "existing"
+        }
+      ],
+      "first_commit_sent": false,
+      "interval": {
+        "ended_at": "2026-12-16T17:05:11.699966Z",
+        "started_at": "2026-12-16T17:05:11.630897Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+        "exe_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+        "packaged_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+        "postmaster_pid": 10658
+      },
+      "result": {
+        "completion": "error",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": "23505",
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:679\n",
+        "success": false
+      },
+      "run_id": "mutant-sequential-duplicate",
+      "schema": "pgkg-d05-run-v1",
+      "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+      "second_insert": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+      "second_returncode": 3,
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "attached_count": 196,
+        "backend_pid": 10674,
+        "candidate_count": 196,
+        "entry_count": 1478,
+        "frida_version": "17.31.1",
+        "leave_count": 1473,
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "60a838e9bc5286a447e1e0464abde88209acfae02f92e9474795320fa641fc81"
+        },
+        "ready": true,
+        "target_entry_counts": {
+          "ExecInsert": 1,
+          "ExecInsertIndexTuples": 1,
+          "LockAcquire": 1,
+          "_bt_binsrch": 49,
+          "_bt_binsrch_insert": 1,
+          "_bt_check_compare": 60,
+          "_bt_check_natts": 272,
+          "_bt_check_unique": 1,
+          "_bt_checkkeys": 60,
+          "_bt_checkpage": 55,
+          "_bt_compare": 272,
+          "_bt_doinsert": 1,
+          "_bt_drop_lock_and_maybe_pin": 27,
+          "_bt_first": 28,
+          "_bt_fix_scankey_strategy": 44,
+          "_bt_getbuf": 34,
+          "_bt_getmeta": 5,
+          "_bt_getroot": 29,
+          "_bt_lockbuf": 56,
+          "_bt_mark_scankey_required": 44,
+          "_bt_metaversion": 29,
+          "_bt_mkscankey": 1,
+          "_bt_moveright": 51,
+          "_bt_next": 15,
+          "_bt_num_array_keys": 28,
+          "_bt_parallel_done": 5,
+          "_bt_preprocess_array_keys": 28,
+          "_bt_preprocess_keys": 28,
+          "_bt_readfirstpage": 28,
+          "_bt_readnextpage": 5,
+          "_bt_readpage": 28,
+          "_bt_relandgetbuf": 21,
+          "_bt_relbuf": 54,
+          "_bt_returnitem": 38,
+          "_bt_saveitem": 38,
+          "_bt_search": 29,
+          "_bt_search_insert": 1,
+          "_bt_steppage": 5,
+          "_bt_unlockbuf": 2,
+          "heap_insert": 1,
+          "index_insert": 1,
+          "table_tuple_insert": 1
+        },
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "all_candidates_attached": true,
+        "causal_ordering_valid": true,
+        "final_rows_observed": true,
+        "first_inserter_succeeded": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "observer_ready": true,
+        "setup_succeeded": true,
+        "sql_result_observed": true
+      },
+      "wait_guard": false,
+      "workload": "sequential-duplicate"
+    },
+    {
+      "build": {
+        "build_id": "912f6eefd613835f4f5bb90032c614e0965ed3a7",
+        "sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b"
+      },
+      "build_name": "mutant",
+      "completed_before_first_commit": false,
+      "errors": [],
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "first"
+        },
+        {
+          "id": 1,
+          "note": "second"
+        }
+      ],
+      "first_commit_sent": true,
+      "interval": {
+        "ended_at": "2026-12-16T17:05:14.248958Z",
+        "started_at": "2026-12-16T17:05:14.166799Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+        "exe_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+        "packaged_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+        "postmaster_pid": 10723
+      },
+      "result": {
+        "completion": "success",
+        "raw_psql_lines": [
+          "1",
+          "INSERT 0 1"
+        ],
+        "returned_ids": [
+          1
+        ],
+        "sqlstate": null,
+        "stderr": "",
+        "success": true
+      },
+      "run_id": "mutant-concurrent-unique",
+      "schema": "pgkg-d05-run-v1",
+      "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+      "second_insert": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+      "second_returncode": 0,
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "attached_count": 196,
+        "backend_pid": 10736,
+        "candidate_count": 196,
+        "entry_count": 1367,
+        "frida_version": "17.31.1",
+        "leave_count": 1367,
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "17ada03ebecbf2356725be3bb14e5119aee784ab6e5572e811e977eff35f4633"
+        },
+        "ready": true,
+        "target_entry_counts": {
+          "ExecInsert": 1,
+          "ExecInsertIndexTuples": 1,
+          "LockAcquire": 2,
+          "ProcSleep": 1,
+          "WaitOnLock": 1,
+          "_bt_binsrch": 44,
+          "_bt_binsrch_insert": 3,
+          "_bt_check_compare": 55,
+          "_bt_check_natts": 252,
+          "_bt_check_unique": 1,
+          "_bt_checkkeys": 55,
+          "_bt_checkpage": 50,
+          "_bt_compare": 252,
+          "_bt_doinsert": 1,
+          "_bt_drop_lock_and_maybe_pin": 24,
+          "_bt_findinsertloc": 1,
+          "_bt_first": 25,
+          "_bt_fix_scankey_strategy": 40,
+          "_bt_getbuf": 31,
+          "_bt_getmeta": 4,
+          "_bt_getroot": 27,
+          "_bt_insertonpg": 1,
+          "_bt_lockbuf": 52,
+          "_bt_mark_scankey_required": 40,
+          "_bt_metaversion": 26,
+          "_bt_mkscankey": 1,
+          "_bt_moveright": 48,
+          "_bt_next": 15,
+          "_bt_num_array_keys": 25,
+          "_bt_parallel_done": 5,
+          "_bt_preprocess_array_keys": 25,
+          "_bt_preprocess_keys": 25,
+          "_bt_readfirstpage": 25,
+          "_bt_readnextpage": 5,
+          "_bt_readpage": 25,
+          "_bt_relandgetbuf": 19,
+          "_bt_relbuf": 49,
+          "_bt_returnitem": 35,
+          "_bt_saveitem": 35,
+          "_bt_search": 27,
+          "_bt_search_insert": 2,
+          "_bt_steppage": 5,
+          "_bt_unlockbuf": 3,
+          "heap_insert": 1,
+          "index_insert": 1,
+          "table_tuple_insert": 1
+        },
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "all_candidates_attached": true,
+        "causal_ordering_valid": true,
+        "final_rows_observed": true,
+        "first_inserter_succeeded": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "observer_ready": true,
+        "setup_succeeded": true,
+        "sql_result_observed": true
+      },
+      "wait_guard": true,
+      "workload": "concurrent-unique"
+    },
+    {
+      "build": {
+        "build_id": "912f6eefd613835f4f5bb90032c614e0965ed3a7",
+        "sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b"
+      },
+      "build_name": "mutant",
+      "completed_before_first_commit": true,
+      "errors": [],
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "first"
+        },
+        {
+          "id": 2,
+          "note": "second"
+        }
+      ],
+      "first_commit_sent": true,
+      "interval": {
+        "ended_at": "2026-12-16T17:05:17.040573Z",
+        "started_at": "2026-12-16T17:05:16.975654Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+        "exe_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+        "packaged_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+        "postmaster_pid": 10781
+      },
+      "result": {
+        "completion": "success",
+        "raw_psql_lines": [
+          "2",
+          "INSERT 0 1"
+        ],
+        "returned_ids": [
+          2
+        ],
+        "sqlstate": null,
+        "stderr": "",
+        "success": true
+      },
+      "run_id": "mutant-concurrent-distinct",
+      "schema": "pgkg-d05-run-v1",
+      "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+      "second_insert": "INSERT INTO tg_d05 VALUES (2, 'second') RETURNING id;",
+      "second_returncode": 0,
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "attached_count": 196,
+        "backend_pid": 10794,
+        "candidate_count": 196,
+        "entry_count": 1346,
+        "frida_version": "17.31.1",
+        "leave_count": 1346,
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "249d4e9941956f935bf24db768e183ea675b727d9d345eafcaea3f0b135e5016"
+        },
+        "ready": true,
+        "target_entry_counts": {
+          "ExecInsert": 1,
+          "ExecInsertIndexTuples": 1,
+          "LockAcquire": 1,
+          "_bt_binsrch": 44,
+          "_bt_binsrch_insert": 2,
+          "_bt_check_compare": 55,
+          "_bt_check_natts": 249,
+          "_bt_check_unique": 1,
+          "_bt_checkkeys": 55,
+          "_bt_checkpage": 49,
+          "_bt_compare": 249,
+          "_bt_doinsert": 1,
+          "_bt_drop_lock_and_maybe_pin": 24,
+          "_bt_findinsertloc": 1,
+          "_bt_first": 25,
+          "_bt_fix_scankey_strategy": 40,
+          "_bt_getbuf": 30,
+          "_bt_getmeta": 4,
+          "_bt_getroot": 26,
+          "_bt_insertonpg": 1,
+          "_bt_lockbuf": 50,
+          "_bt_mark_scankey_required": 40,
+          "_bt_metaversion": 26,
+          "_bt_mkscankey": 1,
+          "_bt_moveright": 46,
+          "_bt_next": 15,
+          "_bt_num_array_keys": 25,
+          "_bt_parallel_done": 5,
+          "_bt_preprocess_array_keys": 25,
+          "_bt_preprocess_keys": 25,
+          "_bt_readfirstpage": 25,
+          "_bt_readnextpage": 5,
+          "_bt_readpage": 25,
+          "_bt_relandgetbuf": 19,
+          "_bt_relbuf": 48,
+          "_bt_returnitem": 35,
+          "_bt_saveitem": 35,
+          "_bt_search": 26,
+          "_bt_search_insert": 1,
+          "_bt_steppage": 5,
+          "_bt_unlockbuf": 2,
+          "heap_insert": 1,
+          "index_insert": 1,
+          "table_tuple_insert": 1
+        },
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "all_candidates_attached": true,
+        "causal_ordering_valid": true,
+        "final_rows_observed": true,
+        "first_inserter_succeeded": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "observer_ready": true,
+        "setup_succeeded": true,
+        "sql_result_observed": true
+      },
+      "wait_guard": false,
+      "workload": "concurrent-distinct"
+    }
+  ],
+  "schema": "pgkg-d05-violation-report-v1",
+  "scope": {
+    "automatic_open_world_discovery": false,
+    "base_source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "blinding_executed": false,
+    "candidate_head": "e2933d740971176066e8662235c1e01fdef937cd0bcc3a26867fac10b3e62df5",
+    "contract_failures_preserved": 1,
+    "experiment": "PGKG-D05-V2 / bounds-preserving post-wait UNIQUE recheck violation",
+    "failed_attempts_are_not_sql_semantic_violations": true,
+    "failed_attempts_before_valid_matrix": 4,
+    "generalization": "none beyond exact intact/mutant builds, host, configuration and registered workloads",
+    "intact_semantic_head": "12a3261564616f13af328816582fad1bbcc1c2e0d9a49c215c1c3ce282d6ac19",
+    "mutant_build": {
+      "binary_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+      "id": "build:5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b"
+    },
+    "mutant_sql_executed": true,
+    "newly_discovered_postgresql_mechanism": false,
+    "observer_failure": "intact symbol pool initially applied to mutant RVAs",
+    "synthetic_violation_executed": true,
+    "universal_necessity_proof": false,
+    "whole_system_trace": false
+  },
+  "status": "FAIL",
+  "summary": {
+    "commits": 34,
+    "object_kinds": {
+      "Assessment": 7,
+      "BuildArtifact": 3,
+      "ChangeSet": 2,
+      "ClaimVersion": 8,
+      "ConfigurationState": 9,
+      "Evidence": 273,
+      "Excitation": 15,
+      "HarnessRevision": 3,
+      "KnowledgeVersion": 4,
+      "LoadedImage": 6,
+      "MechanismCandidate": 1,
+      "ObligationCandidate": 1,
+      "Observation": 18,
+      "SourceRevision": 3,
+      "StateEstimate": 6,
+      "StructuralModel": 1
+    },
+    "objects": 360,
+    "relation_kinds": {
+      "affects": 2,
+      "applies_to": 11,
+      "assesses": 7,
+      "built_from": 3,
+      "contains": 14,
+      "depends_on": 16,
+      "derived_from": 237,
+      "generated_by": 6,
+      "loads": 6,
+      "models": 1,
+      "observes": 18,
+      "supersedes": 3,
+      "supported_by": 46,
+      "uses": 39
+    },
+    "relations": 409
+  },
+  "verification": {
+    "all_runs_valid": true,
+    "evidence": {
+      "checked": 272,
+      "mismatched": [
+        "violation/preregister_violation.py"
+      ],
+      "missing": [],
+      "valid": false
+    },
+    "harness_registration_order_valid": true,
+    "no_mutant_observations_at_prereg": true,
+    "prediction_observation_assessment_order_valid": true,
+    "predictions_unchanged": true,
+    "store": {
+      "commits": 34,
+      "head": "201ecab494f1ba0dde91914cd0c931d65ab7b333e897d14f09d716e88254143e",
+      "valid": true
+    }
+  }
+}

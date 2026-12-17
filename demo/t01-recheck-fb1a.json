@@ -1,0 +1,361 @@
+{
+  "affected_objects": [
+    "rule:pgkg-t01:lowercase-mapping",
+    "rule:pgkg-t01:regex-casefold-and-graph",
+    "rule:pgkg-t01:trigram-key-transform"
+  ],
+  "change": "changeset:postgresql:fb1a18810f07fc3b722392103d67ce8ed188b63d",
+  "claims": [
+    {
+      "claim_version": "claim:pgkg-t01:history:00:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:00:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:00:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:01:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:01:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:01:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:02:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:02:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:02:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:03:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:03:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:03:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:04:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:04:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:04:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:05:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:05:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:05:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:06:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:06:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:07:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:07:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:07:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:08:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:08:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:history:08:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:history:09:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:history:09:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:regex-casefold-and-graph"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    },
+    {
+      "claim_version": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:lowercase-mapping"
+          }
+        ],
+        [
+          {
+            "from": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+            "relation": "depends_on",
+            "to": "rule:pgkg-t01:trigram-key-transform"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    }
+  ],
+  "semantics": "registered dependency closure; unknown mappings expand recheck, but completeness depends on registered affects/dependencies"
+}

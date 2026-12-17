@@ -1,0 +1,67 @@
+{
+  "nondeterministic-equality": {
+    "current_candidates": [
+      16,
+      17
+    ],
+    "full_fallback_candidates": [
+      15,
+      16,
+      17
+    ],
+    "incremental_candidates": 1,
+    "reason": "ICU equality accepts ﬁle but its observed key set differs from file; no query-only subset is certified here."
+  },
+  "schema": "pgkg-t01-candidate-models-v1",
+  "sigma-like": {
+    "current_candidates": [
+      0
+    ],
+    "current_required": [
+      "οδο",
+      "δος"
+    ],
+    "full_fallback_candidates": [
+      0,
+      1
+    ],
+    "incremental_candidates": 1,
+    "limits": [
+      "The example does not prove οδο safe for arbitrary Unicode contexts.",
+      "No selectivity or latency extrapolation."
+    ],
+    "observed_stored_keys": {
+      "0": [
+        "οδο",
+        "δος"
+      ],
+      "1": [
+        "οδο",
+        "δοσ"
+      ]
+    },
+    "or_candidates": [
+      0,
+      1
+    ],
+    "or_required": "οδο AND (δος OR δοσ)",
+    "prefix_only_candidates": [
+      0,
+      1
+    ],
+    "prefix_only_required": [
+      "οδο"
+    ]
+  },
+  "status": "analytical models over observed keys; not claimed as new runtime index executions",
+  "turkish-0001": {
+    "after_reindex_candidates": [
+      8,
+      9
+    ],
+    "old_index_candidates": [
+      9
+    ],
+    "reindex_required_for_stored_transform_fix": true
+  }
+}

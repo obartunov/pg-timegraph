@@ -1,0 +1,8 @@
+{
+  "assessments": 9,
+  "head": "bcfb11be21bbf8aef16369e10412e92eec372a2804e6169dcecb72dd71bc2602",
+  "known_obligation": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+  "new_obligation": "obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1",
+  "objects": 111,
+  "relations": 128
+}

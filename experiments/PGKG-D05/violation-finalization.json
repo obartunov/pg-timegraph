@@ -1,0 +1,32 @@
+{
+  "head": "201ecab494f1ba0dde91914cd0c931d65ab7b333e897d14f09d716e88254143e",
+  "import": {
+    "observations": {
+      "mutant-concurrent-distinct": {
+        "configuration": "observation:pgkg-d05:mutant:mutant-concurrent-distinct:configuration",
+        "runtime": "observation:pgkg-d05:mutant:mutant-concurrent-distinct:runtime"
+      },
+      "mutant-concurrent-unique": {
+        "configuration": "observation:pgkg-d05:mutant:mutant-concurrent-unique:configuration",
+        "runtime": "observation:pgkg-d05:mutant:mutant-concurrent-unique:runtime"
+      },
+      "mutant-sequential-duplicate": {
+        "configuration": "observation:pgkg-d05:mutant:mutant-sequential-duplicate:configuration",
+        "runtime": "observation:pgkg-d05:mutant:mutant-sequential-duplicate:runtime"
+      }
+    },
+    "state_estimates": {
+      "mutant-concurrent-distinct": "state-estimate:pgkg-d05:mutant:mutant-concurrent-distinct",
+      "mutant-concurrent-unique": "state-estimate:pgkg-d05:mutant:mutant-concurrent-unique",
+      "mutant-sequential-duplicate": "state-estimate:pgkg-d05:mutant:mutant-sequential-duplicate"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "mutation-scope": "assessment:pgkg-d05:violation:mutation-scope:k3",
+      "synthetic-violation": "assessment:pgkg-d05:violation:synthetic-violation:k3"
+    },
+    "candidate_assessment": "assessment:pgkg-d05:postwait-unique-recheck:k3",
+    "knowledge": "knowledge:pgkg-d05:k3"
+  }
+}

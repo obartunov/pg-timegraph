@@ -1,0 +1,1 @@
+sqlite3.OperationalError: disk I/O error during Store._initialize at demo/t02-timegraph.db; direct SQLite smoke tests subsequently succeeded; retry uses experiment-local database.

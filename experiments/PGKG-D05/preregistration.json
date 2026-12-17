@@ -1,0 +1,72 @@
+{
+  "build": {
+    "binary_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "id": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+  },
+  "commit_seq": 5,
+  "documented_claim": "claim:pgkg-d05:documented-unique:v1",
+  "evidence": {
+    "build/build.json": "evidence-pgkg-d05:24ef8288f5826dd52fb78fd5",
+    "build/postgres": "evidence-pgkg-d05:da13b7f567817beb635e5567",
+    "host.json": "evidence-pgkg-d05:5864d552672e004aec263260",
+    "protocol/analysis.py": "evidence-pgkg-d05:65b087df882e17780ec2f785",
+    "protocol/collect.py": "evidence-pgkg-d05:f7ec52857007b890e6b4814d",
+    "protocol/finalize.py": "evidence-pgkg-d05:dd3a05781b55bc8860e88183",
+    "protocol/frida_agent.js": "evidence-pgkg-d05:8e7b68829d5f27d3b8f72ea6",
+    "protocol/pgkg_d05_adapter.py": "evidence-pgkg-d05:674e29e464bac12c10eec10a",
+    "protocol/preregister.py": "evidence-pgkg-d05:78c7127c504243c2afc2cdd3",
+    "protocol/protocol.json": "evidence-pgkg-d05:d5eb9688eda5aa3abb5d6f6a",
+    "protocol/symbol_pool.json": "evidence-pgkg-d05:fb00e670bc4bc7d835f2cac6",
+    "protocol/symbols.py": "evidence-pgkg-d05:a8b10abf392bb1f38746ce31",
+    "protocol/verify.py": "evidence-pgkg-d05:a598eaf88d7f44162b5aece1",
+    "source/doc/src/sgml/ddl.sgml": "evidence-pgkg-d05:cff99b3c6eeda06a0aa4f25a",
+    "source/doc/src/sgml/ref/create_table.sgml": "evidence-pgkg-d05:42bd7826155057eceba016cb"
+  },
+  "head": "271e662eadb64b8956c9b6bc54ed591f637271ddbb472d6f2ad37d539d3dc292",
+  "knowledge": "knowledge:pgkg-d05:k0",
+  "knowledge_assessment": "assessment:pgkg-d05:documented-unique:k0",
+  "model": "structure:pgkg-d05:broad-symbol-pool:v1",
+  "obligation": "obligation:pgkg-d05:unique-concurrent:v1",
+  "planned_configuration": "config:pgkg-d05:fixed:planned",
+  "planned_workloads": {
+    "concurrent-distinct": "activity:pgkg-d05:concurrent-distinct:planned",
+    "concurrent-unique": "activity:pgkg-d05:concurrent-unique:planned",
+    "sequential-duplicate": "activity:pgkg-d05:sequential-duplicate:planned"
+  },
+  "predictions": {
+    "unique-semantics": "claim:pgkg-d05:prediction:unique-semantics:v1",
+    "unique-wait-and-negative-control": "claim:pgkg-d05:prediction:unique-wait-and-negative-control:v1"
+  },
+  "protocol_sha256": "ca91de3500651d3a56fc51c72e2c36321b323c631b15461826a090f6cca6be35",
+  "schema": "pgkg-d05-preregistration-v1",
+  "source": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "store_summary": {
+    "commits": 5,
+    "object_kinds": {
+      "Assessment": 1,
+      "BuildArtifact": 1,
+      "ClaimVersion": 3,
+      "ConfigurationState": 1,
+      "Evidence": 15,
+      "Excitation": 3,
+      "KnowledgeVersion": 1,
+      "ObligationCandidate": 1,
+      "SourceRevision": 1,
+      "StructuralModel": 1
+    },
+    "objects": 28,
+    "relation_kinds": {
+      "applies_to": 4,
+      "assesses": 1,
+      "built_from": 1,
+      "contains": 1,
+      "depends_on": 5,
+      "derived_from": 7,
+      "models": 1,
+      "supported_by": 2,
+      "uses": 9
+    },
+    "relations": 31
+  },
+  "symbol_pool_sha256": "b304e0c0168e54eebe3a10c739cfb5f9dc6b0a6b7871dc6a9efce43e2f8e254c"
+}

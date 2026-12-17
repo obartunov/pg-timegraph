@@ -1,0 +1,32 @@
+{
+  "filter_ci_gin_idx": {
+    "relative_path": "base/16385/16598",
+    "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+    "size": 16384
+  },
+  "filter_ci_gist_idx": {
+    "relative_path": "base/16385/16608",
+    "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47",
+    "size": 8192
+  },
+  "filter_main_gin_idx": {
+    "relative_path": "base/16384/16558",
+    "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+    "size": 16384
+  },
+  "filter_main_gist_idx": {
+    "relative_path": "base/16384/16568",
+    "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47",
+    "size": 8192
+  },
+  "filter_turkish_gin_idx": {
+    "relative_path": "base/16384/16578",
+    "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+    "size": 16384
+  },
+  "filter_turkish_gist_idx": {
+    "relative_path": "base/16384/16588",
+    "sha256": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47",
+    "size": 8192
+  }
+}

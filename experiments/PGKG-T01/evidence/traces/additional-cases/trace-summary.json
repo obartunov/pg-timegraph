@@ -1,0 +1,15 @@
+{
+  "backends": {
+    "k_libc": 55059,
+    "k_und": 55033
+  },
+  "errors": [],
+  "events": 330,
+  "limits": [
+    "Bounded symbol set; no whole-system trace",
+    "GIN check maps are not assigned to a TID without a TID-bearing observer"
+  ],
+  "schema": "pgkg-t01-additional-trace-v1",
+  "unicode_fast_available": true,
+  "valid": true
+}

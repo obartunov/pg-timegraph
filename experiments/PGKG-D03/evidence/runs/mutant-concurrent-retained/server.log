@@ -1,0 +1,13 @@
+2026-12-16 10:10:48.469 GMT [38992] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 10:10:48.470 GMT [38992] LOG:  listening on Unix socket "/tmp/tg-d03-work/socket-mutant-concurrent-retained/.s.PGSQL.55437"
+2026-12-16 10:10:48.473 GMT [38997] LOG:  database system was shut down at 2026-12-16 10:10:48 GMT
+2026-12-16 10:10:48.475 GMT [38992] LOG:  database system is ready to accept connections
+2026-12-16 10:10:50.132 GMT [39005] ERROR:  PGKG-D03 calibration requires a SeqScan EPQ plan
+2026-12-16 10:10:50.132 GMT [39005] STATEMENT:  UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;
+2026-12-16 10:10:50.385 GMT [38992] LOG:  received fast shutdown request
+2026-12-16 10:10:50.386 GMT [38992] LOG:  aborting any active transactions
+2026-12-16 10:10:50.386 GMT [38992] LOG:  background worker "logical replication launcher" (PID 38999) exited with exit code 1
+2026-12-16 10:10:50.387 GMT [38995] LOG:  shutting down
+2026-12-16 10:10:50.387 GMT [38995] LOG:  checkpoint starting: shutdown fast
+2026-12-16 10:10:50.390 GMT [38995] LOG:  checkpoint complete: shutdown fast: wrote 37 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.004 s; sync files=34, longest=0.001 s, average=0.001 s; distance=194 kB, estimate=194 kB; lsn=0/0172EEB0, redo lsn=0/0172EEB0
+2026-12-16 10:10:50.420 GMT [38992] LOG:  database system is shut down

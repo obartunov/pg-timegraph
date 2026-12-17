@@ -1,0 +1,41 @@
+{
+  "commit_seq": 6,
+  "evidence": {
+    "harness-v2/analysis.py": "evidence-pgkg-d05:600ff1470e0bef98de2c24f0",
+    "harness-v2/collect.py": "evidence-pgkg-d05:dcc8e58ede55eb1846dafc61",
+    "harness-v2/finalize.py": "evidence-pgkg-d05:8aa7422225876952c041d91d",
+    "harness-v2/pgkg_d05_adapter.py": "evidence-pgkg-d05:83c104798117a3e69923c612",
+    "harness-v2/register_harness.py": "evidence-pgkg-d05:5bc31a700c33e15f669f66b0",
+    "harness-v2/repair_sqlstate.py": "evidence-pgkg-d05:37ca2133eb6c7f2c987ded1a",
+    "harness-v2/sqlstate-repair.json": "evidence-pgkg-d05:9b4dbd218ddfec201844852c",
+    "harness-v2/verify.py": "evidence-pgkg-d05:b6a0520dc49da563f239e172",
+    "runs/intact-concurrent-unique/final-rows.json": "evidence-pgkg-d05:60919e5981c8efc1df8f6ad9",
+    "runs/intact-concurrent-unique/frida-messages.json": "evidence-pgkg-d05:a5dcc228b4812e478069fd35",
+    "runs/intact-concurrent-unique/run.derived-v1.json": "evidence-pgkg-d05:db3420db009bb4b5e1cf7b41",
+    "runs/intact-concurrent-unique/second-inserter.stderr": "evidence-pgkg-d05:97b9090aa39148b22419af00",
+    "runs/intact-concurrent-unique/second-inserter.stdout": "evidence-pgkg-d05:e2be77bbcdcafca916a17601",
+    "runs/intact-sequential-duplicate/final-rows.json": "evidence-pgkg-d05:bcfacccc7174ae59083d1e22",
+    "runs/intact-sequential-duplicate/frida-messages.json": "evidence-pgkg-d05:7ebbcdbe87cb61efbb50f0c9",
+    "runs/intact-sequential-duplicate/run.derived-v1.json": "evidence-pgkg-d05:500b1c6b638f63899f73602f",
+    "runs/intact-sequential-duplicate/second-inserter.stderr": "evidence-pgkg-d05:2a4bc1e7f143673611e24463",
+    "runs/intact-sequential-duplicate/second-inserter.stdout": "evidence-pgkg-d05:39992c8eb4297c17ef5afbcd"
+  },
+  "harness_revision": "harness:pgkg-d05:sqlstate-parser-v2",
+  "head": "692511e4d808140acc25fda0da1fffa4b4dafde89a969c222c047470d5ed9521",
+  "parser_failure_observations": {
+    "intact-concurrent-unique": "observation:pgkg-d05:parser-failure:intact-concurrent-unique",
+    "intact-sequential-duplicate": "observation:pgkg-d05:parser-failure:intact-sequential-duplicate"
+  },
+  "predictions_modified": false,
+  "protocol_sha256": "ca91de3500651d3a56fc51c72e2c36321b323c631b15461826a090f6cca6be35",
+  "raw_target_workloads_executed_before_registration": 3,
+  "record_result": {
+    "commit_hash": "692511e4d808140acc25fda0da1fffa4b4dafde89a969c222c047470d5ed9521",
+    "new_objects": 21,
+    "new_relations": 16,
+    "seq": 6
+  },
+  "schema": "pgkg-d05-collection-registration-v1",
+  "target_sql_observations_imported_before_registration": 0,
+  "target_workloads_rerun": 0
+}

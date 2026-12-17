@@ -1,0 +1,15 @@
+{
+  "defect": "A timed-out postmaster stop was ignored and the live data directory could be removed; the next start then found its socket lock",
+  "failed_run": "failed-attempts/collect-v4-stale-postmaster",
+  "new_collector_sha256": "9b660f18a58bb97c1559f0f5c88796ab35f4596d98ab2460ca6188fb8b7dc32d",
+  "observer_changed": false,
+  "old_collector_sha256": "765be01278bc0963efbd3a3922e53fd40f9d79bb6836d992f7e8636ee2888657",
+  "predictions_changed": false,
+  "previous_revision": "harness-revision-v4.json",
+  "protocol_changed": false,
+  "repair": "Wait up to 180 seconds and preserve the cluster on any failed stop",
+  "runtime_observations_in_failed_run": 0,
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "before_any_sql_observation"
+}

@@ -1,0 +1,73 @@
+{
+  "distance_order": {
+    "10-strict-word-distance": true,
+    "2-distance": true,
+    "8-word-distance": true
+  },
+  "losses": {
+    "1-similarity": {
+      "gin": [],
+      "gist": []
+    },
+    "11-equality": {
+      "gin": [],
+      "gist": []
+    },
+    "3-like": {
+      "gin": [
+        1
+      ],
+      "gist": [
+        1
+      ]
+    },
+    "4-ilike": {
+      "gin": [],
+      "gist": []
+    },
+    "5-regex": {
+      "gin": [
+        0
+      ],
+      "gist": [
+        0
+      ]
+    },
+    "6-iregex": {
+      "gin": [
+        0
+      ],
+      "gist": [
+        0
+      ]
+    },
+    "7-word-similarity": {
+      "gin": [],
+      "gist": []
+    },
+    "9-strict-word-similarity": {
+      "gin": [],
+      "gist": []
+    },
+    "empty-like": {
+      "gin": [],
+      "gist": []
+    },
+    "empty-regex": {
+      "gin": [],
+      "gist": []
+    }
+  },
+  "multipage": {
+    "relation_bytes": 958464,
+    "root_is_leaf": false,
+    "root_opaque": "0/01E84820|0/00000000|4294967295|{}",
+    "sigma-like": [
+      0
+    ],
+    "sigma-regex": [
+      1
+    ]
+  },
+  "valid": true
+}

@@ -1,0 +1,18 @@
+diff --git a/src/backend/executor/execMain.c b/src/backend/executor/execMain.c
+index cfe1c2a..d18a30f 100644
+--- a/src/backend/executor/execMain.c
++++ b/src/backend/executor/execMain.c
+@@ -3229,6 +3229,13 @@ EvalPlanQualStart(EPQState *epqstate, Plan *planTree)
+ 	 * of the plan tree we need to run.  This opens files, allocates storage
+ 	 * and leaves us ready to start processing tuples.
+ 	 */
++	/* PGKG-D04: preserve EPQ plan shape, remove qualification re-checks. */
++	planTree = copyObject(planTree);
++	planTree->qual = NIL;
++	if (planTree->lefttree)
++		planTree->lefttree->qual = NIL;
++	if (planTree->righttree)
++		planTree->righttree->qual = NIL;
+ 	epqstate->recheckplanstate = ExecInitNode(planTree, rcestate, 0);
+ 
+ 	MemoryContextSwitchTo(oldcontext);

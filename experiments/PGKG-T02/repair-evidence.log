@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/repair_evidence.py", line 95, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/repair_evidence.py", line 51, in main
+    raise RuntimeError(f"expected four verified relocations, got {len(relocations)}")
+RuntimeError: expected four verified relocations, got 3

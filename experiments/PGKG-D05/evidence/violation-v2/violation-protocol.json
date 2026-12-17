@@ -1,0 +1,74 @@
+{
+  "schema": "pgkg-d05-violation-protocol-v2",
+  "experiment": "PGKG-D05-V2 / bounds-preserving post-wait UNIQUE recheck violation",
+  "candidate": "mechanism:pgkg-d05:postwait-unique-recheck:v1",
+  "candidate_head": "e2933d740971176066e8662235c1e01fdef937cd0bcc3a26867fac10b3e62df5",
+  "intact_semantic_head": "12a3261564616f13af328816582fad1bbcc1c2e0d9a49c215c1c3ce282d6ac19",
+  "automatic_open_world_discovery": false,
+  "blinding_executed": false,
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "mutation": {
+    "patch": "skip-postwait-unique-recheck.patch",
+    "statement": "In _bt_doinsert only, skip _bt_check_unique on the search iteration after a transaction wait. Preserve the initial check, wait, new search, insertion bounds via _bt_binsrch_insert, is_unique/scantid handling and insertion path.",
+    "forbidden_interpretation": "A crash or failed instrumentation is not a SQL-semantic violation."
+  },
+  "workloads": {
+    "sequential-duplicate": {
+      "initial_sql": "INSERT INTO tg_d05 VALUES (1, 'existing');",
+      "first_insert_sql": null,
+      "second_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;"
+    },
+    "concurrent-unique": {
+      "initial_sql": null,
+      "first_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'first') RETURNING id;",
+      "second_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;"
+    },
+    "concurrent-distinct": {
+      "initial_sql": null,
+      "first_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'first') RETURNING id;",
+      "second_insert_sql": "INSERT INTO tg_d05 VALUES (2, 'second') RETURNING id;"
+    }
+  },
+  "run_order": [
+    {"run_id": "mutant-sequential-duplicate", "build": "mutant", "workload": "sequential-duplicate"},
+    {"run_id": "mutant-concurrent-unique", "build": "mutant", "workload": "concurrent-unique"},
+    {"run_id": "mutant-concurrent-distinct", "build": "mutant", "workload": "concurrent-distinct"}
+  ],
+  "intact_controls": [
+    "intact-sequential-duplicate",
+    "intact-concurrent-unique",
+    "intact-concurrent-distinct"
+  ],
+  "predictions": {
+    "mutation-scope": {
+      "statement": "The mutant preserves the initial uniqueness check in all workloads and the concurrent lock wait, but performs exactly one uniqueness check and reaches page insertion in concurrent-unique.",
+      "supported_in": "All mutant runs are valid; sequential and concurrent-distinct retain one _bt_check_unique entry; concurrent-unique has one _bt_check_unique, one WaitOnLock, one ProcSleep and one _bt_insertonpg entry with a valid wait guard.",
+      "unknown_in": "A required run, raw trace or concurrency guard is invalid.",
+      "refuted_in": "Valid observations contradict the shape-preserving mutation predicates."
+    },
+    "synthetic-violation": {
+      "statement": "Mutant sequential-duplicate still returns SQLSTATE 23505 and one row; concurrent-distinct still returns id=2 and final ids [1,2]; concurrent-unique incorrectly succeeds with returned id=1 and final ids [1,1].",
+      "supported_in": "All three valid mutant runs match these SQL outcomes and final rows while the intact semantic head remains supported.",
+      "unknown_in": "A required run, SQL result or final-row observation is invalid.",
+      "refuted_in": "Valid applicable observations contradict the registered synthetic violation matrix."
+    }
+  },
+  "candidate_necessity_rule": {
+    "supported_in": "Both violation predictions are supported, both semantic predictions at the intact head are supported, intact concurrent-unique has two _bt_check_unique entries and the mutant has one around the same registered wait.",
+    "unknown_in": "Required intact/mutant evidence or mutation-scope guards are invalid.",
+    "refuted_in": "Valid evidence shows that removing only the post-wait recheck does not produce the registered semantic violation.",
+    "quantifier": "scoped synthetic-violation witness; not a universal proof"
+  },
+  "fixed_configuration": {
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "autovacuum": "off",
+    "default_transaction_isolation": "read committed",
+    "listen_addresses": "",
+    "max_connections": "20"
+  }
+}

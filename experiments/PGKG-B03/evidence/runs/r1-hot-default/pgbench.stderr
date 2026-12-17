@@ -1,0 +1,5 @@
+progress: 5.0 s, 12728.7 tps, lat 0.155 ms stddev 0.075, 0 failed
+progress: 10.0 s, 12244.1 tps, lat 0.161 ms stddev 0.086, 0 failed
+progress: 15.0 s, 12377.2 tps, lat 0.159 ms stddev 0.097, 0 failed
+progress: 20.0 s, 12573.1 tps, lat 0.157 ms stddev 0.094, 0 failed
+progress: 25.2 s, 8184.4 tps, lat 0.158 ms stddev 0.896, 0 failed

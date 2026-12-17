@@ -1,0 +1,958 @@
+{
+  "schema": "pgkg-b01-runtime",
+  "case": "case2",
+  "argv": [
+    "/tmp/pgkg-runtime/O0/fixture",
+    "x",
+    "x"
+  ],
+  "build": {
+    "binary": "/tmp/pgkg-runtime/O0/fixture",
+    "binarySha256": "451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04",
+    "buildId": "e0ab02a8f3f5fd8e6af2e554d229ebb36b4f7540",
+    "elfType": "ET_DYN",
+    "compilerComment": [
+      "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0"
+    ],
+    "buildCommand": "gcc -O0 -g -fPIE -pie -fno-inline -fno-omit-frame-pointer fixture.c -o /tmp/pgkg-runtime/O0/fixture",
+    "symbolMainRva": "0x117e"
+  },
+  "staticProvenance": {
+    "graph": "/mnt/agents/output/PGKG-B01/O0/graph.json",
+    "graphSha256": "8cdbe708f8d0501d1a0459dbd2813b29d2ad56dd706562938994e9da322aadf2",
+    "source": "fixture.c",
+    "sourceSha256": "9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294",
+    "staticCompiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+  },
+  "runtime": {
+    "fridaVersion": "17.31.1",
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+    "machine": "x86_64",
+    "module": {
+      "name": "fixture",
+      "path": "/tmp/pgkg-runtime/O0/fixture",
+      "base": "0x55a91260c000",
+      "size": 16408
+    },
+    "detach": [
+      {
+        "reason": "process-terminated",
+        "crash": null
+      }
+    ],
+    "agentErrors": [],
+    "mainEntries": 1,
+    "mainLeaves": 1,
+    "mainReturnValues": [
+      "0x0"
+    ]
+  },
+  "observation": {
+    "eventKinds": [
+      "block",
+      "call"
+    ],
+    "compileEventsUsed": false,
+    "scope": "main thread from main entry to return; target module plus calls touching it",
+    "rawEventCounts": {
+      "block": 31,
+      "call": 6
+    },
+    "moduleRelevantEventCounts": {
+      "block": 10,
+      "call": 2
+    },
+    "batches": 1,
+    "blockCount": 10,
+    "callCountTouchingModule": 2,
+    "blocksPerSymbol": {
+      "main": 6,
+      "decide": 3,
+      "record_action": 1
+    },
+    "predicateRelationCounts": {
+      "unmapped": 10
+    },
+    "conditionRelationCounts": {
+      "unmapped": 10
+    }
+  },
+  "executionTrace": [
+    {
+      "sequence": 22,
+      "kind": "block",
+      "start": "0x55a91260d186",
+      "end": "0x55a91260d1af",
+      "inModule": true,
+      "startRva": 4486,
+      "endRva": 4527
+    },
+    {
+      "sequence": 23,
+      "kind": "block",
+      "start": "0x55a91260d1cd",
+      "end": "0x55a91260d1d3",
+      "inModule": true,
+      "startRva": 4557,
+      "endRva": 4563
+    },
+    {
+      "sequence": 24,
+      "kind": "block",
+      "start": "0x55a91260d1f1",
+      "end": "0x55a91260d1f7",
+      "inModule": true,
+      "startRva": 4593,
+      "endRva": 4599
+    },
+    {
+      "sequence": 25,
+      "kind": "block",
+      "start": "0x55a91260d1f7",
+      "end": "0x55a91260d208",
+      "inModule": true,
+      "startRva": 4599,
+      "endRva": 4616
+    },
+    {
+      "sequence": 26,
+      "kind": "call",
+      "location": "0x55a91260d203",
+      "target": "0x55a91260d133",
+      "depth": 0,
+      "locationInModule": true,
+      "targetInModule": true,
+      "inModule": true,
+      "locationRva": 4611,
+      "targetRva": 4403
+    },
+    {
+      "sequence": 27,
+      "kind": "block",
+      "start": "0x55a91260d133",
+      "end": "0x55a91260d14a",
+      "inModule": true,
+      "startRva": 4403,
+      "endRva": 4426
+    },
+    {
+      "sequence": 28,
+      "kind": "block",
+      "start": "0x55a91260d169",
+      "end": "0x55a91260d176",
+      "inModule": true,
+      "startRva": 4457,
+      "endRva": 4470
+    },
+    {
+      "sequence": 29,
+      "kind": "call",
+      "location": "0x55a91260d171",
+      "target": "0x55a91260d129",
+      "depth": 1,
+      "locationInModule": true,
+      "targetInModule": true,
+      "inModule": true,
+      "locationRva": 4465,
+      "targetRva": 4393
+    },
+    {
+      "sequence": 30,
+      "kind": "block",
+      "start": "0x55a91260d129",
+      "end": "0x55a91260d133",
+      "inModule": true,
+      "startRva": 4393,
+      "endRva": 4403
+    },
+    {
+      "sequence": 31,
+      "kind": "block",
+      "start": "0x55a91260d176",
+      "end": "0x55a91260d17e",
+      "inModule": true,
+      "startRva": 4470,
+      "endRva": 4478
+    },
+    {
+      "sequence": 32,
+      "kind": "block",
+      "start": "0x55a91260d208",
+      "end": "0x55a91260d213",
+      "inModule": true,
+      "startRva": 4616,
+      "endRva": 4627
+    },
+    {
+      "sequence": 33,
+      "kind": "block",
+      "start": "0x55a91260d22f",
+      "end": "0x55a91260d231",
+      "inModule": true,
+      "startRva": 4655,
+      "endRva": 4657
+    }
+  ],
+  "blocks": [
+    {
+      "sequence": 22,
+      "kind": "block",
+      "start": "0x55a91260d186",
+      "end": "0x55a91260d1af",
+      "inModule": true,
+      "startRva": 4486,
+      "endRva": 4527,
+      "symbol": "main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 14,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 14,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 16,
+          "column": 18,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 16,
+          "column": 29,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 17,
+          "column": 20,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 17,
+          "column": 36,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 18,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x1186",
+          "text": "mov    %edi,-0x14(%rbp)"
+        },
+        {
+          "rva": "0x1189",
+          "text": "mov    %rsi,-0x20(%rbp)"
+        },
+        {
+          "rva": "0x118d",
+          "text": "movl   $0x0,-0x4(%rbp)"
+        },
+        {
+          "rva": "0x1194",
+          "text": "movl   $0x1,-0x8(%rbp)"
+        },
+        {
+          "rva": "0x119b",
+          "text": "movl   $0x1,-0xc(%rbp)"
+        },
+        {
+          "rva": "0x11a2",
+          "text": "movl   $0x2,-0x10(%rbp)"
+        },
+        {
+          "rva": "0x11a9",
+          "text": "cmpl   $0x1,-0x14(%rbp)"
+        },
+        {
+          "rva": "0x11ad",
+          "text": "jne    11cd <main+0x4f>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 23,
+      "kind": "block",
+      "start": "0x55a91260d1cd",
+      "end": "0x55a91260d1d3",
+      "inModule": true,
+      "startRva": 4557,
+      "endRva": 4563,
+      "symbol": "main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 19,
+        "column": 8,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x11cd",
+          "text": "cmpl   $0x2,-0x14(%rbp)"
+        },
+        {
+          "rva": "0x11d1",
+          "text": "jne    11f1 <main+0x73>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 24,
+      "kind": "block",
+      "start": "0x55a91260d1f1",
+      "end": "0x55a91260d1f7",
+      "inModule": true,
+      "startRva": 4593,
+      "endRva": 4599,
+      "symbol": "main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 8,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x11f1",
+          "text": "cmpl   $0x3,-0x14(%rbp)"
+        },
+        {
+          "rva": "0x11f5",
+          "text": "jne    1213 <main+0x95>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 25,
+      "kind": "block",
+      "start": "0x55a91260d1f7",
+      "end": "0x55a91260d208",
+      "inModule": true,
+      "startRva": 4599,
+      "endRva": 4616,
+      "symbol": "main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 27,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 27,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x11f7",
+          "text": "lea    -0xc(%rbp),%rax"
+        },
+        {
+          "rva": "0x11fb",
+          "text": "mov    %rax,%rsi"
+        },
+        {
+          "rva": "0x11fe",
+          "text": "mov    $0x0,%edi"
+        },
+        {
+          "rva": "0x1203",
+          "text": "call   1133 <decide>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 27,
+      "kind": "block",
+      "start": "0x55a91260d133",
+      "end": "0x55a91260d14a",
+      "inModule": true,
+      "startRva": 4403,
+      "endRva": 4426,
+      "symbol": "decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 7,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 7,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x1133",
+          "text": "push   %rbp"
+        },
+        {
+          "rva": "0x1134",
+          "text": "mov    %rsp,%rbp"
+        },
+        {
+          "rva": "0x1137",
+          "text": "sub    $0x10,%rsp"
+        },
+        {
+          "rva": "0x113b",
+          "text": "mov    %rdi,-0x8(%rbp)"
+        },
+        {
+          "rva": "0x113f",
+          "text": "mov    %rsi,-0x10(%rbp)"
+        },
+        {
+          "rva": "0x1143",
+          "text": "cmpq   $0x0,-0x8(%rbp)"
+        },
+        {
+          "rva": "0x1148",
+          "text": "je     1169 <decide+0x36>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 28,
+      "kind": "block",
+      "start": "0x55a91260d169",
+      "end": "0x55a91260d176",
+      "inModule": true,
+      "startRva": 4457,
+      "endRva": 4470,
+      "symbol": "decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 10,
+        "column": 5,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 10,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x1169",
+          "text": "mov    -0x10(%rbp),%rax"
+        },
+        {
+          "rva": "0x116d",
+          "text": "mov    (%rax),%eax"
+        },
+        {
+          "rva": "0x116f",
+          "text": "mov    %eax,%edi"
+        },
+        {
+          "rva": "0x1171",
+          "text": "call   1129 <record_action>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 30,
+      "kind": "block",
+      "start": "0x55a91260d129",
+      "end": "0x55a91260d133",
+      "inModule": true,
+      "startRva": 4393,
+      "endRva": 4403,
+      "symbol": "record_action",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 5,
+        "column": 39,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 5,
+          "column": 39,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 5,
+          "column": 55,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x1129",
+          "text": "push   %rbp"
+        },
+        {
+          "rva": "0x112a",
+          "text": "mov    %rsp,%rbp"
+        },
+        {
+          "rva": "0x112d",
+          "text": "mov    %edi,-0x4(%rbp)"
+        },
+        {
+          "rva": "0x1130",
+          "text": "nop"
+        },
+        {
+          "rva": "0x1131",
+          "text": "pop    %rbp"
+        },
+        {
+          "rva": "0x1132",
+          "text": "ret"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 31,
+      "kind": "block",
+      "start": "0x55a91260d176",
+      "end": "0x55a91260d17e",
+      "inModule": true,
+      "startRva": 4470,
+      "endRva": 4478,
+      "symbol": "decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 11,
+        "column": 19,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 11,
+          "column": 19,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 12,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x1176",
+          "text": "mov    -0x10(%rbp),%rax"
+        },
+        {
+          "rva": "0x117a",
+          "text": "mov    (%rax),%eax"
+        },
+        {
+          "rva": "0x117c",
+          "text": "leave"
+        },
+        {
+          "rva": "0x117d",
+          "text": "ret"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 32,
+      "kind": "block",
+      "start": "0x55a91260d208",
+      "end": "0x55a91260d213",
+      "inModule": true,
+      "startRva": 4616,
+      "endRva": 4627,
+      "symbol": "main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 41,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 41,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x1208",
+          "text": "cmp    $0x1,%eax"
+        },
+        {
+          "rva": "0x120b",
+          "text": "setne  %al"
+        },
+        {
+          "rva": "0x120e",
+          "text": "movzbl %al,%eax"
+        },
+        {
+          "rva": "0x1211",
+          "text": "jmp    122f <main+0xb1>"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    },
+    {
+      "sequence": 33,
+      "kind": "block",
+      "start": "0x55a91260d22f",
+      "end": "0x55a91260d231",
+      "inModule": true,
+      "startRva": 4655,
+      "endRva": 4657,
+      "symbol": "main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 22,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 22,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "instructions": [
+        {
+          "rva": "0x122f",
+          "text": "leave"
+        },
+        {
+          "rva": "0x1230",
+          "text": "ret"
+        }
+      ],
+      "predicateRelation": {
+        "status": "unmapped",
+        "basis": "no source-predicate range overlap"
+      },
+      "predicateCandidates": [],
+      "conditionRelation": {
+        "status": "unmapped"
+      },
+      "mappingStatus": "mapped"
+    }
+  ],
+  "calls": [
+    {
+      "sequence": 26,
+      "depth": 0,
+      "location": "0x55a91260d203",
+      "targetAddress": "0x55a91260d133",
+      "locationRva": 4611,
+      "targetRva": 4403,
+      "caller": "main",
+      "target": "decide",
+      "callerSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 27,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "locationInModule": true,
+      "targetInModule": true,
+      "relationStatus": "resolved"
+    },
+    {
+      "sequence": 29,
+      "depth": 1,
+      "location": "0x55a91260d171",
+      "targetAddress": "0x55a91260d129",
+      "locationRva": 4465,
+      "targetRva": 4393,
+      "caller": "decide",
+      "target": "record_action",
+      "callerSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 10,
+        "column": 5,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "locationInModule": true,
+      "targetInModule": true,
+      "relationStatus": "resolved"
+    }
+  ],
+  "dynamicCallEdges": [
+    {
+      "caller": "main",
+      "target": "decide",
+      "count": 1,
+      "firstSequence": 26,
+      "callSiteRvas": [
+        "0x1203"
+      ]
+    },
+    {
+      "caller": "decide",
+      "target": "record_action",
+      "count": 1,
+      "firstSequence": 29,
+      "callSiteRvas": [
+        "0x1171"
+      ]
+    }
+  ],
+  "unmappedBlocks": [],
+  "limitations": [
+    "Execution observation, not semantic proof or a complete PostgreSQL graph",
+    "Main thread only; helper threads and signal handlers are outside this prototype",
+    "Only execution events are used; Stalker compile events are excluded",
+    "Machine block IDs are build-specific and are not Clang analyzer CFG IDs",
+    "DWARF joins are source-location relations, not automatic branch-outcome proof",
+    "Line-only and multi-atom relations remain line-only or ambiguous",
+    "Non-module execution is counted but not exported as a full system trace"
+  ]
+}

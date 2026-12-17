@@ -1,0 +1,12 @@
+2026-12-16 10:05:47.042 GMT [32879] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 10:05:47.043 GMT [32879] LOG:  listening on Unix socket "/tmp/tg-d02-work/socket-mutant-sequential/.s.PGSQL.55436"
+2026-12-16 10:05:47.046 GMT [32884] LOG:  database system was shut down at 2026-12-16 10:05:46 GMT
+2026-12-16 10:05:47.048 GMT [32879] LOG:  database system is ready to accept connections
+2026-12-16 10:05:48.769 GMT [32879] LOG:  received fast shutdown request
+2026-12-16 10:05:48.770 GMT [32879] LOG:  aborting any active transactions
+2026-12-16 10:05:48.770 GMT [32879] LOG:  background worker "logical replication launcher" (PID 32886) exited with exit code 1
+2026-12-16 10:07:48.906 GMT [32879] LOG:  could not open file "postmaster.pid": No such file or directory
+2026-12-16 10:07:48.945 GMT [32879] LOG:  performing immediate shutdown because data directory lock file is invalid
+2026-12-16 10:07:48.945 GMT [32879] LOG:  received immediate shutdown request
+2026-12-16 10:07:48.945 GMT [32879] LOG:  could not open file "postmaster.pid": No such file or directory
+2026-12-16 10:07:48.957 GMT [32879] LOG:  database system is shut down

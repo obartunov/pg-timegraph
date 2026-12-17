@@ -1,0 +1,44 @@
+{
+  "build": {
+    "binary_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+    "id": "build:e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4"
+  },
+  "candidate": "mechanism:pgkg-d05:postwait-unique-recheck:v1",
+  "candidate_claim": "claim:pgkg-d05:postwait-unique-recheck:v1",
+  "change": "change:pgkg-d05:skip-postwait-unique-recheck:v1",
+  "commit_seq": 21,
+  "evidence": {
+    "build/mutant-build.json": "evidence-pgkg-d05:d9385d766f8d9291b4727bee",
+    "build/postgres-mutant": "evidence-pgkg-d05:382c43c27555feeb62f41e0b",
+    "source/mutant/src/backend/access/nbtree/nbtinsert.c": "evidence-pgkg-d05:c157254a836126c3d9dc130d",
+    "violation/analysis_violation.py": "evidence-pgkg-d05:661ae54eaae58da85bbc3fbf",
+    "violation/collect.py": "evidence-pgkg-d05:596c541ae0766c34059d965c",
+    "violation/collect_violation.py": "evidence-pgkg-d05:97fff0eb711b69d8d0d64f33",
+    "violation/finalize_violation.py": "evidence-pgkg-d05:30aa5c65c16e91d33816367f",
+    "violation/pgkg_d05_violation_adapter.py": "evidence-pgkg-d05:d4d4800aeb6d4aaaed126e76",
+    "violation/preregister_violation.py": "evidence-pgkg-d05:1d96208cfeaab1058f11dbff",
+    "violation/preregistration-failures.json": "evidence-pgkg-d05:b575f060737f4a43f3158449",
+    "violation/skip-postwait-unique-recheck.patch": "evidence-pgkg-d05:3c6539a17b1cf276e92113a6",
+    "violation/verify_violation.py": "evidence-pgkg-d05:fc9c05719dc403c032feee65",
+    "violation/violation-protocol.json": "evidence-pgkg-d05:0c7e9a40f05c560b78a15505"
+  },
+  "head": "abd899b5dedea9f38a9d0ae9a441423f42fa13efeaa88ed04ba9b5abe89cc162",
+  "mutant_observations_recorded": 0,
+  "planned_configuration": "config:pgkg-d05:mutant:planned",
+  "planned_workloads": {
+    "concurrent-distinct": "activity:pgkg-d05:mutant:concurrent-distinct:planned",
+    "concurrent-unique": "activity:pgkg-d05:mutant:concurrent-unique:planned",
+    "sequential-duplicate": "activity:pgkg-d05:mutant:sequential-duplicate:planned"
+  },
+  "predictions": {
+    "mutation-scope": "claim:pgkg-d05:violation:mutation-scope:v1",
+    "synthetic-violation": "claim:pgkg-d05:violation:synthetic-violation:v1"
+  },
+  "preregistration_resumed_after_sqlite_io": true,
+  "preserved_identity_head": "3ac65564bfc9f2ff0d9e4808a63e1e4044a5ff4443617b358ad3175baca7dbd4",
+  "prior_knowledge": "knowledge:pgkg-d05:k2",
+  "protocol_sha256": "621a6398eead24dec5615b77a2f90eb61cec952eca36ba5f1c3efb35487e946a",
+  "schema": "pgkg-d05-violation-preregistration-v1",
+  "source": "source:pgkg-d05:skip-postwait-unique-recheck:v1",
+  "symbol_pool_sha256": "b304e0c0168e54eebe3a10c739cfb5f9dc6b0a6b7871dc6a9efce43e2f8e254c"
+}

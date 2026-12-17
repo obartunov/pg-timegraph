@@ -1,0 +1,33 @@
+{
+  "schema": "pgkg-t03-failed-attempts-v1",
+  "attempts": [
+    {
+      "id": "t03-f001",
+      "stage": "toolchain",
+      "path": "apt-permission.log",
+      "error": "Unprivileged apt could not update /var/lib/apt/lists/partial.",
+      "disposition": "Setup failure only. Downloaded Debian bison/flex packages into an unprivileged local root; no runtime observation and no semantic assessment."
+    },
+    {
+      "id": "t03-f002",
+      "stage": "build",
+      "path": "make-bison-pkgdata.log",
+      "error": "Locally extracted bison looked for m4sugar.m4 under /usr/share/bison.",
+      "disposition": "Build failure only. Retried with BISON_PKGDATADIR pointing to the extracted data; final binary SHA matches T01/T02."
+    },
+    {
+      "id": "t03-f003",
+      "stage": "analysis-packaging",
+      "path": "preregistration-index-loss.log",
+      "error": "preregistration.json was absent although its graph, log and pre-export were intact.",
+      "disposition": "Packaging failure only. Recovered the index from the verified six-commit graph with zero Observations; no semantic artifact changed."
+    },
+    {
+      "id": "t03-f004",
+      "stage": "observer-return-abi",
+      "path": "collect-v1-retval-upper-bits",
+      "error": "Frida toInt32 exposed nonzero upper register bits for C bool=false; one frozen oracle consequently reported a spurious refutation.",
+      "disposition": "Invalid instrumentation run preserved in full, including its evaluation. No semantic assessment was accepted. Observer v2 masks the low return byte; predictions and extractor are unchanged and the full run is repeated."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 399, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 348, in main
+    execute_stage(mode, patched)
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 316, in execute_stage
+    session.start(mode, observe=(mode != "baseline"))
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 120, in start
+    self.session = frida.attach(self.backend)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kimi/.local/lib/python3.12/site-packages/frida/__init__.py", line 316, in attach
+    return get_local_device().attach(target, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kimi/.local/lib/python3.12/site-packages/frida/__init__.py", line 670, in attach
+    return _wrap(_invoke(self._impl.attach, (pid, _make_options(_frida.SessionOptions, kwargs, {'linker_notifier_offsets': 'add_linker_notifier_offset'}), )))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kimi/.local/lib/python3.12/site-packages/frida/__init__.py", line 240, in _invoke
+    raise error
+frida.NotSupportedError: target exited with status 2

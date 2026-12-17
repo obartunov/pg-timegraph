@@ -1,0 +1,14 @@
+2026-12-16 16:29:38.603 GMT [13154] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 16:29:38.603 GMT [13154] LOG:  listening on Unix socket "/tmp/tg-d05-work/socket-intact-sequential-duplicate/.s.PGSQL.55439"
+2026-12-16 16:29:38.606 GMT [13159] LOG:  database system was shut down at 2026-12-16 16:29:38 GMT
+2026-12-16 16:29:38.608 GMT [13154] LOG:  database system is ready to accept connections
+2026-12-16 16:29:39.611 GMT [13167] ERROR:  duplicate key value violates unique constraint "tg_d05_pkey"
+2026-12-16 16:29:39.611 GMT [13167] DETAIL:  Key (id)=(1) already exists.
+2026-12-16 16:29:39.611 GMT [13167] STATEMENT:  INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;
+2026-12-16 16:29:39.769 GMT [13154] LOG:  received fast shutdown request
+2026-12-16 16:29:39.769 GMT [13154] LOG:  aborting any active transactions
+2026-12-16 16:29:39.770 GMT [13154] LOG:  background worker "logical replication launcher" (PID 13161) exited with exit code 1
+2026-12-16 16:29:39.770 GMT [13157] LOG:  shutting down
+2026-12-16 16:29:39.771 GMT [13157] LOG:  checkpoint starting: shutdown fast
+2026-12-16 16:29:39.774 GMT [13157] LOG:  checkpoint complete: shutdown fast: wrote 37 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.004 s; sync files=36, longest=0.001 s, average=0.001 s; distance=199 kB, estimate=199 kB; lsn=0/01730338, redo lsn=0/01730338
+2026-12-16 16:29:39.802 GMT [13154] LOG:  database system is shut down

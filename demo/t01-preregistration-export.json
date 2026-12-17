@@ -1,0 +1,1843 @@
+{
+  "commits": [
+    {
+      "commit_hash": "b42fe043a937c39b86e4fe7e6a88acb7a79ff785b6f2b73bd426275f978de07f",
+      "metadata": {
+        "mode": "reconstruction_with_known_outcome",
+        "operation": "pgkg_t01_identity",
+        "runtime_observations": 0
+      },
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recorded_at": "2026-12-16T17:36:20.008135Z",
+      "seq": 1
+    },
+    {
+      "commit_hash": "f1cefd85244c5d5b04f8c1693a9499a316d364db7ea656da83510aa46e1b59d4",
+      "metadata": {
+        "operation": "pgkg_t01_planned_excitations",
+        "runtime_observations": 0
+      },
+      "previous_hash": "b42fe043a937c39b86e4fe7e6a88acb7a79ff785b6f2b73bd426275f978de07f",
+      "recorded_at": "2026-12-16T17:36:20.055310Z",
+      "seq": 2
+    },
+    {
+      "commit_hash": "5dadf8b835f9f11568fd5b5c9f03048a7d3936b411ba29a17d00f929e69fc806",
+      "metadata": {
+        "operation": "pgkg_t01_preregister_predictions",
+        "predictions_modified_after_observation": false,
+        "runtime_observations": 0
+      },
+      "previous_hash": "f1cefd85244c5d5b04f8c1693a9499a316d364db7ea656da83510aa46e1b59d4",
+      "recorded_at": "2026-12-16T17:36:20.097042Z",
+      "seq": 3
+    }
+  ],
+  "objects": [
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "icu_db_col_tr": {
+            "column_collation": "tr-x-icu",
+            "database": "k_und",
+            "ids": {
+              "8": "İSTANBUL",
+              "9": "istanbul"
+            }
+          },
+          "icu_und": {
+            "column_collation": "database default",
+            "database": "k_und",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8"
+          },
+          "libc_db_col_icu_ci": {
+            "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+            "database": "k_libc",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+            "ids": {
+              "15": "ﬁle",
+              "16": "FILE",
+              "17": "file"
+            }
+          }
+        },
+        "stage": "planned",
+        "variant": "0001+0002",
+        "workload": "nondeterministic-equality"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:0001+0002:sigma",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "database": "k_und",
+          "like": "s LIKE '%ΟΔΟΣ%'",
+          "methods": [
+            "seq",
+            "gin",
+            "gist"
+          ],
+          "regex": "s ~ 'ΟΔΟΣ'",
+          "required_evidence": [
+            "actual SQL identifiers and plans",
+            "operator and index key sets",
+            "word boundaries and lowercase code points",
+            "padding and compacted keys",
+            "regex source/transformed/packed graphs when observer build is active",
+            "first observed index rejection, without inventing a recheck for an absent TID"
+          ],
+          "rows": {
+            "0": "ΟΔΟΣ",
+            "1": "ΟΔΟΣΑ"
+          }
+        },
+        "stage": "planned",
+        "variant": "0001+0002",
+        "workload": "sigma"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:0001+0002:turkish-column",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "icu_db_col_tr": {
+            "column_collation": "tr-x-icu",
+            "database": "k_und",
+            "ids": {
+              "8": "İSTANBUL",
+              "9": "istanbul"
+            }
+          },
+          "icu_und": {
+            "column_collation": "database default",
+            "database": "k_und",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8"
+          },
+          "libc_db_col_icu_ci": {
+            "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+            "database": "k_libc",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+            "ids": {
+              "15": "ﬁle",
+              "16": "FILE",
+              "17": "file"
+            }
+          }
+        },
+        "stage": "planned",
+        "variant": "0001+0002",
+        "workload": "turkish-column"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:0001:nondeterministic-equality",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "icu_db_col_tr": {
+            "column_collation": "tr-x-icu",
+            "database": "k_und",
+            "ids": {
+              "8": "İSTANBUL",
+              "9": "istanbul"
+            }
+          },
+          "icu_und": {
+            "column_collation": "database default",
+            "database": "k_und",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8"
+          },
+          "libc_db_col_icu_ci": {
+            "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+            "database": "k_libc",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+            "ids": {
+              "15": "ﬁle",
+              "16": "FILE",
+              "17": "file"
+            }
+          }
+        },
+        "stage": "planned",
+        "variant": "0001",
+        "workload": "nondeterministic-equality"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:0001:sigma",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "database": "k_und",
+          "like": "s LIKE '%ΟΔΟΣ%'",
+          "methods": [
+            "seq",
+            "gin",
+            "gist"
+          ],
+          "regex": "s ~ 'ΟΔΟΣ'",
+          "required_evidence": [
+            "actual SQL identifiers and plans",
+            "operator and index key sets",
+            "word boundaries and lowercase code points",
+            "padding and compacted keys",
+            "regex source/transformed/packed graphs when observer build is active",
+            "first observed index rejection, without inventing a recheck for an absent TID"
+          ],
+          "rows": {
+            "0": "ΟΔΟΣ",
+            "1": "ΟΔΟΣΑ"
+          }
+        },
+        "stage": "planned",
+        "variant": "0001",
+        "workload": "sigma"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:0001:turkish-column",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "icu_db_col_tr": {
+            "column_collation": "tr-x-icu",
+            "database": "k_und",
+            "ids": {
+              "8": "İSTANBUL",
+              "9": "istanbul"
+            }
+          },
+          "icu_und": {
+            "column_collation": "database default",
+            "database": "k_und",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8"
+          },
+          "libc_db_col_icu_ci": {
+            "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+            "database": "k_libc",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+            "ids": {
+              "15": "ﬁle",
+              "16": "FILE",
+              "17": "file"
+            }
+          }
+        },
+        "stage": "planned",
+        "variant": "0001",
+        "workload": "turkish-column"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:base:nondeterministic-equality",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "icu_db_col_tr": {
+            "column_collation": "tr-x-icu",
+            "database": "k_und",
+            "ids": {
+              "8": "İSTANBUL",
+              "9": "istanbul"
+            }
+          },
+          "icu_und": {
+            "column_collation": "database default",
+            "database": "k_und",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8"
+          },
+          "libc_db_col_icu_ci": {
+            "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+            "database": "k_libc",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+            "ids": {
+              "15": "ﬁle",
+              "16": "FILE",
+              "17": "file"
+            }
+          }
+        },
+        "stage": "planned",
+        "variant": "base",
+        "workload": "nondeterministic-equality"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:base:sigma",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "database": "k_und",
+          "like": "s LIKE '%ΟΔΟΣ%'",
+          "methods": [
+            "seq",
+            "gin",
+            "gist"
+          ],
+          "regex": "s ~ 'ΟΔΟΣ'",
+          "required_evidence": [
+            "actual SQL identifiers and plans",
+            "operator and index key sets",
+            "word boundaries and lowercase code points",
+            "padding and compacted keys",
+            "regex source/transformed/packed graphs when observer build is active",
+            "first observed index rejection, without inventing a recheck for an absent TID"
+          ],
+          "rows": {
+            "0": "ΟΔΟΣ",
+            "1": "ΟΔΟΣΑ"
+          }
+        },
+        "stage": "planned",
+        "variant": "base",
+        "workload": "sigma"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:base:turkish-column",
+      "kind": "Excitation",
+      "payload": {
+        "protocol": {
+          "icu_db_col_tr": {
+            "column_collation": "tr-x-icu",
+            "database": "k_und",
+            "ids": {
+              "8": "İSTANBUL",
+              "9": "istanbul"
+            }
+          },
+          "icu_und": {
+            "column_collation": "database default",
+            "database": "k_und",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8"
+          },
+          "libc_db_col_icu_ci": {
+            "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+            "database": "k_libc",
+            "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+            "ids": {
+              "15": "ﬁle",
+              "16": "FILE",
+              "17": "file"
+            }
+          }
+        },
+        "stage": "planned",
+        "variant": "base",
+        "workload": "turkish-column"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t01:planned:history-fb1a",
+      "kind": "Excitation",
+      "payload": {
+        "after": "fb1a18810f07fc3b722392103d67ce8ed188b63d",
+        "before": "fb1a18810f07fc3b722392103d67ce8ed188b63d^",
+        "stage": "planned",
+        "workload": "sigma"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "build:pgkg-t01:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "kind": "BuildArtifact",
+      "payload": {
+        "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+        "configure": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+        "icu": {
+          "caution": "icu_unicode_version() and collation versions are not ICU release identifiers",
+          "elf_needed": [
+            "libicui18n.so.72",
+            "libicuuc.so.72"
+          ],
+          "headers_release": "72.1",
+          "runtime_package": "72.1-3+deb12u1"
+        },
+        "machine": "x86_64",
+        "pg_trgm": {
+          "path": "build/base/pg_trgm.so.bin",
+          "sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+          "size": 401568
+        },
+        "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+        "postgres": {
+          "packaged_copy": false,
+          "packaging_limit": "portal mount large-executable copy failure",
+          "path": "/tmp/tg-trgm-base-install/bin/postgres",
+          "sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "size": 41468360
+        },
+        "schema": "pgkg-t01-build-v1",
+        "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+        "source_tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+        "tracked_tree_dirty": false,
+        "variant": "base",
+        "version": "postgres (PostgreSQL) 20devel"
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": "sigma losses remain under 0001 and 0001+0002; equality on ci still omits id 15 under 0001 and 0001+0002",
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "Passing the expression collation in 0001 is insufficient for the icu_und sigma pair and for nondeterministic ICU equality of ﬁle and file; adding 0002 does not by itself establish a universal repair."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "0001": {
+            "gin": [
+              8,
+              9
+            ],
+            "gist": [
+              8,
+              9
+            ],
+            "seq": [
+              8,
+              9
+            ]
+          },
+          "base": {
+            "gin": [
+              9
+            ],
+            "gist": [
+              9
+            ],
+            "seq": [
+              8,
+              9
+            ]
+          }
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "CF 6454 0001 repairs the explicit tr-x-icu ILIKE '%istanbul%' case: base returns only [9] through each index, while 0001 returns the sequential result [8,9]."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": "before parent: LIKE [0,1], regex [0,1] for seq/GIN/GiST; after: LIKE index [0], regex index [1], seq [0,1]",
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "The parent of fb1a18810f07fc3b722392103d67ce8ed188b63d returns both sigma rows for LIKE and regex through fresh indexes; fb1a18810f07 introduces the base-like split in this exact ICU environment."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": "backend /proc/PID/maps contains both ICU SONAMEs and package metadata is 72.1-3+deb12u1",
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "The exact base server loads libicuuc.so.72 and libicui18n.so.72; headers report ICU 72.1; Unicode or collation versions are not treated as the ICU release."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "gin": [
+            0
+          ],
+          "gist": [
+            0
+          ],
+          "seq": [
+            0,
+            1
+          ]
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "On base, LIKE '%ΟΔΟΣ%' returns [0,1] by sequential scan and [0] through fresh GIN and GiST indexes."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "gin": [
+            1
+          ],
+          "gist": [
+            1
+          ],
+          "seq": [
+            0,
+            1
+          ]
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "On base, s ~ 'ΟΔΟΣ' returns [0,1] by sequential scan and [1] through fresh GIN and GiST indexes."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "reconstruction_with_known_outcome",
+        "observations_used_at_registration": 0,
+        "oracle": "exact strings and code points",
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "ICU und lowercases ΟΔΟΣ to οδος with final U+03C2 and ΟΔΟΣΑ to οδοσα with medial U+03C3."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:31e0f4bd810a7ebd91d0002418102d3a2ca2a1dd31998b58a793664d5f070f9e:build/base/logs/configure.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "build/base/logs/configure.log",
+        "sha256": "31e0f4bd810a7ebd91d0002418102d3a2ca2a1dd31998b58a793664d5f070f9e",
+        "size": 15002
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "protocol/protocol.json",
+        "sha256": "4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89",
+        "size": 5446
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:4fbfc6525de960fe809835c982a222e4a7d34f78e527a0a00ae156f2ca604547:source/src/backend/utils/adt/pg_locale_icu.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/src/backend/utils/adt/pg_locale_icu.c",
+        "sha256": "4fbfc6525de960fe809835c982a222e4a7d34f78e527a0a00ae156f2ca604547",
+        "size": 34191
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:5085893f6bfc150cde7cbae9fe5095c68d912b74607d5d672bb2badf5568c8c3:source/src/backend/tsearch/ts_locale.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/src/backend/tsearch/ts_locale.c",
+        "sha256": "5085893f6bfc150cde7cbae9fe5095c68d912b74607d5d672bb2badf5568c8c3",
+        "size": 5722
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:523769853ea94b3a1ff57a57f6b25b1a685931899b37b4dade0396aa3fbb8820:source/src/backend/utils/adt/pg_locale.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/src/backend/utils/adt/pg_locale.c",
+        "sha256": "523769853ea94b3a1ff57a57f6b25b1a685931899b37b4dade0396aa3fbb8820",
+        "size": 56198
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:53fb211dcfaaca6753fd314c3354ea72a423523678ab3f45e842fb4f5b2784aa:host.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "host.json",
+        "sha256": "53fb211dcfaaca6753fd314c3354ea72a423523678ab3f45e842fb4f5b2784aa",
+        "size": 322
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:6e3961a9036e1c94d9f568f98d2e565a733cb4173ce902d7f1c66139590a6164:build/base/logs/source-provenance.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "build/base/logs/source-provenance.txt",
+        "sha256": "6e3961a9036e1c94d9f568f98d2e565a733cb4173ce902d7f1c66139590a6164",
+        "size": 802
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb:source/contrib/pg_trgm/trgm_gin.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/contrib/pg_trgm/trgm_gin.c",
+        "sha256": "7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb",
+        "size": 9010
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:761b5eb6b4d35d6c4cb99d75d7a4bfa34cc048d805aab58661fdaecb2eb88fab:source/contrib/pg_trgm/trgm_op.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/contrib/pg_trgm/trgm_op.c",
+        "sha256": "761b5eb6b4d35d6c4cb99d75d7a4bfa34cc048d805aab58661fdaecb2eb88fab",
+        "size": 35322
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18:build/base/pg_trgm.so.bin",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "build/base/pg_trgm.so.bin",
+        "sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+        "size": 401568
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:7ab4ef566f8e50e9040fdd41b8434a4cd120f91bddec319621880d9c47891bf6:build/base/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "build/base/build.json",
+        "sha256": "7ab4ef566f8e50e9040fdd41b8434a4cd120f91bddec319621880d9c47891bf6",
+        "size": 1243
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:984ba638b61fbacb480c10b15aeaec5866ee951a1cf0f74a07499deae3ef7423:source/contrib/pg_trgm/trgm_gist.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/contrib/pg_trgm/trgm_gist.c",
+        "sha256": "984ba638b61fbacb480c10b15aeaec5866ee951a1cf0f74a07499deae3ef7423",
+        "size": 22939
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:af0751ff82ddf21bffec9ec32aafe673b817bfaf7a98440c80269206bdb5baa9:source/contrib/pg_trgm/trgm.h",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/contrib/pg_trgm/trgm.h",
+        "sha256": "af0751ff82ddf21bffec9ec32aafe673b817bfaf7a98440c80269206bdb5baa9",
+        "size": 4653
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:b02a15d841ca5b5f27c1a93b4ff78c5ff04ac87a807606443b5f8edf7c7b1956:source/src/backend/utils/adt/pg_locale_libc.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/src/backend/utils/adt/pg_locale_libc.c",
+        "sha256": "b02a15d841ca5b5f27c1a93b4ff78c5ff04ac87a807606443b5f8edf7c7b1956",
+        "size": 36283
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:b351a6c681ecdf4c886896803fa9378b46cd025912e763e60d2c596ddca2cf10:build/base/logs/pg_trgm-install.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "build/base/logs/pg_trgm-install.log",
+        "sha256": "b351a6c681ecdf4c886896803fa9378b46cd025912e763e60d2c596ddca2cf10",
+        "size": 4299
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:c15b699d7498d5d7261d3672e25dab182f062e3e6e554b3506ba089d02ae82be:source/src/backend/utils/adt/like.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/src/backend/utils/adt/like.c",
+        "sha256": "c15b699d7498d5d7261d3672e25dab182f062e3e6e554b3506ba089d02ae82be",
+        "size": 11149
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:d460c9f4db02bb4b3f4131b421ac25916c795a0d8da84f3d08b2bdb01f82185b:upstream/v10-0002-Use-correct-collation-for-finding-word-boundarie.patch",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "upstream/v10-0002-Use-correct-collation-for-finding-word-boundarie.patch",
+        "sha256": "d460c9f4db02bb4b3f4131b421ac25916c795a0d8da84f3d08b2bdb01f82185b",
+        "size": 9917
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:dd59e8ccb39c8bc8c110e9a75cd8eac42619c65fbf1f6a3857e7853aad650548:upstream/v10-0001-Use-correct-collation-for-lowercasing.patch",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "upstream/v10-0001-Use-correct-collation-for-lowercasing.patch",
+        "sha256": "dd59e8ccb39c8bc8c110e9a75cd8eac42619c65fbf1f6a3857e7853aad650548",
+        "size": 22761
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:df903c2522892d10df4b0d7f88281a90d017133547321854a553dc47af6e76f2:protocol/preregister.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "protocol/preregister.py",
+        "sha256": "df903c2522892d10df4b0d7f88281a90d017133547321854a553dc47af6e76f2",
+        "size": 12067
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:e697d0fdf3481fcdadc946cfcfbdeb27261f8bf1b489b9a1a6dd4dd7773972ba:source/contrib/pg_trgm/trgm_regexp.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "source/contrib/pg_trgm/trgm_regexp.c",
+        "sha256": "e697d0fdf3481fcdadc946cfcfbdeb27261f8bf1b489b9a1a6dd4dd7773972ba",
+        "size": 70241
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t01:e9adf842251a93f786b8488fa64236b545b680ea92f56038badfb19857fecfc0:build/base/logs/install.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T01",
+        "path": "build/base/logs/install.log",
+        "sha256": "e9adf842251a93f786b8488fa64236b545b680ea92f56038badfb19857fecfc0",
+        "size": 93052
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obligation:pgkg-t01:index-no-false-negative:v1",
+      "kind": "ObligationCandidate",
+      "payload": {
+        "external_oracle": "Fresh sequential-scan result on identical visible rows and collation",
+        "scope": "All pg_trgm index strategies; leaf and internal GiST decisions; recheck cannot recover an excluded TID",
+        "statement": "For every visible row, P(s,q,c)=TRUE implies F(q,T(s)) passes the row to recheck."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+      "kind": "SourceRevision",
+      "payload": {
+        "commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+        "repository": "https://github.com/postgres/postgres.git",
+        "tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+        "version": "postgres (PostgreSQL) 20devel"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "structure:pgkg-t01:trgm-collation-paths:v1",
+      "kind": "StructuralModel",
+      "payload": {
+        "collation_sensitive": [
+          "find_word",
+          "str_tolower",
+          "convertPgWchar",
+          "regex REG_ICASE",
+          "nondeterministic equality"
+        ],
+        "limits": [
+          "No runtime activation has been observed.",
+          "Static reachability is not an executed trajectory."
+        ],
+        "paths": [
+          "operator acceptance",
+          "generate_trgm_only",
+          "generate_wildcard_trgm",
+          "createTrgmNFA",
+          "GIN candidate/consistent",
+          "GiST leaf/internal consistent"
+        ],
+        "status": "static-candidate-paths-not-runtime-proof"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "commit_seq": 3,
+      "id": "relation:01d1560789b1beffedb22acb",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:044e4445f04241c126692506",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:0490629237078335fadadb14",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:history-fb1a",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:0556a1ff171fb8bf7533cc18",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:0656ace0e58b3e41a7694df1",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:0720f526e8cf02fd39e4fd9f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:084e7c00772554de36a68d69",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:08c76dc4c2075074e329111f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:0974a30ee5fe3011dd5eac97",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:0be464edadd8a2c5ad3d69ce",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:0c4db3deea4ee28443015029",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:base:nondeterministic-equality",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:0cce1c4c00e616978535aa3a",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:10db5221ef24cdbfd9d1ba7b",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:160d2f0ac1832c366aad7e40",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001:turkish-column",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:174abbb1c1eca3e9417656c2",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:180f3b92657d915fb469d36a",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:18480847c5adf502bf9ad117",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:1b93db76f70d5bb767cc2b73",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:20df967832f218ccb68ca7ea",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001:nondeterministic-equality",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:2191cc1efedf943edf643150",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:239a8207d564ef204a79f049",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001:nondeterministic-equality",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:23c174bb2eb46154c413dec2",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:25197e2334cf856d423daff8",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:25c840daa2dc1a7a91205eb5",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:2820c0da21e9241618ffbc88",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:2b111f711db5024219bb99dc",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:2d9ac3f7283020c4d7679489",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-t01:trgm-collation-paths:v1",
+      "target": "evidence:pgkg-t01:984ba638b61fbacb480c10b15aeaec5866ee951a1cf0f74a07499deae3ef7423:source/contrib/pg_trgm/trgm_gist.c"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:2dccd93fa58f7454481a09dd",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:base:turkish-column",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:2ec1d8f371736ed6a1f77695",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:2f4c41d47a8b7f46bd3031ff",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:3019c2bf3173cf903cbeddb6",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:338032157b9a1a11cb684713",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:36795e31d8132961c0af11e2",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:36c6ba598e8a51bbb0dbf865",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:385313b1d27137d126bc2ee8",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:3ac4a074973fd3011823db67",
+      "kind": "built_from",
+      "payload": {},
+      "source": "build:pgkg-t01:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:3cb7e2055b0129f6476b299e",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:40217fa5f01ce506c1197574",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:40f3bb26afa2e1a71e19d645",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-t01:trgm-collation-paths:v1",
+      "target": "evidence:pgkg-t01:e697d0fdf3481fcdadc946cfcfbdeb27261f8bf1b489b9a1a6dd4dd7773972ba:source/contrib/pg_trgm/trgm_regexp.c"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:43d594ca1ee99838a7f08b4c",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:45726980bbd8535c53aef407",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:45f5ea9301fd2c8e2cd70af3",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:479e440e959cff2d56d46f29",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:4911b8259a07478b24cf0be0",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:50ee59c0d3004d2fd1ae6589",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001+0002:turkish-column",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:523720d40abf0cc9ae47b25b",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:5517dce702b9d25d2ee09e8c",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001+0002:turkish-column",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:55c88a6d9149896c9469695e",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:pgkg-t01:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "target": "evidence:pgkg-t01:791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18:build/base/pg_trgm.so.bin"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:56702b6e7f883091b21d7d83",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:56fc7a0b40c1c431049a1c0c",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:583d17f615392d95d38051ce",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:5f03d3ff8bb9581671a2167c",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:611bcf64a4c03165bb58b140",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:63932011dc6d0d4f29845126",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:6490e1f6830ff38993a3bcab",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:650e1023c99beed2c24650a5",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001+0002:sigma",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:6848f8fe17156c8ce063e031",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:69a0d06b4f7128ee4f7a5ae9",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:6b2183cba07c4257e359aa3f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:6ce64162a415ab3f3d0126d2",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:79b4fe09258fed3bf68cb9d5",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:7d10affe0fc6ab14922da025",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:base:sigma",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:7df431b2c3938d438fd99be6",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:7e3267f708e214e6099e0c01",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:7f2d0f7d0b7279ee77c4cf94",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:8071c9838b00c93f1622d600",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:8121717a770f843ce74917ad",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:82198a94c861d33ead8ad2f8",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:83d41506312d4e8278ea5252",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:86281695cbf7701b83e9eca8",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:86f4691c99a0c53619efc6ef",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:8c1ec8720a1717184899ca4e",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001:turkish-column",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:903ac3b53e22e7f0c35651bd",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:92119d190f37238dda67e394",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:925a3bdc6ef7e48881533aab",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:9a21b5537cb228583b6180bc",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:9dba13f137afa25c47addc99",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:9dfa47c08954db499bfca995",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:9e67e5a2cd68849f83f9343e",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a16e7f540cbbe593e76fc3b1",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a1d32e738e1cc51205a2285e",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a38757c3674480181597cead",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-regex:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a442fd67c747a41d210f6f80",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a45431ce8de43e97634a3d15",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a4f30ecb2b30ba4765431482",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a54f487dbc8f24cb8f9d7a49",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:a56278ef754cdf018671f66a",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "obligation:pgkg-t01:index-no-false-negative:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a64bfbdcb92bad1825267133",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a6b6d1d0028280eeea26780f",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:a88698a3d5b737b7428039fa",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:acac4bb3c7015ac8abce3db1",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:ad145fbcd98dab11d2c8374c",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:ae1a1d6b6c767dcf9ede4c27",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "obligation:pgkg-t01:index-no-false-negative:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:b3342c5127c87b394c1b25e8",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-t01:trgm-collation-paths:v1",
+      "target": "evidence:pgkg-t01:7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb:source/contrib/pg_trgm/trgm_gin.c"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:b8f6e3379506fb6d7078ddbe",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:bcc1785d48782eaf0e36a210",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:be5c63995fbca369bc73f8f7",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:bfeeda81a609244834458518",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:c0559f3c72989a4460be5dd7",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:base:turkish-column",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:c0af20ccfd5f626cbcd9e895",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:c0f93805f804c162d49903ce",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:c218bbba87ddbd1cd07ba1ef",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:base:nondeterministic-equality",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:c30a96e8310f607936fd5b2f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:cb537d268e05b673aa949a94",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:history-fb1a"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:cbbc37e10ef7f9af6f88dda2",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:base:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:cc4f8f1eac7011a14b287350",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "evidence:pgkg-t01:4499104ac51dab9e32d5bc125342329704d471fc7cc716dd594c97525af87a89:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:d0ae00abcbc2cf46d6a36e71",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:d21f01ff75932fb233dc2451",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "obligation:pgkg-t01:index-no-false-negative:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:d2c1dfbaf99f4bb841765d4f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:base:turkish-column"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:d4f3a9cbf527a981cee04f0c",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-t01:trgm-collation-paths:v1",
+      "target": "evidence:pgkg-t01:761b5eb6b4d35d6c4cb99d75d7a4bfa34cc048d805aab58661fdaecb2eb88fab:source/contrib/pg_trgm/trgm_op.c"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:d76ca05062b54aea4819167d",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:db845be550623ed1fcb45f45",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-base-like:v1",
+      "target": "activity:pgkg-t01:planned:base:sigma"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:dcc3026b937ce59111f57c66",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:base:sigma",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:e2a72718b270b59118ad205a",
+      "kind": "models",
+      "payload": {},
+      "source": "structure:pgkg-t01:trgm-collation-paths:v1",
+      "target": "build:pgkg-t01:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:e311347f4d325bfb443e4742",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:e36b03d23f19faf82a1d4d42",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:0001:turkish-column"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:e4b1c908d01ecaf62d1ac765",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:e62166310a562c5364c57bab",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-turkish-column:v1",
+      "target": "activity:pgkg-t01:planned:0001:sigma"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:e89df1716b02193824dbba85",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:sigma"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:ea5c5eae1c0713d4a0ba2cd5",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:pgkg-t01:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "target": "evidence:pgkg-t01:7ab4ef566f8e50e9040fdd41b8434a4cd120f91bddec319621880d9c47891bf6:build/base/build.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:ee661315927352d78c3412c4",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:icu-runtime-identity:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:f07dbd836cbadd6f8393b471",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:sigma-lowercase:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:f71a842e7335734348478966",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:cf-0001-not-universal:v1",
+      "target": "activity:pgkg-t01:planned:0001:nondeterministic-equality"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:f79eaa31d88cd296ba1c8841",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t01:prediction:history-fb1a-boundary:v1",
+      "target": "activity:pgkg-t01:planned:0001+0002:turkish-column"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:fb190fb85dba4414d6baa6bc",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001:sigma",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:fc2dacc13ef11d421133c9d9",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001:sigma",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:fd503ecfb31485545e24320b",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t01:planned:0001+0002:sigma",
+      "target": "structure:pgkg-t01:trgm-collation-paths:v1"
+    }
+  ],
+  "schema": "timegraph-mvp-export-v1",
+  "verification": {
+    "commits": 3,
+    "head": "5dadf8b835f9f11568fd5b5c9f03048a7d3936b411ba29a17d00f929e69fc806",
+    "valid": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "extractor_changed": false,
+  "extractor_sha256": "1a0aaffacda9d0b25800047fd20f91fa374a2d2a2505a0be0f5446261c8c13e5",
+  "invalid_run": "failed-attempts/collect-v1-retval-upper-bits/run",
+  "new_observer_sha256": "03e9663ce30a0e3faea7f0e532f54eac13480605a6b9c087333b48cdf65bca98",
+  "old_observer_sha256": "e546c7e5b5da09f7632c4ef1d8b22757a0a05a5105d11e0168ef75ab3be5fc3a",
+  "predictions_changed": false,
+  "protocol_sha256": "1044797cec18b3379b816b6ed6a5724014caa5e6cddac5611e4d7db1a647741c",
+  "reason": "C bool false returned nonzero upper register bits under Frida toInt32; only low 8 bits are the return value",
+  "schema": "pgkg-t03-observer-revision-v1",
+  "semantic_assessment_from_invalid_run": false
+}

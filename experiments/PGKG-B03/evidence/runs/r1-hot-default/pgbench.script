@@ -1,0 +1,2 @@
+\set id random(1, 10000)
+UPDATE tg_b03_hot SET counter = counter + 1 WHERE id = :id;

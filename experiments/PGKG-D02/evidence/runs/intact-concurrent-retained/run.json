@@ -1,0 +1,73 @@
+{
+  "build": {
+    "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+    "elf_type": "ET_DYN",
+    "machine": "EM_X86_64",
+    "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+  },
+  "build_name": "intact",
+  "errors": [],
+  "final_row": {
+    "eligible": true,
+    "id": 1,
+    "v": 11
+  },
+  "first_commit_sent_after_wait_guard": true,
+  "interval": {
+    "ended_at": "2026-12-16T10:05:39.954162Z",
+    "started_at": "2026-12-16T10:05:39.892838Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-pg-install/bin/postgres",
+    "exe_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "packaged_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "postmaster_pid": 32758
+  },
+  "result": {
+    "raw_psql_lines": [
+      "11",
+      "UPDATE 1"
+    ],
+    "returned_row_count": 1,
+    "returned_v": [
+      11
+    ]
+  },
+  "run_id": "intact-concurrent-retained",
+  "schema": "pgkg-d02-run-v1",
+  "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+  "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "trace": {
+    "agent_errors": [],
+    "backend_pid": 32774,
+    "entry_count": 1,
+    "frida_version": "17.31.1",
+    "leave_count": 1,
+    "observer": "Frida Interceptor entry/exit in the second updater backend only",
+    "raw_messages": {
+      "path": "frida-messages.json",
+      "sha256": "4b26ada38ac3a85b453cbdc7d47a813c66def2a372eba0d41d163f8fcaf19e1f"
+    },
+    "ready": true,
+    "target": "EvalPlanQual",
+    "target_rva": 4312550,
+    "whole_system_trace": false
+  },
+  "valid": true,
+  "validity_checks": {
+    "balanced_target_events": true,
+    "concurrency_guard": true,
+    "final_row_observed": true,
+    "first_updater_succeeded": true,
+    "frida_ready": true,
+    "loaded_binary_matches": true,
+    "no_agent_errors": true,
+    "no_collection_errors": true,
+    "second_updater_succeeded": true,
+    "setup_succeeded": true,
+    "update_result_parsed": true
+  },
+  "wait_guard": true,
+  "workload": "concurrent-retained"
+}

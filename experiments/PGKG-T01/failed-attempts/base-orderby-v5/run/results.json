@@ -1,0 +1,138 @@
+{
+  "nondeterministic-equality": {
+    "database": "k_libc",
+    "gin": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Index Scan using t01_ci_pkey on t01_ci (actual time=3.714..3.720 rows=3.00 loops=1)\n  Filter: (s = 'file'::text)\n  Index Searches: 1\n  Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=101\nPlanning Time: 0.692 ms\nExecution Time: 3.788 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Index Scan using t01_ci_pkey on t01_ci (actual time=3.823..3.828 rows=3.00 loops=1)\n  Filter: (s = 'file'::text)\n  Index Searches: 1\n  Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=99\nPlanning Time: 0.682 ms\nExecution Time: 3.881 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s = 'file'",
+    "seq": {
+      "ids": [
+        15,
+        16,
+        17
+      ]
+    }
+  },
+  "nondeterministic-like": {
+    "database": "k_libc",
+    "gin": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Index Scan using t01_ci_pkey on t01_ci (actual time=3.717..3.724 rows=3.00 loops=1)\n  Filter: (s ~~ '%file%'::text)\n  Index Searches: 1\n  Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=95\nPlanning Time: 0.684 ms\nExecution Time: 3.777 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Index Scan using t01_ci_pkey on t01_ci (actual time=3.953..3.960 rows=3.00 loops=1)\n  Filter: (s ~~ '%file%'::text)\n  Index Searches: 1\n  Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=93\nPlanning Time: 0.698 ms\nExecution Time: 4.023 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s LIKE '%file%'",
+    "seq": {
+      "ids": [
+        15,
+        16,
+        17
+      ]
+    }
+  },
+  "sigma-like": {
+    "database": "k_und",
+    "gin": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Index Scan using t01_sigma_pkey on t01_sigma (actual time=0.020..0.022 rows=2.00 loops=1)\n  Filter: (s ~~ '%ΟΔΟΣ%'::text)\n  Index Searches: 1\n  Buffers: shared hit=2\nPlanning:\n  Buffers: shared hit=95\nPlanning Time: 0.749 ms\nExecution Time: 0.076 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Index Scan using t01_sigma_pkey on t01_sigma (actual time=0.015..0.017 rows=2.00 loops=1)\n  Filter: (s ~~ '%ΟΔΟΣ%'::text)\n  Index Searches: 1\n  Buffers: shared hit=2\nPlanning:\n  Buffers: shared hit=92\nPlanning Time: 0.643 ms\nExecution Time: 0.065 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s LIKE '%ΟΔΟΣ%'",
+    "seq": {
+      "ids": [
+        0,
+        1
+      ]
+    }
+  },
+  "sigma-regex": {
+    "database": "k_und",
+    "gin": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Index Scan using t01_sigma_pkey on t01_sigma (actual time=0.046..0.050 rows=2.00 loops=1)\n  Filter: (s ~ 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=2\nPlanning:\n  Buffers: shared hit=95\nPlanning Time: 0.880 ms\nExecution Time: 0.097 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Index Scan using t01_sigma_pkey on t01_sigma (actual time=0.028..0.031 rows=2.00 loops=1)\n  Filter: (s ~ 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=2\nPlanning:\n  Buffers: shared hit=92\nPlanning Time: 0.803 ms\nExecution Time: 0.088 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s ~ 'ΟΔΟΣ'",
+    "seq": {
+      "ids": [
+        0,
+        1
+      ]
+    }
+  },
+  "turkish-column-ilike": {
+    "database": "k_und",
+    "gin": {
+      "ids": [
+        8,
+        9
+      ],
+      "plan": "Index Scan using t01_tr_pkey on t01_tr (actual time=0.017..0.020 rows=2.00 loops=1)\n  Filter: (s ~~* '%istanbul%'::text)\n  Index Searches: 1\n  Buffers: shared hit=2\nPlanning:\n  Buffers: shared hit=101\nPlanning Time: 0.779 ms\nExecution Time: 0.072 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        8,
+        9
+      ],
+      "plan": "Index Scan using t01_tr_pkey on t01_tr (actual time=0.017..0.019 rows=2.00 loops=1)\n  Filter: (s ~~* '%istanbul%'::text)\n  Index Searches: 1\n  Buffers: shared hit=2\nPlanning:\n  Buffers: shared hit=97\nPlanning Time: 0.727 ms\nExecution Time: 0.064 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s ILIKE '%istanbul%'",
+    "seq": {
+      "ids": [
+        8,
+        9
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "bounded_not_whole_system_trace": true,
+    "candidate_not_formulated_at_semantic_stage": true,
+    "evaluation_recomputed_exactly": true,
+    "evidence": {
+      "alternate_checked": [
+        {
+          "alternate": "alternate-versions/06c8e66e9280da161b75eb390cb4c76e3111491cb1af5a9b9d28ae602567ec29/preregister_violation.py",
+          "path": "violation/preregister_violation.py",
+          "sha256": "06c8e66e9280da161b75eb390cb4c76e3111491cb1af5a9b9d28ae602567ec29"
+        }
+      ],
+      "checked": 273,
+      "mismatched": [],
+      "missing": [],
+      "valid": true
+    },
+    "harness_ordering": true,
+    "invalid_runs_produce_unknown": true,
+    "no_new_mechanism_claim": true,
+    "no_open_world_claim": true,
+    "no_target_rerun_after_repair": true,
+    "ordering": true,
+    "parser_failures_preserved": true,
+    "predictions_do_not_name_mechanism": true,
+    "predictions_preregistered": true,
+    "predictions_unchanged": true,
+    "preregistration_observation_free": true,
+    "protocol_hash_matches": true,
+    "raw_run_consistency": true,
+    "registration_commit_valid": true,
+    "report_pass": true,
+    "semantic_head_present_in_hash_chain": true,
+    "store": {
+      "commits": 34,
+      "head": "201ecab494f1ba0dde91914cd0c931d65ab7b333e897d14f09d716e88254143e",
+      "valid": true
+    },
+    "symbol_pool_hash_matches": true,
+    "synthetic_violation_not_claimed": true,
+    "three_runs": true
+  },
+  "raw_runs": {
+    "intact-concurrent-distinct": {
+      "checks": {
+        "all_targets_attached": true,
+        "bounded_scope": true,
+        "build": true,
+        "entry_count": true,
+        "final_rows": true,
+        "identity": true,
+        "leave_count": true,
+        "observer_ready": true,
+        "raw_trace_hash": true,
+        "sql_result": true,
+        "target_counts": true
+      },
+      "valid": true
+    },
+    "intact-concurrent-unique": {
+      "checks": {
+        "all_targets_attached": true,
+        "bounded_scope": true,
+        "build": true,
+        "entry_count": true,
+        "final_rows": true,
+        "identity": true,
+        "leave_count": true,
+        "observer_ready": true,
+        "raw_trace_hash": true,
+        "sql_result": true,
+        "target_counts": true
+      },
+      "valid": true
+    },
+    "intact-sequential-duplicate": {
+      "checks": {
+        "all_targets_attached": true,
+        "bounded_scope": true,
+        "build": true,
+        "entry_count": true,
+        "final_rows": true,
+        "identity": true,
+        "leave_count": true,
+        "observer_ready": true,
+        "raw_trace_hash": true,
+        "sql_result": true,
+        "target_counts": true
+      },
+      "valid": true
+    }
+  },
+  "statuses": {
+    "unique-semantics": "supported_in",
+    "unique-wait-and-negative-control": "supported_in"
+  },
+  "valid": true
+}

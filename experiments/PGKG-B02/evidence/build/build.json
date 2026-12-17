@@ -1,0 +1,44 @@
+{
+  "schema": "pgkg-b02-build-v1",
+  "version": "postgres (PostgreSQL) 20devel",
+  "configure": [
+    "--prefix=/tmp/tg-pg-install",
+    "--without-readline",
+    "--without-zlib",
+    "--without-icu",
+    "--enable-debug",
+    "--enable-cassert"
+  ],
+  "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+  "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "objdump": "GNU objdump (GNU Binutils for Debian) 2.40",
+  "machine": "x86_64",
+  "binary": {
+    "path": "build/postgres",
+    "sha256": "bdc60fc0c37aa0e4b77c402a143f246deb7a4d881eb393855b17f7ae7e28c227",
+    "build_id": "44bf481f32bc781f9357984412f9e174a0edeeae",
+    "elf_type": "ET_DYN",
+    "pie": true,
+    "stripped": false
+  },
+  "target_object": {
+    "path": "build/gindatapage.o",
+    "sha256": "61417993a2e3e94626700aeab3813cef32b67f7dd6bad6a5a08d8bb8e0748952"
+  },
+  "rebuilt_object": {
+    "path": "build/gindatapage-rebuilt.o",
+    "sha256": "61417993a2e3e94626700aeab3813cef32b67f7dd6bad6a5a08d8bb8e0748952",
+    "additional_cflags": "-fdump-tree-cfg"
+  },
+  "object_rebuild_byte_identical": true,
+  "target": {
+    "name": "computeLeafRecompressWALData",
+    "rva": 1162390,
+    "size": 717
+  },
+  "static_evidence": {
+    "cfg": "static/gindatapage-rebuilt.c.015t.cfg",
+    "disassembly": "static/computeLeafRecompressWALData.disassembly.txt"
+  },
+  "note": "The exact loaded executable and both byte-identical target objects are included. CFG generation did not change the target object bytes."
+}

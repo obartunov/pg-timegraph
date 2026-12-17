@@ -1,0 +1,59 @@
+{
+  "head": "0a368dd92a0c183639edc59af56bfc21a953c56e1c49943971784f5c9a729f87",
+  "import": {
+    "base_observation": "observation:pgkg-b03:base-image",
+    "observations": {
+      "r1-churn-aggressive": {
+        "configuration": "observation:pgkg-b03:r1-churn-aggressive:configuration",
+        "runtime": "observation:pgkg-b03:r1-churn-aggressive:runtime"
+      },
+      "r1-churn-default": {
+        "configuration": "observation:pgkg-b03:r1-churn-default:configuration",
+        "runtime": "observation:pgkg-b03:r1-churn-default:runtime"
+      },
+      "r1-hot-aggressive": {
+        "configuration": "observation:pgkg-b03:r1-hot-aggressive:configuration",
+        "runtime": "observation:pgkg-b03:r1-hot-aggressive:runtime"
+      },
+      "r1-hot-default": {
+        "configuration": "observation:pgkg-b03:r1-hot-default:configuration",
+        "runtime": "observation:pgkg-b03:r1-hot-default:runtime"
+      },
+      "r2-churn-aggressive": {
+        "configuration": "observation:pgkg-b03:r2-churn-aggressive:configuration",
+        "runtime": "observation:pgkg-b03:r2-churn-aggressive:runtime"
+      },
+      "r2-churn-default": {
+        "configuration": "observation:pgkg-b03:r2-churn-default:configuration",
+        "runtime": "observation:pgkg-b03:r2-churn-default:runtime"
+      },
+      "r2-hot-aggressive": {
+        "configuration": "observation:pgkg-b03:r2-hot-aggressive:configuration",
+        "runtime": "observation:pgkg-b03:r2-hot-aggressive:runtime"
+      },
+      "r2-hot-default": {
+        "configuration": "observation:pgkg-b03:r2-hot-default:configuration",
+        "runtime": "observation:pgkg-b03:r2-hot-default:runtime"
+      }
+    },
+    "state_estimates": {
+      "r1-churn-aggressive": "state-estimate:pgkg-b03:r1-churn-aggressive",
+      "r1-churn-default": "state-estimate:pgkg-b03:r1-churn-default",
+      "r1-hot-aggressive": "state-estimate:pgkg-b03:r1-hot-aggressive",
+      "r1-hot-default": "state-estimate:pgkg-b03:r1-hot-default",
+      "r2-churn-aggressive": "state-estimate:pgkg-b03:r2-churn-aggressive",
+      "r2-churn-default": "state-estimate:pgkg-b03:r2-churn-default",
+      "r2-hot-aggressive": "state-estimate:pgkg-b03:r2-hot-aggressive",
+      "r2-hot-default": "state-estimate:pgkg-b03:r2-hot-default"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "high-churn-foreground": "assessment:pgkg-b03:high-churn-foreground:k1",
+      "high-churn-mechanism": "assessment:pgkg-b03:high-churn-mechanism:k1",
+      "hot-reuse-write-amplification": "assessment:pgkg-b03:hot-reuse-write-amplification:k1",
+      "maxwritten-diagnostic": "assessment:pgkg-b03:maxwritten-diagnostic:k1"
+    },
+    "knowledge": "knowledge:pgkg-b03:k1"
+  }
+}

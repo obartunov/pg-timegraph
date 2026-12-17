@@ -1,0 +1,18 @@
+diff --git a/src/backend/executor/nodeModifyTable.c b/src/backend/executor/nodeModifyTable.c
+index 6bd2d18..eb24afc 100644
+--- a/src/backend/executor/nodeModifyTable.c
++++ b/src/backend/executor/nodeModifyTable.c
+@@ -2664,10 +2664,9 @@ redo_act:
+ 						case TM_Ok:
+ 							Assert(context->tmfd.traversed);
+ 
+-							epqslot = EvalPlanQual(context->epqstate,
+-												   resultRelationDesc,
+-												   resultRelInfo->ri_RangeTableIndex,
+-												   inputslot);
++							/* PGKG-D02: skip plan re-evaluation, retain newest-row slot. */
++							epqslot = inputslot;
++							ExecMaterializeSlot(epqslot);
+ 							if (TupIsNull(epqslot))
+ 								/* Tuple not passing quals anymore, exiting... */
+ 								return NULL;

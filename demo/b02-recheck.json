@@ -1,0 +1,28 @@
+{
+  "affected_objects": [
+    "pgkg-b02:function:2f2e51e9a28be3e7f2febd41d9a404c02462ae24:computeLeafRecompressWALData"
+  ],
+  "change": "change:pgkg-b02:synthetic-target-patch-without-rebuild",
+  "claims": [
+    {
+      "claim_version": "claim:pgkg-b02:additems-recompress:structural:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:pgkg-b02:additems-recompress:structural:v1",
+            "relation": "depends_on",
+            "to": "pgkg-b02-candidate:c7e55cbd2912aaf768dc3b89"
+          },
+          {
+            "from": "pgkg-b02-candidate:c7e55cbd2912aaf768dc3b89",
+            "relation": "depends_on",
+            "to": "pgkg-b02:function:2f2e51e9a28be3e7f2febd41d9a404c02462ae24:computeLeafRecompressWALData"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    }
+  ],
+  "semantics": "registered dependency closure; unknown mappings expand recheck, but completeness depends on registered affects/dependencies"
+}

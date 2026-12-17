@@ -1,0 +1,119 @@
+{
+  "all_runs_valid": false,
+  "observed_runs": {
+    "intact-concurrent-invalidated": {
+      "epq_entries": 1,
+      "final_row": {
+        "eligible": false,
+        "id": 1,
+        "v": 1
+      },
+      "returned_v": [],
+      "valid": true,
+      "wait_guard": true
+    },
+    "intact-concurrent-retained": {
+      "epq_entries": 1,
+      "final_row": {
+        "eligible": true,
+        "id": 1,
+        "v": 11
+      },
+      "returned_v": [
+        11
+      ],
+      "valid": true,
+      "wait_guard": true
+    },
+    "intact-sequential": {
+      "epq_entries": 0,
+      "final_row": {
+        "eligible": true,
+        "id": 1,
+        "v": 10
+      },
+      "returned_v": [
+        10
+      ],
+      "valid": true,
+      "wait_guard": false
+    },
+    "mutant-concurrent-invalidated": {
+      "epq_entries": 1,
+      "final_row": {},
+      "returned_v": [],
+      "valid": false,
+      "wait_guard": true
+    },
+    "mutant-concurrent-retained": {
+      "epq_entries": 1,
+      "final_row": {},
+      "returned_v": [],
+      "valid": false,
+      "wait_guard": true
+    },
+    "mutant-sequential": {
+      "epq_entries": 0,
+      "final_row": {
+        "eligible": true,
+        "id": 1,
+        "v": 10
+      },
+      "returned_v": [
+        10
+      ],
+      "valid": true,
+      "wait_guard": false
+    }
+  },
+  "predictions": {
+    "activation-conditions": {
+      "clauses": {
+        "concurrency_guards_hold": true,
+        "invalidated_activates_epq": true,
+        "retained_activates_epq": true,
+        "sequential_has_no_epq": true
+      },
+      "reason": "Valid intact traces are evaluated against the frozen activation conjunction.",
+      "status": "supported_in"
+    },
+    "invalidated-semantics": {
+      "controls": {
+        "all_runs_valid": false,
+        "intact_activation_supported": true,
+        "intact_documented_semantics": true,
+        "mutant_sequential_and_retained_controls": false
+      },
+      "reason": "A required validity, activation or semantic control is not established.",
+      "status": "unknown_in",
+      "violation_clauses": {
+        "mutant_preserves_ineligible_v1": false,
+        "mutant_returns_v11": false
+      }
+    },
+    "obligation-candidate": {
+      "clauses": {
+        "activation_supported": true,
+        "intact_and_mutant_have_distinct_outcomes": true,
+        "invalidated_semantics_supported": false,
+        "mutant_invalidated_activates_epq": true,
+        "retained_control_supported": false
+      },
+      "reason": "Activation, skip or semantic-control evidence is insufficient for the obligation candidate.",
+      "status": "unknown_in"
+    },
+    "retained-control": {
+      "clauses": {
+        "both_builds_finish_v11": false,
+        "both_builds_return_v11": false,
+        "intact_activation_observed": true,
+        "wait_guards_hold": true
+      },
+      "reason": "A retained run or its concurrency guard is invalid.",
+      "status": "unknown_in"
+    }
+  },
+  "protocol_sha256": "7d0304a35173fea792988cafaf41676e9de565c4814028d6f7cb3e8653f5a06c",
+  "run_count": 6,
+  "schema": "pgkg-d03-assessment-input-v1"
+}

@@ -1,0 +1,85 @@
+{
+  "failures": [
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "base-catalog-v3",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "base-maps-v1",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "base-maps-v2",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "base-orderby-v5",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "base-session-v4",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "preregister-v1",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "preregister-v2",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "preregister-v3",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "preregister-v4",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "preregister-v5",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "strategies-explain-v2",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "strategies-no-db-v1",
+      "preserved": true
+    },
+    {
+      "accepted_as_semantic_refutation": false,
+      "kind": "harness-or-observer-failure",
+      "path": "trace-fcinfo-v1",
+      "preserved": true
+    }
+  ],
+  "note": "Failed instrumentation, invalid plans and setup failures are preserved separately from valid semantic observations.",
+  "predictions_modified": false,
+  "schema": "pgkg-t01-failure-manifest-v1"
+}

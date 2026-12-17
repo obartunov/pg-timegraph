@@ -1,0 +1,18 @@
+
+digraph transformedNFA {
+s2 [label = "6"];
+  s2 -> s3 [label = "2 3 4"];
+s3 [label = "7"];
+  s3 -> s4 [label = "3 4 5"];
+s5 [label = "9"];
+  s5 -> s6 [label = "5 6 7"];
+s1 [label = "1"];
+  s1 -> s2 [label = "1 2 3"];
+s7 [shape = doublecircle] [label = "2"];
+s4 [label = "8"];
+  s4 -> s5 [label = "4 5 6"];
+s6 [label = "10"];
+  s6 -> s7 [label = "6 7 8"];
+ node [shape = point ]; initial;
+ initial -> s1;
+}

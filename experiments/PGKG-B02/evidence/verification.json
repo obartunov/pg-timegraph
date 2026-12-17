@@ -1,0 +1,232 @@
+{
+  "binary": {
+    "binary_sha256": "bdc60fc0c37aa0e4b77c402a143f246deb7a4d881eb393855b17f7ae7e28c227",
+    "build_id": "44bf481f32bc781f9357984412f9e174a0edeeae",
+    "elf_type": "ET_DYN",
+    "object_rebuild_byte_identical": true,
+    "target": {
+      "name": "computeLeafRecompressWALData",
+      "rva": 1162390,
+      "size": 717
+    }
+  },
+  "candidate_extraction": {
+    "caller_contexts": [
+      {
+        "caller": "dataBeginPlaceToPageLeaf",
+        "guard": "if (RelationNeedsWAL(btree->index) && !btree->isBuild)",
+        "line": 600,
+        "statement": "computeLeafRecompressWALData(leaf);",
+        "status": "static-source-context"
+      },
+      {
+        "caller": "ginVacuumPostingTreeLeaf",
+        "guard": "if (RelationNeedsWAL(indexrel))",
+        "line": 842,
+        "statement": "computeLeafRecompressWALData(leaf);",
+        "status": "static-source-context"
+      }
+    ],
+    "candidate": {
+      "assignment": {
+        "block": 20,
+        "constant_names": [
+          "GIN_SEGMENT_REPLACE"
+        ],
+        "expression": "3",
+        "statement": "action = 3;"
+      },
+      "guards": [
+        {
+          "assigned_constant_names": [
+            "GIN_SEGMENT_REPLACE"
+          ],
+          "block": 18,
+          "expression": "action == 4",
+          "false_target": 21,
+          "left": "action",
+          "left_expansion": "action",
+          "operator": "==",
+          "required_outcome": true,
+          "right": "4",
+          "right_constant_names": [
+            "GIN_SEGMENT_ADDITEMS"
+          ],
+          "right_expansion": "4",
+          "true_target": 19
+        },
+        {
+          "assigned_constant_names": [
+            "GIN_SEGMENT_REPLACE"
+          ],
+          "block": 19,
+          "expression": "_27 > _28",
+          "false_target": 21,
+          "left": "_27",
+          "left_expansion": "(((long unsigned int) (seginfo->nmodifieditems)) * 6)",
+          "operator": ">",
+          "required_outcome": true,
+          "right": "_28",
+          "right_expansion": "((long unsigned int) segsize)",
+          "true_target": 20
+        }
+      ],
+      "id": "guarded-assignment:18-19-20:action:0",
+      "kind": "local-guarded-assignment",
+      "machine": {
+        "comparison": {
+          "block_start_rva": 1162688,
+          "mnemonic": "cmp",
+          "operands": "%rdx,%rax",
+          "rva": 1162719,
+          "source_line": 926,
+          "source_text": "if (action == GIN_SEGMENT_ADDITEMS &&"
+        },
+        "effect": {
+          "block_start_rva": 1162724,
+          "mnemonic": "movb",
+          "operands": "$0x3,-0x1d(%rbp)",
+          "rva": 1162724,
+          "source_line": 929,
+          "source_text": "action = GIN_SEGMENT_REPLACE;"
+        },
+        "guard": {
+          "block_start_rva": 1162655,
+          "mnemonic": "cmpb",
+          "operands": "$0x4,-0x1d(%rbp)",
+          "rva": 1162682,
+          "source_line": 926,
+          "source_text": "if (action == GIN_SEGMENT_ADDITEMS &&"
+        }
+      },
+      "machine_path_rvas": [
+        1162655,
+        1162688,
+        1162724
+      ],
+      "scope_note": "A CFG path candidate only; feasibility and execution are not implied.",
+      "source_lines": {
+        "comparison": 926,
+        "effect": 929,
+        "guard": 926
+      },
+      "status": "structural-candidate",
+      "structural_path": [
+        18,
+        19,
+        20
+      ],
+      "variable": "action"
+    },
+    "guarded_candidates": 39,
+    "scope": "manual target selection; automatic local CFG candidate enumeration"
+  },
+  "controls": {
+    "add-only-large": {
+      "candidate_path_hits": [],
+      "configuration_equal_before_after": true,
+      "configuration_rows": 425,
+      "entries": 1,
+      "execution_assessment": "not-observed-not-refuted",
+      "leaves": 1,
+      "observer": {
+        "compile_events_used": false,
+        "kind": "Frida Stalker",
+        "scope": "one backend thread; blocks inside target function only",
+        "version": "17.31.1",
+        "whole_system_trace": false
+      },
+      "ordered_blocks": 230,
+      "relation_state": {
+        "amname": "gin",
+        "relation_size": 49152,
+        "relname": "tg_gin_b02_doc",
+        "reloptions": null,
+        "relpersistence": "p"
+      },
+      "runtime_sha256": "ae9f810d0d23d516712d3826df05b148fa5e67e2205b8f4fcbec5fb47a98a3da",
+      "wal_level": "replica",
+      "workload": "VACUUM tg_gin_b02; variant=add-only-large"
+    },
+    "add-only-small": {
+      "candidate_path_hits": [
+        {
+          "first_sequence": 53,
+          "run_id": 1,
+          "sequences": [
+            53,
+            54,
+            55
+          ]
+        }
+      ],
+      "configuration_equal_before_after": true,
+      "configuration_rows": 425,
+      "entries": 1,
+      "execution_assessment": "observed-execution",
+      "leaves": 1,
+      "observer": {
+        "compile_events_used": false,
+        "kind": "Frida Stalker",
+        "scope": "one backend thread; blocks inside target function only",
+        "version": "17.31.1",
+        "whole_system_trace": false
+      },
+      "ordered_blocks": 66,
+      "relation_state": {
+        "amname": "gin",
+        "relation_size": 49152,
+        "relname": "tg_gin_b02_doc",
+        "reloptions": null,
+        "relpersistence": "p"
+      },
+      "runtime_sha256": "e5566ac797c805d55e401214c72d8e947b266aae851df9851ffce56dbd4a21fc",
+      "wal_level": "replica",
+      "workload": "VACUUM tg_gin_b02; variant=add-only-small"
+    },
+    "mixed": {
+      "candidate_path_hits": [],
+      "configuration_equal_before_after": true,
+      "configuration_rows": 425,
+      "entries": 2,
+      "execution_assessment": "not-observed-not-refuted",
+      "leaves": 2,
+      "observer": {
+        "compile_events_used": false,
+        "kind": "Frida Stalker",
+        "scope": "one backend thread; blocks inside target function only",
+        "version": "17.31.1",
+        "whole_system_trace": false
+      },
+      "ordered_blocks": 230,
+      "relation_state": {
+        "amname": "gin",
+        "relation_size": 49152,
+        "relname": "tg_gin_b02_doc",
+        "reloptions": null,
+        "relpersistence": "p"
+      },
+      "runtime_sha256": "641736c0dfccac447d565c0ba818ea9d490477537a74170570013daefcd11b61",
+      "wal_level": "replica",
+      "workload": "VACUUM tg_gin_b02; variant=mixed"
+    }
+  },
+  "limitations": [
+    "Target function selection is manual; candidate enumeration is local to that function.",
+    "This is not open-world obligation discovery.",
+    "A structural CFG path is not proof of feasibility or execution.",
+    "Enum names are recovered by numeric value from the packaged GIN header.",
+    "Machine blocks are derived from exact-build disassembly and DWARF, independently of Frida traces.",
+    "Negative controls establish non-observation in those runs, never refutation of the source rule.",
+    "One observed path is not a universal workload invariant.",
+    "Combined SQL and VACUUM excitation does not by itself attribute an entry to a unique static caller."
+  ],
+  "schema": "pgkg-b02-verification-v1",
+  "source": {
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "repository": "https://github.com/postgres/postgres.git",
+    "tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "valid": true
+}

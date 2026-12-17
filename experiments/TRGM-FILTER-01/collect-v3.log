@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 382, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 348, in main
+    plans_valid = all(item["plan_uses_required_index"] for item in plan_records)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/collect.py", line 348, in <genexpr>
+    plans_valid = all(item["plan_uses_required_index"] for item in plan_records)
+                      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'bool' object is not subscriptable

@@ -1,0 +1,178 @@
+static void record_action(int action)
+ [B2 (ENTRY)]
+   Succs (1): B1
+
+ [B1]
+   1: action
+   2: [B1.1] (ImplicitCastExpr, LValueToRValue, int)
+   3: (void)[B1.2] (CStyleCastExpr, ToVoid, void)
+   Preds (1): B2
+   Succs (1): B0
+
+ [B0 (EXIT)]
+   Preds (1): B1
+
+int decide(struct State *state, struct Segment *seginfo)
+ [B6 (ENTRY)]
+   Succs (1): B5
+
+ [B1]
+   1: record_action
+   2: [B1.1] (ImplicitCastExpr, FunctionToPointerDecay, void (*)(int))
+   3: seginfo
+   4: [B1.3] (ImplicitCastExpr, LValueToRValue, struct Segment *)
+   5: [B1.4]->action
+   6: [B1.5] (ImplicitCastExpr, LValueToRValue, int)
+   7: [B1.2]([B1.6])
+   8: seginfo
+   9: [B1.8] (ImplicitCastExpr, LValueToRValue, struct Segment *)
+  10: [B1.9]->action
+  11: [B1.10] (ImplicitCastExpr, LValueToRValue, int)
+  12: return [B1.11];
+   Preds (4): B2 B3 B4 B5
+   Succs (1): B0
+
+ [B2]
+   1: REPLACE
+   2: seginfo
+   3: [B2.2] (ImplicitCastExpr, LValueToRValue, struct Segment *)
+   4: [B2.3]->action
+   5: [B2.4] = [B2.1]
+   Preds (1): B3
+   Succs (1): B1
+
+ [B3]
+   1: seginfo
+   2: [B3.1] (ImplicitCastExpr, LValueToRValue, struct Segment *)
+   3: [B3.2]->action
+   4: [B3.3] (ImplicitCastExpr, LValueToRValue, int)
+   5: ADDITEMS
+   6: [B3.4] == [B3.5]
+   T: if [B5.2] && [B4.4] && [B3.6]
+   Preds (1): B4
+   Succs (2): B2 B1
+
+ [B4]
+   1: state
+   2: [B4.1] (ImplicitCastExpr, LValueToRValue, struct State *)
+   3: [B4.2]->summarize
+   4: [B4.3] (ImplicitCastExpr, LValueToRValue, int)
+   T: [B5.2] && [B4.4] && ...
+   Preds (1): B5
+   Succs (2): B3 B1
+
+ [B5]
+   1: state
+   2: [B5.1] (ImplicitCastExpr, LValueToRValue, struct State *)
+   T: [B5.2] && ...
+   Preds (1): B6
+   Succs (2): B4 B1
+
+ [B0 (EXIT)]
+   Preds (1): B1
+
+int main(int argc, char **argv)
+ [B8 (ENTRY)]
+   Succs (1): B7
+
+ [B1]
+   1: decide
+   2: [B1.1] (ImplicitCastExpr, FunctionToPointerDecay, int (*)(struct State *, struct Segment *))
+   3: on
+   4: &[B1.3]
+   5: b
+   6: &[B1.5]
+   7: [B1.2]([B1.4], [B1.6])
+   8: REPLACE
+   9: [B1.7] != [B1.8]
+  10: return [B1.9];
+   Preds (1): B3
+   Succs (1): B0
+
+ [B2]
+   1: decide
+   2: [B2.1] (ImplicitCastExpr, FunctionToPointerDecay, int (*)(struct State *, struct Segment *))
+   3: 0
+   4: [B2.3] (ImplicitCastExpr, NullToPointer, struct State *)
+   5: a
+   6: &[B2.5]
+   7: [B2.2]([B2.4], [B2.6])
+   8: ADDITEMS
+   9: [B2.7] != [B2.8]
+  10: return [B2.9];
+   Preds (1): B3
+   Succs (1): B0
+
+ [B3]
+   1: argc
+   2: [B3.1] (ImplicitCastExpr, LValueToRValue, int)
+   3: 3
+   4: [B3.2] == [B3.3]
+   T: if [B3.4]
+   Preds (1): B5
+   Succs (2): B2 B1
+
+ [B4]
+   1: decide
+   2: [B4.1] (ImplicitCastExpr, FunctionToPointerDecay, int (*)(struct State *, struct Segment *))
+   3: off
+   4: &[B4.3]
+   5: a
+   6: &[B4.5]
+   7: [B4.2]([B4.4], [B4.6])
+   8: ADDITEMS
+   9: [B4.7] != [B4.8]
+  10: return [B4.9];
+   Preds (1): B5
+   Succs (1): B0
+
+ [B5]
+   1: argc
+   2: [B5.1] (ImplicitCastExpr, LValueToRValue, int)
+   3: 2
+   4: [B5.2] == [B5.3]
+   T: if [B5.4]
+   Preds (1): B7
+   Succs (2): B4 B3
+
+ [B6]
+   1: decide
+   2: [B6.1] (ImplicitCastExpr, FunctionToPointerDecay, int (*)(struct State *, struct Segment *))
+   3: on
+   4: &[B6.3]
+   5: a
+   6: &[B6.5]
+   7: [B6.2]([B6.4], [B6.6])
+   8: REPLACE
+   9: [B6.7] != [B6.8]
+  10: return [B6.9];
+   Preds (1): B7
+   Succs (1): B0
+
+ [B7]
+   1: argv
+   2: [B7.1] (ImplicitCastExpr, LValueToRValue, char **)
+   3: (void)[B7.2] (CStyleCastExpr, ToVoid, void)
+   4: 0
+   5: {[B7.4]}
+   6: struct State off = {0};
+   7: 1
+   8: {[B7.7]}
+   9: struct State on = {1};
+  10: ADDITEMS
+  11: {[B7.10]}
+  12: struct Segment a = {ADDITEMS};
+  13: REPLACE
+  14: {[B7.13]}
+  15: struct Segment b = {REPLACE};
+  16: argc
+  17: [B7.16] (ImplicitCastExpr, LValueToRValue, int)
+  18: 1
+  19: [B7.17] == [B7.18]
+   T: if [B7.19]
+   Preds (1): B8
+   Succs (2): B6 B5
+
+ [B0 (EXIT)]
+   Preds (4): B1 B2 B4 B6
+

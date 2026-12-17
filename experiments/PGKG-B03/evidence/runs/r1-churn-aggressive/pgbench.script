@@ -1,0 +1,2 @@
+\set id random(1, 400000)
+UPDATE tg_b03_churn SET counter = counter + 1 WHERE id = :id;

@@ -1,0 +1,50 @@
+
+digraph sourceNFA {
+s0 [shape = doublecircle];
+s1;
+  s1 -> s1 [label = "-2"];
+  s1 -> s3 [label = "-2"];
+  s1 -> s1 [label = "9"];
+  s1 -> s3 [label = "9"];
+  s1 -> s1 [label = "10"];
+  s1 -> s3 [label = "10"];
+s2;
+  s2 -> s0 [label = "-2"];
+  s2 -> s0 [label = "11"];
+  s2 -> s0 [label = "12"];
+s3;
+  s3 -> s4 [label = "1"];
+s4;
+  s4 -> s5 [label = "2"];
+s5;
+  s5 -> s6 [label = "3"];
+s6;
+  s6 -> s7 [label = "4"];
+s7;
+  s7 -> s8 [label = "5"];
+s8;
+  s8 -> s9 [label = "6"];
+s9;
+  s9 -> s10 [label = "7"];
+s10;
+  s10 -> s2 [label = "8"];
+ node [shape = point ]; initial;
+ initial -> s1;
+ { rank = sink;
+  Colors [shape = none, margin=0, label=<
+<br/>Color 0: not expandable
+<br/>Color 1: i
+<br/>Color 2: s
+<br/>Color 3: t
+<br/>Color 4: a
+<br/>Color 5: n
+<br/>Color 6: b
+<br/>Color 7: u
+<br/>Color 8: l
+<br/>Color 9: not expandable
+<br/>Color 10: not expandable
+<br/>Color 11: not expandable
+<br/>Color 12: not expandable
+  >];
+ }
+}

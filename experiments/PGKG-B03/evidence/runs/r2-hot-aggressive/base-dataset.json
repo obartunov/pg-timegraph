@@ -1,0 +1,16 @@
+[
+  {
+    "counter_sum": 0,
+    "heap_bytes": 11706368,
+    "index_bytes": 245760,
+    "relation": "tg_b03_hot",
+    "rows": 10000
+  },
+  {
+    "counter_sum": 0,
+    "heap_bytes": 468115456,
+    "index_bytes": 9003008,
+    "relation": "tg_b03_churn",
+    "rows": 400000
+  }
+]

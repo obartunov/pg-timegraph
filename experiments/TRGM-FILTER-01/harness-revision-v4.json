@@ -1,0 +1,15 @@
+{
+  "defect": "Boolean witness metadata was included in plan records and subscripted as a plan dictionary",
+  "failed_run": "failed-attempts/collect-v3-plan-record-projection",
+  "failed_run_semantic_use": "none",
+  "new_collector_sha256": "765be01278bc0963efbd3a3922e53fd40f9d79bb6836d992f7e8636ee2888657",
+  "observations_preserved_as_invalid": true,
+  "observer_changed": false,
+  "old_collector_sha256": "1c48ea959e1065c6dd3ad401a4b7a81b5bd523f78f2474cbb6b7485029721170",
+  "predictions_changed": false,
+  "previous_revision": "harness-revision-v3.json",
+  "protocol_changed": false,
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "after_observations_invalid_summary_projection"
+}

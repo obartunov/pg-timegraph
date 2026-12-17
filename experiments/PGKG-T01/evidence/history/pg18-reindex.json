@@ -1,0 +1,8 @@
+{
+  "schema": "pgkg-t01-pg18-migration-note-v1",
+  "url": "https://www.postgresql.org/docs/18/release-18.html",
+  "commit_link": "https://postgr.es/c/fb1a18810f0",
+  "change": "Full text search uses the default collation provider of the cluster to read configuration files and dictionaries rather than always using libc.",
+  "guidance": "For affected non-libc clusters upgraded with pg_upgrade, PostgreSQL 18 release notes recommend reindexing all indexes related to full-text search and pg_trgm after upgrade.",
+  "scope": "Official migration guidance; not evidence that REINDEX repairs context-sensitive sigma or nondeterministic equality losses."
+}

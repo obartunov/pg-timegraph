@@ -1,0 +1,13 @@
+{
+  "defect": "pg_ctl was resolved under install root instead of install root/bin",
+  "failed_run": "failed-attempts/collect-v1-pgctl-path",
+  "new_collector_sha256": "6e9ae0eef246f218ffaf92b837834a71f87343a69b2513cf0ea1dd204f6a5489",
+  "observer_changed": false,
+  "old_collector_sha256": "64d63a082524c83eeea0b5e9799dc5b7cfe44a20b268aadf411f104fbf65d7ef",
+  "predictions_changed": false,
+  "protocol_changed": false,
+  "runtime_observations_in_failed_run": 0,
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "before_any_sql_observation"
+}

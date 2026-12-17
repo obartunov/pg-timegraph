@@ -1,0 +1,75 @@
+{
+  "build": {
+    "build_id": "2c9d5f97162f3513196a7d4e0032f482e2223d51",
+    "elf_type": "ET_DYN",
+    "machine": "EM_X86_64",
+    "sha256": "33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841"
+  },
+  "build_name": "mutant",
+  "errors": [
+    "stop: CalledProcessError: Command '['/tmp/tg-d02-mutant-install/bin/pg_ctl', '-D', '/tmp/tg-d02-work/data-mutant-sequential', '-l', '/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-D02/evidence/runs/mutant-sequential/server.log', '-w', '-t', '60', '-m', 'fast', 'stop']' returned non-zero exit status 1."
+  ],
+  "final_row": {
+    "eligible": true,
+    "id": 1,
+    "v": 10
+  },
+  "first_commit_sent_after_wait_guard": false,
+  "interval": {
+    "ended_at": "2026-12-16T10:05:48.545597Z",
+    "started_at": "2026-12-16T10:05:48.494538Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-d02-mutant-install/bin/postgres",
+    "exe_sha256": "33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+    "packaged_sha256": "33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+    "postmaster_pid": 32879
+  },
+  "result": {
+    "raw_psql_lines": [
+      "10",
+      "UPDATE 1"
+    ],
+    "returned_row_count": 1,
+    "returned_v": [
+      10
+    ]
+  },
+  "run_id": "mutant-sequential",
+  "schema": "pgkg-d02-run-v1",
+  "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+  "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "trace": {
+    "agent_errors": [],
+    "backend_pid": 32892,
+    "entry_count": 0,
+    "frida_version": "17.31.1",
+    "leave_count": 0,
+    "observer": "Frida Interceptor entry/exit in the second updater backend only",
+    "raw_messages": {
+      "path": "frida-messages.json",
+      "sha256": "21e4f729171ea18144763c912082c5a225aa35c598f844e2ea975a8793798f71"
+    },
+    "ready": true,
+    "target": "EvalPlanQual",
+    "target_rva": 4312550,
+    "whole_system_trace": false
+  },
+  "valid": false,
+  "validity_checks": {
+    "balanced_target_events": true,
+    "concurrency_guard": true,
+    "final_row_observed": true,
+    "first_updater_succeeded": true,
+    "frida_ready": true,
+    "loaded_binary_matches": true,
+    "no_agent_errors": true,
+    "no_collection_errors": false,
+    "second_updater_succeeded": true,
+    "setup_succeeded": true,
+    "update_result_parsed": true
+  },
+  "wait_guard": false,
+  "workload": "sequential"
+}

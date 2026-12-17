@@ -1,0 +1,126 @@
+{
+  "all_runs_valid": true,
+  "candidate_necessity": {
+    "clauses": {
+      "exact_postwait_recheck_contrast": true,
+      "mutation_scope_supported": true,
+      "synthetic_violation_supported": true
+    },
+    "reason": "Candidate necessity follows only from intact semantics, preserved mutation shape and the synthetic SQL violation.",
+    "status": "supported_in"
+  },
+  "observed_runs": {
+    "mutant-concurrent-distinct": {
+      "check_unique_entries": 1,
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "first"
+        },
+        {
+          "id": 2,
+          "note": "second"
+        }
+      ],
+      "insertonpg_entries": 1,
+      "result": {
+        "completion": "success",
+        "raw_psql_lines": [
+          "2",
+          "INSERT 0 1"
+        ],
+        "returned_ids": [
+          2
+        ],
+        "sqlstate": null,
+        "stderr": "",
+        "success": true
+      },
+      "trace_entries": 1346,
+      "valid": true,
+      "wait_guard": false,
+      "wait_on_lock_entries": 0
+    },
+    "mutant-concurrent-unique": {
+      "check_unique_entries": 1,
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "first"
+        },
+        {
+          "id": 1,
+          "note": "second"
+        }
+      ],
+      "insertonpg_entries": 1,
+      "result": {
+        "completion": "success",
+        "raw_psql_lines": [
+          "1",
+          "INSERT 0 1"
+        ],
+        "returned_ids": [
+          1
+        ],
+        "sqlstate": null,
+        "stderr": "",
+        "success": true
+      },
+      "trace_entries": 1367,
+      "valid": true,
+      "wait_guard": true,
+      "wait_on_lock_entries": 1
+    },
+    "mutant-sequential-duplicate": {
+      "check_unique_entries": 1,
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "existing"
+        }
+      ],
+      "insertonpg_entries": 0,
+      "result": {
+        "completion": "error",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": "23505",
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:679\n",
+        "success": false
+      },
+      "trace_entries": 1478,
+      "valid": true,
+      "wait_guard": false,
+      "wait_on_lock_entries": 0
+    }
+  },
+  "predictions": {
+    "mutation-scope": {
+      "clauses": {
+        "concurrent_only_initial_check": true,
+        "concurrent_wait_guard": true,
+        "concurrent_wait_preserved": true,
+        "distinct_initial_check": true,
+        "postwait_insertion_reached": true,
+        "sequential_initial_check": true
+      },
+      "reason": "Valid broad traces are compared with the frozen mutation-shape predicates.",
+      "status": "supported_in"
+    },
+    "synthetic-violation": {
+      "clauses": {
+        "concurrent_duplicate_incorrectly_succeeds": true,
+        "distinct_still_succeeds": true,
+        "intact_semantics_remain_supported": true,
+        "sequential_still_rejects": true,
+        "two_committed_duplicate_rows": true
+      },
+      "reason": "Valid SQL outcomes are compared with the frozen synthetic-violation matrix.",
+      "status": "supported_in"
+    }
+  },
+  "protocol_sha256": "7cbb8f209b10f8e69ceee31d5076a2a347660f26f556e19ebf6db1009b85ae69",
+  "run_count": 3,
+  "schema": "pgkg-d05-violation-assessment-input-v1"
+}

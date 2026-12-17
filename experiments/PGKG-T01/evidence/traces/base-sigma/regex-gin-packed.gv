@@ -1,0 +1,14 @@
+
+digraph packedGraph {
+ s0 [label = <s0>];
+  s0 -> s2 [label = "trigram 1"];
+ s1 [shape = doublecircle] [label = <s1>];
+ s2 [label = <s2>];
+  s2 -> s1 [label = "trigram 0"];
+ node [shape = point ]; initial;
+ initial -> s0;
+ { rank = sink;
+  Trigrams [shape = none, margin=0, label=<
+<br/>Trigram 0: "Š*ç"<br/>Trigram 1: "‘¸Š"  >];
+ }
+}

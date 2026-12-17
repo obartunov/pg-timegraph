@@ -1,0 +1,839 @@
+{
+  "deterministic-safe": {
+    "ascii-like": {
+      "extract": {
+        "keys_uint32_le": [
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 6,
+        "query": {
+          "hex": "25706f73746772657325",
+          "utf8": "%postgres%",
+          "varlena_size": 14
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 3
+      },
+      "ok": true
+    },
+    "greek-like": {
+      "extract": {
+        "keys_uint32_le": [],
+        "nentries": 0,
+        "query": {
+          "hex": "25ce9fce94ce9fcea325",
+          "utf8": "%ΟΔΟΣ%",
+          "varlena_size": 14
+        },
+        "return_is_null": true,
+        "search_mode": 2,
+        "search_mode_name": "GIN_SEARCH_MODE_ALL",
+        "strategy": 3
+      },
+      "ok": true
+    },
+    "mixed-like": {
+      "extract": {
+        "keys_uint32_le": [
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 6,
+        "query": {
+          "hex": "25ce9fce94ce9fcea325706f73746772657325",
+          "utf8": "%ΟΔΟΣ%postgres%",
+          "varlena_size": 23
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 3
+      },
+      "ok": true
+    }
+  },
+  "fallback": {
+    "ascii-like": {
+      "extract": {
+        "keys_uint32_le": [],
+        "nentries": 0,
+        "query": {
+          "hex": "25706f73746772657325",
+          "utf8": "%postgres%",
+          "varlena_size": 14
+        },
+        "return_is_null": true,
+        "search_mode": 2,
+        "search_mode_name": "GIN_SEARCH_MODE_ALL",
+        "strategy": 3
+      },
+      "ok": true,
+      "recheck": {
+        "candidates": {
+          "exact_events": 9,
+          "ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            18
+          ],
+          "lossy_events": 0,
+          "observed": true,
+          "scan_events": 10
+        },
+        "plan_rows_removed": 6,
+        "removal_count_matches_plan": true,
+        "removed_ids": [
+          0,
+          1,
+          5,
+          6,
+          7,
+          18
+        ],
+        "returned_ids": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "greek-like": {
+      "extract": {
+        "keys_uint32_le": [],
+        "nentries": 0,
+        "query": {
+          "hex": "25ce9fce94ce9fcea325",
+          "utf8": "%ΟΔΟΣ%",
+          "varlena_size": 14
+        },
+        "return_is_null": true,
+        "search_mode": 2,
+        "search_mode_name": "GIN_SEARCH_MODE_ALL",
+        "strategy": 3
+      },
+      "ok": true,
+      "recheck": {
+        "candidates": {
+          "exact_events": 9,
+          "ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            18
+          ],
+          "lossy_events": 0,
+          "observed": true,
+          "scan_events": 10
+        },
+        "plan_rows_removed": 4,
+        "removal_count_matches_plan": true,
+        "removed_ids": [
+          2,
+          5,
+          7,
+          18
+        ],
+        "returned_ids": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ]
+      }
+    },
+    "mixed-like": {
+      "extract": {
+        "keys_uint32_le": [],
+        "nentries": 0,
+        "query": {
+          "hex": "25ce9fce94ce9fcea325706f73746772657325",
+          "utf8": "%ΟΔΟΣ%postgres%",
+          "varlena_size": 23
+        },
+        "return_is_null": true,
+        "search_mode": 2,
+        "search_mode_name": "GIN_SEARCH_MODE_ALL",
+        "strategy": 3
+      },
+      "ok": true,
+      "recheck": {
+        "candidates": {
+          "exact_events": 9,
+          "ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            18
+          ],
+          "lossy_events": 0,
+          "observed": true,
+          "scan_events": 10
+        },
+        "plan_rows_removed": 7,
+        "removal_count_matches_plan": true,
+        "removed_ids": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          18
+        ],
+        "returned_ids": [
+          3,
+          4
+        ]
+      }
+    },
+    "nondet-like": {
+      "extract": {
+        "keys_uint32_le": [],
+        "nentries": 0,
+        "query": {
+          "hex": "2566696c6525",
+          "utf8": "%file%",
+          "varlena_size": 10
+        },
+        "return_is_null": true,
+        "search_mode": 2,
+        "search_mode_name": "GIN_SEARCH_MODE_ALL",
+        "strategy": 3
+      },
+      "ok": true,
+      "recheck": {
+        "candidates": {
+          "exact_events": 3,
+          "ids": [
+            15,
+            16,
+            17
+          ],
+          "lossy_events": 0,
+          "observed": true,
+          "scan_events": 4
+        },
+        "plan_rows_removed": 0,
+        "removal_count_matches_plan": true,
+        "removed_ids": [],
+        "returned_ids": [
+          15,
+          16,
+          17
+        ]
+      }
+    }
+  },
+  "loaded-images": [
+    {
+      "backend": 18690,
+      "database": "k_und",
+      "expected_library": "/tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+      "image": "baseline",
+      "maps": [
+        "7f3e448e4000-7f3e448e7000 r--p 00000000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448e7000-7f3e448f2000 r-xp 00003000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f2000-7f3e448f5000 r--p 0000e000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f5000-7f3e448f6000 r--p 00010000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f6000-7f3e448f7000 rw-p 00011000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18692,
+      "database": "k_libc",
+      "expected_library": "/tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+      "image": "baseline",
+      "maps": [
+        "7f3e448e4000-7f3e448e7000 r--p 00000000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448e7000-7f3e448f2000 r-xp 00003000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f2000-7f3e448f5000 r--p 0000e000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f5000-7f3e448f6000 r--p 00010000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so",
+        "7f3e448f6000-7f3e448f7000 rw-p 00011000 fe:10 1721821                    /tmp/tg-trgm-base-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18706,
+      "database": "k_und",
+      "expected_library": "/tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+      "image": "v1",
+      "maps": [
+        "7efc6cb9e000-7efc6cba1000 r--p 00000000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cba1000-7efc6cbad000 r-xp 00003000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbad000-7efc6cbb0000 r--p 0000f000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb0000-7efc6cbb1000 r--p 00011000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb1000-7efc6cbb2000 rw-p 00012000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18738,
+      "database": "k_libc",
+      "expected_library": "/tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+      "image": "v1",
+      "maps": [
+        "7efc6cb9e000-7efc6cba1000 r--p 00000000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cba1000-7efc6cbad000 r-xp 00003000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbad000-7efc6cbb0000 r--p 0000f000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb0000-7efc6cbb1000 r--p 00011000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so",
+        "7efc6cbb1000-7efc6cbb2000 rw-p 00012000 fe:10 1728574                    /tmp/tg-filter-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18749,
+      "database": "k_und",
+      "expected_library": "/tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+      "image": "v2",
+      "maps": [
+        "7efc6cc1f000-7efc6cc22000 r--p 00000000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc22000-7efc6cc2e000 r-xp 00003000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc2e000-7efc6cc31000 r--p 0000f000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc31000-7efc6cc32000 r--p 00011000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc32000-7efc6cc33000 rw-p 00012000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so"
+      ]
+    },
+    {
+      "backend": 18757,
+      "database": "k_libc",
+      "expected_library": "/tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+      "image": "v2",
+      "maps": [
+        "7efc6cc1f000-7efc6cc22000 r--p 00000000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc22000-7efc6cc2e000 r-xp 00003000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc2e000-7efc6cc31000 r--p 0000f000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc31000-7efc6cc32000 r--p 00011000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so",
+        "7efc6cc32000-7efc6cc33000 rw-p 00012000 fe:10 1736738                    /tmp/tg-filter02-install/lib/postgresql/pg_trgm.so"
+      ]
+    }
+  ],
+  "old-index": {
+    "after": {
+      "filter02_ci_gin_idx": {
+        "relative_path": "base/16385/16578",
+        "sha256": "58d505cc3ea6df55028909900fc7a8ea1b353c243508fa6f946f94f15fbf986c",
+        "size": 16384
+      },
+      "filter02_ci_gist_idx": {
+        "relative_path": "base/16385/16588",
+        "sha256": "dac87a42c0bde01bfa73685b1c9b2bd2366ef6e169d872b92b8177b846ea35bf",
+        "size": 8192
+      },
+      "filter02_main_gin_idx": {
+        "relative_path": "base/16384/16558",
+        "sha256": "164231e8238bd27ab8b8e0e9ed3ca9c1e1e4345bfa6d6f3681927041bc7b09ae",
+        "size": 16384
+      },
+      "filter02_main_gist_idx": {
+        "relative_path": "base/16384/16568",
+        "sha256": "d21df62826f32b06dcb744c8c22983aa522e4fabff72239f0c92e23e3fc450e7",
+        "size": 8192
+      }
+    },
+    "before": {
+      "filter02_ci_gin_idx": {
+        "relative_path": "base/16385/16578",
+        "sha256": "58d505cc3ea6df55028909900fc7a8ea1b353c243508fa6f946f94f15fbf986c",
+        "size": 16384
+      },
+      "filter02_ci_gist_idx": {
+        "relative_path": "base/16385/16588",
+        "sha256": "dac87a42c0bde01bfa73685b1c9b2bd2366ef6e169d872b92b8177b846ea35bf",
+        "size": 8192
+      },
+      "filter02_main_gin_idx": {
+        "relative_path": "base/16384/16558",
+        "sha256": "164231e8238bd27ab8b8e0e9ed3ca9c1e1e4345bfa6d6f3681927041bc7b09ae",
+        "size": 16384
+      },
+      "filter02_main_gist_idx": {
+        "relative_path": "base/16384/16568",
+        "sha256": "d21df62826f32b06dcb744c8c22983aa522e4fabff72239f0c92e23e3fc450e7",
+        "size": 8192
+      }
+    },
+    "inserts_after_index_build": false,
+    "paths": {
+      "filter02_ci_gin_idx": "base/16385/16578",
+      "filter02_ci_gist_idx": "base/16385/16588",
+      "filter02_main_gin_idx": "base/16384/16558",
+      "filter02_main_gist_idx": "base/16384/16568"
+    },
+    "reindex_executed": false,
+    "unchanged": true
+  },
+  "res-postgre": {
+    "ascii-like": {
+      "all_keys_present_in_row18": false,
+      "ok": false,
+      "query_keys_hex": [
+        "0x677265",
+        "0x6f7374",
+        "0x706f73",
+        "0x726573",
+        "0x737467",
+        "0x746772"
+      ],
+      "recheck": {
+        "candidates": {
+          "exact_events": 4,
+          "ids": [
+            2,
+            3,
+            4,
+            18
+          ],
+          "lossy_events": 0,
+          "observed": true,
+          "scan_events": 5
+        },
+        "plan_rows_removed": 1,
+        "removal_count_matches_plan": true,
+        "removed_ids": [
+          18
+        ],
+        "returned_ids": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "mixed-like": {
+      "all_keys_present_in_row18": false,
+      "ok": false,
+      "query_keys_hex": [
+        "0x677265",
+        "0x6f7374",
+        "0x706f73",
+        "0x726573",
+        "0x737467",
+        "0x746772"
+      ],
+      "recheck": {
+        "candidates": {
+          "exact_events": 4,
+          "ids": [
+            2,
+            3,
+            4,
+            18
+          ],
+          "lossy_events": 0,
+          "observed": true,
+          "scan_events": 5
+        },
+        "plan_rows_removed": 2,
+        "removal_count_matches_plan": true,
+        "removed_ids": [
+          2,
+          18
+        ],
+        "returned_ids": [
+          3,
+          4
+        ]
+      }
+    }
+  },
+  "similarity": {
+    "baseline": {
+      "extract": null,
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    },
+    "v1-base": {
+      "extract": {
+        "keys_uint32_le": [
+          2105456,
+          2125935,
+          6648608,
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 9,
+        "query": {
+          "hex": "706f737467726573",
+          "utf8": "postgres",
+          "varlena_size": 12
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 1
+      },
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    },
+    "v1-fallback": {
+      "extract": {
+        "keys_uint32_le": [
+          2105456,
+          2125935,
+          6648608,
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 9,
+        "query": {
+          "hex": "706f737467726573",
+          "utf8": "postgres",
+          "varlena_size": 12
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 1
+      },
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    },
+    "v1-safe_ascii": {
+      "extract": {
+        "keys_uint32_le": [
+          2105456,
+          2125935,
+          6648608,
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 9,
+        "query": {
+          "hex": "706f737467726573",
+          "utf8": "postgres",
+          "varlena_size": 12
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 1
+      },
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    },
+    "v2-base": {
+      "extract": {
+        "keys_uint32_le": [
+          2105456,
+          2125935,
+          6648608,
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 9,
+        "query": {
+          "hex": "706f737467726573",
+          "utf8": "postgres",
+          "varlena_size": 12
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 1
+      },
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    },
+    "v2-fallback": {
+      "extract": {
+        "keys_uint32_le": [
+          2105456,
+          2125935,
+          6648608,
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 9,
+        "query": {
+          "hex": "706f737467726573",
+          "utf8": "postgres",
+          "varlena_size": 12
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 1
+      },
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    },
+    "v2-safe_ascii": {
+      "extract": {
+        "keys_uint32_le": [
+          2105456,
+          2125935,
+          6648608,
+          6779493,
+          7304052,
+          7368563,
+          7497075,
+          7566439,
+          7628658
+        ],
+        "nentries": 9,
+        "query": {
+          "hex": "706f737467726573",
+          "utf8": "postgres",
+          "varlena_size": 12
+        },
+        "return_is_null": false,
+        "search_mode": 0,
+        "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+        "strategy": 1
+      },
+      "ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ],
+      "ok": true,
+      "seq": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        18
+      ]
+    }
+  },
+  "trigram-space-witness": {
+    "arrays_used": true,
+    "by_row": {
+      "0": true,
+      "1": true,
+      "18": false,
+      "2": false,
+      "3": true,
+      "4": true,
+      "5": false,
+      "6": true,
+      "7": false
+    },
+    "fragment_keys": {
+      "dos_final": "0x1c1ae0",
+      "dos_sigma": "0x8a2ae7",
+      "odo": "0x91b88a"
+    },
+    "ids": [
+      0,
+      1,
+      3,
+      4,
+      6
+    ],
+    "sql_like_conjunction_used": false
+  },
+  "v1-nondet-counterexample": {
+    "extract": {
+      "keys_uint32_le": [
+        6711660,
+        6909029
+      ],
+      "nentries": 2,
+      "query": {
+        "hex": "2566696c6525",
+        "utf8": "%file%",
+        "varlena_size": 10
+      },
+      "return_is_null": false,
+      "search_mode": 0,
+      "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+      "strategy": 3
+    },
+    "recheck": {
+      "candidates": {
+        "exact_events": 2,
+        "ids": [
+          16,
+          17
+        ],
+        "lossy_events": 0,
+        "observed": true,
+        "scan_events": 3
+      },
+      "plan_rows_removed": 0,
+      "removal_count_matches_plan": true,
+      "removed_ids": [],
+      "returned_ids": [
+        16,
+        17
+      ]
+    }
+  },
+  "v2-nondet-guard": {
+    "extract": {
+      "keys_uint32_le": [],
+      "nentries": 0,
+      "query": {
+        "hex": "2566696c6525",
+        "utf8": "%file%",
+        "varlena_size": 10
+      },
+      "return_is_null": true,
+      "search_mode": 2,
+      "search_mode_name": "GIN_SEARCH_MODE_ALL",
+      "strategy": 3
+    },
+    "gist_recheck_only": true,
+    "recheck": {
+      "candidates": {
+        "exact_events": 3,
+        "ids": [
+          15,
+          16,
+          17
+        ],
+        "lossy_events": 0,
+        "observed": true,
+        "scan_events": 4
+      },
+      "plan_rows_removed": 0,
+      "removal_count_matches_plan": true,
+      "removed_ids": [],
+      "returned_ids": [
+        15,
+        16,
+        17
+      ]
+    }
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "evaluation": {
+    "all_runs_valid": false,
+    "observed_runs": {
+      "intact-concurrent-invalidated": {
+        "epq_entries": 1,
+        "final_row": {
+          "eligible": false,
+          "id": 1,
+          "v": 1
+        },
+        "returned_v": [],
+        "valid": true,
+        "wait_guard": true
+      },
+      "intact-concurrent-retained": {
+        "epq_entries": 1,
+        "final_row": {
+          "eligible": true,
+          "id": 1,
+          "v": 11
+        },
+        "returned_v": [
+          11
+        ],
+        "valid": true,
+        "wait_guard": true
+      },
+      "intact-sequential": {
+        "epq_entries": 0,
+        "final_row": {
+          "eligible": true,
+          "id": 1,
+          "v": 10
+        },
+        "returned_v": [
+          10
+        ],
+        "valid": true,
+        "wait_guard": false
+      },
+      "mutant-concurrent-invalidated": {
+        "epq_entries": 1,
+        "final_row": {},
+        "returned_v": [],
+        "valid": false,
+        "wait_guard": true
+      },
+      "mutant-concurrent-retained": {
+        "epq_entries": 1,
+        "final_row": {},
+        "returned_v": [],
+        "valid": false,
+        "wait_guard": true
+      },
+      "mutant-sequential": {
+        "epq_entries": 0,
+        "final_row": {
+          "eligible": true,
+          "id": 1,
+          "v": 10
+        },
+        "returned_v": [
+          10
+        ],
+        "valid": true,
+        "wait_guard": false
+      }
+    },
+    "predictions": {
+      "activation-conditions": {
+        "clauses": {
+          "concurrency_guards_hold": true,
+          "invalidated_activates_epq": true,
+          "retained_activates_epq": true,
+          "sequential_has_no_epq": true
+        },
+        "reason": "Valid intact traces are evaluated against the frozen activation conjunction.",
+        "status": "supported_in"
+      },
+      "invalidated-semantics": {
+        "controls": {
+          "all_runs_valid": false,
+          "intact_activation_supported": true,
+          "intact_documented_semantics": true,
+          "mutant_sequential_and_retained_controls": false
+        },
+        "reason": "A required validity, activation or semantic control is not established.",
+        "status": "unknown_in",
+        "violation_clauses": {
+          "mutant_preserves_ineligible_v1": false,
+          "mutant_returns_v11": false
+        }
+      },
+      "obligation-candidate": {
+        "clauses": {
+          "activation_supported": true,
+          "intact_and_mutant_have_distinct_outcomes": true,
+          "invalidated_semantics_supported": false,
+          "mutant_invalidated_activates_epq": true,
+          "retained_control_supported": false
+        },
+        "reason": "Activation, skip or semantic-control evidence is insufficient for the obligation candidate.",
+        "status": "unknown_in"
+      },
+      "retained-control": {
+        "clauses": {
+          "both_builds_finish_v11": false,
+          "both_builds_return_v11": false,
+          "intact_activation_observed": true,
+          "wait_guards_hold": true
+        },
+        "reason": "A retained run or its concurrency guard is invalid.",
+        "status": "unknown_in"
+      }
+    },
+    "protocol_sha256": "7d0304a35173fea792988cafaf41676e9de565c4814028d6f7cb3e8653f5a06c",
+    "run_count": 6,
+    "schema": "pgkg-d03-assessment-input-v1"
+  },
+  "harness_registration": null,
+  "import": {
+    "observations": {
+      "intact-concurrent-invalidated": {
+        "configuration": "observation:pgkg-d03:intact-concurrent-invalidated:configuration",
+        "runtime": "observation:pgkg-d03:intact-concurrent-invalidated:runtime"
+      },
+      "intact-concurrent-retained": {
+        "configuration": "observation:pgkg-d03:intact-concurrent-retained:configuration",
+        "runtime": "observation:pgkg-d03:intact-concurrent-retained:runtime"
+      },
+      "intact-sequential": {
+        "configuration": "observation:pgkg-d03:intact-sequential:configuration",
+        "runtime": "observation:pgkg-d03:intact-sequential:runtime"
+      },
+      "mutant-concurrent-invalidated": {
+        "configuration": "observation:pgkg-d03:mutant-concurrent-invalidated:configuration",
+        "runtime": "observation:pgkg-d03:mutant-concurrent-invalidated:runtime"
+      },
+      "mutant-concurrent-retained": {
+        "configuration": "observation:pgkg-d03:mutant-concurrent-retained:configuration",
+        "runtime": "observation:pgkg-d03:mutant-concurrent-retained:runtime"
+      },
+      "mutant-sequential": {
+        "configuration": "observation:pgkg-d03:mutant-sequential:configuration",
+        "runtime": "observation:pgkg-d03:mutant-sequential:runtime"
+      }
+    },
+    "state_estimates": {
+      "intact-concurrent-invalidated": "state-estimate:pgkg-d03:intact-concurrent-invalidated",
+      "intact-concurrent-retained": "state-estimate:pgkg-d03:intact-concurrent-retained",
+      "intact-sequential": "state-estimate:pgkg-d03:intact-sequential",
+      "mutant-concurrent-invalidated": "state-estimate:pgkg-d03:mutant-concurrent-invalidated",
+      "mutant-concurrent-retained": "state-estimate:pgkg-d03:mutant-concurrent-retained",
+      "mutant-sequential": "state-estimate:pgkg-d03:mutant-sequential"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "activation-conditions": "assessment:pgkg-d03:activation-conditions:k1",
+      "invalidated-semantics": "assessment:pgkg-d03:invalidated-semantics:k1",
+      "obligation-candidate": "assessment:pgkg-d03:obligation-candidate:k1",
+      "retained-control": "assessment:pgkg-d03:retained-control:k1"
+    },
+    "knowledge": "knowledge:pgkg-d03:k1"
+  },
+  "preregistration": {
+    "builds": {
+      "intact": {
+        "binary_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "id": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+      },
+      "mutant": {
+        "binary_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "id": "build:85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+      }
+    },
+    "commit_seq": 5,
+    "documented_claim": "claim:pgkg-d03:documented-read-committed:v1",
+    "evidence": {
+      "builds/intact/build.json": "evidence-pgkg-d03:08d21fc34b88a00644d718ca",
+      "builds/intact/postgres": "evidence-pgkg-d03:08f18763ff566e479dabf91f",
+      "builds/mutant/build.json": "evidence-pgkg-d03:232c78d7b28d2f58053cf489",
+      "builds/mutant/postgres": "evidence-pgkg-d03:7e6260bc2707b5ade1da2c25",
+      "host.json": "evidence-pgkg-d03:35c6dfcd925eecc99fef346b",
+      "protocol/analysis.py": "evidence-pgkg-d03:cd7c545daed4dfb14f4de502",
+      "protocol/collect.py": "evidence-pgkg-d03:00d8f755d0e9825421fb53a5",
+      "protocol/finalize.py": "evidence-pgkg-d03:7dbd53dedc8a1a9deffa600e",
+      "protocol/frida_agent.js": "evidence-pgkg-d03:f2aa712eecdfc05b8f5162a6",
+      "protocol/pgkg_d03_adapter.py": "evidence-pgkg-d03:17188f969791da567e4b5f69",
+      "protocol/preregister.py": "evidence-pgkg-d03:1d2b17f9ddd57ce243b735fe",
+      "protocol/protocol.json": "evidence-pgkg-d03:89341f4cdce76d45db6c00be",
+      "protocol/skip-epq-recheck.patch": "evidence-pgkg-d03:20eaf736b6d2d3720fb4eedf",
+      "protocol/verify.py": "evidence-pgkg-d03:fb77d01549b131b712e0ef39",
+      "source/doc/src/sgml/mvcc.sgml": "evidence-pgkg-d03:11cca3f7042dd7a7656fd069",
+      "source/src/backend/executor/README": "evidence-pgkg-d03:c424e10aff5ffbf9c197b02b",
+      "source/src/backend/executor/execMain.c": "evidence-pgkg-d03:01740ea74ad8976e27328588",
+      "source/src/backend/executor/nodeModifyTable.c": "evidence-pgkg-d03:026704f53a068b309112dc01"
+    },
+    "head": "0444e67daf4bd6e05711b8c20a893f69062bcfdf224bb6e5f3161ecbb08eb936",
+    "knowledge": "knowledge:pgkg-d03:k0",
+    "knowledge_assessment": "assessment:pgkg-d03:documented-semantics:k0",
+    "model": "structure:pgkg-d03:read-committed-update:v1",
+    "obligation": "obligation:pgkg-d03:re-evaluate-concurrent-update:v1",
+    "planned_configuration": "config:pgkg-d03:fixed:planned",
+    "planned_workloads": {
+      "concurrent-invalidated": "activity:pgkg-d03:concurrent-invalidated:planned",
+      "concurrent-retained": "activity:pgkg-d03:concurrent-retained:planned",
+      "sequential": "activity:pgkg-d03:sequential:planned"
+    },
+    "predictions": {
+      "activation-conditions": "claim:pgkg-d03:prediction:activation-conditions:v1",
+      "invalidated-semantics": "claim:pgkg-d03:prediction:invalidated-semantics:v1",
+      "obligation-candidate": "claim:pgkg-d03:prediction:obligation-candidate:v1",
+      "retained-control": "claim:pgkg-d03:prediction:retained-control:v1"
+    },
+    "protocol_sha256": "7d0304a35173fea792988cafaf41676e9de565c4814028d6f7cb3e8653f5a06c",
+    "schema": "pgkg-d03-preregistration-v1",
+    "source": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "store_summary": {
+      "commits": 5,
+      "object_kinds": {
+        "Assessment": 1,
+        "BuildArtifact": 2,
+        "ClaimVersion": 5,
+        "ConfigurationState": 1,
+        "Evidence": 18,
+        "Excitation": 3,
+        "KnowledgeVersion": 1,
+        "ObligationCandidate": 1,
+        "SourceRevision": 1,
+        "StructuralModel": 1
+      },
+      "objects": 34,
+      "relation_kinds": {
+        "applies_to": 10,
+        "assesses": 1,
+        "built_from": 2,
+        "contains": 1,
+        "depends_on": 9,
+        "derived_from": 17,
+        "models": 1,
+        "supported_by": 2,
+        "uses": 15
+      },
+      "relations": 58
+    }
+  },
+  "runs": [
+    {
+      "build": {
+        "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+        "elf_type": "ET_DYN",
+        "machine": "EM_X86_64",
+        "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+      },
+      "build_name": "intact",
+      "errors": [],
+      "final_row": {
+        "eligible": true,
+        "id": 1,
+        "v": 10
+      },
+      "first_commit_sent_after_wait_guard": false,
+      "interval": {
+        "ended_at": "2026-12-16T10:10:33.249344Z",
+        "started_at": "2026-12-16T10:10:33.198439Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-pg-install/bin/postgres",
+        "exe_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "packaged_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "postmaster_pid": 38749
+      },
+      "result": {
+        "raw_psql_lines": [
+          "10",
+          "UPDATE 1"
+        ],
+        "returned_row_count": 1,
+        "returned_v": [
+          10
+        ]
+      },
+      "run_id": "intact-sequential",
+      "schema": "pgkg-d03-run-v1",
+      "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "backend_pid": 38762,
+        "entry_count": 0,
+        "frida_version": "17.31.1",
+        "leave_count": 0,
+        "observer": "Frida Interceptor entry/exit in the second updater backend only",
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "f53c267edbde6dcba5066eb6dfaeb2c3eb9ad17036c75c30ad9961783a9a7515"
+        },
+        "ready": true,
+        "target": "EvalPlanQual",
+        "target_rva": 4312550,
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "balanced_target_events": true,
+        "concurrency_guard": true,
+        "final_row_observed": true,
+        "first_updater_succeeded": true,
+        "frida_ready": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "second_updater_succeeded": true,
+        "setup_succeeded": true,
+        "update_result_parsed": true
+      },
+      "wait_guard": false,
+      "workload": "sequential"
+    },
+    {
+      "build": {
+        "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+        "elf_type": "ET_DYN",
+        "machine": "EM_X86_64",
+        "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+      },
+      "build_name": "intact",
+      "errors": [],
+      "final_row": {
+        "eligible": true,
+        "id": 1,
+        "v": 11
+      },
+      "first_commit_sent_after_wait_guard": true,
+      "interval": {
+        "ended_at": "2026-12-16T10:10:37.535363Z",
+        "started_at": "2026-12-16T10:10:37.475791Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-pg-install/bin/postgres",
+        "exe_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "packaged_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "postmaster_pid": 38819
+      },
+      "result": {
+        "raw_psql_lines": [
+          "11",
+          "UPDATE 1"
+        ],
+        "returned_row_count": 1,
+        "returned_v": [
+          11
+        ]
+      },
+      "run_id": "intact-concurrent-retained",
+      "schema": "pgkg-d03-run-v1",
+      "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "backend_pid": 38832,
+        "entry_count": 1,
+        "frida_version": "17.31.1",
+        "leave_count": 1,
+        "observer": "Frida Interceptor entry/exit in the second updater backend only",
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "342e9795f5aebc6a4e93428a60f34fd0f25673a90c2d37449ac74ef7b09e2f3d"
+        },
+        "ready": true,
+        "target": "EvalPlanQual",
+        "target_rva": 4312550,
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "balanced_target_events": true,
+        "concurrency_guard": true,
+        "final_row_observed": true,
+        "first_updater_succeeded": true,
+        "frida_ready": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "second_updater_succeeded": true,
+        "setup_succeeded": true,
+        "update_result_parsed": true
+      },
+      "wait_guard": true,
+      "workload": "concurrent-retained"
+    },
+    {
+      "build": {
+        "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+        "elf_type": "ET_DYN",
+        "machine": "EM_X86_64",
+        "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+      },
+      "build_name": "intact",
+      "errors": [],
+      "final_row": {
+        "eligible": false,
+        "id": 1,
+        "v": 1
+      },
+      "first_commit_sent_after_wait_guard": true,
+      "interval": {
+        "ended_at": "2026-12-16T10:10:41.614521Z",
+        "started_at": "2026-12-16T10:10:41.554527Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-pg-install/bin/postgres",
+        "exe_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "packaged_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "postmaster_pid": 38878
+      },
+      "result": {
+        "raw_psql_lines": [
+          "UPDATE 0"
+        ],
+        "returned_row_count": 0,
+        "returned_v": []
+      },
+      "run_id": "intact-concurrent-invalidated",
+      "schema": "pgkg-d03-run-v1",
+      "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "backend_pid": 38891,
+        "entry_count": 1,
+        "frida_version": "17.31.1",
+        "leave_count": 1,
+        "observer": "Frida Interceptor entry/exit in the second updater backend only",
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "065afdd4050471dbe0a00e6c6f27ee423daa6c58d05904a1a169e359a5acb5fb"
+        },
+        "ready": true,
+        "target": "EvalPlanQual",
+        "target_rva": 4312550,
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "balanced_target_events": true,
+        "concurrency_guard": true,
+        "final_row_observed": true,
+        "first_updater_succeeded": true,
+        "frida_ready": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "second_updater_succeeded": true,
+        "setup_succeeded": true,
+        "update_result_parsed": true
+      },
+      "wait_guard": true,
+      "workload": "concurrent-invalidated"
+    },
+    {
+      "build": {
+        "build_id": "0c9b34e38b9e11f0cd80dce47dc73d23c6e4b039",
+        "elf_type": "ET_DYN",
+        "machine": "EM_X86_64",
+        "sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+      },
+      "build_name": "mutant",
+      "errors": [],
+      "final_row": {
+        "eligible": true,
+        "id": 1,
+        "v": 10
+      },
+      "first_commit_sent_after_wait_guard": false,
+      "interval": {
+        "ended_at": "2026-12-16T10:10:45.787163Z",
+        "started_at": "2026-12-16T10:10:45.734639Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-d03-mutant-install/bin/postgres",
+        "exe_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "packaged_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "postmaster_pid": 38937
+      },
+      "result": {
+        "raw_psql_lines": [
+          "10",
+          "UPDATE 1"
+        ],
+        "returned_row_count": 1,
+        "returned_v": [
+          10
+        ]
+      },
+      "run_id": "mutant-sequential",
+      "schema": "pgkg-d03-run-v1",
+      "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [],
+        "backend_pid": 38950,
+        "entry_count": 0,
+        "frida_version": "17.31.1",
+        "leave_count": 0,
+        "observer": "Frida Interceptor entry/exit in the second updater backend only",
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "95c1e04275a648d8f7b53bf1da804d668daa8b86b193b5360b963e1b691cac9a"
+        },
+        "ready": true,
+        "target": "EvalPlanQual",
+        "target_rva": 4312550,
+        "whole_system_trace": false
+      },
+      "valid": true,
+      "validity_checks": {
+        "balanced_target_events": true,
+        "concurrency_guard": true,
+        "final_row_observed": true,
+        "first_updater_succeeded": true,
+        "frida_ready": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": true,
+        "no_collection_errors": true,
+        "second_updater_succeeded": true,
+        "setup_succeeded": true,
+        "update_result_parsed": true
+      },
+      "wait_guard": false,
+      "workload": "sequential"
+    },
+    {
+      "build": {
+        "build_id": "0c9b34e38b9e11f0cd80dce47dc73d23c6e4b039",
+        "elf_type": "ET_DYN",
+        "machine": "EM_X86_64",
+        "sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+      },
+      "build_name": "mutant",
+      "errors": [
+        "RuntimeError: psql exited before D03_B_UPDATE_END: ERROR:  PGKG-D03 calibration requires a SeqScan EPQ plan\n",
+        "result parse: ValueError: second UPDATE markers are missing or ambiguous"
+      ],
+      "final_row": null,
+      "first_commit_sent_after_wait_guard": true,
+      "interval": {
+        "ended_at": "2026-12-16T10:10:50.182853Z",
+        "started_at": "2026-12-16T10:10:50.123102Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-d03-mutant-install/bin/postgres",
+        "exe_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "packaged_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "postmaster_pid": 38992
+      },
+      "result": null,
+      "run_id": "mutant-concurrent-retained",
+      "schema": "pgkg-d03-run-v1",
+      "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [
+          {
+            "description": "script is destroyed",
+            "type": "unload-error"
+          }
+        ],
+        "backend_pid": 39005,
+        "entry_count": 1,
+        "frida_version": "17.31.1",
+        "leave_count": 0,
+        "observer": "Frida Interceptor entry/exit in the second updater backend only",
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "c6f6970af86a1bcd1bd1ccbd9b0ed11801c8231dcbe639d2476f57dede65ca0f"
+        },
+        "ready": true,
+        "target": "EvalPlanQual",
+        "target_rva": 4312550,
+        "whole_system_trace": false
+      },
+      "valid": false,
+      "validity_checks": {
+        "balanced_target_events": false,
+        "concurrency_guard": true,
+        "final_row_observed": false,
+        "first_updater_succeeded": true,
+        "frida_ready": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": false,
+        "no_collection_errors": false,
+        "second_updater_succeeded": false,
+        "setup_succeeded": true,
+        "update_result_parsed": false
+      },
+      "wait_guard": true,
+      "workload": "concurrent-retained"
+    },
+    {
+      "build": {
+        "build_id": "0c9b34e38b9e11f0cd80dce47dc73d23c6e4b039",
+        "elf_type": "ET_DYN",
+        "machine": "EM_X86_64",
+        "sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+      },
+      "build_name": "mutant",
+      "errors": [
+        "RuntimeError: psql exited before D03_B_UPDATE_END: ERROR:  PGKG-D03 calibration requires a SeqScan EPQ plan\n",
+        "result parse: ValueError: second UPDATE markers are missing or ambiguous"
+      ],
+      "final_row": null,
+      "first_commit_sent_after_wait_guard": true,
+      "interval": {
+        "ended_at": "2026-12-16T10:10:54.859014Z",
+        "started_at": "2026-12-16T10:10:54.794791Z"
+      },
+      "loaded_image": {
+        "exe_link": "/tmp/tg-d03-mutant-install/bin/postgres",
+        "exe_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "packaged_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "postmaster_pid": 39049
+      },
+      "result": null,
+      "run_id": "mutant-concurrent-invalidated",
+      "schema": "pgkg-d03-run-v1",
+      "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "trace": {
+        "agent_errors": [
+          {
+            "description": "script is destroyed",
+            "type": "unload-error"
+          }
+        ],
+        "backend_pid": 39062,
+        "entry_count": 1,
+        "frida_version": "17.31.1",
+        "leave_count": 0,
+        "observer": "Frida Interceptor entry/exit in the second updater backend only",
+        "raw_messages": {
+          "path": "frida-messages.json",
+          "sha256": "cfe78ceb6676aa88990fee090e8add2047a65f0ba7f9707c2504a0c00ed5e594"
+        },
+        "ready": true,
+        "target": "EvalPlanQual",
+        "target_rva": 4312550,
+        "whole_system_trace": false
+      },
+      "valid": false,
+      "validity_checks": {
+        "balanced_target_events": false,
+        "concurrency_guard": true,
+        "final_row_observed": false,
+        "first_updater_succeeded": true,
+        "frida_ready": true,
+        "loaded_binary_matches": true,
+        "no_agent_errors": false,
+        "no_collection_errors": false,
+        "second_updater_succeeded": false,
+        "setup_succeeded": true,
+        "update_result_parsed": false
+      },
+      "wait_guard": true,
+      "workload": "concurrent-invalidated"
+    }
+  ],
+  "schema": "pgkg-d03-report-v1",
+  "scope": {
+    "automatic_open_world_discovery": false,
+    "blinding_executed": false,
+    "builds": {
+      "intact": {
+        "binary_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "id": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+      },
+      "mutant": {
+        "binary_sha256": "85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03",
+        "id": "build:85abb4ab04389d374dd448f3f41c9271cd950f3eab0ee9acfbb5a6a646dc1a03"
+      }
+    },
+    "derived_validity_recomputed_runs": 0,
+    "experiment": "PGKG-D03 / Obligation Discovery calibration",
+    "failed_instrumentation_attempts": 0,
+    "generalization": "none beyond exact builds, host, configuration and synchronized workloads",
+    "known_positive_control": true,
+    "mutant_concurrent_backend_crashes": 2,
+    "newly_discovered_postgresql_mechanism": false,
+    "postgresql_server_executed": true,
+    "postgresql_version": "postgres (PostgreSQL) 20devel",
+    "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "target_workload_executed_in_failed_attempts": null
+  },
+  "status": "PASS — evidence and frozen-oracle evaluation verified",
+  "summary": {
+    "commits": 22,
+    "object_kinds": {
+      "Assessment": 5,
+      "BuildArtifact": 2,
+      "ClaimVersion": 5,
+      "ConfigurationState": 7,
+      "Evidence": 122,
+      "Excitation": 9,
+      "KnowledgeVersion": 2,
+      "LoadedImage": 6,
+      "ObligationCandidate": 1,
+      "Observation": 12,
+      "SourceRevision": 1,
+      "StateEstimate": 6,
+      "StructuralModel": 1
+    },
+    "objects": 179,
+    "relation_kinds": {
+      "applies_to": 10,
+      "assesses": 5,
+      "built_from": 2,
+      "contains": 6,
+      "depends_on": 9,
+      "derived_from": 157,
+      "generated_by": 6,
+      "loads": 6,
+      "models": 1,
+      "observes": 12,
+      "supersedes": 1,
+      "supported_by": 42,
+      "uses": 27
+    },
+    "relations": 284
+  },
+  "verification": {
+    "all_runs_valid": false,
+    "evidence": {
+      "checked": 122,
+      "mismatched": [],
+      "missing": [],
+      "valid": true
+    },
+    "harness_registration_order_valid": true,
+    "prediction_observation_assessment_order_valid": true,
+    "predictions_unchanged": true,
+    "store": {
+      "commits": 22,
+      "head": "69f9945d278ea3280b20fd9523ac77c36b676641517d7d4aa86ea26112ffa405",
+      "valid": true
+    }
+  }
+}

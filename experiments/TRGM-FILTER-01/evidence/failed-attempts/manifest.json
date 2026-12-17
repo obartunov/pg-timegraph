@@ -1,0 +1,15 @@
+{
+  "schema": "trgm-filter-01-failed-attempts-v1",
+  "attempts": [
+    {
+      "id": "build-v1-enum-declaration",
+      "path": "build-v1-enum-declaration",
+      "stage": "build",
+      "valid": false,
+      "defect": "config_enum_entry was declared without struct, so the first patch did not compile.",
+      "semantic_use": "none",
+      "repair": "Declare trgm_filter_mode_options as static const struct config_enum_entry and rebuild.",
+      "runtime_observations": 0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+make: Entering directory '/tmp/tg-trgm-00012-src/contrib/pg_trgm'
+make -C ../../src/backend generated-headers
+make[1]: Entering directory '/tmp/tg-trgm-00012-src/src/backend'
+make -C ../include/catalog generated-headers
+make[2]: Entering directory '/tmp/tg-trgm-00012-src/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/tmp/tg-trgm-00012-src/src/include/catalog'
+make -C nodes generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-00012-src/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/tmp/tg-trgm-00012-src/src/backend/nodes'
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-00012-src/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[3]: Entering directory '/tmp/tg-trgm-00012-src/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/tmp/tg-trgm-00012-src/src/backend/utils/adt'
+make[2]: Leaving directory '/tmp/tg-trgm-00012-src/src/backend/utils'
+make[1]: Leaving directory '/tmp/tg-trgm-00012-src/src/backend'
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_gin.o trgm_gin.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_gist.o trgm_gist.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_op.o trgm_op.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_regexp.o trgm_regexp.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -shared -o pg_trgm.so  trgm_gin.o trgm_gist.o trgm_op.o trgm_regexp.o -L../../src/port -L../../src/common    -Wl,--as-needed -Wl,-rpath,'/tmp/tg-trgm-00012-install/lib',--enable-new-dtags -fvisibility=hidden 
+/usr/bin/mkdir -p '/tmp/tg-trgm-00012-install/lib/postgresql'
+/usr/bin/mkdir -p '/tmp/tg-trgm-00012-install/share/postgresql/extension'
+/usr/bin/mkdir -p '/tmp/tg-trgm-00012-install/share/postgresql/extension'
+/usr/bin/install -c -m 755  pg_trgm.so '/tmp/tg-trgm-00012-install/lib/postgresql/pg_trgm.so'
+/usr/bin/install -c -m 644 ./pg_trgm.control '/tmp/tg-trgm-00012-install/share/postgresql/extension/'
+/usr/bin/install -c -m 644 ./pg_trgm--1.5--1.6.sql ./pg_trgm--1.4--1.5.sql ./pg_trgm--1.3--1.4.sql ./pg_trgm--1.3.sql ./pg_trgm--1.2--1.3.sql ./pg_trgm--1.1--1.2.sql ./pg_trgm--1.0--1.1.sql  '/tmp/tg-trgm-00012-install/share/postgresql/extension/'
+make: Leaving directory '/tmp/tg-trgm-00012-src/contrib/pg_trgm'

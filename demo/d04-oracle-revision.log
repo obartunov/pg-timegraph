@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "checked": 131,
+    "mismatched": [],
+    "missing": [],
+    "valid": true
+  },
+  "knowledge": "knowledge:pgkg-d04:k2",
+  "previous_knowledge": "knowledge:pgkg-d04:k1",
+  "status": "PASS — evidence and corrected frozen-oracle evaluation verified",
+  "statuses": {
+    "activation-conditions": "supported_in",
+    "invalidated-semantics": "supported_in",
+    "obligation-candidate": "supported_in",
+    "retained-control": "supported_in"
+  },
+  "store": {
+    "commits": 28,
+    "head": "d9026ff465781381efb2483e26463f71968830d0bbd9ed3f5e9a18038118293c",
+    "valid": true
+  }
+}

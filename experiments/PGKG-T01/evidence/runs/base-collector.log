@@ -1,0 +1,132 @@
+{
+  "results": {
+    "nondeterministic-equality": {
+      "database": "k_libc",
+      "gin": {
+        "ids": [
+          16,
+          17
+        ],
+        "plan": "Bitmap Heap Scan on t01_ci (actual time=3.796..3.802 rows=2.00 loops=1)\n  Recheck Cond: (s = 'file'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=11\n  ->  Bitmap Index Scan on t01_ci_gin (actual time=0.024..0.024 rows=2.00 loops=1)\n        Index Cond: (s = 'file'::text)\n        Index Searches: 1\n        Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=92\nPlanning Time: 0.716 ms\nExecution Time: 3.920 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          16,
+          17
+        ],
+        "plan": "Index Scan using t01_ci_gist on t01_ci (actual time=3.827..3.834 rows=2.00 loops=1)\n  Index Cond: (s = 'file'::text)\n  Index Searches: 1\n  Buffers: shared hit=30\nPlanning:\n  Buffers: shared hit=90\nPlanning Time: 0.623 ms\nExecution Time: 3.872 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s = 'file'",
+      "seq": {
+        "ids": [
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    "nondeterministic-like": {
+      "database": "k_libc",
+      "gin": {
+        "ids": [
+          16,
+          17
+        ],
+        "plan": "Bitmap Heap Scan on t01_ci (actual time=3.704..3.712 rows=2.00 loops=1)\n  Recheck Cond: (s ~~ '%file%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=8\n  ->  Bitmap Index Scan on t01_ci_gin (actual time=0.018..0.019 rows=2.00 loops=1)\n        Index Cond: (s ~~ '%file%'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.639 ms\nExecution Time: 3.824 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          16,
+          17
+        ],
+        "plan": "Index Scan using t01_ci_gist on t01_ci (actual time=3.865..3.873 rows=2.00 loops=1)\n  Index Cond: (s ~~ '%file%'::text)\n  Index Searches: 1\n  Buffers: shared hit=30\nPlanning:\n  Buffers: shared hit=84\nPlanning Time: 0.621 ms\nExecution Time: 3.913 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s LIKE '%file%'",
+      "seq": {
+        "ids": [
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    "sigma-like": {
+      "database": "k_und",
+      "gin": {
+        "ids": [
+          0
+        ],
+        "plan": "Bitmap Heap Scan on t01_sigma (actual time=0.041..0.047 rows=1.00 loops=1)\n  Recheck Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_sigma_gin (actual time=0.021..0.022 rows=1.00 loops=1)\n        Index Cond: (s ~~ '%ΟΔΟΣ%'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.720 ms\nExecution Time: 0.181 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          0
+        ],
+        "plan": "Index Scan using t01_sigma_gist on t01_sigma (actual time=0.242..0.247 rows=1.00 loops=1)\n  Index Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=83\nPlanning Time: 0.823 ms\nExecution Time: 0.293 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s LIKE '%ΟΔΟΣ%'",
+      "seq": {
+        "ids": [
+          0,
+          1
+        ]
+      }
+    },
+    "sigma-regex": {
+      "database": "k_und",
+      "gin": {
+        "ids": [
+          1
+        ],
+        "plan": "Bitmap Heap Scan on t01_sigma (actual time=0.080..0.086 rows=1.00 loops=1)\n  Recheck Cond: (s ~ 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_sigma_gin (actual time=0.053..0.053 rows=1.00 loops=1)\n        Index Cond: (s ~ 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.809 ms\nExecution Time: 0.195 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          1
+        ],
+        "plan": "Index Scan using t01_sigma_gist on t01_sigma (actual time=0.250..0.254 rows=1.00 loops=1)\n  Index Cond: (s ~ 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=83\nPlanning Time: 0.662 ms\nExecution Time: 0.294 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s ~ 'ΟΔΟΣ'",
+      "seq": {
+        "ids": [
+          0,
+          1
+        ]
+      }
+    },
+    "turkish-column-ilike": {
+      "database": "k_und",
+      "gin": {
+        "ids": [
+          9
+        ],
+        "plan": "Bitmap Heap Scan on t01_tr (actual time=0.047..0.051 rows=1.00 loops=1)\n  Recheck Cond: (s ~~* '%istanbul%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=8\n  ->  Bitmap Index Scan on t01_tr_gin (actual time=0.025..0.026 rows=1.00 loops=1)\n        Index Cond: (s ~~* '%istanbul%'::text)\n        Index Searches: 1\n        Buffers: shared hit=7\nPlanning:\n  Buffers: shared hit=92\nPlanning Time: 0.765 ms\nExecution Time: 0.162 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          9
+        ],
+        "plan": "Index Scan using t01_tr_gist on t01_tr (actual time=0.176..0.180 rows=1.00 loops=1)\n  Index Cond: (s ~~* '%istanbul%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.691 ms\nExecution Time: 0.213 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s ILIKE '%istanbul%'",
+      "seq": {
+        "ids": [
+          8,
+          9
+        ]
+      }
+    }
+  },
+  "valid": true,
+  "variant": "base"
+}

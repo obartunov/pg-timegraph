@@ -1,0 +1,4 @@
+PASS O0: ordered execution, main->decide, distinct short-circuit paths; sha256=451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04; conditionBlocks=[2, 1, 0, 2]; totalBlocks=[10, 10, 10, 11]
+PASS O2: ordered execution, main->decide, distinct short-circuit paths; sha256=0b625f8c09dd567275d9805da27bb3f1df59cc361e8b4b07b8de117d8076d8d0; conditionBlocks=[2, 1, 0, 2]; totalBlocks=[7, 7, 7, 9]
+PASS: merged graph preserves build identity and per-case provenance
+PASS: O0 observes record_action; O2 removes it; source coverage remains an independent atom-level control

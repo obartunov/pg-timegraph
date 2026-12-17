@@ -1,0 +1,107 @@
+make: Entering directory '/tmp/tg-trgm-src/contrib/pg_trgm'
+make -C ../../src/backend generated-headers
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_gin.o trgm_gin.c
+make[1]: Entering directory '/tmp/tg-trgm-src/src/backend'
+make -C ../include/catalog generated-headers
+make[2]: Entering directory '/tmp/tg-trgm-src/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/include/catalog'
+make -C nodes generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-src/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/backend/nodes'
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-src/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[3]: Entering directory '/tmp/tg-trgm-src/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/tmp/tg-trgm-src/src/backend/utils/adt'
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/backend/utils'
+make[1]: Leaving directory '/tmp/tg-trgm-src/src/backend'
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_gist.o trgm_gist.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_op.o trgm_op.c
+trgm_op.c:40:14: error: unknown type name ‘config_enum_entry’
+   40 | static const config_enum_entry trgm_filter_mode_options[] = {
+      |              ^~~~~~~~~~~~~~~~~
+trgm_op.c:41:9: warning: braces around scalar initializer
+   41 |         {"base", TRGM_FILTER_BASE, false},
+      |         ^
+trgm_op.c:41:9: note: (near initialization for ‘trgm_filter_mode_options[0]’)
+trgm_op.c:41:10: warning: initialization of ‘int’ from ‘char *’ makes integer from pointer without a cast [-Wint-conversion]
+   41 |         {"base", TRGM_FILTER_BASE, false},
+      |          ^~~~~~
+trgm_op.c:41:10: note: (near initialization for ‘trgm_filter_mode_options[0]’)
+trgm_op.c:41:10: error: initializer element is not computable at load time
+trgm_op.c:41:10: note: (near initialization for ‘trgm_filter_mode_options[0]’)
+trgm_op.c:41:18: warning: excess elements in scalar initializer
+   41 |         {"base", TRGM_FILTER_BASE, false},
+      |                  ^~~~~~~~~~~~~~~~
+trgm_op.c:41:18: note: (near initialization for ‘trgm_filter_mode_options[0]’)
+trgm_op.c:41:36: warning: excess elements in scalar initializer
+   41 |         {"base", TRGM_FILTER_BASE, false},
+      |                                    ^~~~~
+trgm_op.c:41:36: note: (near initialization for ‘trgm_filter_mode_options[0]’)
+trgm_op.c:42:9: warning: braces around scalar initializer
+   42 |         {"fallback", TRGM_FILTER_FALLBACK, false},
+      |         ^
+trgm_op.c:42:9: note: (near initialization for ‘trgm_filter_mode_options[1]’)
+trgm_op.c:42:10: warning: initialization of ‘int’ from ‘char *’ makes integer from pointer without a cast [-Wint-conversion]
+   42 |         {"fallback", TRGM_FILTER_FALLBACK, false},
+      |          ^~~~~~~~~~
+trgm_op.c:42:10: note: (near initialization for ‘trgm_filter_mode_options[1]’)
+trgm_op.c:42:10: error: initializer element is not computable at load time
+trgm_op.c:42:10: note: (near initialization for ‘trgm_filter_mode_options[1]’)
+trgm_op.c:42:22: warning: excess elements in scalar initializer
+   42 |         {"fallback", TRGM_FILTER_FALLBACK, false},
+      |                      ^~~~~~~~~~~~~~~~~~~~
+trgm_op.c:42:22: note: (near initialization for ‘trgm_filter_mode_options[1]’)
+trgm_op.c:42:44: warning: excess elements in scalar initializer
+   42 |         {"fallback", TRGM_FILTER_FALLBACK, false},
+      |                                            ^~~~~
+trgm_op.c:42:44: note: (near initialization for ‘trgm_filter_mode_options[1]’)
+trgm_op.c:43:9: warning: braces around scalar initializer
+   43 |         {"safe_ascii", TRGM_FILTER_SAFE_ASCII, false},
+      |         ^
+trgm_op.c:43:9: note: (near initialization for ‘trgm_filter_mode_options[2]’)
+trgm_op.c:43:10: warning: initialization of ‘int’ from ‘char *’ makes integer from pointer without a cast [-Wint-conversion]
+   43 |         {"safe_ascii", TRGM_FILTER_SAFE_ASCII, false},
+      |          ^~~~~~~~~~~~
+trgm_op.c:43:10: note: (near initialization for ‘trgm_filter_mode_options[2]’)
+trgm_op.c:43:10: error: initializer element is not computable at load time
+trgm_op.c:43:10: note: (near initialization for ‘trgm_filter_mode_options[2]’)
+trgm_op.c:43:24: warning: excess elements in scalar initializer
+   43 |         {"safe_ascii", TRGM_FILTER_SAFE_ASCII, false},
+      |                        ^~~~~~~~~~~~~~~~~~~~~~
+trgm_op.c:43:24: note: (near initialization for ‘trgm_filter_mode_options[2]’)
+trgm_op.c:43:48: warning: excess elements in scalar initializer
+   43 |         {"safe_ascii", TRGM_FILTER_SAFE_ASCII, false},
+      |                                                ^~~~~
+trgm_op.c:43:48: note: (near initialization for ‘trgm_filter_mode_options[2]’)
+trgm_op.c:44:9: warning: braces around scalar initializer
+   44 |         {NULL, 0, false}
+      |         ^
+trgm_op.c:44:9: note: (near initialization for ‘trgm_filter_mode_options[3]’)
+trgm_op.c:44:10: warning: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   44 |         {NULL, 0, false}
+      |          ^~~~
+trgm_op.c:44:10: note: (near initialization for ‘trgm_filter_mode_options[3]’)
+trgm_op.c:44:16: warning: excess elements in scalar initializer
+   44 |         {NULL, 0, false}
+      |                ^
+trgm_op.c:44:16: note: (near initialization for ‘trgm_filter_mode_options[3]’)
+trgm_op.c:44:19: warning: excess elements in scalar initializer
+   44 |         {NULL, 0, false}
+      |                   ^~~~~
+trgm_op.c:44:19: note: (near initialization for ‘trgm_filter_mode_options[3]’)
+trgm_op.c: In function ‘_PG_init’:
+trgm_op.c:206:58: warning: passing argument 6 of ‘DefineCustomEnumVariable’ from incompatible pointer type [-Wincompatible-pointer-types]
+  206 |                                                          trgm_filter_mode_options,
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                          |
+      |                                                          const int *
+In file included from trgm_op.c:16:
+../../src/include/utils/guc.h:413:106: note: expected ‘const struct config_enum_entry *’ but argument is of type ‘const int *’
+  413 |                                                                          const struct config_enum_entry *options,
+      |                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+make: *** [<builtin>: trgm_op.o] Error 1
+make: Leaving directory '/tmp/tg-trgm-src/contrib/pg_trgm'

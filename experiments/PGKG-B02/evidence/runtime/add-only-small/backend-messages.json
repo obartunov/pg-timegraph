@@ -1,0 +1,426 @@
+[
+  {
+    "functionSize": 717,
+    "kind": "ready",
+    "module": {
+      "base": "0x5597888d4000",
+      "name": "postgres",
+      "path": "/tmp/tg-pg-install/bin/postgres",
+      "size": 14804128
+    },
+    "targetRva": 1162390
+  },
+  {
+    "kind": "enter",
+    "leaf": "0x5597c6d9dbe0",
+    "runId": 1,
+    "threadId": 21622
+  },
+  {
+    "kind": "leave",
+    "runId": 1,
+    "threadId": 21622
+  },
+  {
+    "blocks": [
+      {
+        "end": "0x5597889efcbe",
+        "endRva": 1162430,
+        "start": "0x5597889efc9e",
+        "startRva": 1162398
+      },
+      {
+        "end": "0x5597889efcc8",
+        "endRva": 1162440,
+        "start": "0x5597889efcbe",
+        "startRva": 1162430
+      },
+      {
+        "end": "0x5597889efcd2",
+        "endRva": 1162450,
+        "start": "0x5597889efccc",
+        "startRva": 1162444
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcf6",
+        "startRva": 1162486
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efcea",
+        "startRva": 1162474
+      },
+      {
+        "end": "0x5597889efce6",
+        "endRva": 1162470,
+        "start": "0x5597889efcd2",
+        "startRva": 1162450
+      },
+      {
+        "end": "0x5597889efd03",
+        "endRva": 1162499,
+        "start": "0x5597889efce6",
+        "startRva": 1162470
+      },
+      {
+        "end": "0x5597889efd18",
+        "endRva": 1162520,
+        "start": "0x5597889efd03",
+        "startRva": 1162499
+      },
+      {
+        "end": "0x5597889efd59",
+        "endRva": 1162585,
+        "start": "0x5597889efd18",
+        "startRva": 1162520
+      },
+      {
+        "end": "0x5597889efd63",
+        "endRva": 1162595,
+        "start": "0x5597889efd59",
+        "startRva": 1162585
+      },
+      {
+        "end": "0x5597889efd70",
+        "endRva": 1162608,
+        "start": "0x5597889efd67",
+        "startRva": 1162599
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff32",
+        "startRva": 1163058
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd99",
+        "endRva": 1162649,
+        "start": "0x5597889efd90",
+        "startRva": 1162640
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff26",
+        "startRva": 1163046
+      },
+      {
+        "end": "0x5597889efd90",
+        "endRva": 1162640,
+        "start": "0x5597889efd70",
+        "startRva": 1162608
+      },
+      {
+        "end": "0x5597889efd9f",
+        "endRva": 1162655,
+        "start": "0x5597889efd99",
+        "startRva": 1162649
+      },
+      {
+        "end": "0x5597889efdc0",
+        "endRva": 1162688,
+        "start": "0x5597889efd9f",
+        "startRva": 1162655
+      },
+      {
+        "end": "0x5597889efde4",
+        "endRva": 1162724,
+        "start": "0x5597889efdc0",
+        "startRva": 1162688
+      },
+      {
+        "end": "0x5597889efe14",
+        "endRva": 1162772,
+        "start": "0x5597889efde4",
+        "startRva": 1162724
+      },
+      {
+        "end": "0x5597889efe1d",
+        "endRva": 1162781,
+        "start": "0x5597889efe14",
+        "startRva": 1162772
+      },
+      {
+        "end": "0x5597889efe22",
+        "endRva": 1162786,
+        "start": "0x5597889efe1d",
+        "startRva": 1162781
+      },
+      {
+        "end": "0x5597889efe2a",
+        "endRva": 1162794,
+        "start": "0x5597889efe22",
+        "startRva": 1162786
+      },
+      {
+        "end": "0x5597889efe36",
+        "endRva": 1162806,
+        "start": "0x5597889efe2a",
+        "startRva": 1162794
+      },
+      {
+        "end": "0x5597889efe38",
+        "endRva": 1162808,
+        "start": "0x5597889efe36",
+        "startRva": 1162806
+      },
+      {
+        "end": "0x5597889efec1",
+        "endRva": 1162945,
+        "start": "0x5597889efe98",
+        "startRva": 1162904
+      },
+      {
+        "end": "0x5597889efec3",
+        "endRva": 1162947,
+        "start": "0x5597889efec1",
+        "startRva": 1162945
+      },
+      {
+        "end": "0x5597889eff22",
+        "endRva": 1163042,
+        "start": "0x5597889eff13",
+        "startRva": 1163027
+      },
+      {
+        "end": "0x5597889eff43",
+        "endRva": 1163075,
+        "start": "0x5597889eff22",
+        "startRva": 1163042
+      },
+      {
+        "end": "0x5597889eff63",
+        "endRva": 1163107,
+        "start": "0x5597889eff43",
+        "startRva": 1163075
+      }
+    ],
+    "kind": "blocks",
+    "runId": 1
+  }
+]

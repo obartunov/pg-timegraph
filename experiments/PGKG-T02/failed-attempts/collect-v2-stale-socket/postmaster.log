@@ -1,0 +1,4 @@
+2026-12-17 02:44:01.231 CST [13609] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-17 02:44:01.231 CST [13609] FATAL:  lock file "/tmp/.s.PGSQL.55442.lock" already exists
+2026-12-17 02:44:01.231 CST [13609] HINT:  Is another postmaster (PID 13041) using socket file "/tmp/.s.PGSQL.55442"?
+2026-12-17 02:44:01.235 CST [13609] LOG:  database system is shut down

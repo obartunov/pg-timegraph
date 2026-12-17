@@ -1,0 +1,218 @@
+diff --git a/contrib/pg_trgm/trgm.h b/contrib/pg_trgm/trgm.h
+index ca23aad4dd..ce51a36617 100644
+--- a/contrib/pg_trgm/trgm.h
++++ b/contrib/pg_trgm/trgm.h
+@@ -121,6 +121,10 @@ extern uint32 trgm2int(trgm *ptr);
+ extern void compact_trigram(trgm *tptr, char *str, int bytelen);
+ extern TRGM *generate_trgm(char *str, int slen);
+ extern TRGM *generate_wildcard_trgm(const char *str, int slen);
++extern TRGM *trgm_relax_query_filter(TRGM *trg, StrategyNumber strategy,
++									 const char *pattern, int pattern_len);
++extern bool trgm_filter_recheck_only(StrategyNumber strategy, TRGM *trg);
++extern int	trgm_get_filter_mode(void);
+ extern float4 cnt_sml(TRGM *trg1, TRGM *trg2, bool inexact);
+ extern bool trgm_contained_by(TRGM *trg1, TRGM *trg2);
+ extern bool *trgm_presence_map(TRGM *query, TRGM *key);
+diff --git a/contrib/pg_trgm/trgm_gin.c b/contrib/pg_trgm/trgm_gin.c
+index 5766b3e995..f332f18f16 100644
+--- a/contrib/pg_trgm/trgm_gin.c
++++ b/contrib/pg_trgm/trgm_gin.c
+@@ -143,6 +143,15 @@ gin_extract_query_trgm(PG_FUNCTION_ARGS)
+ 			break;
+ 	}
+ 
++	trg = trgm_relax_query_filter(trg, strategy, VARDATA_ANY(val),
++								 VARSIZE_ANY_EXHDR(val));
++	if (trg == NULL)
++	{
++		*nentries = 0;
++		*searchMode = GIN_SEARCH_MODE_ALL;
++		PG_RETURN_POINTER(entries);
++	}
++
+ 	trglen = ARRNELEM(trg);
+ 	*nentries = trglen;
+ 
+diff --git a/contrib/pg_trgm/trgm_gist.c b/contrib/pg_trgm/trgm_gist.c
+index dfa2f968d7..b5597a7044 100644
+--- a/contrib/pg_trgm/trgm_gist.c
++++ b/contrib/pg_trgm/trgm_gist.c
+@@ -25,6 +25,7 @@ typedef struct
+ {
+ 	/* most recent inputs to gtrgm_consistent */
+ 	StrategyNumber strategy;
++	int			filter_mode;
+ 	text	   *query;
+ 	/* extracted trigrams for query */
+ 	TRGM	   *trigrams;
+@@ -228,6 +229,7 @@ gtrgm_consistent(PG_FUNCTION_ARGS)
+ 	cache = (gtrgm_consistent_cache *) fcinfo->flinfo->fn_extra;
+ 	if (cache == NULL ||
+ 		cache->strategy != strategy ||
++		cache->filter_mode != trgm_get_filter_mode() ||
+ 		VARSIZE(cache->query) != querysize ||
+ 		memcmp(cache->query, query, querysize) != 0)
+ 	{
+@@ -274,6 +276,8 @@ gtrgm_consistent(PG_FUNCTION_ARGS)
+ 				break;
+ 		}
+ 
++		qtrg = trgm_relax_query_filter(qtrg, strategy, VARDATA(query),
++									  querysize - VARHDRSZ);
+ 		qtrgsize = qtrg ? VARSIZE(qtrg) : 0;
+ 
+ 		newcache = (gtrgm_consistent_cache *)
+@@ -283,6 +287,7 @@ gtrgm_consistent(PG_FUNCTION_ARGS)
+ 							   qtrgsize);
+ 
+ 		newcache->strategy = strategy;
++		newcache->filter_mode = trgm_get_filter_mode();
+ 		newcache->query = (text *)
+ 			((char *) newcache + MAXALIGN(sizeof(gtrgm_consistent_cache)));
+ 		memcpy(newcache->query, query, querysize);
+@@ -306,6 +311,12 @@ gtrgm_consistent(PG_FUNCTION_ARGS)
+ 
+ 	qtrg = cache->trigrams;
+ 
++	if (trgm_filter_recheck_only(strategy, qtrg))
++	{
++		*recheck = true;
++		PG_RETURN_BOOL(true);
++	}
++
+ 	switch (strategy)
+ 	{
+ 		case SimilarityStrategyNumber:
+diff --git a/contrib/pg_trgm/trgm_op.c b/contrib/pg_trgm/trgm_op.c
+index 22bcc3c336..517e6a1a58 100644
+--- a/contrib/pg_trgm/trgm_op.c
++++ b/contrib/pg_trgm/trgm_op.c
+@@ -28,6 +28,22 @@ double		similarity_threshold = 0.3f;
+ double		word_similarity_threshold = 0.6f;
+ double		strict_word_similarity_threshold = 0.5f;
+ 
++/* Experimental query-only filter relaxation; stored index keys are untouched. */
++typedef enum TrgmFilterMode
++{
++	TRGM_FILTER_BASE,
++	TRGM_FILTER_FALLBACK,
++	TRGM_FILTER_SAFE_ASCII
++} TrgmFilterMode;
++
++static int	experimental_filter_mode = TRGM_FILTER_BASE;
++static const config_enum_entry trgm_filter_mode_options[] = {
++	{"base", TRGM_FILTER_BASE, false},
++	{"fallback", TRGM_FILTER_FALLBACK, false},
++	{"safe_ascii", TRGM_FILTER_SAFE_ASCII, false},
++	{NULL, 0, false}
++};
++
+ PG_FUNCTION_INFO_V1(set_limit);
+ PG_FUNCTION_INFO_V1(show_limit);
+ PG_FUNCTION_INFO_V1(show_trgm);
+@@ -182,9 +198,105 @@ _PG_init(void)
+ 							 NULL,
+ 							 NULL);
+ 
++	DefineCustomEnumVariable("pg_trgm.experimental_filter_mode",
++							 "Selects the experimental query-only index filter relaxation.",
++							 "Base preserves existing behavior; fallback removes covered filters; safe_ascii retains only certified lowercase-ASCII LIKE trigrams.",
++							 &experimental_filter_mode,
++							 TRGM_FILTER_BASE,
++							 trgm_filter_mode_options,
++							 PGC_USERSET,
++							 0,
++							 NULL,
++							 NULL,
++							 NULL);
++
+ 	MarkGUCPrefixReserved("pg_trgm");
+ }
+ 
++int
++trgm_get_filter_mode(void)
++{
++	return experimental_filter_mode;
++}
++
++static bool
++trgm_covered_filter_strategy(StrategyNumber strategy)
++{
++	return strategy == LikeStrategyNumber ||
++		strategy == ILikeStrategyNumber ||
++		strategy == RegExpStrategyNumber ||
++		strategy == RegExpICaseStrategyNumber ||
++		strategy == EqualStrategyNumber;
++}
++
++static bool
++trgm_safe_ascii_byte(unsigned char c)
++{
++	return (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9');
++}
++
++/*
++ * Weakening a conjunction cannot remove a true SQL match.  The only retained
++ * keys are lowercase-ASCII trigrams from a case-sensitive LIKE pattern with
++ * no '_', escape or uppercase-ASCII syntax.  Any matching string contains
++ * those literal bytes; lowercasing and word extraction preserve every such
++ * trigram wholly contained in the literal.  Everything else falls back.
++ */
++TRGM *
++trgm_relax_query_filter(TRGM *trg, StrategyNumber strategy,
++						const char *pattern, int pattern_len)
++{
++	bool		full_fallback;
++	int			i;
++	int			kept = 0;
++	trgm	   *keys;
++
++	if (trg == NULL || experimental_filter_mode == TRGM_FILTER_BASE ||
++		!trgm_covered_filter_strategy(strategy))
++		return trg;
++
++	full_fallback = experimental_filter_mode == TRGM_FILTER_FALLBACK ||
++		strategy != LikeStrategyNumber;
++	for (i = 0; i < pattern_len && !full_fallback; i++)
++	{
++		unsigned char c = (unsigned char) pattern[i];
++
++		if (c == '_' || c == '\\' || (c >= 'A' && c <= 'Z'))
++			full_fallback = true;
++	}
++
++	keys = GETARR(trg);
++	if (!full_fallback)
++	{
++		for (i = 0; i < ARRNELEM(trg); i++)
++		{
++			if (trgm_safe_ascii_byte((unsigned char) keys[i][0]) &&
++				trgm_safe_ascii_byte((unsigned char) keys[i][1]) &&
++				trgm_safe_ascii_byte((unsigned char) keys[i][2]))
++			{
++				if (kept != i)
++					CPTRGM(keys + kept, keys + i);
++				kept++;
++			}
++		}
++	}
++
++	SET_VARSIZE(trg, CALCGTSIZE(ARRKEY, kept));
++	return trg;
++}
++
++bool
++trgm_filter_recheck_only(StrategyNumber strategy, TRGM *trg)
++{
++	if (experimental_filter_mode == TRGM_FILTER_BASE ||
++		!trgm_covered_filter_strategy(strategy))
++		return false;
++	if (experimental_filter_mode == TRGM_FILTER_FALLBACK ||
++		strategy != LikeStrategyNumber)
++		return true;
++	return trg == NULL || ARRNELEM(trg) == 0;
++}
++
+ #define CMPCHAR(a,b) ( ((a)==(b)) ? 0 : ( ((a)<(b)) ? -1 : 1 ) )
+ 
+ /*

@@ -1,0 +1,18 @@
+{
+  "cpu_count": 2,
+  "limitations": [
+    "One virtual host; no cross-version, cross-host or production-general claim."
+  ],
+  "memory_bytes": 4200775680,
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "python": "3.12.12",
+  "schema": "pgkg-d04-host-v1",
+  "uname": [
+    "Linux",
+    "localhost",
+    "6.18.62",
+    "#1 SMP PREEMPT_DYNAMIC Tue Dec 15 11:03:10 UTC 2026",
+    "x86_64",
+    ""
+  ]
+}

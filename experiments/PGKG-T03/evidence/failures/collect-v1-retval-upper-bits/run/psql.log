@@ -1,0 +1,98 @@
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d postgres -c CREATE DATABASE k_t03 TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'und' LOCALE 'C.UTF-8'
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE EXTENSION pg_trgm
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE OPERATOR CLASS t03_tri_only_ops FOR TYPE text USING gin AS 
+            OPERATOR 1 %(text,text), OPERATOR 3 ~~(text,text), OPERATOR 4 ~~*(text,text),
+            OPERATOR 5 ~(text,text), OPERATOR 6 ~*(text,text),
+            FUNCTION 1 btint4cmp(int4,int4),
+            FUNCTION 2 gin_extract_value_trgm(text,internal),
+            FUNCTION 3 gin_extract_query_trgm(text,internal,int2,internal,internal,internal,internal),
+         FUNCTION 6 (text,text) gin_trgm_triconsistent(internal,int2,text,int4,internal,internal,internal), STORAGE int4
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE OPERATOR CLASS t03_bool_only_ops FOR TYPE text USING gin AS 
+            OPERATOR 1 %(text,text), OPERATOR 3 ~~(text,text), OPERATOR 4 ~~*(text,text),
+            OPERATOR 5 ~(text,text), OPERATOR 6 ~*(text,text),
+            FUNCTION 1 btint4cmp(int4,int4),
+            FUNCTION 2 gin_extract_value_trgm(text,internal),
+            FUNCTION 3 gin_extract_query_trgm(text,internal,int2,internal,internal,internal,internal),
+         FUNCTION 4 gin_trgm_consistent(internal,int2,text,int4,internal,internal,internal,internal), STORAGE int4
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE TABLE t03_pending_direct(id integer PRIMARY KEY,s text NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_direct VALUES (0,'postgres')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE INDEX t03_pending_direct_gin ON t03_pending_direct USING gin(s gin_trgm_ops) WITH (fastupdate=on)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_direct VALUES (1,'postgresql')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_direct VALUES (2,'post')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_direct VALUES (3,'other')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c SELECT id,ctid FROM t03_pending_direct ORDER BY id
+0|(0,1)
+1|(0,2)
+2|(0,3)
+3|(0,4)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE TABLE t03_pending_tri_only(id integer PRIMARY KEY,s text NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_tri_only VALUES (0,'postgres')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE INDEX t03_pending_tri_only_gin ON t03_pending_tri_only USING gin(s t03_tri_only_ops) WITH (fastupdate=on)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_tri_only VALUES (1,'postgresql')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_tri_only VALUES (2,'post')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_pending_tri_only VALUES (3,'other')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c SELECT id,ctid FROM t03_pending_tri_only ORDER BY id
+0|(0,1)
+1|(0,2)
+2|(0,3)
+3|(0,4)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE TABLE t03_main_bool_only_shim(id integer PRIMARY KEY,s text NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_main_bool_only_shim VALUES (0,'postgres')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_main_bool_only_shim VALUES (1,'postgresql')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_main_bool_only_shim VALUES (2,'post')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_main_bool_only_shim VALUES (3,'other')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE INDEX t03_main_bool_only_shim_gin ON t03_main_bool_only_shim USING gin(s t03_bool_only_ops) WITH (fastupdate=off)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c SELECT id,ctid FROM t03_main_bool_only_shim ORDER BY id
+0|(0,1)
+1|(0,2)
+2|(0,3)
+3|(0,4)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE TABLE t03_composite(id integer PRIMARY KEY,s text NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_composite VALUES (0,'postgres')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_composite VALUES (1,'post')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_composite VALUES (2,'gres')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_composite VALUES (3,'other')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE INDEX t03_composite_gin ON t03_composite USING gin(s gin_trgm_ops) WITH (fastupdate=off)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c SELECT id,ctid FROM t03_composite ORDER BY id
+0|(0,1)
+1|(0,2)
+2|(0,3)
+3|(0,4)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE TABLE t03_lossy(id integer PRIMARY KEY,s text NOT NULL) WITH (fillfactor=10,autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c INSERT INTO t03_lossy SELECT i,'post' || i FROM generate_series(1,20000) AS i
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_t03 -c CREATE INDEX t03_lossy_gin ON t03_lossy USING gin (to_tsvector('simple'::regconfig,s))
+

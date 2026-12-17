@@ -1,0 +1,31 @@
+{
+  "head": "12a3261564616f13af328816582fad1bbcc1c2e0d9a49c215c1c3ce282d6ac19",
+  "import": {
+    "observations": {
+      "intact-concurrent-distinct": {
+        "configuration": "observation:pgkg-d05:intact-concurrent-distinct:configuration",
+        "runtime": "observation:pgkg-d05:intact-concurrent-distinct:runtime"
+      },
+      "intact-concurrent-unique": {
+        "configuration": "observation:pgkg-d05:intact-concurrent-unique:configuration",
+        "runtime": "observation:pgkg-d05:intact-concurrent-unique:runtime"
+      },
+      "intact-sequential-duplicate": {
+        "configuration": "observation:pgkg-d05:intact-sequential-duplicate:configuration",
+        "runtime": "observation:pgkg-d05:intact-sequential-duplicate:runtime"
+      }
+    },
+    "state_estimates": {
+      "intact-concurrent-distinct": "state-estimate:pgkg-d05:intact-concurrent-distinct",
+      "intact-concurrent-unique": "state-estimate:pgkg-d05:intact-concurrent-unique",
+      "intact-sequential-duplicate": "state-estimate:pgkg-d05:intact-sequential-duplicate"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "unique-semantics": "assessment:pgkg-d05:unique-semantics:k1",
+      "unique-wait-and-negative-control": "assessment:pgkg-d05:unique-wait-and-negative-control:k1"
+    },
+    "knowledge": "knowledge:pgkg-d05:k1"
+  }
+}

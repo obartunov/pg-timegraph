@@ -1,0 +1,73 @@
+55bf4fc47000-55bf4fd30000 r--p 00000000 fe:10 1728902                    /tmp/tg-trgm-base-install/bin/postgres
+55bf4fd30000-55bf505fe000 r-xp 000e9000 fe:10 1728902                    /tmp/tg-trgm-base-install/bin/postgres
+55bf505fe000-55bf509cd000 r--p 009b7000 fe:10 1728902                    /tmp/tg-trgm-base-install/bin/postgres
+55bf509cd000-55bf509f3000 r--p 00d86000 fe:10 1728902                    /tmp/tg-trgm-base-install/bin/postgres
+55bf509f3000-55bf50a11000 rw-p 00dac000 fe:10 1728902                    /tmp/tg-trgm-base-install/bin/postgres
+55bf50a11000-55bf50a55000 rw-p 00000000 00:00 0 
+55bf8f8a0000-55bf8f8fd000 rw-p 00000000 00:00 0                          [heap]
+55bf8f8fd000-55bf8f9a4000 rw-p 00000000 00:00 0                          [heap]
+7f501ae70000-7f501aeb1000 rw-p 00000000 00:00 0 
+7f501aeb1000-7f501afb1000 rw-s 00000000 00:18 46                         /dev/shm/PostgreSQL.776684286
+7f501afb1000-7f501afd2000 rw-p 00000000 00:00 0 
+7f501afd2000-7f501afda000 rw-s 00000000 00:18 45                         /dev/shm/PostgreSQL.2594362856
+7f501afda000-7f502483e000 rw-s 00000000 00:01 20                         /dev/zero (deleted)
+7f502483e000-7f5024895000 r--p 00000000 fe:10 523                        /usr/lib/locale/C.utf8/LC_CTYPE
+7f5024895000-7f5024899000 rw-p 00000000 00:00 0 
+7f5024899000-7f502489a000 r--p 00000000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1
+7f502489a000-7f502489b000 r-xp 00001000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1
+7f502489b000-7f5026669000 r--p 00002000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1
+7f5026669000-7f502666a000 r--p 01dcf000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1
+7f502666a000-7f502666b000 rw-p 01dd0000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1
+7f502666b000-7f502666e000 r--p 00000000 fe:10 928                        /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f502666e000-7f5026685000 r-xp 00003000 fe:10 928                        /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f5026685000-7f5026689000 r--p 0001a000 fe:10 928                        /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f5026689000-7f502668a000 r--p 0001d000 fe:10 928                        /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f502668a000-7f502668b000 rw-p 0001e000 fe:10 928                        /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f502668b000-7f502668d000 rw-p 00000000 00:00 0 
+7f502668d000-7f5026726000 r--p 00000000 fe:10 985                        /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f5026726000-7f5026827000 r-xp 00099000 fe:10 985                        /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f5026827000-7f5026896000 r--p 0019a000 fe:10 985                        /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f5026896000-7f50268a1000 r--p 00209000 fe:10 985                        /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f50268a1000-7f50268a4000 rw-p 00214000 fe:10 985                        /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f50268a4000-7f50268a7000 rw-p 00000000 00:00 0 
+7f50268a7000-7f50268cd000 r--p 00000000 fe:10 906                        /usr/lib/x86_64-linux-gnu/libc.so.6
+7f50268cd000-7f5026a23000 r-xp 00026000 fe:10 906                        /usr/lib/x86_64-linux-gnu/libc.so.6
+7f5026a23000-7f5026a76000 r--p 0017c000 fe:10 906                        /usr/lib/x86_64-linux-gnu/libc.so.6
+7f5026a76000-7f5026a7a000 r--p 001cf000 fe:10 906                        /usr/lib/x86_64-linux-gnu/libc.so.6
+7f5026a7a000-7f5026a7c000 rw-p 001d3000 fe:10 906                        /usr/lib/x86_64-linux-gnu/libc.so.6
+7f5026a7c000-7f5026a89000 rw-p 00000000 00:00 0 
+7f5026a89000-7f5026af2000 r--p 00000000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1
+7f5026af2000-7f5026be3000 r-xp 00069000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1
+7f5026be3000-7f5026c71000 r--p 0015a000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1
+7f5026c71000-7f5026c84000 r--p 001e8000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1
+7f5026c84000-7f5026c85000 rw-p 001fb000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1
+7f5026c85000-7f5026c87000 rw-p 00000000 00:00 0 
+7f5026c87000-7f5026d7a000 r--p 00000000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1
+7f5026d7a000-7f5026f0d000 r-xp 000f3000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1
+7f5026f0d000-7f5026f9e000 r--p 00286000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1
+7f5026f9e000-7f5026faf000 r--p 00316000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1
+7f5026faf000-7f5026fb0000 rw-p 00327000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1
+7f5026fb0000-7f5026fb1000 rw-p 00000000 00:00 0 
+7f5026fb1000-7f5026fc1000 r--p 00000000 fe:10 945                        /usr/lib/x86_64-linux-gnu/libm.so.6
+7f5026fc1000-7f5027035000 r-xp 00010000 fe:10 945                        /usr/lib/x86_64-linux-gnu/libm.so.6
+7f5027035000-7f502708f000 r--p 00084000 fe:10 945                        /usr/lib/x86_64-linux-gnu/libm.so.6
+7f502708f000-7f5027090000 r--p 000dd000 fe:10 945                        /usr/lib/x86_64-linux-gnu/libm.so.6
+7f5027090000-7f5027091000 rw-p 000de000 fe:10 945                        /usr/lib/x86_64-linux-gnu/libm.so.6
+7f5027094000-7f5027095000 rw-s 00000000 00:01 26                         /SYSV001a801d (deleted)
+7f5027095000-7f5027096000 r--p 00000000 fe:10 533                        /usr/lib/locale/C.utf8/LC_TIME
+7f5027096000-7f5027097000 r--p 00000000 fe:10 530                        /usr/lib/locale/C.utf8/LC_NUMERIC
+7f5027097000-7f5027098000 r--p 00000000 fe:10 528                        /usr/lib/locale/C.utf8/LC_MONETARY
+7f5027098000-7f5027099000 r--p 00000000 fe:10 527                        /usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES
+7f5027099000-7f50270a0000 r--s 00000000 fe:10 879                        /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7f50270a0000-7f50270a1000 r--p 00000000 fe:10 522                        /usr/lib/locale/C.utf8/LC_COLLATE
+7f50270a1000-7f50270a3000 rw-p 00000000 00:00 0 
+7f50270a3000-7f50270a7000 r--p 00000000 00:00 0                          [vvar]
+7f50270a7000-7f50270a9000 r--p 00000000 00:00 0                          [vvar_vclock]
+7f50270a9000-7f50270ab000 r-xp 00000000 00:00 0                          [vdso]
+7f50270ab000-7f50270ac000 r--p 00000000 fe:10 888                        /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f50270ac000-7f50270d2000 r-xp 00001000 fe:10 888                        /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f50270d2000-7f50270dc000 r--p 00027000 fe:10 888                        /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f50270dc000-7f50270de000 r--p 00031000 fe:10 888                        /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f50270de000-7f50270e0000 rw-p 00033000 fe:10 888                        /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffd52094000-7ffd520b5000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

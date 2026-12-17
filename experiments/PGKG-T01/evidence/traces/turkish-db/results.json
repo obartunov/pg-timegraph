@@ -1,0 +1,13 @@
+{
+  "build-gin": [],
+  "build-gist": [],
+  "drop-gin": [],
+  "operator-regex": [
+    "11"
+  ],
+  "regex-gin": [],
+  "regex-gist": [],
+  "show-trgm": [
+    "11|ISTANBUL|ıstanbul|{0xf31e1a,0xfe581d,0x3efd30,anb,bul,nbu,sta,tan,\"ul \"}|{0xf31e1a,0xfe581d,0x3efd30,anb,bul,nbu,sta,tan,\"ul \"}"
+  ]
+}
