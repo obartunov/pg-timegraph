@@ -1,0 +1,1341 @@
+{
+  "commits": [
+    {
+      "commit_hash": "fc75fae82989929483bb2994855a89bb87e45bd55b5bda1f5490ca30f1d66a20",
+      "metadata": {
+        "operation": "pgkg_b02_semantic_preregister_objects_and_protocol",
+        "runtime_observations": 0
+      },
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recorded_at": "2026-12-19T06:34:52.202082Z",
+      "seq": 1
+    },
+    {
+      "commit_hash": "442ba64e06611ceec89044dae9a33f0602b01c7b1e04ed9a889caec30b4075d3",
+      "metadata": {
+        "operation": "pgkg_b02_register_static_source_observation"
+      },
+      "previous_hash": "fc75fae82989929483bb2994855a89bb87e45bd55b5bda1f5490ca30f1d66a20",
+      "recorded_at": "2026-12-19T06:34:52.249460Z",
+      "seq": 2
+    },
+    {
+      "commit_hash": "871b212111868b899aab53d11cbea0efc7003f5220d8c19866bac30a3d7f7b2d",
+      "metadata": {},
+      "previous_hash": "442ba64e06611ceec89044dae9a33f0602b01c7b1e04ed9a889caec30b4075d3",
+      "recorded_at": "2026-12-19T06:34:52.320455Z",
+      "seq": 3
+    },
+    {
+      "commit_hash": "080d1db95b399a59308d6d3e4f584fa9dcfdc9deffd268cfaad53a229861156e",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "871b212111868b899aab53d11cbea0efc7003f5220d8c19866bac30a3d7f7b2d",
+      "recorded_at": "2026-12-19T06:34:52.745449Z",
+      "seq": 4
+    },
+    {
+      "commit_hash": "e56fb3099bc2769c2ef1cbf883a2b1dc6ca20fc5b0df3cf24b9ef603d4849915",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "080d1db95b399a59308d6d3e4f584fa9dcfdc9deffd268cfaad53a229861156e",
+      "recorded_at": "2026-12-19T06:34:52.888507Z",
+      "seq": 5
+    },
+    {
+      "commit_hash": "74cdec2b1fc45469c2797121d7057788dce487527e0183d1859452455b5a8abd",
+      "metadata": {
+        "operation": "knowledge_revision"
+      },
+      "previous_hash": "e56fb3099bc2769c2ef1cbf883a2b1dc6ca20fc5b0df3cf24b9ef603d4849915",
+      "recorded_at": "2026-12-19T06:34:52.988807Z",
+      "seq": 6
+    }
+  ],
+  "objects": [
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-b02:exact-source-reading:v1",
+      "kind": "Excitation",
+      "payload": {
+        "kind": "exact archived source reading",
+        "postgresql_executed": false,
+        "valid_observer": true
+      }
+    },
+    {
+      "commit_seq": 4,
+      "id": "assessment:pgkg-b02:baseline-source-contract:k1",
+      "kind": "Assessment",
+      "payload": {
+        "model": null,
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "runtime_generalization": false,
+          "source_commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+          "source_files": [
+            "hstore_gin.c",
+            "hstore_op.c",
+            "hstore--1.4.sql"
+          ]
+        },
+        "status": "proved_under"
+      }
+    },
+    {
+      "commit_seq": 5,
+      "id": "assessment:pgkg-b02:contains-index-exact:k1",
+      "kind": "Assessment",
+      "payload": {
+        "model": null,
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "counterexample": "a=>x,b=>y @> a=>y",
+          "source_level": true
+        },
+        "status": "refuted_in"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "change:pgkg-b02:gin-extract-hstore-k-only:v1",
+      "kind": "ChangeSet",
+      "payload": {
+        "build_executed": false,
+        "community_submission_authorized": false,
+        "function": "fn:gin_extract_hstore",
+        "id": "change:pgkg-b02:gin-extract-hstore-k-only:v1",
+        "kind": "retain-entry-classes",
+        "patch": "gin-extract-hstore-k-only.patch",
+        "patch_validation": "git apply --check on exact archived hstore_gin.c",
+        "postgresql_executed": false,
+        "retained_entry_classes": [
+          "K"
+        ]
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:contains-index-entries-are-exact",
+      "kind": "ClaimVersion",
+      "payload": {
+        "id": "claim:contains-index-entries-are-exact",
+        "prediction": false,
+        "statement": "GIN K/V/N entries alone decide @> without heap recheck.",
+        "truth": false
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02-semantic:completeness:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "preregistered_before_change_analysis": true,
+        "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+        "statement": "Every affected no-false-negative obligation requires a scoped static reassessment and remains runtime-unknown without execution Evidence."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02-semantic:counterexamples:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "preregistered_before_change_analysis": true,
+        "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+        "statement": "Applicable counterexamples and existing regression anchors must be selected by affected operations."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02-semantic:index_compatibility:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "preregistered_before_change_analysis": true,
+        "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+        "statement": "Old-index reads, fresh-index correctness, REINDEX result equivalence and representation equivalence must be assessed separately."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02-semantic:missing:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "preregistered_before_change_analysis": true,
+        "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+        "statement": "Available inputs establish the runtime behavior of 000e-000h and the changed build."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02-semantic:operations:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "preregistered_before_change_analysis": true,
+        "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+        "statement": "Affected operations must be derived from stored and query representation producer paths."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02-semantic:recheck:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "preregistered_before_change_analysis": true,
+        "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+        "statement": "Heap recheck requirements must follow operation semantics rather than candidate presence."
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-b02:baseline-source-contract:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "statement": "Baseline @> uses shared K/V/N extraction and heap recheck; key operations directly extract K and use their strategy-specific consistency rules."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-b02:k-only-fresh-index-false-negative:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "origin": "failed semantic-catalog-v1",
+        "prediction": false,
+        "semantic_support": false,
+        "statement": "The registered K-only patch leaves @> query V/N entries unchanged and rejects a=>x @> a=>x before heap recheck."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "counterexample:cross-association",
+      "kind": "Counterexample",
+      "payload": {
+        "applies_to": [
+          "op:contains"
+        ],
+        "baseline_index_candidate": true,
+        "expected_sql": false,
+        "id": "counterexample:cross-association",
+        "k_only_index_candidate": true,
+        "kind": "baseline-recheck",
+        "query": "a=>y",
+        "reason": "K(a) and V(y) occur in different pairs; GIN can admit the row and heap recheck must reject it.",
+        "value": "a=>x,b=>y"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "counterexample:empty-contains",
+      "kind": "Counterexample",
+      "payload": {
+        "applies_to": [
+          "op:contains"
+        ],
+        "baseline_index_candidate": true,
+        "expected_sql": true,
+        "id": "counterexample:empty-contains",
+        "k_only_index_candidate": true,
+        "kind": "boundary",
+        "query": "",
+        "reason": "Contains empty hstore uses ALL mode in both representations; it does not require a stored entry.",
+        "value": ""
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "counterexample:key-only-boundaries",
+      "kind": "Counterexample",
+      "payload": {
+        "applies_to": [
+          "op:exists",
+          "op:exists-any",
+          "op:exists-all"
+        ],
+        "expected_sql": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "id": "counterexample:key-only-boundaries",
+        "kind": "key-operation-controls",
+        "queries": [
+          "? 'a'",
+          "?| ARRAY['z','b']",
+          "?& ARRAY['a','b']",
+          "?& ARRAY[]::text[]",
+          "?| ARRAY[NULL]::text[]"
+        ],
+        "reason": "These controls preserve K semantics, ALL-mode empty exists-all and NULL-array handling; they do not need value entries.",
+        "value": "a=>NULL,b=>x"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "counterexample:null-versus-text",
+      "kind": "Counterexample",
+      "payload": {
+        "applies_to": [
+          "op:contains"
+        ],
+        "baseline_index_candidate": false,
+        "expected_sql": false,
+        "id": "counterexample:null-versus-text",
+        "k_only_index_candidate": true,
+        "kind": "representation-and-recheck",
+        "query": "a=>NULL",
+        "reason": "V(\"NULL\") and N are distinct baseline representations; K-only loses that filter and hstore_contains still distinguishes SQL NULL from text.",
+        "value": "a=>\"NULL\""
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "counterexample:same-pair-true",
+      "kind": "Counterexample",
+      "payload": {
+        "applies_to": [
+          "op:contains"
+        ],
+        "baseline_index_candidate": true,
+        "expected_sql": true,
+        "id": "counterexample:same-pair-true",
+        "k_only_index_candidate": true,
+        "kind": "mutation-completeness-control",
+        "query": "a=>x",
+        "reason": "Both extractors emit K(a) after the shared-producer K-only change; the true row reaches recheck. This rejects the draft false-negative oracle.",
+        "value": "a=>x"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "counterexample:wrong-value",
+      "kind": "Counterexample",
+      "payload": {
+        "applies_to": [
+          "op:contains"
+        ],
+        "baseline_index_candidate": false,
+        "expected_sql": false,
+        "id": "counterexample:wrong-value",
+        "k_only_index_candidate": true,
+        "kind": "selectivity-loss",
+        "query": "a=>y",
+        "reason": "Baseline V(y) is absent, but K(a) is present; K-only weakens filtering and heap recheck rejects the extra candidate.",
+        "value": "a=>x"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "design:pgkg-b02-semantic-catalog:v1",
+      "kind": "DesignVersion",
+      "payload": {
+        "semantic_support": false,
+        "status": "failed-preserved"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "design:pgkg-b02-semantic-catalog:v2",
+      "kind": "DesignVersion",
+      "payload": {
+        "schema": "pgkg-b02-semantic-catalog-v2",
+        "status": "corrected-source-backed"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a:evidence/semantic/semantic-catalog.json",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "static-input",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/semantic/semantic-catalog.json",
+        "runtime": false,
+        "sha256": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+        "size": 15658
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:23dde2d0f84f0ad14605b8286ebc7e2781a5ead77da33dec1a8b881c6037c2e6:evidence/source/hstore.out",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "exact-source",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/source/hstore.out",
+        "runtime": false,
+        "sha256": "23dde2d0f84f0ad14605b8286ebc7e2781a5ead77da33dec1a8b881c6037c2e6",
+        "size": 35994
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c:evidence/source/hstore_gin.c",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "exact-source",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/source/hstore_gin.c",
+        "runtime": false,
+        "sha256": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+        "size": 5108
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:5dd3f21b4ca85e1fa60365fbc3800b3365378e694fb17f1c9225e1544dc5a5dc:evidence/source/hstore.sql",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "exact-source",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/source/hstore.sql",
+        "runtime": false,
+        "sha256": "5dd3f21b4ca85e1fa60365fbc3800b3365378e694fb17f1c9225e1544dc5a5dc",
+        "size": 17340
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:665c3d963f7213c64aee4f4fe713f6e37c6b99355c82aa5098a6ead9d3fbf81b:failed-attempts/manifest.json",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "static-input",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "failed-attempts/manifest.json",
+        "runtime": false,
+        "sha256": "665c3d963f7213c64aee4f4fe713f6e37c6b99355c82aa5098a6ead9d3fbf81b",
+        "size": 787
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:73046911306be7a93451d74855838cd3ee5c8f326e45adf9eec96a3331c9f250:evidence/source/hstore.h",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "exact-source",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/source/hstore.h",
+        "runtime": false,
+        "sha256": "73046911306be7a93451d74855838cd3ee5c8f326e45adf9eec96a3331c9f250",
+        "size": 7343
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:9658de24790b6ad3dd6013e0346f88e6d85bfcafa7539b8db80f71ce56366aa7:evidence/source/hstore_op.c",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "exact-source",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/source/hstore_op.c",
+        "runtime": false,
+        "sha256": "9658de24790b6ad3dd6013e0346f88e6d85bfcafa7539b8db80f71ce56366aa7",
+        "size": 28168
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:965a5582a9afc170df9329ad57183481465bf86ba4637f5a72bd8517737b3912:evidence/tg003/pgkg.json",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "static-input",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/tg003/pgkg.json",
+        "runtime": false,
+        "sha256": "965a5582a9afc170df9329ad57183481465bf86ba4637f5a72bd8517737b3912",
+        "size": 2824044
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:bcd0328004e985554dc3831cb0db92da3f45bec48b6501fce962187b7a2c2bbf:evidence/source/hstore--1.4.sql",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "exact-source",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "evidence/source/hstore--1.4.sql",
+        "runtime": false,
+        "sha256": "bcd0328004e985554dc3831cb0db92da3f45bec48b6501fce962187b7a2c2bbf",
+        "size": 13765
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-b02-semantic:c61a0bba26fa59b046793315f960429820360b78b3193961f11925a937da768b:failed-attempts/semantic-catalog-v1/semantic-catalog.json",
+      "kind": "Evidence",
+      "payload": {
+        "evidence_class": "static-input",
+        "experiment": "PGKG-B02-Semantic",
+        "path": "failed-attempts/semantic-catalog-v1/semantic-catalog.json",
+        "runtime": false,
+        "sha256": "c61a0bba26fa59b046793315f960429820360b78b3193961f11925a937da768b",
+        "size": 7630
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "failed-attempt:pgkg-b02:semantic-catalog-v1",
+      "kind": "FailedAttempt",
+      "payload": {
+        "defects": [
+          "Assumed query-side contains extraction stays K/V/N when gin_extract_hstore changes; contradicted by DirectFunctionCall2 at hstore_gin.c:93.",
+          "Encoded a K-only fresh-index false-negative oracle that does not follow from the actual shared producer.",
+          "Used supersedes for the hs_contains compatibility alias; the macro defines a forwarding wrapper, not design replacement."
+        ],
+        "id": "semantic-catalog-v1",
+        "kind": "design-interpretation-failure",
+        "path": "semantic-catalog-v1/semantic-catalog.json",
+        "preserved": true,
+        "semantic_support": false,
+        "sha256": "c61a0bba26fa59b046793315f960429820360b78b3193961f11925a937da768b"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "fn:gin_consistent_hstore",
+      "kind": "SourceFunction",
+      "payload": {
+        "contract": "Contains requires all check entries and recheck=true; exists and exists-any accept default-mode key candidates without recheck; exists-all tests every key without recheck.",
+        "end_line": 212,
+        "evidence": "source/hstore_gin.c",
+        "id": "fn:gin_consistent_hstore",
+        "line": 151,
+        "name": "gin_consistent_hstore",
+        "path": "contrib/hstore/hstore_gin.c"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "fn:gin_extract_hstore",
+      "kind": "SourceFunction",
+      "payload": {
+        "contract": "Emit K for every key and V or N for its associated value; nentries=2*HS_COUNT.",
+        "end_line": 77,
+        "evidence": "source/hstore_gin.c",
+        "id": "fn:gin_extract_hstore",
+        "line": 44,
+        "name": "gin_extract_hstore",
+        "path": "contrib/hstore/hstore_gin.c"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "fn:gin_extract_hstore_query",
+      "kind": "SourceFunction",
+      "payload": {
+        "contract": "For strategy 7, delegate to gin_extract_hstore; for strategies 9/10/11, directly emit K entries; use ALL for empty contains and empty exists-all.",
+        "end_line": 146,
+        "evidence": "source/hstore_gin.c",
+        "id": "fn:gin_extract_hstore_query",
+        "line": 82,
+        "name": "gin_extract_hstore_query",
+        "path": "contrib/hstore/hstore_gin.c"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "fn:hs_contains",
+      "kind": "SourceFunction",
+      "payload": {
+        "contract": "Legacy C compatibility wrapper generated by HSTORE_POLLUTE(hstore_contains, hs_contains); it forwards fcinfo to hstore_contains.",
+        "end_line": 20,
+        "evidence": "source/hstore_op.c",
+        "id": "fn:hs_contains",
+        "line": 20,
+        "name": "hs_contains",
+        "path": "contrib/hstore/hstore_op.c"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "fn:hstore_contains",
+      "kind": "SourceFunction",
+      "payload": {
+        "contract": "For every template pair require the same key, equal NULL flags and bytewise equal non-NULL value.",
+        "end_line": 1005,
+        "evidence": "source/hstore_op.c",
+        "id": "fn:hstore_contains",
+        "line": 962,
+        "name": "hstore_contains",
+        "path": "contrib/hstore/hstore_op.c"
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "knowledge:pgkg-b02-semantic:k1",
+      "kind": "KnowledgeVersion",
+      "payload": {
+        "reason": "Baseline hstore source semantics; the failed catalog draft is preserved but has no semantic support."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:contains-completeness",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c",
+          "source/hstore_op.c"
+        ],
+        "id": "obl:contains-completeness",
+        "kind": "no-false-negative",
+        "operation": "op:contains",
+        "statement": "Every hstore @> template TRUE row must reach heap recheck; every query entry required by gin_consistent_hstore must occur in the stored representation."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:contains-recheck",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c",
+          "source/hstore_op.c"
+        ],
+        "id": "obl:contains-recheck",
+        "kind": "exactness-recovery",
+        "operation": "op:contains",
+        "statement": "Heap recheck by hstore_contains is mandatory because index entries preserve neither key-value association nor NULL-versus-value pairing."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:exists-all-completeness",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c"
+        ],
+        "id": "obl:exists-all-completeness",
+        "kind": "no-false-negative",
+        "operation": "op:exists-all",
+        "statement": "Every requested non-NULL K entry must remain usable for AND candidate generation; zero keys retain ALL-mode vacuous truth."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:exists-any-completeness",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c"
+        ],
+        "id": "obl:exists-any-completeness",
+        "kind": "no-false-negative",
+        "operation": "op:exists-any",
+        "statement": "At least one requested non-NULL K entry must remain usable for OR candidate generation; an all-NULL array has no requested key."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:exists-completeness",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c"
+        ],
+        "id": "obl:exists-completeness",
+        "kind": "no-false-negative",
+        "operation": "op:exists",
+        "statement": "The requested non-NULL key K entry must be preserved in default search mode."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:old-index-read",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c"
+        ],
+        "id": "obl:old-index-read",
+        "kind": "old-index-read-compatibility",
+        "statement": "An old baseline index is complete for changed-code reads if every post-change query entry necessary for a TRUE row is present in that old stored representation. This does not imply representation equivalence after REINDEX."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:rebuild-sql-equivalence",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c",
+          "source/hstore_op.c"
+        ],
+        "id": "obl:rebuild-sql-equivalence",
+        "kind": "rebuild-result-equivalence",
+        "statement": "Old-index and freshly rebuilt-index executions must return the same SQL rows even when their entry multisets and candidate sets differ."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obl:selectivity-separate",
+      "kind": "SemanticObligation",
+      "payload": {
+        "evidence": [
+          "source/hstore_gin.c",
+          "source/hstore_op.c"
+        ],
+        "id": "obl:selectivity-separate",
+        "kind": "selectivity-not-correctness",
+        "statement": "Candidate filtering and heap-recheck counts are separate from SQL correctness; a weaker necessary index predicate can preserve correctness while admitting more false positives."
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "observation:pgkg-b02:exact-source-reading:v1",
+      "kind": "Observation",
+      "payload": {
+        "experiment": "PGKG-B02-Semantic",
+        "limitations": [
+          "No changed build",
+          "No PostgreSQL execution",
+          "No 000e-000h runtime Evidence"
+        ],
+        "projection": "hstore source, SQL opclass, regression anchors and original TG-003 positional schema",
+        "runtime": false,
+        "source_commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+        "valid": true
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "op:contains",
+      "kind": "Operation",
+      "payload": {
+        "candidate_logic": "all",
+        "completeness_obligation": "obl:contains-completeness",
+        "heap_oracle": "fn:hstore_contains",
+        "id": "op:contains",
+        "query_representation": "repr:query:contains:baseline",
+        "reason": "All extracted entries are necessary but not sufficient: GIN entries lose key-value correspondence.",
+        "recheck": true,
+        "regression_lines": "hstore.sql:287-294,299-301,309-311,320-322,330-332",
+        "required_entry_classes": [
+          "K",
+          "V",
+          "N"
+        ],
+        "sql": "@>",
+        "stored_representation": "repr:stored:baseline",
+        "strategy": 7
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "op:exists",
+      "kind": "Operation",
+      "payload": {
+        "candidate_logic": "all",
+        "completeness_obligation": "obl:exists-completeness",
+        "heap_oracle": "hstore_exists",
+        "id": "op:exists",
+        "query_representation": "repr:query:keys:baseline",
+        "reason": "Default-mode candidate generation guarantees the requested K entry.",
+        "recheck": false,
+        "regression_lines": "hstore.sql:302,314,327,336",
+        "required_entry_classes": [
+          "K"
+        ],
+        "sql": "?",
+        "stored_representation": "repr:stored:baseline",
+        "strategy": 9
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "op:exists-all",
+      "kind": "Operation",
+      "payload": {
+        "candidate_logic": "all",
+        "completeness_obligation": "obl:exists-all-completeness",
+        "heap_oracle": "hstore_exists_all",
+        "id": "op:exists-all",
+        "query_representation": "repr:query:keys:baseline",
+        "reason": "All K entries are necessary and sufficient; an empty key list uses ALL and is vacuously true; NULL array elements are ignored.",
+        "recheck": false,
+        "regression_lines": "hstore.sql:304,314,327,337",
+        "required_entry_classes": [
+          "K"
+        ],
+        "sql": "?&",
+        "stored_representation": "repr:stored:baseline",
+        "strategy": 11
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "op:exists-any",
+      "kind": "Operation",
+      "payload": {
+        "candidate_logic": "any",
+        "completeness_obligation": "obl:exists-any-completeness",
+        "heap_oracle": "hstore_exists_any",
+        "id": "op:exists-any",
+        "query_representation": "repr:query:keys:baseline",
+        "reason": "At least one K posting stream is sufficient for OR semantics; NULL array elements are ignored.",
+        "recheck": false,
+        "regression_lines": "hstore.sql:303,314,327,337",
+        "required_entry_classes": [
+          "K"
+        ],
+        "sql": "?|",
+        "stored_representation": "repr:stored:baseline",
+        "strategy": 10
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "repr:query:contains:baseline",
+      "kind": "RepresentationVersion",
+      "payload": {
+        "empty_behavior": "GIN_SEARCH_MODE_ALL",
+        "encoding": "Exactly the output of gin_extract_hstore on the right-hand hstore",
+        "entry_classes": [
+          "K",
+          "V",
+          "N"
+        ],
+        "id": "repr:query:contains:baseline",
+        "kind": "contains-query-gin-text-entries"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "repr:query:keys:baseline",
+      "kind": "RepresentationVersion",
+      "payload": {
+        "empty_behavior": "ExistsAll with zero non-NULL keys uses GIN_SEARCH_MODE_ALL",
+        "encoding": "K||key for strategies 9, 10 and 11; NULL array elements are ignored",
+        "entry_classes": [
+          "K"
+        ],
+        "id": "repr:query:keys:baseline",
+        "kind": "key-query-gin-text-entries"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "repr:stored:baseline",
+      "kind": "RepresentationVersion",
+      "payload": {
+        "encoding": "K||key for every pair; V||value for a non-NULL value; N for a SQL NULL value",
+        "entry_classes": [
+          "K",
+          "V",
+          "N"
+        ],
+        "id": "repr:stored:baseline",
+        "kind": "stored-gin-text-entries",
+        "pair_count_to_entries": "2 * HS_COUNT(hs)"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "source:pgkg-b02:f03a0f8",
+      "kind": "SourceRevision",
+      "payload": {
+        "commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+        "hstore_loaded_into_tg003_binary_observed": false,
+        "repository": "https://github.com/postgres/postgres.git",
+        "tg003_binary_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+        "tg003_snapshot": "f03a0f8",
+        "tree": "79964f928d4cd217b96d90185543fd7f690691b3"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "commit_seq": 1,
+      "id": "relation:0a47d0c28447da0f45fd2753",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "source:pgkg-b02:f03a0f8",
+      "target": "evidence:pgkg-b02-semantic:bcd0328004e985554dc3831cb0db92da3f45bec48b6501fce962187b7a2c2bbf:evidence/source/hstore--1.4.sql"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:0c30c68872df8e48887083f0",
+      "kind": "produces",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "fn:gin_extract_hstore",
+      "target": "repr:stored:baseline"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:142024d767fc565575268ff6",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-b02:baseline-source-contract:k1",
+      "target": "evidence:pgkg-b02-semantic:2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c:evidence/source/hstore_gin.c"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:161a45756731a980e29bdf98",
+      "kind": "preserves",
+      "payload": {
+        "condition": "Baseline extraction emits K for every pair.",
+        "evidence": "source/hstore_gin.c:57-65"
+      },
+      "source": "fn:gin_extract_hstore",
+      "target": "obl:exists-any-completeness"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:19be9fb2be2715ddaa5c7501",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-b02:contains-index-exact:k1",
+      "target": "observation:pgkg-b02:exact-source-reading:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:1c5f1b68d31d7400c3ddffeb",
+      "kind": "requires",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "op:exists-all",
+      "target": "obl:exists-all-completeness"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:28675ea728345f9b0f43256c",
+      "kind": "requires",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "op:contains",
+      "target": "obl:contains-recheck"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:2ef25b02ed2e75e4cf3893e6",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-b02:contains-index-exact:k1",
+      "target": "claim:contains-index-entries-are-exact"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:30657d158049a5ff5d9dca8e",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-b02:exact-source-reading:v1",
+      "target": "evidence:pgkg-b02-semantic:2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c:evidence/source/hstore_gin.c"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:31762e67903a43803b58c3e6",
+      "kind": "produces",
+      "payload": {
+        "evidence": "source/hstore_gin.c:100-139",
+        "strategies": [
+          9,
+          10,
+          11
+        ]
+      },
+      "source": "fn:gin_extract_hstore_query",
+      "target": "repr:query:keys:baseline"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:3234a7b998c0eb8c26f2dc11",
+      "kind": "requires",
+      "payload": {
+        "condition": "Necessary query and stored text entries must use the same encoding.",
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "repr:query:contains:baseline",
+      "target": "repr:stored:baseline"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:37071daffadd3ef65ea35a82",
+      "kind": "refuted_by",
+      "payload": {
+        "evidence": "source/hstore_gin.c:166-174"
+      },
+      "source": "claim:contains-index-entries-are-exact",
+      "target": "counterexample:cross-association"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:3b2e09569ff3c879323de0fc",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-b02-semantic:k1",
+      "target": "assessment:pgkg-b02:contains-index-exact:k1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:41504a837415f16ae27223a8",
+      "kind": "produces",
+      "payload": {
+        "evidence": "source/hstore_gin.c:89-98",
+        "strategies": [
+          7
+        ],
+        "via_function": "fn:gin_extract_hstore"
+      },
+      "source": "fn:gin_extract_hstore_query",
+      "target": "repr:query:contains:baseline"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:42ebb74af4e986077331bd6c",
+      "kind": "preserves",
+      "payload": {
+        "condition": "Baseline extraction emits K for every pair.",
+        "evidence": "source/hstore_gin.c:57-65"
+      },
+      "source": "fn:gin_extract_hstore",
+      "target": "obl:exists-all-completeness"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:4d5d1bdb86fb8e72201f4cf7",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-b02-semantic:k1",
+      "target": "assessment:pgkg-b02:baseline-source-contract:k1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:507d1b8d2f843a2b3dcd77e2",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "failed-attempt:pgkg-b02:semantic-catalog-v1",
+      "target": "evidence:pgkg-b02-semantic:665c3d963f7213c64aee4f4fe713f6e37c6b99355c82aa5098a6ead9d3fbf81b:failed-attempts/manifest.json"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:5550f67c808bc39d083b2626",
+      "kind": "guarantees",
+      "payload": {
+        "condition": "Strategy 7 unconditionally sets recheck=true.",
+        "evidence": "source/hstore_gin.c:166-174"
+      },
+      "source": "fn:gin_consistent_hstore",
+      "target": "obl:contains-recheck"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:5b554ea122bca924ed330d36",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "source:pgkg-b02:f03a0f8",
+      "target": "evidence:pgkg-b02-semantic:23dde2d0f84f0ad14605b8286ebc7e2781a5ead77da33dec1a8b881c6037c2e6:evidence/source/hstore.out"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:644f68e91b49e001ad38893b",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "design:pgkg-b02-semantic-catalog:v2",
+      "target": "evidence:pgkg-b02-semantic:09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a:evidence/semantic/semantic-catalog.json"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:6a69a94e2c1eb9639d50e4d4",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "source:pgkg-b02:f03a0f8",
+      "target": "evidence:pgkg-b02-semantic:9658de24790b6ad3dd6013e0346f88e6d85bfcafa7539b8db80f71ce56366aa7:evidence/source/hstore_op.c"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:6b646b45966c7d96eb5c8049",
+      "kind": "requires",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "op:contains",
+      "target": "obl:contains-completeness"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:786073d427cde8cf25ecc580",
+      "kind": "preserves",
+      "payload": {
+        "condition": "Baseline extraction emits K for every pair.",
+        "evidence": "source/hstore_gin.c:57-65"
+      },
+      "source": "fn:gin_extract_hstore",
+      "target": "obl:exists-completeness"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:7b6fe67de3cde1ec6b31a30f",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-b02:baseline-source-contract:k1",
+      "target": "evidence:pgkg-b02-semantic:9658de24790b6ad3dd6013e0346f88e6d85bfcafa7539b8db80f71ce56366aa7:evidence/source/hstore_op.c"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:7ca2dab60be189c0e7713993",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-b02:baseline-source-contract:k1",
+      "target": "claim:pgkg-b02:baseline-source-contract:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:7fc840212b82510655c9c455",
+      "kind": "justified_by",
+      "payload": {
+        "evidence": "source/hstore_gin.c:166-174"
+      },
+      "source": "obl:contains-recheck",
+      "target": "counterexample:cross-association"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:8747fe6c0dc11699c0513d52",
+      "kind": "requires",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "op:exists-any",
+      "target": "obl:exists-any-completeness"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:89daa8509bb956aae2202e6e",
+      "kind": "alias_of",
+      "payload": {
+        "evidence": "source/hstore_op.c:20",
+        "replacement": false
+      },
+      "source": "fn:hs_contains",
+      "target": "fn:hstore_contains"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:8d946ff83cedb273c4e1628f",
+      "kind": "calls",
+      "payload": {
+        "condition": "legacy alias invocation",
+        "evidence": "source/hstore_op.c:20; source/hstore.h:204-208"
+      },
+      "source": "fn:hs_contains",
+      "target": "fn:hstore_contains"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:976c80cf951a578ea34cd5a3",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-b02:exact-source-reading:v1",
+      "target": "evidence:pgkg-b02-semantic:9658de24790b6ad3dd6013e0346f88e6d85bfcafa7539b8db80f71ce56366aa7:evidence/source/hstore_op.c"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:9e21d806e71e7eb657c39868",
+      "kind": "interprets",
+      "payload": {
+        "evidence": "source/hstore_gin.c:183-188"
+      },
+      "source": "fn:gin_consistent_hstore",
+      "target": "op:exists"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:9e46c87fdfbea06e6f2a0083",
+      "kind": "guarantees",
+      "payload": {
+        "condition": "The executor applies the original SQL predicate to every candidate heap row.",
+        "evidence": "source/hstore_op.c:962-1005"
+      },
+      "source": "fn:hstore_contains",
+      "target": "obl:contains-recheck"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:a0e0a526efaa42e8efe7898e",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-b02:exact-source-reading:v1",
+      "target": "source:pgkg-b02:f03a0f8"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:b7b8374aab4958d2dec5f716",
+      "kind": "calls",
+      "payload": {
+        "condition": "strategy == 7",
+        "evidence": "source/hstore_gin.c:89-95"
+      },
+      "source": "fn:gin_extract_hstore_query",
+      "target": "fn:gin_extract_hstore"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:bcce198b2bec7a7af70e0533",
+      "kind": "justified_by",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "obl:selectivity-separate",
+      "target": "counterexample:wrong-value"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:c351b8e23b52e1c9ca3e0ade",
+      "kind": "interprets",
+      "payload": {
+        "evidence": "source/hstore_gin.c:195-204"
+      },
+      "source": "fn:gin_consistent_hstore",
+      "target": "op:exists-all"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:c76a726fb2661ce23ea6b826",
+      "kind": "generated_by",
+      "payload": {},
+      "source": "observation:pgkg-b02:exact-source-reading:v1",
+      "target": "activity:pgkg-b02:exact-source-reading:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:cc1ec9b289adf375da6cb167",
+      "kind": "requires",
+      "payload": {
+        "condition": "K query entries must match stored K entries.",
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "repr:query:keys:baseline",
+      "target": "repr:stored:baseline"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:d5efa25c88baa82432f3e23e",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-b02:exact-source-reading:v1",
+      "target": "evidence:pgkg-b02-semantic:965a5582a9afc170df9329ad57183481465bf86ba4637f5a72bd8517737b3912:evidence/tg003/pgkg.json"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:d6a3faaadb2b4058aa559576",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-b02:baseline-source-contract:v1",
+      "target": "observation:pgkg-b02:exact-source-reading:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:ddf92187268382b2bdb52e1d",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "design:pgkg-b02-semantic-catalog:v1",
+      "target": "evidence:pgkg-b02-semantic:c61a0bba26fa59b046793315f960429820360b78b3193961f11925a937da768b:failed-attempts/semantic-catalog-v1/semantic-catalog.json"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:e2ab46b0706e311893c4972d",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-b02:baseline-source-contract:k1",
+      "target": "observation:pgkg-b02:exact-source-reading:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:eba50b5e2e77112e68d061b2",
+      "kind": "interprets",
+      "payload": {
+        "evidence": "source/hstore_gin.c:166-181"
+      },
+      "source": "fn:gin_consistent_hstore",
+      "target": "op:contains"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:edde1195d8c4d09ee297ee6a",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "source:pgkg-b02:f03a0f8",
+      "target": "evidence:pgkg-b02-semantic:2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c:evidence/source/hstore_gin.c"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:ef9b375354efad52d388163e",
+      "kind": "interprets",
+      "payload": {
+        "evidence": "source/hstore_gin.c:189-194"
+      },
+      "source": "fn:gin_consistent_hstore",
+      "target": "op:exists-any"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:f0e9149ec0d8e7df84827b56",
+      "kind": "requires",
+      "payload": {
+        "evidence": "source/hstore_gin.c"
+      },
+      "source": "op:exists",
+      "target": "obl:exists-completeness"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:f7c20c3ef483980054f9c282",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "source:pgkg-b02:f03a0f8",
+      "target": "evidence:pgkg-b02-semantic:5dd3f21b4ca85e1fa60365fbc3800b3365378e694fb17f1c9225e1544dc5a5dc:evidence/source/hstore.sql"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:f918fe39044416b0f12b672d",
+      "kind": "supersedes",
+      "payload": {
+        "corrections": [
+          "shared stored/contains-query producer",
+          "K-only false-negative oracle removed",
+          "legacy alias is not design supersession"
+        ],
+        "evidence": "failed-attempts/manifest.json",
+        "scope": "catalog design correction only"
+      },
+      "source": "design:pgkg-b02-semantic-catalog:v2",
+      "target": "design:pgkg-b02-semantic-catalog:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:fe5db08859a0de7f734c1a1b",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "source:pgkg-b02:f03a0f8",
+      "target": "evidence:pgkg-b02-semantic:73046911306be7a93451d74855838cd3ee5c8f326e45adf9eec96a3331c9f250:evidence/source/hstore.h"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:fee0af4dc151ebb1e9f9c4c2",
+      "kind": "affects",
+      "payload": {},
+      "source": "change:pgkg-b02:gin-extract-hstore-k-only:v1",
+      "target": "fn:gin_extract_hstore"
+    }
+  ],
+  "schema": "timegraph-mvp-export-v1",
+  "verification": {
+    "commits": 6,
+    "head": "74cdec2b1fc45469c2797121d7057788dce487527e0183d1859452455b5a8abd",
+    "valid": true
+  }
+}

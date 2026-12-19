@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "ready",
+    "module": {
+      "base": "0x556f50558000",
+      "name": "postgres",
+      "path": "/tmp/tg-d01-mutant-install/bin/postgres"
+    },
+    "scope": "entry/exit only in the attached backend; no whole-system trace",
+    "target": "EvalPlanQual"
+  }
+]

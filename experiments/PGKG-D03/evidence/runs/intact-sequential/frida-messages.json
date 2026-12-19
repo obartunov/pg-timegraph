@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "ready",
+    "module": {
+      "base": "0x55716d10b000",
+      "name": "postgres",
+      "path": "/tmp/tg-pg-install/bin/postgres"
+    },
+    "scope": "entry/exit only in the attached backend; no whole-system trace",
+    "target": "EvalPlanQual"
+  }
+]

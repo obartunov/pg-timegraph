@@ -1,0 +1,86 @@
+{
+  "schema": "pgkg-d05-protocol-v1",
+  "experiment": "PGKG-D05 / cold-start UNIQUE obligation discovery",
+  "discovery_status": "Semantic-first exploration. No internal mechanism is named in the preregistered obligation or predictions. A broad executor/B-tree/locking ELF symbol pool is observed before candidate formulation.",
+  "blinding_executed": false,
+  "automatic_open_world_discovery": false,
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "obligation": {
+    "candidate_id": "OBLIGATION-UNIQUE-CONCURRENT-001",
+    "contract": {
+      "assumptions": [
+        "a PRIMARY KEY constraint exists on tg_d05.id",
+        "two READ COMMITTED transactions insert the same key",
+        "the first transaction commits while the second is waiting"
+      ],
+      "transition": "the second INSERT resumes after the first transaction commits",
+      "guarantee": "the second INSERT fails with unique_violation and the committed relation contains one row for that key"
+    },
+    "mechanism_named_at_registration": false
+  },
+  "external_oracle": {
+    "documents": [
+      "doc/src/sgml/ddl.sgml",
+      "doc/src/sgml/ref/create_table.sgml"
+    ],
+    "statement": "A UNIQUE or PRIMARY KEY constraint rejects a row whose key equals an existing committed key; concurrency does not permit two committed rows with the same key.",
+    "independence": "SQLSTATE and final rows are evaluated from constraint semantics, not from activation of any internal function."
+  },
+  "observer": {
+    "kind": "Frida entry/exit over a broad ELF-derived symbol pool in the second backend only",
+    "families": "all available _bt_* functions plus named generic executor/index/locking functions",
+    "whole_system_trace": false,
+    "mechanism_names_in_protocol": false
+  },
+  "workloads": {
+    "sequential-duplicate": {
+      "initial_sql": "INSERT INTO tg_d05 VALUES (1, 'existing');",
+      "first_insert_sql": null,
+      "second_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+      "documented_result": "SQLSTATE 23505; final ids [1]"
+    },
+    "concurrent-unique": {
+      "initial_sql": null,
+      "first_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'first') RETURNING id;",
+      "second_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+      "documented_result": "second waits for first; after COMMIT second gets SQLSTATE 23505; final ids [1]"
+    },
+    "concurrent-distinct": {
+      "initial_sql": null,
+      "first_insert_sql": "INSERT INTO tg_d05 VALUES (1, 'first') RETURNING id;",
+      "second_insert_sql": "INSERT INTO tg_d05 VALUES (2, 'second') RETURNING id;",
+      "documented_result": "second succeeds before first COMMIT and returns id 2; final ids [1,2]"
+    }
+  },
+  "run_order": [
+    {"run_id": "intact-sequential-duplicate", "build": "intact", "workload": "sequential-duplicate"},
+    {"run_id": "intact-concurrent-unique", "build": "intact", "workload": "concurrent-unique"},
+    {"run_id": "intact-concurrent-distinct", "build": "intact", "workload": "concurrent-distinct"}
+  ],
+  "predictions": {
+    "unique-semantics": {
+      "statement": "Both duplicate workloads produce SQLSTATE 23505 and retain one row, while concurrent-distinct succeeds with two rows.",
+      "supported_in": "All three runs are valid and every frozen SQLSTATE/result/final-row clause holds.",
+      "unknown_in": "A required run, SQL result or final-row observation is invalid.",
+      "refuted_in": "Valid applicable observations contradict the documented UNIQUE semantics."
+    },
+    "unique-wait-and-negative-control": {
+      "statement": "Concurrent duplicate insertion waits before the first COMMIT; distinct-key insertion completes before that COMMIT.",
+      "supported_in": "The duplicate lock wait is observed before COMMIT and the distinct INSERT result completes before COMMIT.",
+      "unknown_in": "Concurrency ordering cannot be established.",
+      "refuted_in": "Valid causal-order observations contradict the registered predicates."
+    }
+  },
+  "fixed_configuration": {
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "autovacuum": "off",
+    "default_transaction_isolation": "read committed",
+    "listen_addresses": "",
+    "max_connections": "20"
+  }
+}

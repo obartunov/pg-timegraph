@@ -1,0 +1,3833 @@
+{
+  "commits": [
+    {
+      "commit_hash": "d428cd20c2cab5fd388b491ed149923f9fb91f462e18c0ee017e876ed2b1c36c",
+      "metadata": {
+        "operation": "pgkg_t02_identity",
+        "runtime_observations": 0
+      },
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recorded_at": "2026-12-16T18:41:52.561348Z",
+      "seq": 1
+    },
+    {
+      "commit_hash": "92630557e49d7a58811b5ad22218ddb1c9682fd4ab3aae4c30c42ae5c56a4c4c",
+      "metadata": {
+        "operation": "pgkg_t02_planned_excitations",
+        "runtime_observations": 0
+      },
+      "previous_hash": "d428cd20c2cab5fd388b491ed149923f9fb91f462e18c0ee017e876ed2b1c36c",
+      "recorded_at": "2026-12-16T18:41:52.640066Z",
+      "seq": 2
+    },
+    {
+      "commit_hash": "e6a994658a004b39bb56042b5c2c83f48863316d20e1a7ab7b47907bb6b579c9",
+      "metadata": {
+        "operation": "pgkg_t02_import_t01_interpretation"
+      },
+      "previous_hash": "92630557e49d7a58811b5ad22218ddb1c9682fd4ab3aae4c30c42ae5c56a4c4c",
+      "recorded_at": "2026-12-16T18:41:52.736399Z",
+      "seq": 3
+    },
+    {
+      "commit_hash": "887ab3bd222082856442be500b4ce55923ff12ddec0487e1cb80c017ede05a6e",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "e6a994658a004b39bb56042b5c2c83f48863316d20e1a7ab7b47907bb6b579c9",
+      "recorded_at": "2026-12-16T18:41:52.957236Z",
+      "seq": 4
+    },
+    {
+      "commit_hash": "a1c9e4fe784d0f3b8aa3a0cc680fd9d76002e7eeb1285702cbfaa900a4b4d70b",
+      "metadata": {
+        "operation": "pgkg_t02_preserve_imported_knowledge"
+      },
+      "previous_hash": "887ab3bd222082856442be500b4ce55923ff12ddec0487e1cb80c017ede05a6e",
+      "recorded_at": "2026-12-16T18:41:52.997827Z",
+      "seq": 5
+    },
+    {
+      "commit_hash": "ab8e56fffc9d44fbf3a551fd51a880475f31f83a8b6bd196a6548940d4bf18bd",
+      "metadata": {
+        "operation": "pgkg_t02_preregister_predictions",
+        "predictions_modified_after_observation": false,
+        "runtime_observations": 0
+      },
+      "previous_hash": "a1c9e4fe784d0f3b8aa3a0cc680fd9d76002e7eeb1285702cbfaa900a4b4d70b",
+      "recorded_at": "2026-12-16T18:41:53.043800Z",
+      "seq": 6
+    },
+    {
+      "commit_hash": "5051a7203413bfa12b1da0d407cbe14c26ade8e0a1941a5f85d10327c85ff032",
+      "metadata": {
+        "operation": "pgkg_t02_import_evidence_and_runtime"
+      },
+      "previous_hash": "ab8e56fffc9d44fbf3a551fd51a880475f31f83a8b6bd196a6548940d4bf18bd",
+      "recorded_at": "2026-12-16T18:51:13.386454Z",
+      "seq": 7
+    },
+    {
+      "commit_hash": "427addb4b9a3e0cc527864e8c02f4c056fad97a22fab01bf206c6cdc13d12075",
+      "metadata": {
+        "operation": "derive_state_estimate"
+      },
+      "previous_hash": "5051a7203413bfa12b1da0d407cbe14c26ade8e0a1941a5f85d10327c85ff032",
+      "recorded_at": "2026-12-16T18:51:13.505413Z",
+      "seq": 8
+    },
+    {
+      "commit_hash": "1de4ede80e4609116e6a8bc45375aa7803cc5e52f34ccf938c9cf1cb79a1494b",
+      "metadata": {
+        "operation": "pgkg_t02_extraction_observation"
+      },
+      "previous_hash": "427addb4b9a3e0cc527864e8c02f4c056fad97a22fab01bf206c6cdc13d12075",
+      "recorded_at": "2026-12-16T18:51:13.610115Z",
+      "seq": 9
+    },
+    {
+      "commit_hash": "c560e064b309cc2b966890a961e57736177fbd0737dbfbab967b6270d78789e4",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "1de4ede80e4609116e6a8bc45375aa7803cc5e52f34ccf938c9cf1cb79a1494b",
+      "recorded_at": "2026-12-16T18:51:13.810424Z",
+      "seq": 10
+    },
+    {
+      "commit_hash": "0cedb28b59d677f686cb0ed582c03875c960b363bc21df3ed7f7d9ccfde40e9e",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "c560e064b309cc2b966890a961e57736177fbd0737dbfbab967b6270d78789e4",
+      "recorded_at": "2026-12-16T18:51:13.977106Z",
+      "seq": 11
+    },
+    {
+      "commit_hash": "1e065e2262b068daaf01c7a8c436188720120fc3c901613507e41dfa18b0a760",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "0cedb28b59d677f686cb0ed582c03875c960b363bc21df3ed7f7d9ccfde40e9e",
+      "recorded_at": "2026-12-16T18:51:14.140416Z",
+      "seq": 12
+    },
+    {
+      "commit_hash": "ff9171b38f83d0c0ac689f9b964290bc3f0d45443bd3bd6a3d217b6442af91b0",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "1e065e2262b068daaf01c7a8c436188720120fc3c901613507e41dfa18b0a760",
+      "recorded_at": "2026-12-16T18:51:14.331224Z",
+      "seq": 13
+    },
+    {
+      "commit_hash": "ca66069b93bd5b3b678d5cca95a31b896a62973aadafcc87213c33edc1f84393",
+      "metadata": {
+        "operation": "pgkg_t02_import_evidence_and_runtime"
+      },
+      "previous_hash": "ff9171b38f83d0c0ac689f9b964290bc3f0d45443bd3bd6a3d217b6442af91b0",
+      "recorded_at": "2026-12-16T18:52:04.750495Z",
+      "seq": 14
+    },
+    {
+      "commit_hash": "55517f1761cb37937c36d919e6702303394b245d69b0a22f90f39c9a57c835b1",
+      "metadata": {
+        "operation": "derive_state_estimate"
+      },
+      "previous_hash": "ca66069b93bd5b3b678d5cca95a31b896a62973aadafcc87213c33edc1f84393",
+      "recorded_at": "2026-12-16T18:52:04.753050Z",
+      "seq": 15
+    },
+    {
+      "commit_hash": "afb29ce80f4ccda6a9ca183d0e8bc4fe25b3e74e555b5f4385279b1cd1b85cd4",
+      "metadata": {
+        "operation": "pgkg_t02_extraction_observation"
+      },
+      "previous_hash": "55517f1761cb37937c36d919e6702303394b245d69b0a22f90f39c9a57c835b1",
+      "recorded_at": "2026-12-16T18:52:04.754290Z",
+      "seq": 16
+    },
+    {
+      "commit_hash": "16aa49906ebef71d36459bf02fcf307722642d70c7869d79a4819258e4bde97d",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "afb29ce80f4ccda6a9ca183d0e8bc4fe25b3e74e555b5f4385279b1cd1b85cd4",
+      "recorded_at": "2026-12-16T18:52:04.755964Z",
+      "seq": 17
+    },
+    {
+      "commit_hash": "16ffca4fbd2bf8326e03b67689b7527bde779047e86eb3ef44695841195625a5",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "16aa49906ebef71d36459bf02fcf307722642d70c7869d79a4819258e4bde97d",
+      "recorded_at": "2026-12-16T18:52:04.757498Z",
+      "seq": 18
+    },
+    {
+      "commit_hash": "aeadbb5ad6d345ebabb2aa3397b7c1c76587e2470d971e2068e9112ac6a4c0d6",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "16ffca4fbd2bf8326e03b67689b7527bde779047e86eb3ef44695841195625a5",
+      "recorded_at": "2026-12-16T18:52:04.759059Z",
+      "seq": 19
+    },
+    {
+      "commit_hash": "3a512801513234d299437cc35292ecbd32f57a87834d83211ebc09ceb738c4d9",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "aeadbb5ad6d345ebabb2aa3397b7c1c76587e2470d971e2068e9112ac6a4c0d6",
+      "recorded_at": "2026-12-16T18:52:04.760575Z",
+      "seq": 20
+    },
+    {
+      "commit_hash": "c7eec0487c0a9712f6791e9a1bf68cf49eb0e0b5cc82076c7120b47f1b2f08c9",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "3a512801513234d299437cc35292ecbd32f57a87834d83211ebc09ceb738c4d9",
+      "recorded_at": "2026-12-16T18:52:04.762152Z",
+      "seq": 21
+    },
+    {
+      "commit_hash": "bf021020e2710d161fd9996af30e5597ea3fb575519706d10274dc4e80d8d85d",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "c7eec0487c0a9712f6791e9a1bf68cf49eb0e0b5cc82076c7120b47f1b2f08c9",
+      "recorded_at": "2026-12-16T18:52:04.764193Z",
+      "seq": 22
+    },
+    {
+      "commit_hash": "1c46208ec8958eb9f99ae1f746f40833ef810fa114b6cbecf09f717c6a45cba9",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "bf021020e2710d161fd9996af30e5597ea3fb575519706d10274dc4e80d8d85d",
+      "recorded_at": "2026-12-16T18:52:04.765935Z",
+      "seq": 23
+    },
+    {
+      "commit_hash": "d025cb131d02aa31e430d765a1c1a173edd19a7f66251524c1f8ac03289bbb9a",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "1c46208ec8958eb9f99ae1f746f40833ef810fa114b6cbecf09f717c6a45cba9",
+      "recorded_at": "2026-12-16T18:52:04.767909Z",
+      "seq": 24
+    },
+    {
+      "commit_hash": "873b5b759b1132d5f0ee8f4f1485ca2d2c726c5905911e1bc2c5eca741a2fe36",
+      "metadata": {
+        "guided": true,
+        "operation": "pgkg_t02_register_previously_unregistered_obligation"
+      },
+      "previous_hash": "d025cb131d02aa31e430d765a1c1a173edd19a7f66251524c1f8ac03289bbb9a",
+      "recorded_at": "2026-12-16T18:52:04.769604Z",
+      "seq": 25
+    },
+    {
+      "commit_hash": "6c85cbd34bad6044a548a9b2a9b663629d771a0946b5e6e10a074319517835c8",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "873b5b759b1132d5f0ee8f4f1485ca2d2c726c5905911e1bc2c5eca741a2fe36",
+      "recorded_at": "2026-12-16T18:52:04.772027Z",
+      "seq": 26
+    },
+    {
+      "commit_hash": "7263e15a24eef77f7d045e17d162d042cf821e91636a23f2925070cd81750fb8",
+      "metadata": {
+        "operation": "knowledge_revision"
+      },
+      "previous_hash": "6c85cbd34bad6044a548a9b2a9b663629d771a0946b5e6e10a074319517835c8",
+      "recorded_at": "2026-12-16T18:52:04.776078Z",
+      "seq": 27
+    },
+    {
+      "commit_hash": "edc4bd9270ffbd1920a87140472e916489dca027a322529756f0a9c7031ad176",
+      "metadata": {
+        "operation": "pgkg_t02_packaging_repair",
+        "semantic_assessments_changed": false
+      },
+      "previous_hash": "7263e15a24eef77f7d045e17d162d042cf821e91636a23f2925070cd81750fb8",
+      "recorded_at": "2026-12-16T18:55:01.681287Z",
+      "seq": 28
+    }
+  ],
+  "objects": [
+    {
+      "commit_seq": 7,
+      "id": "activity:pgkg-t02:actual:base-gin-context",
+      "kind": "Excitation",
+      "payload": {
+        "kind": "fresh-cluster SQL plus lossless callsite/TID-bearing GIN observer",
+        "workloads": [
+          "nondet-equality",
+          "nondet-like",
+          "sigma-like",
+          "sigma-regex",
+          "turkish-ilike"
+        ]
+      }
+    },
+    {
+      "commit_seq": 9,
+      "id": "activity:pgkg-t02:guided-extraction",
+      "kind": "Excitation",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "kind": "frozen callback-context-contrast-v1 on T01 and T02 traces"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t02:planned:nondet-equality",
+      "kind": "Excitation",
+      "payload": {
+        "observer_contract": {
+          "caller": "Record module-relative return address, containing function and addr2line source location for every triConsistent call.",
+          "entries": "Record scanEntry pointers and query keys; after startScanKey record requiredEntries/additionalEntries and their query keys. Candidate calls carry the finalized partition.",
+          "phase": "Classify startScanKey as scan_organization; keyGetItem lossy precheck as candidate_lossy_precheck; keyGetItem final call as candidate_exact_or_page. Unknown callers remain unknown.",
+          "raw_check_values": "Preserve each unsigned byte as 0, 1 or 2; never project GIN_MAYBE to true.",
+          "raw_result_values": "Preserve numeric GinTernaryValue without a boolean alias.",
+          "scope": "Fresh, non-lossy main-index GIN scans on one backend. Pending-list and lossy-page semantics are not generalized from this run.",
+          "tid": "For candidate contexts read GinScanKeyData.curItem and map ctid to SQL id recorded before the query. scan_organization has tid=null, not a fabricated document identity."
+        },
+        "stage": "planned",
+        "workload": {
+          "collation": "ICU und-u-ks-level2 deterministic=false",
+          "expected_gin": [
+            16,
+            17
+          ],
+          "expected_seq": [
+            15,
+            16,
+            17
+          ],
+          "lost_id": 15,
+          "predicate": "s = 'file'",
+          "rows": {
+            "15": "ﬁle",
+            "16": "FILE",
+            "17": "file"
+          }
+        }
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t02:planned:nondet-like",
+      "kind": "Excitation",
+      "payload": {
+        "observer_contract": {
+          "caller": "Record module-relative return address, containing function and addr2line source location for every triConsistent call.",
+          "entries": "Record scanEntry pointers and query keys; after startScanKey record requiredEntries/additionalEntries and their query keys. Candidate calls carry the finalized partition.",
+          "phase": "Classify startScanKey as scan_organization; keyGetItem lossy precheck as candidate_lossy_precheck; keyGetItem final call as candidate_exact_or_page. Unknown callers remain unknown.",
+          "raw_check_values": "Preserve each unsigned byte as 0, 1 or 2; never project GIN_MAYBE to true.",
+          "raw_result_values": "Preserve numeric GinTernaryValue without a boolean alias.",
+          "scope": "Fresh, non-lossy main-index GIN scans on one backend. Pending-list and lossy-page semantics are not generalized from this run.",
+          "tid": "For candidate contexts read GinScanKeyData.curItem and map ctid to SQL id recorded before the query. scan_organization has tid=null, not a fabricated document identity."
+        },
+        "stage": "planned",
+        "workload": {
+          "collation": "ICU und-u-ks-level2 deterministic=false",
+          "expected_gin": [
+            16,
+            17
+          ],
+          "expected_seq": [
+            15,
+            16,
+            17
+          ],
+          "lost_id": 15,
+          "predicate": "s LIKE '%file%'",
+          "rows": {
+            "15": "ﬁle",
+            "16": "FILE",
+            "17": "file"
+          }
+        }
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t02:planned:sigma-like",
+      "kind": "Excitation",
+      "payload": {
+        "observer_contract": {
+          "caller": "Record module-relative return address, containing function and addr2line source location for every triConsistent call.",
+          "entries": "Record scanEntry pointers and query keys; after startScanKey record requiredEntries/additionalEntries and their query keys. Candidate calls carry the finalized partition.",
+          "phase": "Classify startScanKey as scan_organization; keyGetItem lossy precheck as candidate_lossy_precheck; keyGetItem final call as candidate_exact_or_page. Unknown callers remain unknown.",
+          "raw_check_values": "Preserve each unsigned byte as 0, 1 or 2; never project GIN_MAYBE to true.",
+          "raw_result_values": "Preserve numeric GinTernaryValue without a boolean alias.",
+          "scope": "Fresh, non-lossy main-index GIN scans on one backend. Pending-list and lossy-page semantics are not generalized from this run.",
+          "tid": "For candidate contexts read GinScanKeyData.curItem and map ctid to SQL id recorded before the query. scan_organization has tid=null, not a fabricated document identity."
+        },
+        "stage": "planned",
+        "workload": {
+          "expected_gin": [
+            0
+          ],
+          "expected_seq": [
+            0,
+            1
+          ],
+          "lost_id": 1,
+          "predicate": "s LIKE '%ΟΔΟΣ%'",
+          "rows": {
+            "0": "ΟΔΟΣ",
+            "1": "ΟΔΟΣΑ"
+          }
+        }
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t02:planned:sigma-regex",
+      "kind": "Excitation",
+      "payload": {
+        "observer_contract": {
+          "caller": "Record module-relative return address, containing function and addr2line source location for every triConsistent call.",
+          "entries": "Record scanEntry pointers and query keys; after startScanKey record requiredEntries/additionalEntries and their query keys. Candidate calls carry the finalized partition.",
+          "phase": "Classify startScanKey as scan_organization; keyGetItem lossy precheck as candidate_lossy_precheck; keyGetItem final call as candidate_exact_or_page. Unknown callers remain unknown.",
+          "raw_check_values": "Preserve each unsigned byte as 0, 1 or 2; never project GIN_MAYBE to true.",
+          "raw_result_values": "Preserve numeric GinTernaryValue without a boolean alias.",
+          "scope": "Fresh, non-lossy main-index GIN scans on one backend. Pending-list and lossy-page semantics are not generalized from this run.",
+          "tid": "For candidate contexts read GinScanKeyData.curItem and map ctid to SQL id recorded before the query. scan_organization has tid=null, not a fabricated document identity."
+        },
+        "stage": "planned",
+        "workload": {
+          "expected_gin": [
+            1
+          ],
+          "expected_seq": [
+            0,
+            1
+          ],
+          "lost_id": 0,
+          "predicate": "s ~ 'ΟΔΟΣ'",
+          "rows": {
+            "0": "ΟΔΟΣ",
+            "1": "ΟΔΟΣΑ"
+          }
+        }
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-t02:planned:turkish-ilike",
+      "kind": "Excitation",
+      "payload": {
+        "observer_contract": {
+          "caller": "Record module-relative return address, containing function and addr2line source location for every triConsistent call.",
+          "entries": "Record scanEntry pointers and query keys; after startScanKey record requiredEntries/additionalEntries and their query keys. Candidate calls carry the finalized partition.",
+          "phase": "Classify startScanKey as scan_organization; keyGetItem lossy precheck as candidate_lossy_precheck; keyGetItem final call as candidate_exact_or_page. Unknown callers remain unknown.",
+          "raw_check_values": "Preserve each unsigned byte as 0, 1 or 2; never project GIN_MAYBE to true.",
+          "raw_result_values": "Preserve numeric GinTernaryValue without a boolean alias.",
+          "scope": "Fresh, non-lossy main-index GIN scans on one backend. Pending-list and lossy-page semantics are not generalized from this run.",
+          "tid": "For candidate contexts read GinScanKeyData.curItem and map ctid to SQL id recorded before the query. scan_organization has tid=null, not a fabricated document identity."
+        },
+        "stage": "planned",
+        "workload": {
+          "collation": "tr-x-icu",
+          "expected_gin": [
+            9
+          ],
+          "expected_seq": [
+            8,
+            9
+          ],
+          "lost_id": 8,
+          "predicate": "s ILIKE '%istanbul%'",
+          "rows": {
+            "8": "İSTANBUL",
+            "9": "istanbul"
+          }
+        }
+      }
+    },
+    {
+      "commit_seq": 4,
+      "id": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "historical_erroneous_assessment": true,
+          "reason": "caller and TID were unavailable; nonzero was incorrectly equated with document presence"
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "historical_T01_bool_projection": true,
+          "later_context_review": "pending T02"
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 24,
+      "id": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "reason": "first false verdict is startScanKey with GIN_MAYBE and tid=null; lost IDs have no candidate-phase callback"
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "statement_refuted": "per-TID GIN callback attribution, not SQL loss",
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "refuted_in"
+      }
+    },
+    {
+      "commit_seq": 10,
+      "id": "assessment:pgkg-t02:candidate-maps-are-exact-in-this-scope:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 26,
+      "id": "assessment:pgkg-t02:extracted:callback-context:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "extractor": "callback-context-contrast-v1",
+          "semantic_seed": "external human review",
+          "t01_counterfactual": "insufficient_evidence"
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "functions": [
+            "gin_trgm_triconsistent"
+          ],
+          "observed_contexts": [
+            "startScanKey",
+            "keyGetItem exact candidate"
+          ],
+          "open_world": false
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 11,
+      "id": "assessment:pgkg-t02:lost-row-never-reaches-candidate-consistent:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 12,
+      "id": "assessment:pgkg-t02:required-additional-partition-is-observable:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 13,
+      "id": "assessment:pgkg-t02:scan-organization-is-not-document-check:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 21,
+      "id": "assessment:pgkg-t02:t01-bool-traces-cannot-support-new-ternary-extraction:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 22,
+      "id": "assessment:pgkg-t02:t01-per-tid-gin-claims-require-retraction:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 23,
+      "id": "assessment:pgkg-t02:t02-contrast-extracts-unregistered-obligation:k2",
+      "kind": "Assessment",
+      "payload": {
+        "model": {
+          "frozen_oracle_result": {
+            "oracle_passed": true,
+            "status": "supported_in"
+          },
+          "prediction_modified_after_observation": false
+        },
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "exact_build": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+          "universal_runtime_proof": false,
+          "workloads": [
+            "nondet-equality",
+            "nondet-like",
+            "sigma-like",
+            "sigma-regex",
+            "turkish-ilike"
+          ]
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "build:pgkg-t02:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "kind": "BuildArtifact",
+      "payload": {
+        "configure": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+        "exact_t01_binary_reproduction": true,
+        "observer_sha256": "58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77",
+        "offsets_sha256": "ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d",
+        "pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+        "postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+        "schema": "pgkg-t02-build-v1",
+        "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+        "source_tree": "fda5de69a9ee760a2313489de4d15f39859de567"
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "claim:pgkg-t01:interpretation:gin-per-tid-rejections:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "imported_for_revision": true,
+        "prediction": false,
+        "projection_defect": "T01 observer converted every nonzero check byte to true and did not record caller or TID",
+        "statement": "T01 assigned the first GIN false verdict to the lost document as a per-TID rejection for sigma LIKE, sigma regex, Turkish ILIKE, nondeterministic equality and nondeterministic LIKE."
+      }
+    },
+    {
+      "commit_seq": 25,
+      "id": "claim:pgkg-t02:extracted:callback-context:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "prediction": false,
+        "registered_by": "frozen callback-context-contrast-v1 after external human semantic seed",
+        "statement": "Interpretation of gin_trgm_triconsistent entryRes and its verdict requires caller/source context. GIN_MAYBE=2 is not document presence; scan_organization has no document identity and must not be reported as a per-TID rejection."
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "No candidate_exact_or_page event contains 2 or a lossy/invalid TID; this is not generalized to lossy or pending-list scans.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "In these fresh non-lossy main-index scans, candidate_exact_or_page events have only raw 0/1 check values and a valid exact ctid.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "No candidate event TID maps to the lost_id, while at least one returned row has a candidate event and SQL seq/GIN results match the frozen workload oracle.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "The lost row in each fixed workload has no candidate-phase gin_trgm_triconsistent event; the T01 per-TID rejection interpretation is refuted even though the SQL loss remains reproduced.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "Partition invariants hold for every workload and candidate partition fingerprint equals the finalized scan-organization fingerprint.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "startScanKey finalizes a required/additional partition whose sizes sum to nentries and whose entries resolve to the original scanEntry query keys; candidate calls observe the same partition.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "Every workload has a leading scan_organization event with raw 2 and no TID; source location resolves to ginget.c:startScanKey.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "For each fixed multi-key workload, the first gin_trgm_triconsistent call comes from startScanKey, has tid=null and contains at least one raw GIN_MAYBE=2. T01's true values are therefore insufficient to identify document presence.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "No candidate is emitted from T01 and the reason names missing raw ternary values and caller context.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "The frozen context extractor, when applied to T01 bool-only traces without caller/source fields, returns insufficient_evidence for the ternary callback-context obligation.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "Caller/TID evidence identifies those first calls as scan organization; corrected KnowledgeVersion supersedes rather than deletes the old interpretation.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "The T01 statements assigning the first GIN false verdict to the lost document are refuted_in as per-TID trajectory claims for sigma LIKE, sigma regex, Turkish ILIKE, nondeterministic equality and nondeterministic LIKE.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 6,
+      "id": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "known_outcome_disclosure": "targeted_review_repair_and_guided_closed_world_extraction",
+        "oracle": "Candidate provenance names observed startScanKey/keyGetItem contrasts; candidate id is absent before extraction and present afterward; extraction is labeled guided, not open-world.",
+        "prediction": true,
+        "preregistered": true,
+        "prior_material_disclosed": [
+          "T01 bool-only traces",
+          "source inspection",
+          "external GIN_MAYBE review"
+        ],
+        "quantifier": "exact-build-and-workload-scope",
+        "statement": "The same frozen extractor applied to T02 emits an ObligationCandidate stating that gin_trgm_triconsistent entryRes interpretation requires caller/source context and that GIN_MAYBE is not document presence; this candidate was absent from the pre-extraction graph.",
+        "t02_runtime_observations_at_registration": 0
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:07611e4bdc9dc5772e9ad6df5aeda2bb3158d739187d3b16387206d56ed84676:failed-attempts/collect-v3-uint64-api/run.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v3-uint64-api/run.json",
+        "sha256": "07611e4bdc9dc5772e9ad6df5aeda2bb3158d739187d3b16387206d56ed84676",
+        "size": 4565
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:0bb127ba9316a362654d5f505351e9ebf8385d4034dc4b6654cd132fe0b2da0a:archive/relocation-index.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "archive/relocation-index.json",
+        "sha256": "0bb127ba9316a362654d5f505351e9ebf8385d4034dc4b6654cd132fe0b2da0a",
+        "size": 2255
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:0e7a7906e3d3722643554c997a72be4c1c69aee20f0934b88344d7c8683c9db1:failed-attempts/collect-v4-fmgr-backtrace/setup.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/setup.log",
+        "sha256": "0e7a7906e3d3722643554c997a72be4c1c69aee20f0934b88344d7c8683c9db1",
+        "size": 1272
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:1002ae7058b969e05c8d37b4f94c003c01d06c5fe5688352de62965b22aca890:analysis/workload-analysis.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "analysis/workload-analysis.json",
+        "sha256": "1002ae7058b969e05c8d37b4f94c003c01d06c5fe5688352de62965b22aca890",
+        "size": 13209
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:11088a06e542fe2e31d4277dc247bc91ab3029208a300f5def10626fe5a8a59d:runs/base-gin-context/postmaster.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/postmaster.log",
+        "sha256": "11088a06e542fe2e31d4277dc247bc91ab3029208a300f5def10626fe5a8a59d",
+        "size": 1246
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:11e1a2886ad158e0488eddd8729cc1287847be90d9f887399d0b14c08738b582:failed-attempts/frida_agent_t02-v4.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/frida_agent_t02-v4.js",
+        "sha256": "11e1a2886ad158e0488eddd8729cc1287847be90d9f887399d0b14c08738b582",
+        "size": 9100
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:11e9e028e3f43381c5cd03ef9be4ec9d3e760adca00df88415ad0c1cb201afee:build/offsets.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/offsets.c",
+        "sha256": "11e9e028e3f43381c5cd03ef9be4ec9d3e760adca00df88415ad0c1cb201afee",
+        "size": 1367
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:1a0aaffacda9d0b25800047fd20f91fa374a2d2a2505a0be0f5446261c8c13e5:harness/extract_obligation.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/extract_obligation.py",
+        "sha256": "1a0aaffacda9d0b25800047fd20f91fa374a2d2a2505a0be0f5446261c8c13e5",
+        "size": 4681
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:1a31c67ad8fcccce40312f65fde5e59e5c0f3431c6031ec2201f364fa7718762:extraction/t02-context.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "extraction/t02-context.json",
+        "sha256": "1a31c67ad8fcccce40312f65fde5e59e5c0f3431c6031ec2201f364fa7718762",
+        "size": 2311
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:2528193597fde6fd3509a23dc9ee0c674f6e46bfb702154b1b9005102dc687d5:harness/collect.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/collect.py",
+        "sha256": "2528193597fde6fd3509a23dc9ee0c674f6e46bfb702154b1b9005102dc687d5",
+        "size": 14240
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61:archive/2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61/failed-attempts/manifest.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "archive/2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61/failed-attempts/manifest.json",
+        "sha256": "2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61",
+        "size": 1837
+      }
+    },
+    {
+      "commit_seq": 14,
+      "id": "evidence:pgkg-t02:2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61:failed-attempts/manifest.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/manifest.json",
+        "sha256": "2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61",
+        "size": 1837
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72:archive/2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72/failed-attempts/manifest.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "archive/2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72/failed-attempts/manifest.json",
+        "sha256": "2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72",
+        "size": 1637
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72:failed-attempts/manifest.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/manifest.json",
+        "sha256": "2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72",
+        "size": 1637
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:32cdeff3b9e6529ff5cc6e9cd076bed3bb3fb5fd2cceb110d1e0653cd53e2d09:t01-traces/frida_agent_t01.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "t01-traces/frida_agent_t01.js",
+        "sha256": "32cdeff3b9e6529ff5cc6e9cd076bed3bb3fb5fd2cceb110d1e0653cd53e2d09",
+        "size": 8494
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:362dcea8e46b75fe0f1e9877cc87820e798d4e98bc1f3e9508b6851caa5c72a4:failed-attempts/collect-v4-fmgr-backtrace/postmaster.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/postmaster.log",
+        "sha256": "362dcea8e46b75fe0f1e9877cc87820e798d4e98bc1f3e9508b6851caa5c72a4",
+        "size": 1181
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:3703ca59c8d3f174318f955bfc8a93e7644ae325dd9aa7ef096dcb0fd5ef89b5:failed-attempts/collect-v5-ginlogic-shim/postmaster.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/postmaster.log",
+        "sha256": "3703ca59c8d3f174318f955bfc8a93e7644ae325dd9aa7ef096dcb0fd5ef89b5",
+        "size": 1246
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:37423d1e1e16d1db8f5658693ff11d87f2b87fcb6b0090361c4dca40df406d8f:runs/base-gin-context/trace.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/trace.jsonl",
+        "sha256": "37423d1e1e16d1db8f5658693ff11d87f2b87fcb6b0090361c4dca40df406d8f",
+        "size": 49054
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:39b5db41f5a7b93661028bc7776502b28a55dce8c4f88392ba49545ed4051541:runs/base-gin-context/setup.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/setup.log",
+        "sha256": "39b5db41f5a7b93661028bc7776502b28a55dce8c4f88392ba49545ed4051541",
+        "size": 1192
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:40ede1c0439a4624b8e3a927cabe365a69bf11c8eaa75f387a74c4d02db56316:t01-traces/additional-cases.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "t01-traces/additional-cases.jsonl",
+        "sha256": "40ede1c0439a4624b8e3a927cabe365a69bf11c8eaa75f387a74c4d02db56316",
+        "size": 102888
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:417e78450523e4b6850d4cc5e4ea72e2ad3e27771fd57209708734211aede96b:failed-attempts/collect-v5-ginlogic-shim/run.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/run.json",
+        "sha256": "417e78450523e4b6850d4cc5e4ea72e2ad3e27771fd57209708734211aede96b",
+        "size": 638
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "protocol/protocol.json",
+        "sha256": "41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e",
+        "size": 7164
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:43b11afa7288c74d247dc55aec03b18fb49c881daab4742208b7cfb78efde4be:failed-attempts/collect-v2-stale-socket/postmaster.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v2-stale-socket/postmaster.log",
+        "sha256": "43b11afa7288c74d247dc55aec03b18fb49c881daab4742208b7cfb78efde4be",
+        "size": 437
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:456cf70e9a65fbe79ebe32be02b8ab6198af501482a0729fdd035b228af3e925:failed-attempts/frida_agent_t02-v3.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/frida_agent_t02-v3.js",
+        "sha256": "456cf70e9a65fbe79ebe32be02b8ab6198af501482a0729fdd035b228af3e925",
+        "size": 8688
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:4bd80826830902325d3f41c3c53f322fd4cc5baea9f359d33661df9ff5e1e96d:failed-attempts/collect-v4-fmgr-backtrace/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/build.json",
+        "sha256": "4bd80826830902325d3f41c3c53f322fd4cc5baea9f359d33661df9ff5e1e96d",
+        "size": 420
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:4e0bd676ad9464a16d5170b28ba51d6963085e9960ad6e41526beb074bbcdaf6:failed-attempts/collect-v1/postmaster.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v1/postmaster.log",
+        "sha256": "4e0bd676ad9464a16d5170b28ba51d6963085e9960ad6e41526beb074bbcdaf6",
+        "size": 1181
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:archive/58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77/harness/frida_agent_t02.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "archive/58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77/harness/frida_agent_t02.js",
+        "sha256": "58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77",
+        "size": 7771
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:harness/frida_agent_t02.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/frida_agent_t02.js",
+        "sha256": "58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77",
+        "size": 7771
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:59759d17785f225b4162678943ad52cf55770198b7cf70f96b1e65f10696ea83:protocol/preregister.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "protocol/preregister.py",
+        "sha256": "59759d17785f225b4162678943ad52cf55770198b7cf70f96b1e65f10696ea83",
+        "size": 11263
+      }
+    },
+    {
+      "commit_seq": 14,
+      "id": "evidence:pgkg-t02:61b005fa0ffbfc0c45323a8a35a464cef785bfb88f3b88adacb8e16716983f1a:harness/finalize.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/finalize.py",
+        "sha256": "61b005fa0ffbfc0c45323a8a35a464cef785bfb88f3b88adacb8e16716983f1a",
+        "size": 10235
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:63cbe81f4e9ef17ed8c1f772359b6b14930bd56992634a3636fe0f991de19a2b:t01-report-v1.md",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "t01-report-v1.md",
+        "sha256": "63cbe81f4e9ef17ed8c1f772359b6b14930bd56992634a3636fe0f991de19a2b",
+        "size": 24355
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:6713e43a9d9b3f58da2c3407b1f1d3ec350562879727d3ba66b4e3ede7cc3c7d:failed-attempts/repair-v1-relocation-count/repair-evidence.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/repair-v1-relocation-count/repair-evidence.log",
+        "sha256": "6713e43a9d9b3f58da2c3407b1f1d3ec350562879727d3ba66b4e3ede7cc3c7d",
+        "size": 438
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:68b2f6c577f87000a91ceaeb74fbe5ae9dc915a22afbf8b9a4c606b352035c3d:failed-attempts/finalize-v1-missing-directory/error.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/finalize-v1-missing-directory/error.txt",
+        "sha256": "68b2f6c577f87000a91ceaeb74fbe5ae9dc915a22afbf8b9a4c606b352035c3d",
+        "size": 139
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:6eb7b0d0ce7a78f034f2501975a6ecd40541d48a772b14d942927278997b043a:runs/base-gin-context/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/build.json",
+        "sha256": "6eb7b0d0ce7a78f034f2501975a6ecd40541d48a772b14d942927278997b043a",
+        "size": 420
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb:source/contrib/pg_trgm/trgm_gin.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "source/contrib/pg_trgm/trgm_gin.c",
+        "sha256": "7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb",
+        "size": 9010
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:7114508b9aa4ef907e5da601b9169db7c4d4d79850ddd4a3ba88154e459fe2d1:failed-attempts/collect-v1/run.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v1/run.json",
+        "sha256": "7114508b9aa4ef907e5da601b9169db7c4d4d79850ddd4a3ba88154e459fe2d1",
+        "size": 4889
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:75743cc7ac838a2f4dfc1a2b021006faa76c1d9b1bb13dcd4b8d5021f3e8e1a5:failed-attempts/collect-v5-ginlogic-shim/setup.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/setup.log",
+        "sha256": "75743cc7ac838a2f4dfc1a2b021006faa76c1d9b1bb13dcd4b8d5021f3e8e1a5",
+        "size": 1192
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18:build/pg_trgm.so.bin",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/pg_trgm.so.bin",
+        "sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+        "size": 401568
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:7b8808f77f3561e6f997ebf3b12dfd7096ade12b6f28c510eee35f758f06f39a:failed-attempts/collect-v1/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v1/build.json",
+        "sha256": "7b8808f77f3561e6f997ebf3b12dfd7096ade12b6f28c510eee35f758f06f39a",
+        "size": 420
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:7da31bd45c2bb6ceb25bca02c9a2bc89ef67ea29c4f316094bad56f09037d631:harness/analysis.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/analysis.py",
+        "sha256": "7da31bd45c2bb6ceb25bca02c9a2bc89ef67ea29c4f316094bad56f09037d631",
+        "size": 10093
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:80dedaa3e6cacbd77bbb71e6c487516cb9f14329ff25f544cfb976a5965940ed:failed-attempts/collect-v5-ginlogic-shim/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/build.json",
+        "sha256": "80dedaa3e6cacbd77bbb71e6c487516cb9f14329ff25f544cfb976a5965940ed",
+        "size": 420
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:81aa43134b5ba4ad48ed65a0569a02300ff60d8c25760bf38e83e0ffa72fd554:build/frida-install.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/frida-install.log",
+        "sha256": "81aa43134b5ba4ad48ed65a0569a02300ff60d8c25760bf38e83e0ffa72fd554",
+        "size": 942
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:8a25dfe3caf7343c5eedee0c4faa979af837ad77663acadab76cd2d9543248b7:build/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/build.json",
+        "sha256": "8a25dfe3caf7343c5eedee0c4faa979af837ad77663acadab76cd2d9543248b7",
+        "size": 714
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043:failed-attempts/collect-v4-fmgr-backtrace/results.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/results.json",
+        "sha256": "8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043",
+        "size": 2152
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043:failed-attempts/collect-v5-ginlogic-shim/results.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/results.json",
+        "sha256": "8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043",
+        "size": 2152
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043:runs/base-gin-context/results.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/results.json",
+        "sha256": "8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043",
+        "size": 2152
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:8bddeabea6503bb587f13c48394b3fc856f420f8e51e56f28c2d4f48981de35b:failed-attempts/collect-v3-uint64-api/trace.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v3-uint64-api/trace.jsonl",
+        "sha256": "8bddeabea6503bb587f13c48394b3fc856f420f8e51e56f28c2d4f48981de35b",
+        "size": 19655
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:91bee2aa2e3e5e49e008538610d34ad695ce4b60734a0a491f4f4c37563c9671:failed-attempts/collect-v1/trace.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v1/trace.jsonl",
+        "sha256": "91bee2aa2e3e5e49e008538610d34ad695ce4b60734a0a491f4f4c37563c9671",
+        "size": 15269
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4:archive/93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4/harness/finalize.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "archive/93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4/harness/finalize.py",
+        "sha256": "93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4",
+        "size": 9738
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4:harness/finalize.py",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/finalize.py",
+        "sha256": "93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4",
+        "size": 9738
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:947b536cf9e29d1ba987666087854e065d9638ce91e456a951426d05c43fc71c:extraction/t01-sigma.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "extraction/t01-sigma.json",
+        "sha256": "947b536cf9e29d1ba987666087854e065d9638ce91e456a951426d05c43fc71c",
+        "size": 525
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:95f4d90ead4b2f3f18070513487d60f8f1c24dd03df8a6b72039897f4c0266b5:build/configure.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/configure.log",
+        "sha256": "95f4d90ead4b2f3f18070513487d60f8f1c24dd03df8a6b72039897f4c0266b5",
+        "size": 14992
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:98b8b116296d386e2e167d77a25accfbaf79c7b70d5b587b918f95364b224436:failed-attempts/build-flex-b5-make.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/build-flex-b5-make.log",
+        "sha256": "98b8b116296d386e2e167d77a25accfbaf79c7b70d5b587b918f95364b224436",
+        "size": 320609
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:9b29d2b7edff42592e148d0892d8ecf2d0c92543d63d42744958ad24fc6aff9e:failed-attempts/collect-v5-ginlogic-shim/trace.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/trace.jsonl",
+        "sha256": "9b29d2b7edff42592e148d0892d8ecf2d0c92543d63d42744958ad24fc6aff9e",
+        "size": 49315
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:9def9950ad6d20630a18c44df3b76f40fea7b1f3ccd9e5cecbef2ec3b05d5dc8:failed-attempts/collect-v3-uint64-api/postmaster.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v3-uint64-api/postmaster.log",
+        "sha256": "9def9950ad6d20630a18c44df3b76f40fea7b1f3ccd9e5cecbef2ec3b05d5dc8",
+        "size": 1056
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:a0f146737d4b96a3e329c6d540b346662ea79544e03aa8fbce9e8d7f454b1bc0:extraction/t01-additional.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "extraction/t01-additional.json",
+        "sha256": "a0f146737d4b96a3e329c6d540b346662ea79544e03aa8fbce9e8d7f454b1bc0",
+        "size": 424
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:a1cd5ca39ca5189d0895ecde679fd977bba202ea1c92b1435c85e75b6ed33657:runs/base-gin-context/run.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/run.json",
+        "sha256": "a1cd5ca39ca5189d0895ecde679fd977bba202ea1c92b1435c85e75b6ed33657",
+        "size": 1353
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:a4390f75efbb8be261234b490d4ab82b776d3d69a042d3c531b33e4d0ecf88f2:failed-attempts/collect-v3-uint64-api/setup.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v3-uint64-api/setup.log",
+        "sha256": "a4390f75efbb8be261234b490d4ab82b776d3d69a042d3c531b33e4d0ecf88f2",
+        "size": 1192
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:a5c20d7bf50073500f6d7db2632b26baf56a9d8649e009afcb681b5932cf40fb:failed-attempts/collect-v4-fmgr-backtrace/run.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/run.json",
+        "sha256": "a5c20d7bf50073500f6d7db2632b26baf56a9d8649e009afcb681b5932cf40fb",
+        "size": 636
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:a79acb3daed1f56081a0ec30c0b772325b59f5a02a6229d1cf442dc5bc88b8f1:t01-traces/base-sigma.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "t01-traces/base-sigma.jsonl",
+        "sha256": "a79acb3daed1f56081a0ec30c0b772325b59f5a02a6229d1cf442dc5bc88b8f1",
+        "size": 43958
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:aabd557b1be848c9961a514cc77982ace2a67e7c48da8d5e095dade0b2782b32:failed-attempts/collect-v2-stale-socket/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v2-stale-socket/build.json",
+        "sha256": "aabd557b1be848c9961a514cc77982ace2a67e7c48da8d5e095dade0b2782b32",
+        "size": 420
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:aabd557b1be848c9961a514cc77982ace2a67e7c48da8d5e095dade0b2782b32:failed-attempts/collect-v3-uint64-api/build.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v3-uint64-api/build.json",
+        "sha256": "aabd557b1be848c9961a514cc77982ace2a67e7c48da8d5e095dade0b2782b32",
+        "size": 420
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d:build/offsets.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/offsets.json",
+        "sha256": "ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d",
+        "size": 757
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:ae80f66d773a7f8d68fe55bc3ae9eb4a873d10129b084e4c0ea015e6d4044872:failed-attempts/collect-v2-stale-socket/setup.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v2-stale-socket/setup.log",
+        "sha256": "ae80f66d773a7f8d68fe55bc3ae9eb4a873d10129b084e4c0ea015e6d4044872",
+        "size": 1106
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:b03112cb7f3962caf966b35b02fc99c7378a2e5acb42149d460a4198ef78cf50:failed-attempts/verify-v1-evidence-path-reuse/verify.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/verify-v1-evidence-path-reuse/verify.log",
+        "sha256": "b03112cb7f3962caf966b35b02fc99c7378a2e5acb42149d460a4198ef78cf50",
+        "size": 1858
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:b351a6c681ecdf4c886896803fa9378b46cd025912e763e60d2c596ddca2cf10:build/pg_trgm-install.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/pg_trgm-install.log",
+        "sha256": "b351a6c681ecdf4c886896803fa9378b46cd025912e763e60d2c596ddca2cf10",
+        "size": 4299
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:b43e51d4df4d2e44808de167f03b86af076e01fba7e00486647ffba6302768f1:source/src/backend/access/gin/ginget.c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "source/src/backend/access/gin/ginget.c",
+        "sha256": "b43e51d4df4d2e44808de167f03b86af076e01fba7e00486647ffba6302768f1",
+        "size": 55588
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:b4eef180cf596fa8f762ce5837c163683f974b3123167304cc74424d6a126212:failed-attempts/frida_agent_t02-v5.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/frida_agent_t02-v5.js",
+        "sha256": "b4eef180cf596fa8f762ce5837c163683f974b3123167304cc74424d6a126212",
+        "size": 9911
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:b4eef180cf596fa8f762ce5837c163683f974b3123167304cc74424d6a126212:harness/frida_agent_t02.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "harness/frida_agent_t02.js",
+        "sha256": "b4eef180cf596fa8f762ce5837c163683f974b3123167304cc74424d6a126212",
+        "size": 9911
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:b9762491db6ab7796ac85967e84553e5b0f342e6ad83fbce634ad16e1f5221cf:failed-attempts/repair-v1-relocation-count/error.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/repair-v1-relocation-count/error.txt",
+        "sha256": "b9762491db6ab7796ac85967e84553e5b0f342e6ad83fbce634ad16e1f5221cf",
+        "size": 181
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:bbf366a5551cc4ac58b07875b028ed461eba318ac8cc2afac51a87403d06f820:failed-attempts/preregister-v1/error.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/preregister-v1/error.txt",
+        "sha256": "bbf366a5551cc4ac58b07875b028ed461eba318ac8cc2afac51a87403d06f820",
+        "size": 180
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:bd185ed0b927cb1da9cca39bd981143f34fd6555d7730a78cee63f08c83bf489:runs/base-gin-context/trace.enriched.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/trace.enriched.jsonl",
+        "sha256": "bd185ed0b927cb1da9cca39bd981143f34fd6555d7730a78cee63f08c83bf489",
+        "size": 50439
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:bf1022855613d481b165c21e60f2fc7a320ab1d11d9db459217bfadc128479ee:failed-attempts/manifest.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/manifest.json",
+        "sha256": "bf1022855613d481b165c21e60f2fc7a320ab1d11d9db459217bfadc128479ee",
+        "size": 2525
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:c800aff855d1c2254d97b252c84e26e45c1d29b666d9d14f694032db5ebe18c8:t01-traces/turkish-db.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "t01-traces/turkish-db.jsonl",
+        "sha256": "c800aff855d1c2254d97b252c84e26e45c1d29b666d9d14f694032db5ebe18c8",
+        "size": 38684
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c:failed-attempts/collect-v1/psql.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v1/psql.log",
+        "sha256": "d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c",
+        "size": 1957
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c:failed-attempts/collect-v3-uint64-api/psql.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v3-uint64-api/psql.log",
+        "sha256": "d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c",
+        "size": 1957
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c:failed-attempts/collect-v4-fmgr-backtrace/psql.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/psql.log",
+        "sha256": "d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c",
+        "size": 1957
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c:failed-attempts/collect-v5-ginlogic-shim/psql.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v5-ginlogic-shim/psql.log",
+        "sha256": "d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c",
+        "size": 1957
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c:runs/base-gin-context/psql.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "runs/base-gin-context/psql.log",
+        "sha256": "d5fd7e804d7eddabcbe1796503b14b89fd853b216084d8e0705a6250ff88644c",
+        "size": 1957
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:dc4a01044f2c6fce2757d4e15c94bf8f7535db4e1dc9cb129f03a4d973edb9f6:failed-attempts/collect-v4-fmgr-backtrace/trace.jsonl",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v4-fmgr-backtrace/trace.jsonl",
+        "sha256": "dc4a01044f2c6fce2757d4e15c94bf8f7535db4e1dc9cb129f03a4d973edb9f6",
+        "size": 49195
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:de868782a656bd5aa3ad51c86e6ce1ba0636acc0ceedcd508826704fdcccc4ff:analysis/evaluation.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "analysis/evaluation.json",
+        "sha256": "de868782a656bd5aa3ad51c86e6ce1ba0636acc0ceedcd508826704fdcccc4ff",
+        "size": 15756
+      }
+    },
+    {
+      "commit_seq": 14,
+      "id": "evidence:pgkg-t02:df6fcef5dcdbdeddb25ec1e2e40e2314c83774da6711de02ff1c0b8e6f54194a:failed-attempts/finalize-v2-sqlite-io/error.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/finalize-v2-sqlite-io/error.txt",
+        "sha256": "df6fcef5dcdbdeddb25ec1e2e40e2314c83774da6711de02ff1c0b8e6f54194a",
+        "size": 227
+      }
+    },
+    {
+      "commit_seq": 14,
+      "id": "evidence:pgkg-t02:e5e3f418527a477d2a54100f6a901f619c551f8d621f6958f4aa7bae1928f009:failed-attempts/finalize-v2-sqlite-io/partial.db",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/finalize-v2-sqlite-io/partial.db",
+        "sha256": "e5e3f418527a477d2a54100f6a901f619c551f8d621f6958f4aa7bae1928f009",
+        "size": 167936
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "evidence:pgkg-t02:e7755ad273404baa22b760a5d4f298eaf5b7be29acc8a81ccef147a56f048100:failed-attempts/verify-v1-evidence-path-reuse/error.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/verify-v1-evidence-path-reuse/error.txt",
+        "sha256": "e7755ad273404baa22b760a5d4f298eaf5b7be29acc8a81ccef147a56f048100",
+        "size": 220
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:e9adf842251a93f786b8488fa64236b545b680ea92f56038badfb19857fecfc0:build/install.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/install.log",
+        "sha256": "e9adf842251a93f786b8488fa64236b545b680ea92f56038badfb19857fecfc0",
+        "size": 93052
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:ea66f262f9e7a913cedf4f83f9e07f422681f8c88defcc3f5c9641f4e2b77a9b:source/src/include/access/gin_private.h",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "source/src/include/access/gin_private.h",
+        "sha256": "ea66f262f9e7a913cedf4f83f9e07f422681f8c88defcc3f5c9641f4e2b77a9b",
+        "size": 18356
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:ee8dd54bae98516a7ce62930404b955005f83b970a99d26776f374bf9cdc54e9:failed-attempts/collect-v1/setup.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v1/setup.log",
+        "sha256": "ee8dd54bae98516a7ce62930404b955005f83b970a99d26776f374bf9cdc54e9",
+        "size": 1272
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:pgkg-t02:fa2248b63aad4d7f615f32bcd6d6aba6a54375c88765e6f34ef7907849b2e04a:build/make.log",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "build/make.log",
+        "sha256": "fa2248b63aad4d7f615f32bcd6d6aba6a54375c88765e6f34ef7907849b2e04a",
+        "size": 596017
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:fc87a6331c2e251c6b6be35ae2a39e8a49a93ccdd1df9a7eac09668b4895e933:failed-attempts/frida_agent_t02-v2.js",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/frida_agent_t02-v2.js",
+        "sha256": "fc87a6331c2e251c6b6be35ae2a39e8a49a93ccdd1df9a7eac09668b4895e933",
+        "size": 8683
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:fe4916847482fd4665c67499c612810690d493549726707c48fb9a3879a8500b:failed-attempts/collect-v2-stale-socket/run.json",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/collect-v2-stale-socket/run.json",
+        "sha256": "fe4916847482fd4665c67499c612810690d493549726707c48fb9a3879a8500b",
+        "size": 865
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "evidence:pgkg-t02:ff364452142fb747d1f202b39c81a0ca13bcd19a9927de846e71771f89df1615:failed-attempts/analysis-v1-packed-byte-order/error.txt",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-T02",
+        "path": "failed-attempts/analysis-v1-packed-byte-order/error.txt",
+        "sha256": "ff364452142fb747d1f202b39c81a0ca13bcd19a9927de846e71771f89df1615",
+        "size": 388
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "knowledge:pgkg-t02:k1",
+      "kind": "KnowledgeVersion",
+      "payload": {
+        "reason": "Imported T01 GIN interpretation is retained as revisable history, not silently deleted."
+      }
+    },
+    {
+      "commit_seq": 27,
+      "id": "knowledge:pgkg-t02:k2",
+      "kind": "KnowledgeVersion",
+      "payload": {
+        "reason": "T02 refutes T01 per-TID GIN attribution with raw ternary/caller/TID evidence; SQL losses remain; guided extraction adds callback-context obligation."
+      }
+    },
+    {
+      "commit_seq": 25,
+      "id": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+      "kind": "ObligationCandidate",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "extraction": "callback-context-contrast-v1",
+        "function": "gin_trgm_triconsistent",
+        "id": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+        "kind": "ObligationCandidate",
+        "provenance": {
+          "candidate": {
+            "call_id": 9,
+            "caller": {
+              "address": "0x558d5d0d0c8d",
+              "function_name": "keyGetItem",
+              "module": "postgres",
+              "module_relative": "0x126c8d",
+              "resolved_function": "keyGetItem",
+              "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+              "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+            },
+            "check_codes": [
+              1,
+              1
+            ],
+            "tag": "sigma-like-gin",
+            "tid": {
+              "block": 0,
+              "ctid": "(0,1)",
+              "exact": true,
+              "lossy_page": false,
+              "offset": 1
+            }
+          },
+          "scan_organization": {
+            "call_id": 5,
+            "caller": {
+              "address": "0x558d5d0cf782",
+              "function_name": "startScanKey",
+              "module": "postgres",
+              "module_relative": "0x125782",
+              "resolved_function": "startScanKey",
+              "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+              "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+            },
+            "check_codes": [
+              2,
+              0
+            ],
+            "tag": "sigma-like-gin"
+          }
+        },
+        "semantic_seed": "external human review",
+        "statement": "Interpretation of gin_trgm_triconsistent entryRes and its verdict requires caller/source context. GIN_MAYBE=2 is not document presence; scan_organization has no document identity and must not be reported as a per-TID rejection."
+      }
+    },
+    {
+      "commit_seq": 7,
+      "id": "observation:pgkg-t02:base-gin-context",
+      "kind": "Observation",
+      "payload": {
+        "limitations": [
+          "Fresh non-lossy main-index scans only",
+          "No pending-list or whole-system generalization"
+        ],
+        "projection": "raw GinTernaryValue, directTriConsistentFn callsite, phase, ctid and required/additional entries",
+        "results": {
+          "nondet-equality": {
+            "ctid_to_id": {
+              "(0,1)": 15,
+              "(0,2)": 16,
+              "(0,3)": 17
+            },
+            "gin": [
+              16,
+              17
+            ],
+            "lost_id": 15,
+            "plan": "Bitmap Heap Scan on t02_ci\n  Recheck Cond: (s = 'file'::text)\n  ->  Bitmap Index Scan on t02_ci_gin\n        Index Cond: (s = 'file'::text)",
+            "plan_uses_required_index": true,
+            "predicate": "s = 'file'",
+            "seq": [
+              15,
+              16,
+              17
+            ]
+          },
+          "nondet-like": {
+            "ctid_to_id": {
+              "(0,1)": 15,
+              "(0,2)": 16,
+              "(0,3)": 17
+            },
+            "gin": [
+              16,
+              17
+            ],
+            "lost_id": 15,
+            "plan": "Bitmap Heap Scan on t02_ci\n  Recheck Cond: (s ~~ '%file%'::text)\n  ->  Bitmap Index Scan on t02_ci_gin\n        Index Cond: (s ~~ '%file%'::text)",
+            "plan_uses_required_index": true,
+            "predicate": "s LIKE '%file%'",
+            "seq": [
+              15,
+              16,
+              17
+            ]
+          },
+          "sigma-like": {
+            "ctid_to_id": {
+              "(0,1)": 0,
+              "(0,2)": 1
+            },
+            "gin": [
+              0
+            ],
+            "lost_id": 1,
+            "plan": "Bitmap Heap Scan on t02_sigma\n  Recheck Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  ->  Bitmap Index Scan on t02_sigma_gin\n        Index Cond: (s ~~ '%ΟΔΟΣ%'::text)",
+            "plan_uses_required_index": true,
+            "predicate": "s LIKE '%ΟΔΟΣ%'",
+            "seq": [
+              0,
+              1
+            ]
+          },
+          "sigma-regex": {
+            "ctid_to_id": {
+              "(0,1)": 0,
+              "(0,2)": 1
+            },
+            "gin": [
+              1
+            ],
+            "lost_id": 0,
+            "plan": "Bitmap Heap Scan on t02_sigma\n  Recheck Cond: (s ~ 'ΟΔΟΣ'::text)\n  ->  Bitmap Index Scan on t02_sigma_gin\n        Index Cond: (s ~ 'ΟΔΟΣ'::text)",
+            "plan_uses_required_index": true,
+            "predicate": "s ~ 'ΟΔΟΣ'",
+            "seq": [
+              0,
+              1
+            ]
+          },
+          "turkish-ilike": {
+            "ctid_to_id": {
+              "(0,1)": 8,
+              "(0,2)": 9
+            },
+            "gin": [
+              9
+            ],
+            "lost_id": 8,
+            "plan": "Bitmap Heap Scan on t02_tr\n  Recheck Cond: (s ~~* '%istanbul%'::text)\n  ->  Bitmap Index Scan on t02_tr_gin\n        Index Cond: (s ~~* '%istanbul%'::text)",
+            "plan_uses_required_index": true,
+            "predicate": "s ILIKE '%istanbul%'",
+            "seq": [
+              8,
+              9
+            ]
+          }
+        },
+        "valid": true,
+        "workload_analysis": {
+          "nondet-equality": {
+            "candidate_ids": [
+              16,
+              17
+            ],
+            "candidate_maps_exact": true,
+            "derived_not_observed_lost_document_check": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "events": [
+              {
+                "call_id": 5,
+                "caller": {
+                  "address": "0x558d5d0cf782",
+                  "function_name": "startScanKey",
+                  "module": "postgres",
+                  "module_relative": "0x125782",
+                  "resolved_function": "startScanKey",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+                  "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+                },
+                "check_codes": [
+                  0,
+                  2,
+                  2,
+                  2,
+                  2
+                ],
+                "id": null,
+                "phase": "scan_organization",
+                "tid": null
+              },
+              {
+                "call_id": 9,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "id": 16,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,2)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 2
+                }
+              },
+              {
+                "call_id": 13,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "id": 17,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,3)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 3
+                }
+              }
+            ],
+            "first_callback_is_scan_organization": true,
+            "lost_id_absent_from_candidates": true,
+            "organization_valid": true,
+            "partition_fingerprint": {
+              "additional": [
+                "0x558d89e29208",
+                "0x558d89e29618",
+                "0x558d89e29a28",
+                "0x558d89e29e38"
+              ],
+              "required": [
+                "0x558d89e28df8"
+              ],
+              "scan": [
+                "0x558d89e28df8",
+                "0x558d89e29208",
+                "0x558d89e29618",
+                "0x558d89e29a28",
+                "0x558d89e29e38"
+              ]
+            },
+            "partitions_valid": true,
+            "query_keys": [
+              2105446,
+              2123369,
+              6711660,
+              6909029,
+              7103776
+            ],
+            "returned_ids_have_candidate_calls": true,
+            "sql_reproduced": true,
+            "stored_keys_for_lost_document": [
+              2886832,
+              4653023,
+              7103776,
+              8123829
+            ]
+          },
+          "nondet-like": {
+            "candidate_ids": [
+              16,
+              17
+            ],
+            "candidate_maps_exact": true,
+            "derived_not_observed_lost_document_check": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "call_id": 23,
+                "caller": {
+                  "address": "0x558d5d0cf782",
+                  "function_name": "startScanKey",
+                  "module": "postgres",
+                  "module_relative": "0x125782",
+                  "resolved_function": "startScanKey",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+                  "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+                },
+                "check_codes": [
+                  0,
+                  2
+                ],
+                "id": null,
+                "phase": "scan_organization",
+                "tid": null
+              },
+              {
+                "call_id": 27,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1
+                ],
+                "id": 16,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,2)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 2
+                }
+              },
+              {
+                "call_id": 31,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1
+                ],
+                "id": 17,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,3)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 3
+                }
+              }
+            ],
+            "first_callback_is_scan_organization": true,
+            "lost_id_absent_from_candidates": true,
+            "organization_valid": true,
+            "partition_fingerprint": {
+              "additional": [
+                "0x558d89e351b0"
+              ],
+              "required": [
+                "0x558d89e34da0"
+              ],
+              "scan": [
+                "0x558d89e34da0",
+                "0x558d89e351b0"
+              ]
+            },
+            "partitions_valid": true,
+            "query_keys": [
+              6711660,
+              6909029
+            ],
+            "returned_ids_have_candidate_calls": true,
+            "sql_reproduced": true,
+            "stored_keys_for_lost_document": [
+              2886832,
+              4653023,
+              7103776,
+              8123829
+            ]
+          },
+          "sigma-like": {
+            "candidate_ids": [
+              0
+            ],
+            "candidate_maps_exact": true,
+            "derived_not_observed_lost_document_check": [
+              1,
+              0
+            ],
+            "events": [
+              {
+                "call_id": 5,
+                "caller": {
+                  "address": "0x558d5d0cf782",
+                  "function_name": "startScanKey",
+                  "module": "postgres",
+                  "module_relative": "0x125782",
+                  "resolved_function": "startScanKey",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+                  "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+                },
+                "check_codes": [
+                  2,
+                  0
+                ],
+                "id": null,
+                "phase": "scan_organization",
+                "tid": null
+              },
+              {
+                "call_id": 9,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1
+                ],
+                "id": 0,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,1)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 1
+                }
+              }
+            ],
+            "first_callback_is_scan_organization": true,
+            "lost_id_absent_from_candidates": true,
+            "organization_valid": true,
+            "partition_fingerprint": {
+              "additional": [
+                "0x558d89e3d890"
+              ],
+              "required": [
+                "0x558d89e3dca0"
+              ],
+              "scan": [
+                "0x558d89e3d890",
+                "0x558d89e3dca0"
+              ]
+            },
+            "partitions_valid": true,
+            "query_keys": [
+              9549962,
+              1841888
+            ],
+            "returned_ids_have_candidate_calls": true,
+            "sql_reproduced": true,
+            "stored_keys_for_lost_document": [
+              1751577,
+              3466668,
+              9054951,
+              9228097,
+              9549962,
+              11412565
+            ]
+          },
+          "sigma-regex": {
+            "candidate_ids": [
+              1
+            ],
+            "candidate_maps_exact": true,
+            "derived_not_observed_lost_document_check": [
+              0,
+              1
+            ],
+            "events": [
+              {
+                "call_id": 19,
+                "caller": {
+                  "address": "0x558d5d0cf782",
+                  "function_name": "startScanKey",
+                  "module": "postgres",
+                  "module_relative": "0x125782",
+                  "resolved_function": "startScanKey",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+                  "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+                },
+                "check_codes": [
+                  0,
+                  2
+                ],
+                "id": null,
+                "phase": "scan_organization",
+                "tid": null
+              },
+              {
+                "call_id": 23,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1
+                ],
+                "id": 1,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,2)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 2
+                }
+              }
+            ],
+            "first_callback_is_scan_organization": true,
+            "lost_id_absent_from_candidates": true,
+            "organization_valid": true,
+            "partition_fingerprint": {
+              "additional": [
+                "0x558d89e37d38"
+              ],
+              "required": [
+                "0x558d89e37928"
+              ],
+              "scan": [
+                "0x558d89e37928",
+                "0x558d89e37d38"
+              ]
+            },
+            "partitions_valid": true,
+            "query_keys": [
+              9054951,
+              9549962
+            ],
+            "returned_ids_have_candidate_calls": true,
+            "sql_reproduced": true,
+            "stored_keys_for_lost_document": [
+              1751577,
+              1841888,
+              7421050,
+              9228097,
+              9549962
+            ]
+          },
+          "turkish-ilike": {
+            "candidate_ids": [
+              9
+            ],
+            "candidate_maps_exact": true,
+            "derived_not_observed_lost_document_check": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "events": [
+              {
+                "call_id": 33,
+                "caller": {
+                  "address": "0x558d5d0cf782",
+                  "function_name": "startScanKey",
+                  "module": "postgres",
+                  "module_relative": "0x125782",
+                  "resolved_function": "startScanKey",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+                  "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+                },
+                "check_codes": [
+                  2,
+                  2,
+                  0,
+                  2,
+                  2,
+                  2
+                ],
+                "id": null,
+                "phase": "scan_organization",
+                "tid": null
+              },
+              {
+                "call_id": 37,
+                "caller": {
+                  "address": "0x558d5d0d0c8d",
+                  "function_name": "keyGetItem",
+                  "module": "postgres",
+                  "module_relative": "0x126c8d",
+                  "resolved_function": "keyGetItem",
+                  "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                  "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                },
+                "check_codes": [
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "id": 9,
+                "phase": "candidate_exact_or_page",
+                "tid": {
+                  "block": 0,
+                  "ctid": "(0,2)",
+                  "exact": true,
+                  "lossy_page": false,
+                  "offset": 2
+                }
+              }
+            ],
+            "first_callback_is_scan_organization": true,
+            "lost_id_absent_from_candidates": true,
+            "organization_valid": true,
+            "partition_fingerprint": {
+              "additional": [
+                "0x558d89e3f910",
+                "0x558d89e3fd20",
+                "0x558d89e40540",
+                "0x558d89e40950",
+                "0x558d89e40d60"
+              ],
+              "required": [
+                "0x558d89e40130"
+              ],
+              "scan": [
+                "0x558d89e3f910",
+                "0x558d89e3fd20",
+                "0x558d89e40130",
+                "0x558d89e40540",
+                "0x558d89e40950",
+                "0x558d89e40d60"
+              ]
+            },
+            "partitions_valid": true,
+            "query_keys": [
+              6385250,
+              6452588,
+              6910836,
+              7234165,
+              7566433,
+              7627118
+            ],
+            "returned_ids_have_candidate_calls": true,
+            "sql_reproduced": true,
+            "stored_keys_for_lost_document": [
+              2105449,
+              2725558,
+              6385250,
+              6452588,
+              7234165,
+              7566433,
+              7627118,
+              7695392,
+              13751651,
+              14759715
+            ]
+          }
+        }
+      }
+    },
+    {
+      "commit_seq": 9,
+      "id": "observation:pgkg-t02:guided-extraction",
+      "kind": "Observation",
+      "payload": {
+        "projection": "extractor input/output contrast",
+        "t01_additional": {
+          "automatic_open_world_discovery": false,
+          "candidates": [],
+          "guided_by_external_review": true,
+          "insufficient": [
+            {
+              "function": "gin_trgm_triconsistent",
+              "reason": "missing lossless raw ternary values"
+            }
+          ],
+          "negative_controls": [],
+          "schema": "callback-context-contrast-v1",
+          "status": "insufficient_evidence",
+          "trace": "experiments/PGKG-T02/evidence/t01-traces/additional-cases.jsonl"
+        },
+        "t01_sigma": {
+          "automatic_open_world_discovery": false,
+          "candidates": [],
+          "guided_by_external_review": true,
+          "insufficient": [
+            {
+              "function": "gin_trgm_triconsistent",
+              "reason": "missing lossless raw ternary values"
+            },
+            {
+              "function": "trigramsMatchGraph",
+              "reason": "missing lossless raw ternary values"
+            }
+          ],
+          "negative_controls": [],
+          "schema": "callback-context-contrast-v1",
+          "status": "insufficient_evidence",
+          "trace": "experiments/PGKG-T02/evidence/t01-traces/base-sigma.jsonl"
+        },
+        "t02": {
+          "automatic_open_world_discovery": false,
+          "candidates": [
+            {
+              "automatic_open_world_discovery": false,
+              "extraction": "callback-context-contrast-v1",
+              "function": "gin_trgm_triconsistent",
+              "id": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+              "kind": "ObligationCandidate",
+              "provenance": {
+                "candidate": {
+                  "call_id": 9,
+                  "caller": {
+                    "address": "0x558d5d0d0c8d",
+                    "function_name": "keyGetItem",
+                    "module": "postgres",
+                    "module_relative": "0x126c8d",
+                    "resolved_function": "keyGetItem",
+                    "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+                    "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+                  },
+                  "check_codes": [
+                    1,
+                    1
+                  ],
+                  "tag": "sigma-like-gin",
+                  "tid": {
+                    "block": 0,
+                    "ctid": "(0,1)",
+                    "exact": true,
+                    "lossy_page": false,
+                    "offset": 1
+                  }
+                },
+                "scan_organization": {
+                  "call_id": 5,
+                  "caller": {
+                    "address": "0x558d5d0cf782",
+                    "function_name": "startScanKey",
+                    "module": "postgres",
+                    "module_relative": "0x125782",
+                    "resolved_function": "startScanKey",
+                    "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+                    "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+                  },
+                  "check_codes": [
+                    2,
+                    0
+                  ],
+                  "tag": "sigma-like-gin"
+                }
+              },
+              "semantic_seed": "external human review",
+              "statement": "Interpretation of gin_trgm_triconsistent entryRes and its verdict requires caller/source context. GIN_MAYBE=2 is not document presence; scan_organization has no document identity and must not be reported as a per-TID rejection."
+            }
+          ],
+          "guided_by_external_review": true,
+          "insufficient": [],
+          "negative_controls": [],
+          "schema": "callback-context-contrast-v1",
+          "status": "candidate_emitted",
+          "trace": "experiments/PGKG-T02/evidence/runs/base-gin-context/trace.enriched.jsonl"
+        }
+      }
+    },
+    {
+      "commit_seq": 28,
+      "id": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "kind": "PackagingRepair",
+      "payload": {
+        "archive_contract": "evidence/archive/<registered-sha256>/<original-path>",
+        "reason": "Failed/resumed finalization reused four Evidence paths; append-only graph objects were not edited.",
+        "relocations": [
+          {
+            "archive_path": "archive/2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61/failed-attempts/manifest.json",
+            "evidence_id": "evidence:pgkg-t02:2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61:failed-attempts/manifest.json",
+            "original_path": "failed-attempts/manifest.json",
+            "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+            "sha256": "2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61"
+          },
+          {
+            "archive_path": "archive/2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72/failed-attempts/manifest.json",
+            "evidence_id": "evidence:pgkg-t02:2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72:failed-attempts/manifest.json",
+            "original_path": "failed-attempts/manifest.json",
+            "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+            "sha256": "2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72"
+          },
+          {
+            "archive_path": "archive/58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77/harness/frida_agent_t02.js",
+            "evidence_id": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:harness/frida_agent_t02.js",
+            "original_path": "harness/frida_agent_t02.js",
+            "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+            "sha256": "58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77"
+          },
+          {
+            "archive_path": "archive/93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4/harness/finalize.py",
+            "evidence_id": "evidence:pgkg-t02:93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4:harness/finalize.py",
+            "original_path": "harness/finalize.py",
+            "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+            "sha256": "93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4"
+          }
+        ],
+        "semantic_assessments_changed": false
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+      "kind": "SourceRevision",
+      "payload": {
+        "commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+        "repository": "https://github.com/postgres/postgres.git",
+        "tree": "fda5de69a9ee760a2313489de4d15f39859de567"
+      }
+    },
+    {
+      "commit_seq": 8,
+      "id": "state-estimate:pgkg-t02:base-gin-context",
+      "kind": "StateEstimate",
+      "payload": {
+        "certificate": null,
+        "consistency": "local",
+        "coverage": {
+          "lossy_pages": false,
+          "pending_list": false,
+          "whole_system": false
+        },
+        "note": "an estimate derived from observations, not the system state itself",
+        "values": {
+          "all_frozen_oracles_passed": true,
+          "valid_workloads": 5
+        }
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "structure:pgkg-t02:gin-callback-contexts:v1",
+      "kind": "StructuralModel",
+      "payload": {
+        "contexts": [
+          "startScanKey: required/additional organization, no document identity",
+          "keyGetItem lossy precheck: page/TID context",
+          "keyGetItem final: candidate TID context",
+          "scanPendingInsert: separate pending-list context not exercised by fixed workload"
+        ],
+        "limits": [
+          "Static reachability is not activation",
+          "A callback name alone does not supply phase or TID"
+        ],
+        "status": "source-derived candidate contexts; runtime classification must be observed",
+        "ternary_domain": {
+          "0": "GIN_FALSE",
+          "1": "GIN_TRUE",
+          "2": "GIN_MAYBE"
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "commit_seq": 26,
+      "id": "relation:000a79b34a734b3d80b7ad33",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:extracted:callback-context:k2",
+      "target": "observation:pgkg-t02:guided-extraction"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:00bda36b50fa4b0f69cdd038",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:nondet-equality",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:0227c3fa89f04b78df5f241b",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:028bcb097a576c5fd9921c65",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:02bf1b71ead9ed8f5af919ec",
+      "kind": "uses",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4:archive/93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4/harness/finalize.py"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:095c177d770ca1bac06eacca",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:0a92faf48a57e0c461d57a76",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1",
+      "target": "claim:pgkg-t01:interpretation:gin-per-tid-rejections:v1"
+    },
+    {
+      "commit_seq": 25,
+      "id": "relation:114dd1d742cac1d73dd02854",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:extracted:callback-context:v1",
+      "target": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:140c9188e23a5871a6f92516",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:1726fac5f49c3501408529fa",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:1ac823851f8b8c345e8acf03",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-t02:gin-callback-contexts:v1",
+      "target": "evidence:pgkg-t02:b43e51d4df4d2e44808de167f03b86af076e01fba7e00486647ffba6302768f1:source/src/backend/access/gin/ginget.c"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:2029f560b8a5a5eb2cce1c5a",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t01:interpretation:gin-per-tid-rejections:v1",
+      "target": "evidence:pgkg-t02:63cbe81f4e9ef17ed8c1f772359b6b14930bd56992634a3636fe0f991de19a2b:t01-report-v1.md"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:202a2c999bee7602933466c1",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 13,
+      "id": "relation:208ea175888dba009090ecad",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:scan-organization-is-not-document-check:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:21b6ebbad27a62631f9b2171",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 21,
+      "id": "relation:23594721a895dba5b61bb2f9",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:t01-bool-traces-cannot-support-new-ternary-extraction:k2",
+      "target": "observation:pgkg-t02:guided-extraction"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:26f02dffdbce2739c991ad61",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:2995d8364d7372c716c8eab3",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:t02-contrast-extracts-unregistered-obligation:k2"
+    },
+    {
+      "commit_seq": 9,
+      "id": "relation:2ab4db72903fb26c8710825e",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-t02:guided-extraction",
+      "target": "evidence:pgkg-t02:1a31c67ad8fcccce40312f65fde5e59e5c0f3431c6031ec2201f364fa7718762:extraction/t02-context.json"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:2d47896dee5a49748c63905e",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k1",
+      "target": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:2d5769fceff58276b719bae2",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:2d591c2ca4c75ee83961e02f",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:2f2d8c6749fdf8abd8ba54cb",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:30536a1b64d857a8adae1934",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:sigma-like",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 23,
+      "id": "relation:31a2f3a3a373e197d8601d1a",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:t02-contrast-extracts-unregistered-obligation:k2",
+      "target": "observation:pgkg-t02:guided-extraction"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:349cab57cc12b278138647fe",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1",
+      "target": "evidence:pgkg-t02:40ede1c0439a4624b8e3a927cabe365a69bf11c8eaa75f387a74c4d02db56316:t01-traces/additional-cases.jsonl"
+    },
+    {
+      "commit_seq": 7,
+      "id": "relation:36a5d072f799a341385717ff",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-t02:base-gin-context",
+      "target": "evidence:pgkg-t02:a1cd5ca39ca5189d0895ecde679fd977bba202ea1c92b1435c85e75b6ed33657:runs/base-gin-context/run.json"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:3a3f9536537f948da53ab26e",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 25,
+      "id": "relation:4a026c1bf857c26a4d51e6c0",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+      "target": "evidence:pgkg-t02:bd185ed0b927cb1da9cca39bd981143f34fd6555d7730a78cee63f08c83bf489:runs/base-gin-context/trace.enriched.jsonl"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:4a4685ea4629686b54943132",
+      "kind": "built_from",
+      "payload": {},
+      "source": "build:pgkg-t02:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:4ab3f5a171cddee7bd91a6fe",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:4fabb39694797ee59e520aa8",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:509f281ee2a23291c9ba6ea2",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:531e0a931ff150bf1da6f98b",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:53dd097bf4f2f07ce02a7cb5",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:turkish-ilike",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 7,
+      "id": "relation:586f428b2c3c727fa2a485ad",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-t02:base-gin-context",
+      "target": "evidence:pgkg-t02:bd185ed0b927cb1da9cca39bd981143f34fd6555d7730a78cee63f08c83bf489:runs/base-gin-context/trace.enriched.jsonl"
+    },
+    {
+      "commit_seq": 9,
+      "id": "relation:5abc41f57cf70748d8e0aac8",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-t02:guided-extraction",
+      "target": "evidence:pgkg-t02:947b536cf9e29d1ba987666087854e065d9638ce91e456a951426d05c43fc71c:extraction/t01-sigma.json"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:5d2007f5b14987a9ac7eec8b",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "claim:pgkg-t01:interpretation:gin-per-tid-rejections:v1"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:5d4c5cbe0182998c920a18ea",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:sigma-like",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:5f0a064f1f402faecd11a847",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:63f76effdcc6a6831ae310af",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:pgkg-t02:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "target": "evidence:pgkg-t02:8a25dfe3caf7343c5eedee0c4faa979af837ad77663acadab76cd2d9543248b7:build/build.json"
+    },
+    {
+      "commit_seq": 11,
+      "id": "relation:6544da4a77d7c826afb434a4",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:lost-row-never-reaches-candidate-consistent:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 7,
+      "id": "relation:656ac6b3f1e19552f11137c3",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t02:actual:base-gin-context",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:65d205d368f379b40e39cd5a",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:6804f00de74a9a960ddd01c6",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:lost-row-never-reaches-candidate-consistent:k2"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:6b917813b6b0492766037701",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 11,
+      "id": "relation:6de123da427ec417e96fe67f",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:lost-row-never-reaches-candidate-consistent:k2",
+      "target": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:6e15f4fa57653bd104d94267",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1",
+      "target": "evidence:pgkg-t02:a79acb3daed1f56081a0ec30c0b772325b59f5a02a6229d1cf442dc5bc88b8f1:t01-traces/base-sigma.jsonl"
+    },
+    {
+      "commit_seq": 7,
+      "id": "relation:6edde91be906bfcb6b1ef9b7",
+      "kind": "generated_by",
+      "payload": {},
+      "source": "observation:pgkg-t02:base-gin-context",
+      "target": "activity:pgkg-t02:actual:base-gin-context"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:6fb83a36a0dd6e0f9f54c810",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:711bda17fe40346c611e6d57",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 24,
+      "id": "relation:725e374cd790aa956ca6eda5",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:73af10ba763549b7414a5503",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:nondet-equality",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 12,
+      "id": "relation:79681dc1be35fbc3e28d1d11",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:required-additional-partition-is-observable:k2",
+      "target": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:7b7698ac002d17838b66afba",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 24,
+      "id": "relation:7cceaea963e88a32c3f9594d",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k2",
+      "target": "claim:pgkg-t01:interpretation:gin-per-tid-rejections:v1"
+    },
+    {
+      "commit_seq": 10,
+      "id": "relation:7d24747c2e4388cb221c4608",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:candidate-maps-are-exact-in-this-scope:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 21,
+      "id": "relation:7e48705da215b54dbe08dd0e",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:t01-bool-traces-cannot-support-new-ternary-extraction:k2",
+      "target": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:7f3ea21c73476845febc1966",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:81e8c052a9b04bffb0277982",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:85eac4c0c80d67f0c428ca69",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 9,
+      "id": "relation:860ec26bfddbc8436c8172d9",
+      "kind": "generated_by",
+      "payload": {},
+      "source": "observation:pgkg-t02:guided-extraction",
+      "target": "activity:pgkg-t02:guided-extraction"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:874bc5a00a4abaca64ed0d04",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:89e1ceeaa4ff998d5dbea852",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4:harness/finalize.py"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:8c5d5ca0e1e27c9da22efef8",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:8c998cfe32d7a87bd7499838",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:8d9695ed4d2aad18df2f6e08",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:8e352cb9bfe1088065173b49",
+      "kind": "uses",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:archive/58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77/harness/frida_agent_t02.js"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:900f25f52b1f35f68a95c884",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:9217b99573ce1183b2c91455",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:9574d7cafe30358cc329c1dc",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:97f72873f64646665d65f48e",
+      "kind": "supersedes",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "knowledge:pgkg-t02:k1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:9a561971bffbe9c18bb38664",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:9b857192fd7f941248c4e9d5",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:9ef971d7212f2b20d2eadf0d",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:a08740c41f3075dacfb4040a",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:a9972ea2fda9cdebb6d558cd",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:sigma-regex",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:aa30ed5f83754d199c7cdab5",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72:failed-attempts/manifest.json"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:aaa6775ccf9068fe6b958e3c",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:sigma-regex",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:aab5f079f1bf98bd10c1cca9",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 23,
+      "id": "relation:ab03be9a72d063cce7c66781",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:t02-contrast-extracts-unregistered-obligation:k2",
+      "target": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:ab7845249c6e2fe1271e4202",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:ab8aaf5223df9e176f0fc36f",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:candidate-maps-are-exact-in-this-scope:k2"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:abf2603bb924e33a46de63d9",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 26,
+      "id": "relation:ac52982c7550e3e86b7e5834",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:extracted:callback-context:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:ae7113850b87e19f63efd0b1",
+      "kind": "uses",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72:archive/2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72/failed-attempts/manifest.json"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:af649a5260569b69fce8366e",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:b0b0fe6a40925510e24650cd",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 25,
+      "id": "relation:b4e6951e8de9c250e442f20c",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:b637726d25fb89accdbe8efc",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:harness/frida_agent_t02.js"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:b8ac619359a180569904bbad",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:bac3f314b0639e39585c5043",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:nondet-like",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:bb1ad729faf95f7bf438943f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 7,
+      "id": "relation:bc5762ff1984568785ce1f35",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-t02:base-gin-context",
+      "target": "evidence:pgkg-t02:8b7f8576160ef5083e2a2ce38b547039808618c704f07ee5dd9699ff3708a043:runs/base-gin-context/results.json"
+    },
+    {
+      "commit_seq": 13,
+      "id": "relation:bc6420c7b5f947d102ef7869",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:scan-organization-is-not-document-check:k2",
+      "target": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:bcfa904162fe728f216a7d3e",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:scan-organization-is-not-document-check:k2"
+    },
+    {
+      "commit_seq": 10,
+      "id": "relation:bf049f3d9fba1d9306a31dd7",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:candidate-maps-are-exact-in-this-scope:k2",
+      "target": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:bfe8f78f5cc8cec4a4cc8b8e",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:bfffc90a0a33ec2f9c4de102",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:nondet-like",
+      "target": "structure:pgkg-t02:gin-callback-contexts:v1"
+    },
+    {
+      "commit_seq": 25,
+      "id": "relation:c4f4c29c694aecf7778fafba",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+      "target": "evidence:pgkg-t02:1a31c67ad8fcccce40312f65fde5e59e5c0f3431c6031ec2201f364fa7718762:extraction/t02-context.json"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:ca48f07312b10304fe14b131",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "activity:pgkg-t02:planned:turkish-ilike",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:ccd84f1d8a9fe2683bf150f9",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:ce45d16b3909be3340b01856",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+      "target": "activity:pgkg-t02:planned:nondet-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:ceb30bd652970e5658305198",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:d2822aee2d0ffe385d0289a0",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-t02:gin-callback-contexts:v1",
+      "target": "evidence:pgkg-t02:ea66f262f9e7a913cedf4f83f9e07f422681f8c88defcc3f5c9641f4e2b77a9b:source/src/include/access/gin_private.h"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:d316df86d15c289ee6721fa5",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:d48e54c24dbcbe7c95996bfb",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "activity:pgkg-t02:planned:nondet-equality"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:d5c4406ed5b35a79df1e47ba",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k2"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:d883b8b104756d86f65179a5",
+      "kind": "uses",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61:archive/2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61/failed-attempts/manifest.json"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:da7b7dc6e5768462074cf5b5",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:pgkg-t02:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+      "target": "evidence:pgkg-t02:791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18:build/pg_trgm.so.bin"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:dbfbdee6576c46d77b16b858",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+      "target": "activity:pgkg-t02:planned:sigma-regex"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:dd1a213d232e891737134a01",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1",
+      "target": "evidence:pgkg-t02:63cbe81f4e9ef17ed8c1f772359b6b14930bd56992634a3636fe0f991de19a2b:t01-report-v1.md"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:e3f0a9659966ebfd41283a90",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:t01-per-tid-gin-claims-require-retraction:k2"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:e42f642b5d6a1a5dabb7cafe",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:e52166b3aba4c91f9345e061",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:extracted:callback-context:k2"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:e64554d49a9292d4945e040c",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:e8e0a9c5beeb267939fea1d9",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "activity:pgkg-t02:planned:turkish-ilike"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:e94cb6ebe67edc622a083dd5",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:t01-bool-traces-cannot-support-new-ternary-extraction:k2"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:eb2d9009faa82b47d148bdc5",
+      "kind": "models",
+      "payload": {},
+      "source": "structure:pgkg-t02:gin-callback-contexts:v1",
+      "target": "build:pgkg-t02:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d"
+    },
+    {
+      "commit_seq": 22,
+      "id": "relation:ed4fc498abac82adcc7f41e9",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:t01-per-tid-gin-claims-require-retraction:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 9,
+      "id": "relation:edebcbf6b6982b2e9008713d",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:pgkg-t02:guided-extraction",
+      "target": "evidence:pgkg-t02:a0f146737d4b96a3e329c6d540b346662ea79544e03aa8fbce9e8d7f454b1bc0:extraction/t01-additional.json"
+    },
+    {
+      "commit_seq": 28,
+      "id": "relation:eee17f7173f376eea65e1687",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+      "target": "evidence:pgkg-t02:2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61:failed-attempts/manifest.json"
+    },
+    {
+      "commit_seq": 8,
+      "id": "relation:f3ae45e24a0902d7240d2127",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "state-estimate:pgkg-t02:base-gin-context",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 22,
+      "id": "relation:f60f19a71140ed5f61488df8",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:t01-per-tid-gin-claims-require-retraction:k2",
+      "target": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:f7ac087324cb57900e4e66ec",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1",
+      "target": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json"
+    },
+    {
+      "commit_seq": 26,
+      "id": "relation:f7c4e69c25263ef205b079ef",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-t02:extracted:callback-context:k2",
+      "target": "claim:pgkg-t02:extracted:callback-context:v1"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:f80b55d149f3f1a2bf3b984c",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+      "target": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+    },
+    {
+      "commit_seq": 6,
+      "id": "relation:f853fe726f647e93265e2550",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+      "target": "activity:pgkg-t02:planned:sigma-like"
+    },
+    {
+      "commit_seq": 12,
+      "id": "relation:fa8eca98eacbfc6b8f1f684d",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-t02:required-additional-partition-is-observable:k2",
+      "target": "observation:pgkg-t02:base-gin-context"
+    },
+    {
+      "commit_seq": 27,
+      "id": "relation:ff77f900206ab518bc7b2155",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-t02:k2",
+      "target": "assessment:pgkg-t02:required-additional-partition-is-observable:k2"
+    }
+  ],
+  "schema": "timegraph-mvp-export-v1",
+  "verification": {
+    "commits": 28,
+    "head": "edc4bd9270ffbd1920a87140472e916489dca027a322529756f0a9c7031ad176",
+    "valid": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "assessments": {
+    "cf-0001-not-universal": "assessment:pgkg-t01:cf-0001-not-universal:k1",
+    "cf-0001-turkish-column": "assessment:pgkg-t01:cf-0001-turkish-column:k1",
+    "history-fb1a-boundary": "assessment:pgkg-t01:history-fb1a-boundary:k1",
+    "icu-runtime-identity": "assessment:pgkg-t01:icu-runtime-identity:k1",
+    "sigma-base-like": "assessment:pgkg-t01:sigma-base-like:k1",
+    "sigma-base-regex": "assessment:pgkg-t01:sigma-base-regex:k1",
+    "sigma-lowercase": "assessment:pgkg-t01:sigma-lowercase:k1"
+  },
+  "automatic_open_world_discovery": false,
+  "changes": {
+    "0001": "changeset:cf6454:v10-0001",
+    "0002": "changeset:cf6454:v10-0002",
+    "fb1a": "changeset:postgresql:fb1a18810f07fc3b722392103d67ce8ed188b63d"
+  },
+  "evaluation_valid": true,
+  "head": "0131805959b4ca1f4fd41c7d074e2d668e8b821878d0a71aed403516a76c1961",
+  "history_assessments": [
+    "assessment:pgkg-t01:history:00:k1",
+    "assessment:pgkg-t01:history:01:k1",
+    "assessment:pgkg-t01:history:02:k1",
+    "assessment:pgkg-t01:history:03:k1",
+    "assessment:pgkg-t01:history:04:k1",
+    "assessment:pgkg-t01:history:05:k1",
+    "assessment:pgkg-t01:history:06:k1",
+    "assessment:pgkg-t01:history:07:k1",
+    "assessment:pgkg-t01:history:08:k1",
+    "assessment:pgkg-t01:history:09:k1"
+  ],
+  "knowledge": "knowledge:pgkg-t01:k2",
+  "observations": {
+    "0001": "observation:pgkg-t01:0001",
+    "0001+0002": "observation:pgkg-t01:0001+0002",
+    "all-strategies": "observation:pgkg-t01:all-strategies",
+    "base": "observation:pgkg-t01:base",
+    "history-after": "observation:pgkg-t01:history-after",
+    "history-before": "observation:pgkg-t01:history-before",
+    "reindex-0001": "observation:pgkg-t01:reindex-0001"
+  },
+  "recheck_claims": 17,
+  "schema": "pgkg-t01-finalization-v1",
+  "state_estimates": {
+    "0001": "state-estimate:pgkg-t01:0001",
+    "0001+0002": "state-estimate:pgkg-t01:0001+0002",
+    "base": "state-estimate:pgkg-t01:base",
+    "history-after": "state-estimate:pgkg-t01:history-after",
+    "history-before": "state-estimate:pgkg-t01:history-before"
+  },
+  "store_summary": {
+    "commits": 48,
+    "object_kinds": {
+      "Assessment": 17,
+      "BuildArtifact": 5,
+      "ChangeSet": 3,
+      "ClaimVersion": 17,
+      "Evidence": 161,
+      "Excitation": 20,
+      "KnowledgeVersion": 2,
+      "LoadedImage": 5,
+      "ObligationCandidate": 1,
+      "Observation": 10,
+      "SemanticRule": 6,
+      "SourceRevision": 3,
+      "StateEstimate": 5,
+      "StructuralModel": 1
+    },
+    "objects": 256,
+    "relation_kinds": {
+      "affects": 8,
+      "applies_to": 18,
+      "assesses": 17,
+      "built_from": 5,
+      "contains": 24,
+      "depends_on": 51,
+      "derived_from": 51,
+      "generated_by": 10,
+      "loads": 5,
+      "models": 1,
+      "observes": 5,
+      "supersedes": 1,
+      "supported_by": 66,
+      "uses": 84
+    },
+    "relations": 346
+  },
+  "trace_observations": {
+    "additional-cases": "observation:pgkg-t01:trace:additional-cases",
+    "base-sigma": "observation:pgkg-t01:trace:base-sigma",
+    "turkish-db": "observation:pgkg-t01:trace:turkish-db"
+  }
+}

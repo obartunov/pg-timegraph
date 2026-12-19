@@ -1,0 +1,138 @@
+{
+  "nondeterministic-equality": {
+    "database": "k_libc",
+    "gin": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Sort (actual time=3.756..3.758 rows=3.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=8\n  ->  Seq Scan on t01_ci (actual time=3.720..3.724 rows=3.00 loops=1)\n        Filter: (s = 'file'::text)\n        Buffers: shared hit=5\nPlanning:\n  Buffers: shared hit=106\nPlanning Time: 0.693 ms\nExecution Time: 3.811 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Sort (actual time=3.939..3.941 rows=3.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=8\n  ->  Seq Scan on t01_ci (actual time=3.896..3.901 rows=3.00 loops=1)\n        Filter: (s = 'file'::text)\n        Buffers: shared hit=5\nPlanning:\n  Buffers: shared hit=107\nPlanning Time: 0.722 ms\nExecution Time: 4.012 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s = 'file'",
+    "seq": {
+      "ids": [
+        15,
+        16,
+        17
+      ]
+    }
+  },
+  "nondeterministic-like": {
+    "database": "k_libc",
+    "gin": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Sort (actual time=3.708..3.709 rows=3.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=8\n  ->  Seq Scan on t01_ci (actual time=3.671..3.675 rows=3.00 loops=1)\n        Filter: (s ~~ '%file%'::text)\n        Buffers: shared hit=5\nPlanning:\n  Buffers: shared hit=95\nPlanning Time: 0.667 ms\nExecution Time: 3.757 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        15,
+        16,
+        17
+      ],
+      "plan": "Sort (actual time=4.021..4.023 rows=3.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=8\n  ->  Seq Scan on t01_ci (actual time=3.963..3.981 rows=3.00 loops=1)\n        Filter: (s ~~ '%file%'::text)\n        Buffers: shared hit=5\nPlanning:\n  Buffers: shared hit=93\nPlanning Time: 0.601 ms\nExecution Time: 4.079 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s LIKE '%file%'",
+    "seq": {
+      "ids": [
+        15,
+        16,
+        17
+      ]
+    }
+  },
+  "sigma-like": {
+    "database": "k_und",
+    "gin": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Sort (actual time=0.041..0.042 rows=2.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=4\n  ->  Seq Scan on t01_sigma (actual time=0.010..0.011 rows=2.00 loops=1)\n        Filter: (s ~~ '%ΟΔΟΣ%'::text)\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=95\nPlanning Time: 0.589 ms\nExecution Time: 0.093 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Sort (actual time=0.050..0.051 rows=2.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=4\n  ->  Seq Scan on t01_sigma (actual time=0.010..0.011 rows=2.00 loops=1)\n        Filter: (s ~~ '%ΟΔΟΣ%'::text)\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=92\nPlanning Time: 0.636 ms\nExecution Time: 0.099 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s LIKE '%ΟΔΟΣ%'",
+    "seq": {
+      "ids": [
+        0,
+        1
+      ]
+    }
+  },
+  "sigma-regex": {
+    "database": "k_und",
+    "gin": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Sort (actual time=0.048..0.049 rows=2.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=4\n  ->  Seq Scan on t01_sigma (actual time=0.017..0.020 rows=2.00 loops=1)\n        Filter: (s ~ 'ΟΔΟΣ'::text)\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=95\nPlanning Time: 0.669 ms\nExecution Time: 0.089 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        0,
+        1
+      ],
+      "plan": "Sort (actual time=0.066..0.067 rows=2.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=4\n  ->  Seq Scan on t01_sigma (actual time=0.021..0.024 rows=2.00 loops=1)\n        Filter: (s ~ 'ΟΔΟΣ'::text)\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=92\nPlanning Time: 0.827 ms\nExecution Time: 0.124 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s ~ 'ΟΔΟΣ'",
+    "seq": {
+      "ids": [
+        0,
+        1
+      ]
+    }
+  },
+  "turkish-column-ilike": {
+    "database": "k_und",
+    "gin": {
+      "ids": [
+        8,
+        9
+      ],
+      "plan": "Sort (actual time=0.064..0.066 rows=2.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=4\n  ->  Seq Scan on t01_tr (actual time=0.023..0.026 rows=2.00 loops=1)\n        Filter: (s ~~* '%istanbul%'::text)\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=101\nPlanning Time: 0.868 ms\nExecution Time: 0.123 ms\n",
+      "required_index_in_plan": false
+    },
+    "gist": {
+      "ids": [
+        8,
+        9
+      ],
+      "plan": "Sort (actual time=0.057..0.058 rows=2.00 loops=1)\n  Sort Key: id\n  Sort Method: quicksort  Memory: 25kB\n  Buffers: shared hit=4\n  ->  Seq Scan on t01_tr (actual time=0.025..0.027 rows=2.00 loops=1)\n        Filter: (s ~~* '%istanbul%'::text)\n        Buffers: shared hit=1\nPlanning:\n  Buffers: shared hit=97\nPlanning Time: 0.785 ms\nExecution Time: 0.109 ms\n",
+      "required_index_in_plan": false
+    },
+    "predicate": "s ILIKE '%istanbul%'",
+    "seq": {
+      "ids": [
+        8,
+        9
+      ]
+    }
+  }
+}

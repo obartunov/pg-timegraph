@@ -1,0 +1,31 @@
+d3aad4ac57c5592ade77916404e6d8a989a1d6a1
+5a131f30f7cba2380960c7dfa5c1190eea906ff4
+commit d3aad4ac57c5592ade77916404e6d8a989a1d6a1
+Author:     Peter Eisentraut <peter@eisentraut.org>
+AuthorDate: Tue Dec 17 12:48:58 2024 +0100
+Commit:     Peter Eisentraut <peter@eisentraut.org>
+CommitDate: Tue Dec 17 12:52:29 2024 +0100
+
+    Remove ts_locale.c's t_isdigit(), t_isspace(), t_isprint()
+    
+    These do the same thing as the standard isdigit(), isspace(), and
+    isprint() but with multibyte and encoding support.  But all the
+    callers are only interested in analyzing single-byte ASCII characters.
+    So this extra layer is overkill and we can replace the uses with the
+    standard functions.
+    
+    All the t_is*() functions in ts_locale.c are under scrutiny because
+    they don't use the common locale provider framework but instead use
+    the global libc locale settings.  For the functions being touched by
+    this patch, we don't need all that anyway, as mentioned above, so the
+    simplest solution is to just remove them.  The few remaining t_is*()
+    functions will need a different treatment in a separate patch.
+    
+    pg_trgm has some compile-time options with macros such as
+    KEEPONLYALNUM.  These are not documented, and the non-default variant
+    is not supported by any test cases.  As part of this undertaking, I'm
+    removing the non-default variant, as it is in the way of cleanup.  So
+    in this case, the not-KEEPONLYALNUM code path is gone.
+    
+    Reviewed-by: Jeff Davis <pgsql@j-davis.com>
+    Discussion: https://www.postgresql.org/message-id/flat/653f3b84-fc87-45a7-9a0c-bfb4fcab3e7d%40eisentraut.org

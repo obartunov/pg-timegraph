@@ -1,0 +1,74 @@
+{
+  "head": "d9026ff465781381efb2483e26463f71968830d0bbd9ed3f5e9a18038118293c",
+  "import": {
+    "observations": {
+      "intact-concurrent-invalidated": {
+        "configuration": "observation:pgkg-d04:intact-concurrent-invalidated:configuration",
+        "runtime": "observation:pgkg-d04:intact-concurrent-invalidated:runtime"
+      },
+      "intact-concurrent-retained": {
+        "configuration": "observation:pgkg-d04:intact-concurrent-retained:configuration",
+        "runtime": "observation:pgkg-d04:intact-concurrent-retained:runtime"
+      },
+      "intact-sequential": {
+        "configuration": "observation:pgkg-d04:intact-sequential:configuration",
+        "runtime": "observation:pgkg-d04:intact-sequential:runtime"
+      },
+      "mutant-concurrent-invalidated": {
+        "configuration": "observation:pgkg-d04:mutant-concurrent-invalidated:configuration",
+        "runtime": "observation:pgkg-d04:mutant-concurrent-invalidated:runtime"
+      },
+      "mutant-concurrent-retained": {
+        "configuration": "observation:pgkg-d04:mutant-concurrent-retained:configuration",
+        "runtime": "observation:pgkg-d04:mutant-concurrent-retained:runtime"
+      },
+      "mutant-sequential": {
+        "configuration": "observation:pgkg-d04:mutant-sequential:configuration",
+        "runtime": "observation:pgkg-d04:mutant-sequential:runtime"
+      }
+    },
+    "state_estimates": {
+      "intact-concurrent-invalidated": "state-estimate:pgkg-d04:intact-concurrent-invalidated",
+      "intact-concurrent-retained": "state-estimate:pgkg-d04:intact-concurrent-retained",
+      "intact-sequential": "state-estimate:pgkg-d04:intact-sequential",
+      "mutant-concurrent-invalidated": "state-estimate:pgkg-d04:mutant-concurrent-invalidated",
+      "mutant-concurrent-retained": "state-estimate:pgkg-d04:mutant-concurrent-retained",
+      "mutant-sequential": "state-estimate:pgkg-d04:mutant-sequential"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "activation-conditions": "assessment:pgkg-d04:activation-conditions:k2",
+      "invalidated-semantics": "assessment:pgkg-d04:invalidated-semantics:k2",
+      "obligation-candidate": "assessment:pgkg-d04:obligation-candidate:k2",
+      "retained-control": "assessment:pgkg-d04:retained-control:k2"
+    },
+    "knowledge": "knowledge:pgkg-d04:k2"
+  },
+  "oracle_correction": {
+    "corrected_statuses": {
+      "activation-conditions": "supported_in",
+      "invalidated-semantics": "supported_in",
+      "obligation-candidate": "supported_in",
+      "retained-control": "supported_in"
+    },
+    "evidence": {
+      "oracle-v1/evaluation.json": "evidence-pgkg-d04:fff691b0a9e7a7a2f1114730",
+      "oracle-v1/report.json": "evidence-pgkg-d04:99feb83ecd8b01f3542342f9",
+      "oracle-v2/analysis.py": "evidence-pgkg-d04:9079b822257309a6ab88f773",
+      "oracle-v2/evaluation.json": "evidence-pgkg-d04:a4d5bade2c8c2fba12206778",
+      "oracle-v2/revise_oracle.py": "evidence-pgkg-d04:9fbc45a62df4c8b75b6e6e5f"
+    },
+    "observations_modified": false,
+    "predictions_modified": false,
+    "previous_knowledge": "knowledge:pgkg-d04:k1",
+    "previous_statuses": {
+      "activation-conditions": "supported_in",
+      "invalidated-semantics": "refuted_in",
+      "obligation-candidate": "refuted_in",
+      "retained-control": "supported_in"
+    },
+    "reason": "Implementation error in the v1 final-row clause; the frozen natural-language prediction was not changed."
+  },
+  "previous_knowledge": "knowledge:pgkg-d04:k1"
+}

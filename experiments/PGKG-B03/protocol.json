@@ -1,0 +1,110 @@
+{
+  "schema": "pgkg-b03-protocol-v1",
+  "experiment": "PGKG-B03 / Markov-PRED-01",
+  "registered_before_workload": true,
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "expected_version": "postgres (PostgreSQL) 20devel"
+  },
+  "scope": {
+    "design": "two offered-load workloads x two bgwriter configurations x two repetitions; paired order reversed in repetition 2",
+    "duration_seconds": 30,
+    "clients": 2,
+    "threads": 2,
+    "shared_buffers": "128MB",
+    "hot_rows": 10000,
+    "churn_rows": 400000,
+    "payload_bytes": 512,
+    "primary_metrics": [
+      "transaction p95 latency from pgbench per-transaction logs",
+      "client-backend relation-normal writes from pg_stat_io",
+      "background-writer relation-normal writes and pg_stat_bgwriter.buffers_clean"
+    ],
+    "not_universal": "Results are bounded to this exact build, host, configuration, initial data image and offered-load window."
+  },
+  "fixed_configuration": {
+    "shared_buffers": "128MB",
+    "checkpoint_timeout": "15min",
+    "checkpoint_completion_target": "0.9",
+    "max_wal_size": "4GB",
+    "min_wal_size": "1GB",
+    "wal_level": "replica",
+    "fsync": "on",
+    "full_page_writes": "on",
+    "synchronous_commit": "on",
+    "autovacuum": "off",
+    "track_io_timing": "on",
+    "huge_pages": "off",
+    "listen_addresses": "",
+    "max_connections": "20"
+  },
+  "configurations": {
+    "default": {
+      "bgwriter_delay": "200ms",
+      "bgwriter_lru_maxpages": "100",
+      "bgwriter_lru_multiplier": "2.0"
+    },
+    "aggressive": {
+      "bgwriter_delay": "10ms",
+      "bgwriter_lru_maxpages": "1000",
+      "bgwriter_lru_multiplier": "10.0"
+    }
+  },
+  "workloads": {
+    "hot-reuse": {
+      "table": "tg_b03_hot",
+      "maximum_id": 10000,
+      "statement": "UPDATE tg_b03_hot SET counter = counter + 1 WHERE id = :id;"
+    },
+    "high-churn": {
+      "table": "tg_b03_churn",
+      "maximum_id": 400000,
+      "statement": "UPDATE tg_b03_churn SET counter = counter + 1 WHERE id = :id;"
+    }
+  },
+  "run_order": [
+    {"run_id": "r1-hot-default", "repetition": 1, "workload": "hot-reuse", "configuration": "default"},
+    {"run_id": "r1-hot-aggressive", "repetition": 1, "workload": "hot-reuse", "configuration": "aggressive"},
+    {"run_id": "r1-churn-default", "repetition": 1, "workload": "high-churn", "configuration": "default"},
+    {"run_id": "r1-churn-aggressive", "repetition": 1, "workload": "high-churn", "configuration": "aggressive"},
+    {"run_id": "r2-churn-aggressive", "repetition": 2, "workload": "high-churn", "configuration": "aggressive"},
+    {"run_id": "r2-churn-default", "repetition": 2, "workload": "high-churn", "configuration": "default"},
+    {"run_id": "r2-hot-aggressive", "repetition": 2, "workload": "hot-reuse", "configuration": "aggressive"},
+    {"run_id": "r2-hot-default", "repetition": 2, "workload": "hot-reuse", "configuration": "default"}
+  ],
+  "oracles": {
+    "pairing": "Pair default and aggressive runs by workload and repetition. Use the arithmetic mean of the two paired ratios (median for two values). A pair with a zero denominator is unknown for that ratio.",
+    "valid_run": "pgbench returncode=0, positive transaction count and p95, complete before/after statistics, no collector error.",
+    "disk_saturation_guard": "A latency claim is applicable only when both paired runs have /proc/diskstats io_ms delta / wall milliseconds < 0.90. This is a host-local proxy, not a proof about physical storage.",
+    "hot-reuse-write-amplification": {
+      "statement": "Under hot reuse, aggressive bgwriter increases total relation-normal writes by at least 25% while p95 latency does not improve by 10% or more.",
+      "applicability": "Both paired runs valid and default total relation-normal writes > 0.",
+      "supported_in": "Mean aggressive/default total-write ratio >= 1.25 AND mean aggressive/default p95 ratio >= 0.90.",
+      "refuted_in": "Applicable observations exist and the conjunction is false.",
+      "quantifier": "scoped-two-pair-prediction"
+    },
+    "high-churn-mechanism": {
+      "statement": "Under high churn, aggressive bgwriter at least doubles buffers_clean and reduces client-backend relation-normal writes by at least 25%.",
+      "applicability": "All four high-churn runs valid and default client-backend writes > 0 in both pairs.",
+      "supported_in": "Mean aggressive/default buffers-clean ratio >= 2.0 AND mean aggressive/default backend-write ratio <= 0.75.",
+      "refuted_in": "Applicable observations exist and the conjunction is false.",
+      "quantifier": "scoped-two-pair-prediction"
+    },
+    "high-churn-foreground": {
+      "statement": "If the high-churn mechanism is observed and storage is not saturated by the registered proxy, aggressive bgwriter improves p95 latency by at least 10%.",
+      "applicability": "The mechanism assessment is supported_in and both pairs pass the disk-saturation guard.",
+      "supported_in": "Mean aggressive/default p95 ratio <= 0.90.",
+      "refuted_in": "Applicable observations exist and mean p95 ratio > 0.90.",
+      "unknown_in": "Mechanism or storage guard is not established; a conditional antecedent is not treated as vacuous success.",
+      "quantifier": "scoped-conditional-two-pair-prediction"
+    },
+    "maxwritten-diagnostic": {
+      "statement": "Within this matrix there is at least one pair where maxwritten_clean increases but p95 does not improve by 10% or more; therefore that counter alone is not a latency oracle in this scope.",
+      "applicability": "At least one valid pair with aggressive maxwritten_clean delta greater than default.",
+      "supported_in": "At least one such pair also has aggressive/default p95 ratio >= 0.90.",
+      "unknown_in": "No valid pair exhibits the required counter pattern; absence is not universal refutation.",
+      "quantifier": "scoped-existential-diagnostic"
+    }
+  }
+}

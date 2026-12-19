@@ -1,0 +1,22 @@
+{
+  "added": [],
+  "equal_effective_values": true,
+  "left": "config:demo:provenance:a",
+  "provenance_delta": {
+    "shared_buffers": {
+      "after": {
+        "pending_restart": true,
+        "source": "command line"
+      },
+      "before": {
+        "pending_restart": false,
+        "source": "configuration file",
+        "sourcefile": "postgresql.conf",
+        "sourceline": 2
+      }
+    }
+  },
+  "removed": [],
+  "right": "config:demo:provenance:b",
+  "value_delta": {}
+}

@@ -1,0 +1,104 @@
+{
+  "distance_order_equal": {
+    "10-strict-word-distance": true,
+    "2-distance": true,
+    "8-word-distance": true
+  },
+  "evaluation_valid": true,
+  "failed_attempts": 13,
+  "multipage_gist": {
+    "relation_bytes": 958464,
+    "root_is_leaf": false,
+    "root_opaque": "0/01E84820|0/00000000|4294967295|{}",
+    "sigma-like": [
+      0
+    ],
+    "sigma-regex": [
+      1
+    ]
+  },
+  "old_index_reindex": {
+    "after_reindex": {
+      "t01_gin": [
+        8,
+        9
+      ],
+      "t01_gist": [
+        8,
+        9
+      ]
+    },
+    "old_index": {
+      "t01_gin": [
+        9
+      ],
+      "t01_gist": [
+        9
+      ]
+    }
+  },
+  "prediction_statuses": {
+    "cf-0001-not-universal": "supported_in",
+    "cf-0001-turkish-column": "supported_in",
+    "history-fb1a-boundary": "supported_in",
+    "icu-runtime-identity": "supported_in",
+    "sigma-base-like": "supported_in",
+    "sigma-base-regex": "supported_in",
+    "sigma-lowercase": "supported_in"
+  },
+  "schema": "pgkg-t01-summary-v1",
+  "strategy_losses": {
+    "1-similarity": {
+      "gin": [],
+      "gist": []
+    },
+    "11-equality": {
+      "gin": [],
+      "gist": []
+    },
+    "3-like": {
+      "gin": [
+        1
+      ],
+      "gist": [
+        1
+      ]
+    },
+    "4-ilike": {
+      "gin": [],
+      "gist": []
+    },
+    "5-regex": {
+      "gin": [
+        0
+      ],
+      "gist": [
+        0
+      ]
+    },
+    "6-iregex": {
+      "gin": [
+        0
+      ],
+      "gist": [
+        0
+      ]
+    },
+    "7-word-similarity": {
+      "gin": [],
+      "gist": []
+    },
+    "9-strict-word-similarity": {
+      "gin": [],
+      "gist": []
+    },
+    "empty-like": {
+      "gin": [],
+      "gist": []
+    },
+    "empty-regex": {
+      "gin": [],
+      "gist": []
+    }
+  }
+}

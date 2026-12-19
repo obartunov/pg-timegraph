@@ -1,0 +1,4 @@
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_und TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'und' LOCALE 'C.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE EXTENSION pg_trgm; CREATE TABLE t01_gin(id integer PRIMARY KEY,s text COLLATE \"tr-x-icu\"); CREATE TABLE t01_gist(id integer PRIMARY KEY,s text COLLATE \"tr-x-icu\"); INSERT INTO t01_gin VALUES(8,'İSTANBUL'),(9,'istanbul'); INSERT INTO t01_gist SELECT * FROM t01_gin; CREATE INDEX t01_gin_idx ON t01_gin USING gin(s gin_trgm_ops); CREATE INDEX t01_gist_idx ON t01_gist USING gist(s gist_trgm_ops)"]
+exit=0

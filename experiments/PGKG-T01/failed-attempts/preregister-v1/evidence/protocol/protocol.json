@@ -1,0 +1,115 @@
+{
+  "schema": "pgkg-t01-protocol-v1",
+  "experiment": "PGKG-T01",
+  "title": "pg_trgm Unicode collation obligations and controlled index loss",
+  "mode": "reconstruction_with_known_outcome",
+  "reason_not_blind": "The supplied task document containing expected results and hypotheses was read before this run; blind.md and the original casefold archive are unavailable.",
+  "automatic_open_world_discovery": false,
+  "blinding_executed": false,
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+    "tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "variants": {
+    "base": "Unmodified source revision",
+    "0001": "Base plus CF 6454 v10-0001 only",
+    "0001+0002": "Base plus CF 6454 v10-0001 and v10-0002"
+  },
+  "fixed_configuration": {
+    "server_encoding": "UTF8",
+    "enable_seqscan": "off for forced-index runs only; plan identity must still be checked",
+    "work_mem": "4MB",
+    "track_io_timing": "off"
+  },
+  "environments": {
+    "icu_und": {
+      "database": "k_und",
+      "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER icu ICU_LOCALE und LOCALE C.UTF-8",
+      "column_collation": "database default"
+    },
+    "icu_db_col_tr": {
+      "database": "k_und",
+      "column_collation": "tr-x-icu",
+      "ids": {"8": "İSTANBUL", "9": "istanbul"}
+    },
+    "libc_db_col_icu_ci": {
+      "database": "k_libc",
+      "definition": "TEMPLATE template0 ENCODING UTF8 LOCALE_PROVIDER libc LOCALE C.UTF-8",
+      "column_collation": "ICU ci, und-u-ks-level2, deterministic=false",
+      "ids": {"15": "ﬁle", "16": "FILE", "17": "file"}
+    }
+  },
+  "sigma_workload": {
+    "database": "k_und",
+    "rows": {"0": "ΟΔΟΣ", "1": "ΟΔΟΣΑ"},
+    "like": "s LIKE '%ΟΔΟΣ%'",
+    "regex": "s ~ 'ΟΔΟΣ'",
+    "methods": ["seq", "gin", "gist"],
+    "required_evidence": [
+      "actual SQL identifiers and plans",
+      "operator and index key sets",
+      "word boundaries and lowercase code points",
+      "padding and compacted keys",
+      "regex source/transformed/packed graphs when observer build is active",
+      "first observed index rejection, without inventing a recheck for an absent TID"
+    ]
+  },
+  "predictions": {
+    "icu-runtime-identity": {
+      "statement": "The exact base server loads libicuuc.so.72 and libicui18n.so.72; headers report ICU 72.1; Unicode or collation versions are not treated as the ICU release.",
+      "oracle": "backend /proc/PID/maps contains both ICU SONAMEs and package metadata is 72.1-3+deb12u1"
+    },
+    "sigma-lowercase": {
+      "statement": "ICU und lowercases ΟΔΟΣ to οδος with final U+03C2 and ΟΔΟΣΑ to οδοσα with medial U+03C3.",
+      "oracle": "exact strings and code points"
+    },
+    "sigma-base-like": {
+      "statement": "On base, LIKE '%ΟΔΟΣ%' returns [0,1] by sequential scan and [0] through fresh GIN and GiST indexes.",
+      "oracle": {"seq": [0, 1], "gin": [0], "gist": [0]}
+    },
+    "sigma-base-regex": {
+      "statement": "On base, s ~ 'ΟΔΟΣ' returns [0,1] by sequential scan and [1] through fresh GIN and GiST indexes.",
+      "oracle": {"seq": [0, 1], "gin": [1], "gist": [1]}
+    },
+    "cf-0001-turkish-column": {
+      "statement": "CF 6454 0001 repairs the explicit tr-x-icu ILIKE '%istanbul%' case: base returns only [9] through each index, while 0001 returns the sequential result [8,9].",
+      "oracle": {"base": {"seq": [8, 9], "gin": [9], "gist": [9]}, "0001": {"seq": [8, 9], "gin": [8, 9], "gist": [8, 9]}}
+    },
+    "cf-0001-not-universal": {
+      "statement": "Passing the expression collation in 0001 is insufficient for the icu_und sigma pair and for nondeterministic ICU equality of ﬁle and file; adding 0002 does not by itself establish a universal repair.",
+      "oracle": "sigma losses remain under 0001 and 0001+0002; equality on ci still omits id 15 under 0001 and 0001+0002"
+    },
+    "history-fb1a-boundary": {
+      "statement": "The parent of fb1a18810f07fc3b722392103d67ce8ed188b63d returns both sigma rows for LIKE and regex through fresh indexes; fb1a18810f07 introduces the base-like split in this exact ICU environment.",
+      "oracle": "before parent: LIKE [0,1], regex [0,1] for seq/GIN/GiST; after: LIKE index [0], regex index [1], seq [0,1]"
+    }
+  },
+  "cf6454": {
+    "url": "https://commitfest.postgresql.org/58/6454/",
+    "observed_status_at_retrieval": "PG20-4 Ready for Committer; target version 19; committer Peter Eisentraut; v10; two patches",
+    "patches": [
+      "v10-0001-Use-correct-collation-for-lowercasing.patch",
+      "v10-0002-Use-correct-collation-for-finding-word-boundarie.patch"
+    ],
+    "comparison": "Same base revision, fresh clusters, same rows, base versus 0001 versus 0001+0002; no community submission"
+  },
+  "historical_dependencies": [
+    "6e2f3ae88423",
+    "b2a01b9ad1c6",
+    "3ccae48f44d9",
+    "6f5b8beb64d4",
+    "9e43e8714c9e",
+    "1dffabed4905",
+    "935f66665022",
+    "fb1a18810f07fc3b722392103d67ce8ed188b63d"
+  ],
+  "limits": [
+    "Results are scoped to exact builds, locales, rows and plans.",
+    "Activation is not necessity; absence from a candidate stream is not a recheck.",
+    "ICU and non-ICU casefold series remain separate.",
+    "No original matrix archive or blind protocol was supplied.",
+    "No emails or patches will be sent to the community."
+  ]
+}

@@ -1,0 +1,14 @@
+2026-12-17 01:38:53.348 CST [14035] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-17 01:38:53.349 CST [14035] LOG:  listening on Unix socket "/tmp/.s.PGSQL.55431"
+2026-12-17 01:38:53.351 CST [14040] LOG:  database system was shut down at 2026-12-17 01:38:53 CST
+2026-12-17 01:38:53.354 CST [14035] LOG:  database system is ready to accept connections
+2026-12-17 01:39:03.901 CST [14103] ERROR:  column "daticulocale" does not exist at character 44
+2026-12-17 01:39:03.901 CST [14103] HINT:  Perhaps you meant to reference the column "pg_database.datlocale".
+2026-12-17 01:39:03.901 CST [14103] STATEMENT:  SELECT datname, datlocprovider, datlocale, daticulocale FROM pg_database WHERE datname IN ('k_und','k_libc') ORDER BY datname
+2026-12-17 01:39:03.906 CST [14035] LOG:  received fast shutdown request
+2026-12-17 01:39:03.906 CST [14035] LOG:  aborting any active transactions
+2026-12-17 01:39:03.907 CST [14035] LOG:  background worker "logical replication launcher" (PID 14043) exited with exit code 1
+2026-12-17 01:39:03.908 CST [14038] LOG:  shutting down
+2026-12-17 01:39:03.908 CST [14038] LOG:  checkpoint starting: shutdown fast
+2026-12-17 01:39:03.960 CST [14038] LOG:  checkpoint complete: shutdown fast: wrote 1922 buffers (11.7%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.048 s, sync=0.004 s, total=0.052 s; sync files=613, longest=0.001 s, average=0.001 s; distance=9105 kB, estimate=9105 kB; lsn=0/020482B0, redo lsn=0/020482B0
+2026-12-17 01:39:03.972 CST [14035] LOG:  database system is shut down

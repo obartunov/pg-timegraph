@@ -1,0 +1,23 @@
+{
+  "affected_objects": [
+    "pgkg-source:function:fixture.c:6:5:decide"
+  ],
+  "change": "change:demo:patch-without-restart",
+  "claims": [
+    {
+      "claim_version": "claim:source-decide-call-candidate:v1",
+      "classification": "recheck_required",
+      "dependency_paths": [
+        [
+          {
+            "from": "claim:source-decide-call-candidate:v1",
+            "relation": "depends_on",
+            "to": "pgkg-source:function:fixture.c:6:5:decide"
+          }
+        ]
+      ],
+      "transfer_evidence": []
+    }
+  ],
+  "semantics": "registered dependency closure; unknown mappings expand recheck, but completeness depends on registered affects/dependencies"
+}

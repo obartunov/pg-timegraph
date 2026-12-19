@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "ready",
+    "module": {
+      "base": "0x5567d32ed000",
+      "name": "postgres",
+      "path": "/tmp/tg-pg-install/bin/postgres"
+    },
+    "scope": "entry/exit only in the attached backend; no whole-system trace",
+    "target": "EvalPlanQual"
+  },
+  {
+    "kind": "enter",
+    "target": "EvalPlanQual",
+    "threadId": 38832,
+    "timestampMs": 1797415837485
+  },
+  {
+    "kind": "leave",
+    "target": "EvalPlanQual",
+    "threadId": 38832,
+    "timestampMs": 1797415837485
+  }
+]

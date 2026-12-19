@@ -1,0 +1,50 @@
+{
+  "backend": 17000,
+  "build": {
+    "observer_sha256": "03e9663ce30a0e3faea7f0e532f54eac13480605a6b9c087333b48cdf65bca98",
+    "offsets_sha256": "290f13424bb7866a0f2161e5816f81ba843b0b47f81803edb98f7c719e890481",
+    "pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+  },
+  "candidate_callsite_lines": {
+    "1201": "candidate_lossy_precheck",
+    "1249": "candidate_exact_or_page"
+  },
+  "events": 56025,
+  "limits": [
+    "Bounded symbols and one backend; no whole-system trace.",
+    "Lossy activation is tsvector prefix-specific.",
+    "Source-selected contexts; not blind Discovery."
+  ],
+  "observer_errors": [],
+  "resolved_callsites": {
+    "0x125782": {
+      "resolved_function": "startScanKey",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569"
+    },
+    "0x126b5b": {
+      "resolved_function": "keyGetItem",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1201"
+    },
+    "0x126c8d": {
+      "resolved_function": "keyGetItem",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249"
+    },
+    "0x127d0b": {
+      "resolved_function": "scanPendingInsert",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1888"
+    },
+    "0x127d74": {
+      "resolved_function": "scanPendingInsert",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1903"
+    },
+    "0x127e9b": {
+      "resolved_function": "gingetbitmap",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1962"
+    }
+  },
+  "schema": "pgkg-t03-run-v1",
+  "sql_valid": true,
+  "valid": true
+}

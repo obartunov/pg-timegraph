@@ -1,0 +1,57 @@
+{
+  "guard": true,
+  "ordering": "second inserter lock wait observed before COMMIT was sent to first inserter",
+  "sample": {
+    "first_inserter": {
+      "pid": 13240,
+      "query": "SELECT 'D05_A_HOLDING';",
+      "state": "idle in transaction",
+      "wait_event": "ClientRead",
+      "wait_event_type": "Client"
+    },
+    "sampled_at": "2026-12-16T16:29:42.084515+00:00",
+    "second_inserter": {
+      "pid": 13232,
+      "query": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+      "state": "active",
+      "wait_event": "transactionid",
+      "wait_event_type": "Lock"
+    }
+  },
+  "samples": [
+    {
+      "first_inserter": {
+        "pid": 13240,
+        "query": "SELECT 'D05_A_HOLDING';",
+        "state": "idle in transaction",
+        "wait_event": "ClientRead",
+        "wait_event_type": "Client"
+      },
+      "sampled_at": "2026-12-16T16:29:42.036886+00:00",
+      "second_inserter": {
+        "pid": 13232,
+        "query": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+        "state": "active",
+        "wait_event": null,
+        "wait_event_type": null
+      }
+    },
+    {
+      "first_inserter": {
+        "pid": 13240,
+        "query": "SELECT 'D05_A_HOLDING';",
+        "state": "idle in transaction",
+        "wait_event": "ClientRead",
+        "wait_event_type": "Client"
+      },
+      "sampled_at": "2026-12-16T16:29:42.084515+00:00",
+      "second_inserter": {
+        "pid": 13232,
+        "query": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+        "state": "active",
+        "wait_event": "transactionid",
+        "wait_event_type": "Lock"
+      }
+    }
+  ]
+}

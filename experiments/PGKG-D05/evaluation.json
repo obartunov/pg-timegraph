@@ -1,0 +1,387 @@
+{
+  "all_runs_valid": true,
+  "observed_runs": {
+    "intact-concurrent-distinct": {
+      "active_targets": 44,
+      "completed_before_first_commit": true,
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "first"
+        },
+        {
+          "id": 2,
+          "note": "second"
+        }
+      ],
+      "result": {
+        "completion": "success",
+        "raw_psql_lines": [
+          "2",
+          "INSERT 0 1"
+        ],
+        "returned_ids": [
+          2
+        ],
+        "sqlstate": null,
+        "stderr": "",
+        "success": true
+      },
+      "trace_entries": 1346,
+      "valid": true,
+      "wait_guard": false
+    },
+    "intact-concurrent-unique": {
+      "active_targets": 44,
+      "completed_before_first_commit": false,
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "first"
+        }
+      ],
+      "result": {
+        "completion": "error",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": "23505",
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:667\n",
+        "success": false
+      },
+      "trace_entries": 1498,
+      "valid": true,
+      "wait_guard": true
+    },
+    "intact-sequential-duplicate": {
+      "active_targets": 42,
+      "completed_before_first_commit": false,
+      "final_rows": [
+        {
+          "id": 1,
+          "note": "existing"
+        }
+      ],
+      "result": {
+        "completion": "error",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": "23505",
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:667\n",
+        "success": false
+      },
+      "trace_entries": 1478,
+      "valid": true,
+      "wait_guard": false
+    }
+  },
+  "predictions": {
+    "unique-semantics": {
+      "clauses": {
+        "concurrent_duplicate_sqlstate": true,
+        "concurrent_retains_one": true,
+        "distinct_retains_both": true,
+        "distinct_succeeds": true,
+        "sequential_duplicate_sqlstate": true,
+        "sequential_retains_one": true
+      },
+      "reason": "Valid SQL outcomes are compared with constraint semantics.",
+      "status": "supported_in"
+    },
+    "unique-wait-and-negative-control": {
+      "clauses": {
+        "distinct_completed_before_commit": true,
+        "duplicate_wait_before_commit": true
+      },
+      "reason": "Valid lock-wait and completion ordering is compared with the frozen predicates.",
+      "status": "supported_in"
+    }
+  },
+  "protocol_sha256": "ca91de3500651d3a56fc51c72e2c36321b323c631b15461826a090f6cca6be35",
+  "run_count": 3,
+  "runtime_contrast": {
+    "note": "Descriptive activation contrast only; no target is promoted to necessity from these counts.",
+    "targets_with_different_activation": [
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 249,
+          "intact-concurrent-unique": 274,
+          "intact-sequential-duplicate": 272
+        },
+        "target": "_bt_check_natts"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 249,
+          "intact-concurrent-unique": 274,
+          "intact-sequential-duplicate": 272
+        },
+        "target": "_bt_compare"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 55,
+          "intact-concurrent-unique": 60,
+          "intact-sequential-duplicate": 60
+        },
+        "target": "_bt_check_compare"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 55,
+          "intact-concurrent-unique": 60,
+          "intact-sequential-duplicate": 60
+        },
+        "target": "_bt_checkkeys"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 50,
+          "intact-concurrent-unique": 58,
+          "intact-sequential-duplicate": 56
+        },
+        "target": "_bt_lockbuf"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 49,
+          "intact-concurrent-unique": 56,
+          "intact-sequential-duplicate": 55
+        },
+        "target": "_bt_checkpage"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 48,
+          "intact-concurrent-unique": 55,
+          "intact-sequential-duplicate": 54
+        },
+        "target": "_bt_relbuf"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 46,
+          "intact-concurrent-unique": 53,
+          "intact-sequential-duplicate": 51
+        },
+        "target": "_bt_moveright"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 44,
+          "intact-concurrent-unique": 49,
+          "intact-sequential-duplicate": 49
+        },
+        "target": "_bt_binsrch"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 40,
+          "intact-concurrent-unique": 44,
+          "intact-sequential-duplicate": 44
+        },
+        "target": "_bt_fix_scankey_strategy"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 40,
+          "intact-concurrent-unique": 44,
+          "intact-sequential-duplicate": 44
+        },
+        "target": "_bt_mark_scankey_required"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 35,
+          "intact-concurrent-unique": 38,
+          "intact-sequential-duplicate": 38
+        },
+        "target": "_bt_returnitem"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 35,
+          "intact-concurrent-unique": 38,
+          "intact-sequential-duplicate": 38
+        },
+        "target": "_bt_saveitem"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 30,
+          "intact-concurrent-unique": 35,
+          "intact-sequential-duplicate": 34
+        },
+        "target": "_bt_getbuf"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 26,
+          "intact-concurrent-unique": 30,
+          "intact-sequential-duplicate": 29
+        },
+        "target": "_bt_getroot"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 26,
+          "intact-concurrent-unique": 30,
+          "intact-sequential-duplicate": 29
+        },
+        "target": "_bt_search"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 26,
+          "intact-concurrent-unique": 29,
+          "intact-sequential-duplicate": 29
+        },
+        "target": "_bt_metaversion"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 25,
+          "intact-concurrent-unique": 28,
+          "intact-sequential-duplicate": 28
+        },
+        "target": "_bt_first"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 25,
+          "intact-concurrent-unique": 28,
+          "intact-sequential-duplicate": 28
+        },
+        "target": "_bt_num_array_keys"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 25,
+          "intact-concurrent-unique": 28,
+          "intact-sequential-duplicate": 28
+        },
+        "target": "_bt_preprocess_array_keys"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 25,
+          "intact-concurrent-unique": 28,
+          "intact-sequential-duplicate": 28
+        },
+        "target": "_bt_preprocess_keys"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 25,
+          "intact-concurrent-unique": 28,
+          "intact-sequential-duplicate": 28
+        },
+        "target": "_bt_readfirstpage"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 25,
+          "intact-concurrent-unique": 28,
+          "intact-sequential-duplicate": 28
+        },
+        "target": "_bt_readpage"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 24,
+          "intact-concurrent-unique": 27,
+          "intact-sequential-duplicate": 27
+        },
+        "target": "_bt_drop_lock_and_maybe_pin"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 19,
+          "intact-concurrent-unique": 21,
+          "intact-sequential-duplicate": 21
+        },
+        "target": "_bt_relandgetbuf"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 4,
+          "intact-concurrent-unique": 5,
+          "intact-sequential-duplicate": 5
+        },
+        "target": "_bt_getmeta"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 2,
+          "intact-concurrent-unique": 3,
+          "intact-sequential-duplicate": 2
+        },
+        "target": "_bt_unlockbuf"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 2,
+          "intact-concurrent-unique": 2,
+          "intact-sequential-duplicate": 1
+        },
+        "target": "_bt_binsrch_insert"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 1,
+          "intact-concurrent-unique": 2,
+          "intact-sequential-duplicate": 1
+        },
+        "target": "LockAcquire"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 1,
+          "intact-concurrent-unique": 2,
+          "intact-sequential-duplicate": 1
+        },
+        "target": "_bt_check_unique"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 1,
+          "intact-concurrent-unique": 2,
+          "intact-sequential-duplicate": 1
+        },
+        "target": "_bt_search_insert"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 0,
+          "intact-concurrent-unique": 1,
+          "intact-sequential-duplicate": 0
+        },
+        "target": "ProcSleep"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 0,
+          "intact-concurrent-unique": 1,
+          "intact-sequential-duplicate": 0
+        },
+        "target": "WaitOnLock"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 1,
+          "intact-concurrent-unique": 0,
+          "intact-sequential-duplicate": 0
+        },
+        "target": "_bt_findinsertloc"
+      },
+      {
+        "entries_by_run": {
+          "intact-concurrent-distinct": 1,
+          "intact-concurrent-unique": 0,
+          "intact-sequential-duplicate": 0
+        },
+        "target": "_bt_insertonpg"
+      }
+    ]
+  },
+  "schema": "pgkg-d05-assessment-input-v1"
+}

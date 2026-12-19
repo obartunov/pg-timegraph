@@ -1,0 +1,60 @@
+{
+  "archived_recoveries": 4,
+  "checks": {
+    "all_frozen_predictions_supported": true,
+    "candidate_absent_before_extraction": true,
+    "candidate_present_after_extraction": true,
+    "derived_maps_match_independent_key_contrast": true,
+    "evaluation_valid": true,
+    "failed_attempts_preserved": true,
+    "final_head_matches": true,
+    "guided_not_open_world": true,
+    "hash_chain_valid": true,
+    "knowledge_revision_supersedes_old": true,
+    "lost_documents_have_no_candidate_calls": true,
+    "old_per_tid_interpretation_refuted": true,
+    "original_t01_report_preserved": true,
+    "packaging_repair_registered": true,
+    "preregistration_had_zero_runtime_observations": true
+  },
+  "commits": 28,
+  "evidence_checked": 91,
+  "failed_attempts": 12,
+  "head": "edc4bd9270ffbd1920a87140472e916489dca027a322529756f0a9c7031ad176",
+  "mismatched": [],
+  "missing": [],
+  "schema": "pgkg-t02-independent-verification-v1",
+  "store_summary": {
+    "commits": 28,
+    "object_kinds": {
+      "Assessment": 10,
+      "BuildArtifact": 1,
+      "ClaimVersion": 9,
+      "Evidence": 91,
+      "Excitation": 7,
+      "KnowledgeVersion": 2,
+      "ObligationCandidate": 1,
+      "Observation": 2,
+      "PackagingRepair": 1,
+      "SourceRevision": 1,
+      "StateEstimate": 1,
+      "StructuralModel": 1
+    },
+    "objects": 127,
+    "relation_kinds": {
+      "applies_to": 12,
+      "assesses": 10,
+      "built_from": 1,
+      "contains": 10,
+      "depends_on": 9,
+      "derived_from": 26,
+      "generated_by": 2,
+      "models": 1,
+      "supersedes": 1,
+      "supported_by": 13,
+      "uses": 45
+    },
+    "relations": 130
+  },
+  "valid": true
+}

@@ -1,0 +1,16 @@
+diff --git a/src/backend/executor/execMain.c b/src/backend/executor/execMain.c
+index cfe1c2a..95e7565 100644
+--- a/src/backend/executor/execMain.c
++++ b/src/backend/executor/execMain.c
+@@ -3229,6 +3229,11 @@ EvalPlanQualStart(EPQState *epqstate, Plan *planTree)
+ 	 * of the plan tree we need to run.  This opens files, allocates storage
+ 	 * and leaves us ready to start processing tuples.
+ 	 */
++	/* PGKG-D03: preserve EPQ plan shape but remove qualification re-check. */
++	planTree = copyObject(planTree);
++	if (nodeTag(planTree) != T_SeqScan)
++		elog(ERROR, "PGKG-D03 calibration requires a SeqScan EPQ plan");
++	planTree->qual = NIL;
+ 	epqstate->recheckplanstate = ExecInitNode(planTree, rcestate, 0);
+ 
+ 	MemoryContextSwitchTo(oldcontext);

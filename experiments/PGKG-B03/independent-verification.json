@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "checked": 185,
+    "mismatched": [],
+    "missing": [],
+    "valid": true
+  },
+  "failures": [],
+  "limitations": [
+    "This verifies internal evidence integrity and deterministic oracles, not statistical representativeness or production generalization."
+  ],
+  "oracle_recomputed": true,
+  "prediction_order_checked": true,
+  "runs_checked": 8,
+  "schema": "pgkg-b03-independent-verification-v1",
+  "store": {
+    "commits": 38,
+    "head": "0a368dd92a0c183639edc59af56bfc21a953c56e1c49943971784f5c9a729f87",
+    "valid": true
+  },
+  "valid": true
+}

@@ -1,0 +1,574 @@
+{
+  "extraction": {
+    "candidate": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+    "t01_insufficient": true,
+    "t02_valid": true
+  },
+  "predictions": {
+    "candidate-maps-are-exact-in-this-scope": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "lost-row-never-reaches-candidate-consistent": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "required-additional-partition-is-observable": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "scan-organization-is-not-document-check": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "t01-bool-traces-cannot-support-new-ternary-extraction": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "t01-per-tid-gin-claims-require-retraction": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    },
+    "t02-contrast-extracts-unregistered-obligation": {
+      "oracle_passed": true,
+      "status": "supported_in"
+    }
+  },
+  "run_valid": true,
+  "schema": "pgkg-t02-evaluation-v1",
+  "scope": [
+    "External review supplied the semantic hypothesis; no claim of autonomous open-world Discovery.",
+    "SQL loss and index key generation remain valid T01 results, but per-document GIN callback attribution does not.",
+    "No whole-system tracing and no universal statement about all GIN scans.",
+    "No emails or patches will be sent to the community."
+  ],
+  "valid": true,
+  "workloads": {
+    "nondet-equality": {
+      "candidate_ids": [
+        16,
+        17
+      ],
+      "candidate_maps_exact": true,
+      "derived_not_observed_lost_document_check": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "events": [
+        {
+          "call_id": 5,
+          "caller": {
+            "address": "0x558d5d0cf782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            0,
+            2,
+            2,
+            2,
+            2
+          ],
+          "id": null,
+          "phase": "scan_organization",
+          "tid": null
+        },
+        {
+          "call_id": 9,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "id": 16,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,2)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 2
+          }
+        },
+        {
+          "call_id": 13,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "id": 17,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,3)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 3
+          }
+        }
+      ],
+      "first_callback_is_scan_organization": true,
+      "lost_id_absent_from_candidates": true,
+      "organization_valid": true,
+      "partition_fingerprint": {
+        "additional": [
+          "0x558d89e29208",
+          "0x558d89e29618",
+          "0x558d89e29a28",
+          "0x558d89e29e38"
+        ],
+        "required": [
+          "0x558d89e28df8"
+        ],
+        "scan": [
+          "0x558d89e28df8",
+          "0x558d89e29208",
+          "0x558d89e29618",
+          "0x558d89e29a28",
+          "0x558d89e29e38"
+        ]
+      },
+      "partitions_valid": true,
+      "query_keys": [
+        2105446,
+        2123369,
+        6711660,
+        6909029,
+        7103776
+      ],
+      "returned_ids_have_candidate_calls": true,
+      "sql_reproduced": true,
+      "stored_keys_for_lost_document": [
+        2886832,
+        4653023,
+        7103776,
+        8123829
+      ]
+    },
+    "nondet-like": {
+      "candidate_ids": [
+        16,
+        17
+      ],
+      "candidate_maps_exact": true,
+      "derived_not_observed_lost_document_check": [
+        0,
+        0
+      ],
+      "events": [
+        {
+          "call_id": 23,
+          "caller": {
+            "address": "0x558d5d0cf782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            0,
+            2
+          ],
+          "id": null,
+          "phase": "scan_organization",
+          "tid": null
+        },
+        {
+          "call_id": 27,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1
+          ],
+          "id": 16,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,2)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 2
+          }
+        },
+        {
+          "call_id": 31,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1
+          ],
+          "id": 17,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,3)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 3
+          }
+        }
+      ],
+      "first_callback_is_scan_organization": true,
+      "lost_id_absent_from_candidates": true,
+      "organization_valid": true,
+      "partition_fingerprint": {
+        "additional": [
+          "0x558d89e351b0"
+        ],
+        "required": [
+          "0x558d89e34da0"
+        ],
+        "scan": [
+          "0x558d89e34da0",
+          "0x558d89e351b0"
+        ]
+      },
+      "partitions_valid": true,
+      "query_keys": [
+        6711660,
+        6909029
+      ],
+      "returned_ids_have_candidate_calls": true,
+      "sql_reproduced": true,
+      "stored_keys_for_lost_document": [
+        2886832,
+        4653023,
+        7103776,
+        8123829
+      ]
+    },
+    "sigma-like": {
+      "candidate_ids": [
+        0
+      ],
+      "candidate_maps_exact": true,
+      "derived_not_observed_lost_document_check": [
+        1,
+        0
+      ],
+      "events": [
+        {
+          "call_id": 5,
+          "caller": {
+            "address": "0x558d5d0cf782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            2,
+            0
+          ],
+          "id": null,
+          "phase": "scan_organization",
+          "tid": null
+        },
+        {
+          "call_id": 9,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1
+          ],
+          "id": 0,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,1)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 1
+          }
+        }
+      ],
+      "first_callback_is_scan_organization": true,
+      "lost_id_absent_from_candidates": true,
+      "organization_valid": true,
+      "partition_fingerprint": {
+        "additional": [
+          "0x558d89e3d890"
+        ],
+        "required": [
+          "0x558d89e3dca0"
+        ],
+        "scan": [
+          "0x558d89e3d890",
+          "0x558d89e3dca0"
+        ]
+      },
+      "partitions_valid": true,
+      "query_keys": [
+        9549962,
+        1841888
+      ],
+      "returned_ids_have_candidate_calls": true,
+      "sql_reproduced": true,
+      "stored_keys_for_lost_document": [
+        1751577,
+        3466668,
+        9054951,
+        9228097,
+        9549962,
+        11412565
+      ]
+    },
+    "sigma-regex": {
+      "candidate_ids": [
+        1
+      ],
+      "candidate_maps_exact": true,
+      "derived_not_observed_lost_document_check": [
+        0,
+        1
+      ],
+      "events": [
+        {
+          "call_id": 19,
+          "caller": {
+            "address": "0x558d5d0cf782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            0,
+            2
+          ],
+          "id": null,
+          "phase": "scan_organization",
+          "tid": null
+        },
+        {
+          "call_id": 23,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1
+          ],
+          "id": 1,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,2)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 2
+          }
+        }
+      ],
+      "first_callback_is_scan_organization": true,
+      "lost_id_absent_from_candidates": true,
+      "organization_valid": true,
+      "partition_fingerprint": {
+        "additional": [
+          "0x558d89e37d38"
+        ],
+        "required": [
+          "0x558d89e37928"
+        ],
+        "scan": [
+          "0x558d89e37928",
+          "0x558d89e37d38"
+        ]
+      },
+      "partitions_valid": true,
+      "query_keys": [
+        9054951,
+        9549962
+      ],
+      "returned_ids_have_candidate_calls": true,
+      "sql_reproduced": true,
+      "stored_keys_for_lost_document": [
+        1751577,
+        1841888,
+        7421050,
+        9228097,
+        9549962
+      ]
+    },
+    "turkish-ilike": {
+      "candidate_ids": [
+        9
+      ],
+      "candidate_maps_exact": true,
+      "derived_not_observed_lost_document_check": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "events": [
+        {
+          "call_id": 33,
+          "caller": {
+            "address": "0x558d5d0cf782",
+            "function_name": "startScanKey",
+            "module": "postgres",
+            "module_relative": "0x125782",
+            "resolved_function": "startScanKey",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569",
+            "symbol": "0x558d5d0cf782 postgres!startScanKey /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569:7"
+          },
+          "check_codes": [
+            2,
+            2,
+            0,
+            2,
+            2,
+            2
+          ],
+          "id": null,
+          "phase": "scan_organization",
+          "tid": null
+        },
+        {
+          "call_id": 37,
+          "caller": {
+            "address": "0x558d5d0d0c8d",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126c8d",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249",
+            "symbol": "0x558d5d0d0c8d postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1251:2"
+          },
+          "check_codes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "id": 9,
+          "phase": "candidate_exact_or_page",
+          "tid": {
+            "block": 0,
+            "ctid": "(0,2)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 2
+          }
+        }
+      ],
+      "first_callback_is_scan_organization": true,
+      "lost_id_absent_from_candidates": true,
+      "organization_valid": true,
+      "partition_fingerprint": {
+        "additional": [
+          "0x558d89e3f910",
+          "0x558d89e3fd20",
+          "0x558d89e40540",
+          "0x558d89e40950",
+          "0x558d89e40d60"
+        ],
+        "required": [
+          "0x558d89e40130"
+        ],
+        "scan": [
+          "0x558d89e3f910",
+          "0x558d89e3fd20",
+          "0x558d89e40130",
+          "0x558d89e40540",
+          "0x558d89e40950",
+          "0x558d89e40d60"
+        ]
+      },
+      "partitions_valid": true,
+      "query_keys": [
+        6385250,
+        6452588,
+        6910836,
+        7234165,
+        7566433,
+        7627118
+      ],
+      "returned_ids_have_candidate_calls": true,
+      "sql_reproduced": true,
+      "stored_keys_for_lost_document": [
+        2105449,
+        2725558,
+        6385250,
+        6452588,
+        7234165,
+        7566433,
+        7627118,
+        7695392,
+        13751651,
+        14759715
+      ]
+    }
+  }
+}

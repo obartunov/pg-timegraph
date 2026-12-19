@@ -1,0 +1,18 @@
+58aecdd064c5f156e04e96c3fa4074f4ae3e19ca
+fda5de69a9ee760a2313489de4d15f39859de567
+ M contrib/pg_trgm/Makefile
+ M contrib/pg_trgm/expected/pg_trgm.out
+ M contrib/pg_trgm/meson.build
+ M contrib/pg_trgm/sql/pg_trgm.sql
+ M contrib/pg_trgm/trgm.h
+ M contrib/pg_trgm/trgm_gin.c
+ M contrib/pg_trgm/trgm_gist.c
+ M contrib/pg_trgm/trgm_op.c
+ M contrib/pg_trgm/trgm_regexp.c
+ M src/backend/tsearch/ts_locale.c
+ M src/include/tsearch/ts_locale.h
+?? contrib/pg_trgm/expected/pg_trgm_collation.out
+?? contrib/pg_trgm/expected/pg_trgm_collation_1.out
+?? contrib/pg_trgm/sql/pg_trgm_collation.sql
+dd59e8ccb39c8bc8c110e9a75cd8eac42619c65fbf1f6a3857e7853aad650548  /mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T01/upstream/v10-0001-Use-correct-collation-for-lowercasing.patch
+d460c9f4db02bb4b3f4131b421ac25916c795a0d8da84f3d08b2bdb01f82185b  /mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T01/upstream/v10-0002-Use-correct-collation-for-finding-word-boundarie.patch

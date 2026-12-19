@@ -1,0 +1,92 @@
+{
+  "build": {
+    "configure": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+    "exact_t01_binary_reproduction": true,
+    "id": "build:pgkg-t02:base:ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "observer_sha256": "58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77",
+    "offsets_sha256": "ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d",
+    "pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "schema": "pgkg-t02-build-v1",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+    "source_tree": "fda5de69a9ee760a2313489de4d15f39859de567"
+  },
+  "commit_seq": 6,
+  "evidence": {
+    "build/build.json": "evidence:pgkg-t02:8a25dfe3caf7343c5eedee0c4faa979af837ad77663acadab76cd2d9543248b7:build/build.json",
+    "build/configure.log": "evidence:pgkg-t02:95f4d90ead4b2f3f18070513487d60f8f1c24dd03df8a6b72039897f4c0266b5:build/configure.log",
+    "build/frida-install.log": "evidence:pgkg-t02:81aa43134b5ba4ad48ed65a0569a02300ff60d8c25760bf38e83e0ffa72fd554:build/frida-install.log",
+    "build/install.log": "evidence:pgkg-t02:e9adf842251a93f786b8488fa64236b545b680ea92f56038badfb19857fecfc0:build/install.log",
+    "build/make.log": "evidence:pgkg-t02:fa2248b63aad4d7f615f32bcd6d6aba6a54375c88765e6f34ef7907849b2e04a:build/make.log",
+    "build/offsets.c": "evidence:pgkg-t02:11e9e028e3f43381c5cd03ef9be4ec9d3e760adca00df88415ad0c1cb201afee:build/offsets.c",
+    "build/offsets.json": "evidence:pgkg-t02:ae34308ddfbb38757abe575071e87f0b361f92a8fb7091198428907c97dc7a2d:build/offsets.json",
+    "build/pg_trgm-install.log": "evidence:pgkg-t02:b351a6c681ecdf4c886896803fa9378b46cd025912e763e60d2c596ddca2cf10:build/pg_trgm-install.log",
+    "build/pg_trgm.so.bin": "evidence:pgkg-t02:791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18:build/pg_trgm.so.bin",
+    "harness/collect.py": "evidence:pgkg-t02:2528193597fde6fd3509a23dc9ee0c674f6e46bfb702154b1b9005102dc687d5:harness/collect.py",
+    "harness/extract_obligation.py": "evidence:pgkg-t02:1a0aaffacda9d0b25800047fd20f91fa374a2d2a2505a0be0f5446261c8c13e5:harness/extract_obligation.py",
+    "harness/frida_agent_t02.js": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:harness/frida_agent_t02.js",
+    "protocol/preregister.py": "evidence:pgkg-t02:59759d17785f225b4162678943ad52cf55770198b7cf70f96b1e65f10696ea83:protocol/preregister.py",
+    "protocol/protocol.json": "evidence:pgkg-t02:41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e:protocol/protocol.json",
+    "source/contrib/pg_trgm/trgm_gin.c": "evidence:pgkg-t02:7073ca5fee2ea4a9b1e9240b01b8449bfe1aaca8df46c3c7232092fc3565dfdb:source/contrib/pg_trgm/trgm_gin.c",
+    "source/src/backend/access/gin/ginget.c": "evidence:pgkg-t02:b43e51d4df4d2e44808de167f03b86af076e01fba7e00486647ffba6302768f1:source/src/backend/access/gin/ginget.c",
+    "source/src/include/access/gin_private.h": "evidence:pgkg-t02:ea66f262f9e7a913cedf4f83f9e07f422681f8c88defcc3f5c9641f4e2b77a9b:source/src/include/access/gin_private.h",
+    "t01-report-v1.md": "evidence:pgkg-t02:63cbe81f4e9ef17ed8c1f772359b6b14930bd56992634a3636fe0f991de19a2b:t01-report-v1.md",
+    "t01-traces/additional-cases.jsonl": "evidence:pgkg-t02:40ede1c0439a4624b8e3a927cabe365a69bf11c8eaa75f387a74c4d02db56316:t01-traces/additional-cases.jsonl",
+    "t01-traces/base-sigma.jsonl": "evidence:pgkg-t02:a79acb3daed1f56081a0ec30c0b772325b59f5a02a6229d1cf442dc5bc88b8f1:t01-traces/base-sigma.jsonl",
+    "t01-traces/frida_agent_t01.js": "evidence:pgkg-t02:32cdeff3b9e6529ff5cc6e9cd076bed3bb3fb5fd2cceb110d1e0653cd53e2d09:t01-traces/frida_agent_t01.js",
+    "t01-traces/turkish-db.jsonl": "evidence:pgkg-t02:c800aff855d1c2254d97b252c84e26e45c1d29b666d9d14f694032db5ebe18c8:t01-traces/turkish-db.jsonl"
+  },
+  "head": "ab8e56fffc9d44fbf3a551fd51a880475f31f83a8b6bd196a6548940d4bf18bd",
+  "imported_t01_assessment": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k1",
+  "imported_t01_claim": "claim:pgkg-t01:interpretation:gin-per-tid-rejections:v1",
+  "knowledge": "knowledge:pgkg-t02:k1",
+  "model": "structure:pgkg-t02:gin-callback-contexts:v1",
+  "planned_workloads": {
+    "nondet-equality": "activity:pgkg-t02:planned:nondet-equality",
+    "nondet-like": "activity:pgkg-t02:planned:nondet-like",
+    "sigma-like": "activity:pgkg-t02:planned:sigma-like",
+    "sigma-regex": "activity:pgkg-t02:planned:sigma-regex",
+    "turkish-ilike": "activity:pgkg-t02:planned:turkish-ilike"
+  },
+  "predictions": {
+    "candidate-maps-are-exact-in-this-scope": "claim:pgkg-t02:prediction:candidate-maps-are-exact-in-this-scope:v1",
+    "lost-row-never-reaches-candidate-consistent": "claim:pgkg-t02:prediction:lost-row-never-reaches-candidate-consistent:v1",
+    "required-additional-partition-is-observable": "claim:pgkg-t02:prediction:required-additional-partition-is-observable:v1",
+    "scan-organization-is-not-document-check": "claim:pgkg-t02:prediction:scan-organization-is-not-document-check:v1",
+    "t01-bool-traces-cannot-support-new-ternary-extraction": "claim:pgkg-t02:prediction:t01-bool-traces-cannot-support-new-ternary-extraction:v1",
+    "t01-per-tid-gin-claims-require-retraction": "claim:pgkg-t02:prediction:t01-per-tid-gin-claims-require-retraction:v1",
+    "t02-contrast-extracts-unregistered-obligation": "claim:pgkg-t02:prediction:t02-contrast-extracts-unregistered-obligation:v1"
+  },
+  "preextraction_candidate": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+  "preextraction_candidate_absent": true,
+  "protocol_sha256": "41fe570bfa366843493a8076e36bb8118c644f85d5388c07d24c9eb38bdf527e",
+  "runtime_observations_recorded": 0,
+  "schema": "pgkg-t02-preregistration-v1",
+  "source": "source:postgresql:58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+  "store_summary": {
+    "commits": 6,
+    "object_kinds": {
+      "Assessment": 1,
+      "BuildArtifact": 1,
+      "ClaimVersion": 8,
+      "Evidence": 22,
+      "Excitation": 5,
+      "KnowledgeVersion": 1,
+      "SourceRevision": 1,
+      "StructuralModel": 1
+    },
+    "objects": 40,
+    "relation_kinds": {
+      "applies_to": 12,
+      "assesses": 1,
+      "built_from": 1,
+      "contains": 1,
+      "depends_on": 8,
+      "derived_from": 12,
+      "models": 1,
+      "supported_by": 3,
+      "uses": 40
+    },
+    "relations": 79
+  }
+}

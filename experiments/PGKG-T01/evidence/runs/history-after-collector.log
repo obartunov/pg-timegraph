@@ -1,0 +1,54 @@
+{
+  "results": {
+    "sigma-like": {
+      "database": "k_und",
+      "gin": {
+        "ids": [
+          0
+        ],
+        "plan": "Bitmap Heap Scan on t01_sigma (actual time=0.043..0.044 rows=1 loops=1)\n  Recheck Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_sigma_gin (actual time=0.018..0.019 rows=1 loops=1)\n        Index Cond: (s ~~ '%ΟΔΟΣ%'::text)\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.684 ms\nExecution Time: 0.146 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          0
+        ],
+        "plan": "Index Scan using t01_sigma_gist on t01_sigma (actual time=0.158..0.159 rows=1 loops=1)\n  Index Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=83\nPlanning Time: 0.545 ms\nExecution Time: 0.194 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s LIKE '%ΟΔΟΣ%'",
+      "seq": {
+        "ids": [
+          0,
+          1
+        ]
+      }
+    },
+    "sigma-regex": {
+      "database": "k_und",
+      "gin": {
+        "ids": [
+          1
+        ],
+        "plan": "Bitmap Heap Scan on t01_sigma (actual time=0.096..0.097 rows=1 loops=1)\n  Recheck Cond: (s ~ 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_sigma_gin (actual time=0.076..0.076 rows=1 loops=1)\n        Index Cond: (s ~ 'ΟΔΟΣ'::text)\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.704 ms\nExecution Time: 0.177 ms\n",
+        "required_index_in_plan": true
+      },
+      "gist": {
+        "ids": [
+          1
+        ],
+        "plan": "Index Scan using t01_sigma_gist on t01_sigma (actual time=0.247..0.249 rows=1 loops=1)\n  Index Cond: (s ~ 'ΟΔΟΣ'::text)\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=83\nPlanning Time: 1.324 ms\nExecution Time: 0.288 ms\n",
+        "required_index_in_plan": true
+      },
+      "predicate": "s ~ 'ΟΔΟΣ'",
+      "seq": {
+        "ids": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "valid": true,
+  "variant": "history-after"
+}

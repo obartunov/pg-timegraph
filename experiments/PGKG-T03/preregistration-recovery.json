@@ -1,0 +1,14 @@
+{
+  "commits": 6,
+  "head": "974a27779f21301883dc3ad157b5bfc1736008abb889fc40e1e134cbc200555e",
+  "reason": "preregistration.json was absent after persistent-mount writes; graph and pre-export remained intact",
+  "recovered_from": [
+    "t03-timegraph.db",
+    "../demo/t03-preregistration-export.json",
+    "protocol.json",
+    "extract_obligation.py"
+  ],
+  "runtime_observations_in_graph": 0,
+  "schema": "pgkg-t03-packaging-repair-v1",
+  "semantic_changes": false
+}

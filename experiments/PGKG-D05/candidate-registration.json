@@ -1,0 +1,16 @@
+{
+  "assessment": "assessment:pgkg-d05:postwait-unique-recheck:k2",
+  "blinding_executed": false,
+  "claim": "claim:pgkg-d05:postwait-unique-recheck:v1",
+  "commit_seq": 18,
+  "evidence": {
+    "candidate/candidate.json": "evidence-pgkg-d05:6879637433107d2d50c68d2e",
+    "candidate/runtime-contrast.json": "evidence-pgkg-d05:0dd284326b0b3e596694ac44",
+    "source/src/backend/access/nbtree/nbtinsert.c": "evidence-pgkg-d05:60225826a98ae5c91dcd27da"
+  },
+  "head": "e2933d740971176066e8662235c1e01fdef937cd0bcc3a26867fac10b3e62df5",
+  "knowledge": "knowledge:pgkg-d05:k2",
+  "mechanism": "mechanism:pgkg-d05:postwait-unique-recheck:v1",
+  "necessity_status": "unknown_in",
+  "schema": "pgkg-d05-candidate-registration-v1"
+}

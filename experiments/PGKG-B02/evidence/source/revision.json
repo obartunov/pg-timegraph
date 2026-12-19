@@ -1,0 +1,18 @@
+{
+  "schema": "pgkg-b02-source-revision-v1",
+  "repository": "https://github.com/postgres/postgres.git",
+  "branch": "master",
+  "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+  "committed_at": "2026-12-15T17:30:25+02:00",
+  "author": "Heikki Linnakangas",
+  "subject": "basebackup: Retry short reads gracefully",
+  "source_tree_clean_at_build": true,
+  "files": {
+    "target": "source/gindatapage.c",
+    "constants": "source/ginxlog.h",
+    "relation_wal": "source/rel.h",
+    "xlog": "source/xlog.h"
+  },
+  "scope": "Selected files are packaged for offline verification; this is not a full PostgreSQL source tree."
+}

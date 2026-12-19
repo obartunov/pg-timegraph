@@ -1,0 +1,34 @@
+{
+  "relocations": [
+    {
+      "archive_path": "archive/2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61/failed-attempts/manifest.json",
+      "evidence_id": "evidence:pgkg-t02:2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61:failed-attempts/manifest.json",
+      "original_path": "failed-attempts/manifest.json",
+      "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+      "sha256": "2a782125c8b9bb25c62e89d9101820e82ad1e1ef22e5d1a15f4c7a592438be61"
+    },
+    {
+      "archive_path": "archive/2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72/failed-attempts/manifest.json",
+      "evidence_id": "evidence:pgkg-t02:2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72:failed-attempts/manifest.json",
+      "original_path": "failed-attempts/manifest.json",
+      "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+      "sha256": "2e27b24d743fff4a1bc0ac28a1c50c8847fc5b65fd822b0dcd3dde05a9ce7a72"
+    },
+    {
+      "archive_path": "archive/58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77/harness/frida_agent_t02.js",
+      "evidence_id": "evidence:pgkg-t02:58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77:harness/frida_agent_t02.js",
+      "original_path": "harness/frida_agent_t02.js",
+      "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+      "sha256": "58687f5f0d0e9563d957413a34f56d64ad4e349b93830fea877d0357a922ec77"
+    },
+    {
+      "archive_path": "archive/93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4/harness/finalize.py",
+      "evidence_id": "evidence:pgkg-t02:93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4:harness/finalize.py",
+      "original_path": "harness/finalize.py",
+      "reason": "path reused during failed/resumed finalization; historical bytes retained by content address",
+      "sha256": "93e6aad261711493c9aaa1e59a97a7e69af3e8dc3ea95895d5c67ad5e4b01ab4"
+    }
+  ],
+  "rule": "original path is preferred; archived content must match both registered SHA and Evidence id",
+  "schema": "pgkg-t02-evidence-relocation-v1"
+}

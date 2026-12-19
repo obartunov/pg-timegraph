@@ -1,0 +1,40 @@
+{
+  "guard": true,
+  "ordering": "second updater lock wait observed before COMMIT was sent to first updater",
+  "sample": {
+    "first_updater": {
+      "pid": 44241,
+      "query": "SELECT 'D04_A_HOLDING';",
+      "state": "idle in transaction",
+      "wait_event": "ClientRead",
+      "wait_event_type": "Client"
+    },
+    "sampled_at": "2026-12-16T10:12:51.489447+00:00",
+    "second_updater": {
+      "pid": 44227,
+      "query": "UPDATE tg_d04 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "state": "active",
+      "wait_event": "transactionid",
+      "wait_event_type": "Lock"
+    }
+  },
+  "samples": [
+    {
+      "first_updater": {
+        "pid": 44241,
+        "query": "SELECT 'D04_A_HOLDING';",
+        "state": "idle in transaction",
+        "wait_event": "ClientRead",
+        "wait_event_type": "Client"
+      },
+      "sampled_at": "2026-12-16T10:12:51.489447+00:00",
+      "second_updater": {
+        "pid": 44227,
+        "query": "UPDATE tg_d04 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+        "state": "active",
+        "wait_event": "transactionid",
+        "wait_event_type": "Lock"
+      }
+    }
+  ]
+}

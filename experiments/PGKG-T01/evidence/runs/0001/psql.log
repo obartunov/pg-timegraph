@@ -1,0 +1,312 @@
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_und TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'und' LOCALE 'C.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_libc TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER libc LOCALE 'C.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE EXTENSION pg_trgm"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE EXTENSION pg_trgm"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE TABLE t01_sigma(id integer PRIMARY KEY, s text NOT NULL); INSERT INTO t01_sigma VALUES (0, 'ΟΔΟΣ'), (1, 'ΟΔΟΣΑ')"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE TABLE t01_tr(id integer PRIMARY KEY, s text COLLATE \"tr-x-icu\" NOT NULL); INSERT INTO t01_tr VALUES (8, 'İSTANBUL'), (9, 'istanbul')"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE COLLATION t01_ci (provider=icu, locale='und-u-ks-level2', deterministic=false)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE TABLE t01_ci(id integer PRIMARY KEY, s text COLLATE t01_ci NOT NULL); INSERT INTO t01_ci VALUES (15, 'ﬁle'), (16, 'FILE'), (17, 'file')"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SHOW server_version"]
+20devel
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SHOW server_encoding"]
+UTF8
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT icu_unicode_version()"]
+15.0
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT datname, datlocprovider, datlocale FROM pg_database WHERE datname IN ('k_und','k_libc') ORDER BY datname"]
+k_libc|c|
+k_und|i|und
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT c.relname, a.attname, a.attcollation::regcollation::text, co.collprovider, co.collcollate FROM pg_attribute a JOIN pg_class c ON c.oid=a.attrelid LEFT JOIN pg_collation co ON co.oid=a.attcollation WHERE c.relname IN ('t01_sigma','t01_tr') AND a.attname='s' ORDER BY c.relname"]
+t01_sigma|s|"default"|d|
+t01_tr|s|"tr-x-icu"|i|
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT lower('ΟΔΟΣ')"]
+οδος
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT lower('ΟΔΟΣΑ')"]
+οδοσα
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT show_trgm('ΟΔΟΣ')"]
+{0x8ccf41,0x91b88a,0x1aba19,0x1c1ae0,0x713c7a}
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT show_trgm('ΟΔΟΣΑ')"]
+{0x8a2ae7,0x8ccf41,0x91b88a,0xae2455,0x1aba19,0x34e5ac}
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT show_trgm(lower('ΟΔΟΣ'))"]
+{0x8ccf41,0x91b88a,0x1aba19,0x1c1ae0,0x713c7a}
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT show_trgm(lower('ΟΔΟΣΑ'))"]
+{0x8a2ae7,0x8ccf41,0x91b88a,0xae2455,0x1aba19,0x34e5ac}
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT show_trgm('%ΟΔΟΣ%')"]
+{0x8ccf41,0x91b88a,0x1aba19,0x1c1ae0,0x713c7a}
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX IF EXISTS t01_sigma_gin; DROP INDEX IF EXISTS t01_sigma_gist"]
+NOTICE:  index "t01_sigma_gin" does not exist, skipping
+NOTICE:  index "t01_sigma_gist" does not exist, skipping
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_sigma WHERE s LIKE '%ΟΔΟΣ%'"]
+0
+1
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE INDEX t01_sigma_gin ON t01_sigma USING gin (s gin_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_sigma WHERE s LIKE '%ΟΔΟΣ%'"]
+Bitmap Heap Scan on t01_sigma (actual time=0.054..0.055 rows=1.00 loops=1)
+  Recheck Cond: (s ~~ '%ΟΔΟΣ%'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=4
+  ->  Bitmap Index Scan on t01_sigma_gin (actual time=0.030..0.030 rows=1.00 loops=1)
+        Index Cond: (s ~~ '%ΟΔΟΣ%'::text)
+        Index Searches: 1
+        Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=86
+Planning Time: 0.708 ms
+Execution Time: 0.184 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_sigma WHERE s LIKE '%ΟΔΟΣ%'"]
+0
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX t01_sigma_gin"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE INDEX t01_sigma_gist ON t01_sigma USING gist (s gist_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_sigma WHERE s LIKE '%ΟΔΟΣ%'"]
+Index Scan using t01_sigma_gist on t01_sigma (actual time=0.194..0.195 rows=1.00 loops=1)
+  Index Cond: (s ~~ '%ΟΔΟΣ%'::text)
+  Index Searches: 1
+  Buffers: shared hit=26
+Planning:
+  Buffers: shared hit=83
+Planning Time: 0.678 ms
+Execution Time: 0.227 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_sigma WHERE s LIKE '%ΟΔΟΣ%'"]
+0
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX t01_sigma_gist"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX IF EXISTS t01_sigma_gin; DROP INDEX IF EXISTS t01_sigma_gist"]
+NOTICE:  index "t01_sigma_gin" does not exist, skipping
+NOTICE:  index "t01_sigma_gist" does not exist, skipping
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_sigma WHERE s ~ 'ΟΔΟΣ'"]
+0
+1
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE INDEX t01_sigma_gin ON t01_sigma USING gin (s gin_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_sigma WHERE s ~ 'ΟΔΟΣ'"]
+Bitmap Heap Scan on t01_sigma (actual time=0.131..0.132 rows=1.00 loops=1)
+  Recheck Cond: (s ~ 'ΟΔΟΣ'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=4
+  ->  Bitmap Index Scan on t01_sigma_gin (actual time=0.090..0.090 rows=1.00 loops=1)
+        Index Cond: (s ~ 'ΟΔΟΣ'::text)
+        Index Searches: 1
+        Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=86
+Planning Time: 0.702 ms
+Execution Time: 0.219 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_sigma WHERE s ~ 'ΟΔΟΣ'"]
+1
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX t01_sigma_gin"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE INDEX t01_sigma_gist ON t01_sigma USING gist (s gist_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_sigma WHERE s ~ 'ΟΔΟΣ'"]
+Index Scan using t01_sigma_gist on t01_sigma (actual time=0.226..0.226 rows=1.00 loops=1)
+  Index Cond: (s ~ 'ΟΔΟΣ'::text)
+  Index Searches: 1
+  Buffers: shared hit=26
+Planning:
+  Buffers: shared hit=83
+Planning Time: 0.635 ms
+Execution Time: 0.261 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_sigma WHERE s ~ 'ΟΔΟΣ'"]
+1
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX t01_sigma_gist"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX IF EXISTS t01_tr_gin; DROP INDEX IF EXISTS t01_tr_gist"]
+NOTICE:  index "t01_tr_gin" does not exist, skipping
+NOTICE:  index "t01_tr_gist" does not exist, skipping
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT id FROM t01_tr WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE INDEX t01_tr_gin ON t01_tr USING gin (s gin_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_tr WHERE s ILIKE '%istanbul%'"]
+Bitmap Heap Scan on t01_tr (actual time=0.050..0.052 rows=2.00 loops=1)
+  Recheck Cond: (s ~~* '%istanbul%'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=8
+  ->  Bitmap Index Scan on t01_tr_gin (actual time=0.025..0.025 rows=2.00 loops=1)
+        Index Cond: (s ~~* '%istanbul%'::text)
+        Index Searches: 1
+        Buffers: shared hit=7
+Planning:
+  Buffers: shared hit=92
+Planning Time: 0.780 ms
+Execution Time: 0.163 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_tr WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX t01_tr_gin"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE INDEX t01_tr_gist ON t01_tr USING gist (s gist_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_tr WHERE s ILIKE '%istanbul%'"]
+Index Scan using t01_tr_gist on t01_tr (actual time=0.196..0.199 rows=2.00 loops=1)
+  Index Cond: (s ~~* '%istanbul%'::text)
+  Index Searches: 1
+  Buffers: shared hit=26
+Planning:
+  Buffers: shared hit=88
+Planning Time: 0.726 ms
+Execution Time: 0.235 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; SELECT id FROM t01_tr WHERE s ILIKE '%istanbul%'"]
+8
+9
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX t01_tr_gist"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "DROP INDEX IF EXISTS t01_ci_gin; DROP INDEX IF EXISTS t01_ci_gist"]
+NOTICE:  index "t01_ci_gin" does not exist, skipping
+NOTICE:  index "t01_ci_gist" does not exist, skipping
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SELECT id FROM t01_ci WHERE s = 'file'"]
+15
+16
+17
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE INDEX t01_ci_gin ON t01_ci USING gin (s gin_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_ci WHERE s = 'file'"]
+Bitmap Heap Scan on t01_ci (actual time=0.043..0.045 rows=2.00 loops=1)
+  Recheck Cond: (s = 'file'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=7
+  ->  Bitmap Index Scan on t01_ci_gin (actual time=0.024..0.025 rows=2.00 loops=1)
+        Index Cond: (s = 'file'::text)
+        Index Searches: 1
+        Buffers: shared hit=6
+Planning:
+  Buffers: shared hit=96
+Planning Time: 5.603 ms
+Execution Time: 0.165 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; SELECT id FROM t01_ci WHERE s = 'file'"]
+16
+17
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "DROP INDEX t01_ci_gin"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE INDEX t01_ci_gist ON t01_ci USING gist (s gist_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_ci WHERE s = 'file'"]
+Index Scan using t01_ci_gist on t01_ci (actual time=4.407..4.409 rows=2.00 loops=1)
+  Index Cond: (s = 'file'::text)
+  Index Searches: 1
+  Buffers: shared hit=30
+Planning:
+  Buffers: shared hit=90
+Planning Time: 0.828 ms
+Execution Time: 4.450 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; SELECT id FROM t01_ci WHERE s = 'file'"]
+16
+17
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "DROP INDEX t01_ci_gist"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "DROP INDEX IF EXISTS t01_ci_gin; DROP INDEX IF EXISTS t01_ci_gist"]
+NOTICE:  index "t01_ci_gin" does not exist, skipping
+NOTICE:  index "t01_ci_gist" does not exist, skipping
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SELECT id FROM t01_ci WHERE s LIKE '%file%'"]
+15
+16
+17
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE INDEX t01_ci_gin ON t01_ci USING gin (s gin_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_ci WHERE s LIKE '%file%'"]
+Bitmap Heap Scan on t01_ci (actual time=0.038..0.040 rows=2.00 loops=1)
+  Recheck Cond: (s ~~ '%file%'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=4
+  ->  Bitmap Index Scan on t01_ci_gin (actual time=0.021..0.021 rows=2.00 loops=1)
+        Index Cond: (s ~~ '%file%'::text)
+        Index Searches: 1
+        Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=90
+Planning Time: 4.302 ms
+Execution Time: 0.153 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; SELECT id FROM t01_ci WHERE s LIKE '%file%'"]
+16
+17
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "DROP INDEX t01_ci_gin"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE INDEX t01_ci_gist ON t01_ci USING gist (s gist_trgm_ops)"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE, COSTS OFF) SELECT id FROM t01_ci WHERE s LIKE '%file%'"]
+Index Scan using t01_ci_gist on t01_ci (actual time=6.541..6.548 rows=2.00 loops=1)
+  Index Cond: (s ~~ '%file%'::text)
+  Index Searches: 1
+  Buffers: shared hit=30
+Planning:
+  Buffers: shared hit=84
+Planning Time: 1.756 ms
+Execution Time: 6.614 ms
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "SET enable_seqscan=off; SELECT id FROM t01_ci WHERE s LIKE '%file%'"]
+16
+17
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "RESET enable_seqscan"]
+exit=0
+$ ["/tmp/tg-trgm-0001-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "DROP INDEX t01_ci_gist"]
+exit=0

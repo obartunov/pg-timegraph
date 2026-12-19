@@ -1,0 +1,21 @@
+{
+  "collector_v2_sha256": "15770475ff25c152b3d4be1ffba7135a71cd71d08258a4849acf91c41c5e3d28",
+  "predictions_or_protocol_changed": false,
+  "raw_transaction_logs_modified": false,
+  "reason": "v1 glob required a log suffix, while pgbench 20devel emitted transactions.<pid>[.thread].",
+  "repairs": [
+    {
+      "p95_us": 211,
+      "previous": "run.derived-v1.json",
+      "run_id": "r1-hot-default",
+      "transaction_count": 353415
+    },
+    {
+      "p95_us": 211,
+      "previous": "run.derived-v1.json",
+      "run_id": "r1-hot-aggressive",
+      "transaction_count": 351200
+    }
+  ],
+  "schema": "pgkg-b03-collector-repair-v1"
+}

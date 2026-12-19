@@ -1,0 +1,16 @@
+{
+  "all_runs_valid": true,
+  "evidence": {
+    "checked": 185,
+    "mismatched": [],
+    "missing": [],
+    "valid": true
+  },
+  "prediction_observation_assessment_order_valid": true,
+  "predictions_unchanged": true,
+  "store": {
+    "commits": 38,
+    "head": "0a368dd92a0c183639edc59af56bfc21a953c56e1c49943971784f5c9a729f87",
+    "valid": true
+  }
+}

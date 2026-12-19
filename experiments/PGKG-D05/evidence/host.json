@@ -1,0 +1,8 @@
+{
+  "limitations": [
+    "One virtual host and exact build; no cross-version or production generalization."
+  ],
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "python": "3.12.12",
+  "schema": "pgkg-d05-host-v1"
+}

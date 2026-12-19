@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/analysis.py", line 235, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/analysis.py", line 227, in main
+    evaluation = evaluate_files(ROOT)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/analysis.py", line 122, in evaluate_files
+    expected_candidates = spec.get("safe_candidates", spec["fallback_candidates"])
+                                                      ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'fallback_candidates'

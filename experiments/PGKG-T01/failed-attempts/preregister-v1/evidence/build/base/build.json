@@ -1,0 +1,31 @@
+{
+  "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "configure": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+  "icu": {
+    "caution": "icu_unicode_version() and collation versions are not ICU release identifiers",
+    "elf_needed": [
+      "libicui18n.so.72",
+      "libicuuc.so.72"
+    ],
+    "headers_release": "72.1",
+    "runtime_package": "72.1-3+deb12u1"
+  },
+  "machine": "x86_64",
+  "pg_trgm": {
+    "path": "build/base/pg_trgm.so",
+    "sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "size": 401568
+  },
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "postgres": {
+    "path": "build/base/postgres",
+    "sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "size": 41468360
+  },
+  "schema": "pgkg-t01-build-v1",
+  "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+  "source_tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+  "tracked_tree_dirty": false,
+  "variant": "base",
+  "version": "postgres (PostgreSQL) 20devel"
+}

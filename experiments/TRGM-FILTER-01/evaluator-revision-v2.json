@@ -1,0 +1,9 @@
+{
+  "new_evaluator_sha256": "083a7ee428866755b3ec7896ea52f9fdddec2a94262f85a8f290705e66125c8d",
+  "old_evaluator_sha256": "3fcea764293562f2691419da7100b88e32cd537f9b2a5f380af86d26771d8643",
+  "oracles_changed": false,
+  "predictions_changed": false,
+  "protocol_changed": false,
+  "reason": "Baseline is an uninstrumented SQL control; patched base is the extraction reference for unchanged similarity. Missing observation remains unknown_in.",
+  "schema": "trgm-filter-01-evaluator-revision-v1"
+}

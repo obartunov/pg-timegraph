@@ -1,0 +1,4 @@
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_tr TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER libc LOCALE 'tr_TR.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_tr", "-c", "CREATE EXTENSION pg_trgm; CREATE TABLE t01_turkish(id integer PRIMARY KEY,s text NOT NULL); INSERT INTO t01_turkish VALUES(11,'ISTANBUL')"]
+exit=0

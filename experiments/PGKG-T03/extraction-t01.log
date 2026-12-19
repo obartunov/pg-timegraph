@@ -1,0 +1,11 @@
+{
+  "candidates": [],
+  "insufficient": [
+    {
+      "function": "gin_trgm_triconsistent",
+      "reason": "missing lossless raw ternary values"
+    }
+  ],
+  "negative_controls": [],
+  "status": "insufficient_evidence"
+}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/collect.py", line 247, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/collect.py", line 206, in main
+    raise RuntimeError(f"unregistered keyGetItem call site: {location}")
+RuntimeError: unregistered keyGetItem call site: /tmp/tg-trgm-src/src/backend/access/gin/ginlogic.c:91

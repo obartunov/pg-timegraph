@@ -1,0 +1,13 @@
+{
+  "activation_alone_is_necessity": false,
+  "blinding_executed": false,
+  "candidate_id": "CAND-UNIQUE-POSTWAIT-RECHECK-001",
+  "mechanism": "After waiting for the first inserter, a new insert search and uniqueness recheck detect the now-committed conflicting key before index insertion.",
+  "runtime_basis": "Concurrent duplicate has two uniqueness checks around one lock wait; sequential and distinct have one, and only distinct proceeds to page insertion.",
+  "runtime_contrast_read_before_source": true,
+  "scope": "Exact D05 build, integer PRIMARY KEY, READ COMMITTED and three registered workloads.",
+  "source_basis": "nbtinsert.c lines 201-235: release buffer, wait, then goto search; lines 208-214 perform uniqueness checking on each search.",
+  "status_before_synthetic_violation": "candidate-only",
+  "symbol": "_bt_doinsert / post-wait _bt_check_unique",
+  "uncontrolled_mechanism_disclosure": "psql verbose LOCATION disclosed _bt_check_unique before candidate formulation"
+}

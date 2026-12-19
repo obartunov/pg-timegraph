@@ -1,0 +1,44 @@
+{
+  "assessment_status": {
+    "cf-0001-not-universal": [
+      "supported_in"
+    ],
+    "cf-0001-turkish-column": [
+      "supported_in"
+    ],
+    "history-fb1a-boundary": [
+      "supported_in"
+    ],
+    "icu-runtime-identity": [
+      "supported_in"
+    ],
+    "sigma-base-like": [
+      "supported_in"
+    ],
+    "sigma-base-regex": [
+      "supported_in"
+    ],
+    "sigma-lowercase": [
+      "supported_in"
+    ]
+  },
+  "checks": {
+    "all_evidence_hashes_valid": true,
+    "all_prediction_assessments_supported": true,
+    "evaluation_valid": true,
+    "failed_attempts_preserved": true,
+    "final_head_matches": true,
+    "hash_chain_valid": true,
+    "preregistration_had_zero_observations": true,
+    "reconstruction_not_blind": true,
+    "registered_recheck_available": true
+  },
+  "evidence_checked": 161,
+  "failed_attempts": 13,
+  "head": "0131805959b4ca1f4fd41c7d074e2d668e8b821878d0a71aed403516a76c1961",
+  "mismatched": [],
+  "missing": [],
+  "recheck_claims": 17,
+  "schema": "pgkg-t01-independent-verification-v1",
+  "valid": true
+}

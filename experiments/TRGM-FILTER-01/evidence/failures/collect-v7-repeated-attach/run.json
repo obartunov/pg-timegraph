@@ -1,0 +1,14 @@
+{
+  "build": {
+    "baseline_pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "baseline_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "observer_sha256": "a07f26f1ef989871e0aad5daaea1f5f2e7096769f665b4b73e044d86ed0810ac",
+    "patched_pg_trgm_sha256": "7d6cdf045a01e60f6e63bf5b3e9617b1e333fcaa7402c0c35d7d1a5a5848e9ff",
+    "patched_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+  },
+  "error": "NotSupportedError: target exited with status 2",
+  "observer_errors": [],
+  "schema": "trgm-filter-01-run-v1",
+  "valid": false
+}

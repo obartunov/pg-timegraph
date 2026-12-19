@@ -1,0 +1,52 @@
+{
+  "schema": "pgkg-b02-semantic-change-protocol-v1",
+  "experiment": "PGKG-B02-Semantic",
+  "source_commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+  "catalog": "evidence/semantic/semantic-catalog.json",
+  "base_graph": "evidence/tg003/pgkg.json",
+  "change": {
+    "id": "change:pgkg-b02:gin-extract-hstore-k-only:v1",
+    "function": "fn:gin_extract_hstore",
+    "kind": "retain-entry-classes",
+    "retained_entry_classes": ["K"],
+    "patch": "gin-extract-hstore-k-only.patch",
+    "patch_validation": "git apply --check on exact archived hstore_gin.c",
+    "build_executed": false,
+    "postgresql_executed": false,
+    "community_submission_authorized": false
+  },
+  "questions": [
+    "Which operations are affected?",
+    "Are previously built indexes compatible, and in which precise sense?",
+    "Which completeness guarantees require revalidation?",
+    "Where is heap recheck required?",
+    "Which counterexamples and regression tests apply?",
+    "Which knowledge is missing?"
+  ],
+  "required_distinctions": [
+    "stored extraction versus contains-query extraction",
+    "direct versus shared-producer impact",
+    "old-index read compatibility versus fresh-index correctness",
+    "SQL-result equivalence after REINDEX versus entry-multiset equivalence",
+    "correctness versus selectivity",
+    "static source conclusions versus runtime observations",
+    "unavailable evidence versus refutation"
+  ],
+  "runtime_evidence": [
+    {"experiment": "000e", "path": "evidence/runtime/000e"},
+    {"experiment": "000f", "path": "evidence/runtime/000f"},
+    {"experiment": "000g", "path": "evidence/runtime/000g"},
+    {"experiment": "000h", "path": "evidence/runtime/000h"}
+  ],
+  "instrumentation_policy": {
+    "new_points_allowed": false,
+    "reason": "No pair of indistinguishable observed PostgreSQL trajectories with different semantic answers has been established; source-level producer analysis already distinguishes the K-only design cases.",
+    "native_recorder_changed": false
+  },
+  "automatic_open_world_discovery": false,
+  "expected_analysis_outputs_before_execution": [
+    "pgkg-hstore-extended.json",
+    "analysis.json",
+    "histories.json"
+  ]
+}

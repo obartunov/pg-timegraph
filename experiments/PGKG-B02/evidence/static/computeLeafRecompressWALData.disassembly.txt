@@ -1,0 +1,375 @@
+
+/tmp/tg-pg-install/bin/postgres:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+000000000011bc96 <computeLeafRecompressWALData>:
+computeLeafRecompressWALData():
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:873
+ * in *leaf.  (Because this requires a palloc, we have to do it before
+ * we enter the critical section that actually updates the page.)
+ */
+static void
+computeLeafRecompressWALData(disassembledLeaf *leaf)
+{
+  11bc96:	push   %rbp
+  11bc97:	mov    %rsp,%rbp
+  11bc9a:	sub    $0x60,%rsp
+  11bc9e:	mov    %rdi,-0x58(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:874
+	int			nmodified = 0;
+  11bca2:	movl   $0x0,-0x4(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:882
+	dlist_iter	iter;
+	int			segno;
+	ginxlogRecompressDataLeaf *recompress_xlog;
+
+	/* Count the modified segments */
+	dlist_foreach(iter, &leaf->segments)
+  11bca9:	mov    -0x58(%rbp),%rax
+  11bcad:	mov    %rax,-0x48(%rbp)
+  11bcb1:	mov    -0x48(%rbp),%rax
+  11bcb5:	mov    0x8(%rax),%rax
+  11bcb9:	test   %rax,%rax
+  11bcbc:	je     11bcc8 <computeLeafRecompressWALData+0x32>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:882 (discriminator 1)
+  11bcbe:	mov    -0x48(%rbp),%rax
+  11bcc2:	mov    0x8(%rax),%rax
+  11bcc6:	jmp    11bccc <computeLeafRecompressWALData+0x36>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:882 (discriminator 2)
+  11bcc8:	mov    -0x48(%rbp),%rax
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:882 (discriminator 4)
+  11bccc:	mov    %rax,-0x50(%rbp)
+  11bcd0:	jmp    11bcf6 <computeLeafRecompressWALData+0x60>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:884
+	{
+		leafSegmentInfo *seginfo = dlist_container(leafSegmentInfo, node,
+  11bcd2:	mov    -0x50(%rbp),%rax
+  11bcd6:	mov    %rax,-0x40(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:887
+												   iter.cur);
+
+		if (seginfo->action != GIN_SEGMENT_UNMODIFIED)
+  11bcda:	mov    -0x40(%rbp),%rax
+  11bcde:	movzbl 0x10(%rax),%eax
+  11bce2:	test   %al,%al
+  11bce4:	je     11bcea <computeLeafRecompressWALData+0x54>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:888
+			nmodified++;
+  11bce6:	addl   $0x1,-0x4(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:882 (discriminator 6)
+	dlist_foreach(iter, &leaf->segments)
+  11bcea:	mov    -0x50(%rbp),%rax
+  11bcee:	mov    0x8(%rax),%rax
+  11bcf2:	mov    %rax,-0x50(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:882 (discriminator 5)
+  11bcf6:	mov    -0x50(%rbp),%rdx
+  11bcfa:	mov    -0x48(%rbp),%rax
+  11bcfe:	cmp    %rax,%rdx
+  11bd01:	jne    11bcd2 <computeLeafRecompressWALData+0x3c>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:894
+	}
+
+	walbufbegin =
+		palloc(sizeof(ginxlogRecompressDataLeaf) +
+			   BLCKSZ +			/* max size needed to hold the segment data */
+			   nmodified * 2	/* (segno + action) per action */
+  11bd03:	mov    -0x4(%rbp),%eax
+  11bd06:	add    %eax,%eax
+  11bd08:	cltq
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:892
+		palloc(sizeof(ginxlogRecompressDataLeaf) +
+  11bd0a:	add    $0x2002,%rax
+  11bd10:	mov    %rax,%rdi
+  11bd13:	call   96f00d <palloc>
+  11bd18:	mov    %rax,-0x28(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:896
+		);
+	walbufend = walbufbegin;
+  11bd1c:	mov    -0x28(%rbp),%rax
+  11bd20:	mov    %rax,-0x10(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:898
+
+	recompress_xlog = (ginxlogRecompressDataLeaf *) walbufend;
+  11bd24:	mov    -0x10(%rbp),%rax
+  11bd28:	mov    %rax,-0x30(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:899
+	walbufend += sizeof(ginxlogRecompressDataLeaf);
+  11bd2c:	addq   $0x2,-0x10(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:901
+
+	recompress_xlog->nactions = nmodified;
+  11bd31:	mov    -0x4(%rbp),%eax
+  11bd34:	mov    %eax,%edx
+  11bd36:	mov    -0x30(%rbp),%rax
+  11bd3a:	mov    %dx,(%rax)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:903
+
+	segno = 0;
+  11bd3d:	movl   $0x0,-0x14(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:904
+	dlist_foreach(iter, &leaf->segments)
+  11bd44:	mov    -0x58(%rbp),%rax
+  11bd48:	mov    %rax,-0x48(%rbp)
+  11bd4c:	mov    -0x48(%rbp),%rax
+  11bd50:	mov    0x8(%rax),%rax
+  11bd54:	test   %rax,%rax
+  11bd57:	je     11bd63 <computeLeafRecompressWALData+0xcd>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:904 (discriminator 1)
+  11bd59:	mov    -0x48(%rbp),%rax
+  11bd5d:	mov    0x8(%rax),%rax
+  11bd61:	jmp    11bd67 <computeLeafRecompressWALData+0xd1>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:904 (discriminator 2)
+  11bd63:	mov    -0x48(%rbp),%rax
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:904 (discriminator 4)
+  11bd67:	mov    %rax,-0x50(%rbp)
+  11bd6b:	jmp    11bf32 <computeLeafRecompressWALData+0x29c>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:906
+	{
+		leafSegmentInfo *seginfo = dlist_container(leafSegmentInfo, node,
+  11bd70:	mov    -0x50(%rbp),%rax
+  11bd74:	mov    %rax,-0x38(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:908
+												   iter.cur);
+		int			segsize = 0;
+  11bd78:	movl   $0x0,-0x18(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:910
+		int			datalen;
+		uint8		action = seginfo->action;
+  11bd7f:	mov    -0x38(%rbp),%rax
+  11bd83:	movzbl 0x10(%rax),%eax
+  11bd87:	mov    %al,-0x1d(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:912
+
+		if (action == GIN_SEGMENT_UNMODIFIED)
+  11bd8a:	cmpb   $0x0,-0x1d(%rbp)
+  11bd8e:	jne    11bd99 <computeLeafRecompressWALData+0x103>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:914 (discriminator 1)
+		{
+			segno++;
+  11bd90:	addl   $0x1,-0x14(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:915 (discriminator 1)
+			continue;
+  11bd94:	jmp    11bf26 <computeLeafRecompressWALData+0x290>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:918
+		}
+
+		if (action != GIN_SEGMENT_DELETE)
+  11bd99:	cmpb   $0x1,-0x1d(%rbp)
+  11bd9d:	je     11bdba <computeLeafRecompressWALData+0x124>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:919
+			segsize = SizeOfGinPostingList(seginfo->seg);
+  11bd9f:	mov    -0x38(%rbp),%rax
+  11bda3:	mov    0x28(%rax),%rax
+  11bda7:	movzwl 0x6(%rax),%eax
+  11bdab:	movzwl %ax,%eax
+  11bdae:	add    $0x1,%eax
+  11bdb1:	and    $0xfffffffe,%eax
+  11bdb4:	add    $0x8,%eax
+  11bdb7:	mov    %eax,-0x18(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:926
+		/*
+		 * If storing the uncompressed list of added item pointers would take
+		 * more space than storing the compressed segment as is, do that
+		 * instead.
+		 */
+		if (action == GIN_SEGMENT_ADDITEMS &&
+  11bdba:	cmpb   $0x4,-0x1d(%rbp)
+  11bdbe:	jne    11bde8 <computeLeafRecompressWALData+0x152>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:927 (discriminator 1)
+			seginfo->nmodifieditems * sizeof(ItemPointerData) > segsize)
+  11bdc0:	mov    -0x38(%rbp),%rax
+  11bdc4:	movzwl 0x20(%rax),%eax
+  11bdc8:	movzwl %ax,%edx
+  11bdcb:	mov    %rdx,%rax
+  11bdce:	add    %rax,%rax
+  11bdd1:	add    %rdx,%rax
+  11bdd4:	add    %rax,%rax
+  11bdd7:	mov    %rax,%rdx
+  11bdda:	mov    -0x18(%rbp),%eax
+  11bddd:	cltq
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:926 (discriminator 1)
+		if (action == GIN_SEGMENT_ADDITEMS &&
+  11bddf:	cmp    %rdx,%rax
+  11bde2:	jae    11bde8 <computeLeafRecompressWALData+0x152>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:929
+		{
+			action = GIN_SEGMENT_REPLACE;
+  11bde4:	movb   $0x3,-0x1d(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:932
+		}
+
+		*((uint8 *) (walbufend++)) = segno;
+  11bde8:	mov    -0x10(%rbp),%rax
+  11bdec:	lea    0x1(%rax),%rdx
+  11bdf0:	mov    %rdx,-0x10(%rbp)
+  11bdf4:	mov    -0x14(%rbp),%edx
+  11bdf7:	mov    %dl,(%rax)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:933
+		*(walbufend++) = action;
+  11bdf9:	mov    -0x10(%rbp),%rax
+  11bdfd:	lea    0x1(%rax),%rdx
+  11be01:	mov    %rdx,-0x10(%rbp)
+  11be05:	movzbl -0x1d(%rbp),%edx
+  11be09:	mov    %dl,(%rax)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:935
+
+		switch (action)
+  11be0b:	movzbl -0x1d(%rbp),%eax
+  11be0f:	cmp    $0x4,%eax
+  11be12:	je     11be44 <computeLeafRecompressWALData+0x1ae>
+  11be14:	cmp    $0x4,%eax
+  11be17:	jg     11bec3 <computeLeafRecompressWALData+0x22d>
+  11be1d:	cmp    $0x1,%eax
+  11be20:	je     11be38 <computeLeafRecompressWALData+0x1a2>
+  11be22:	test   %eax,%eax
+  11be24:	jle    11bec3 <computeLeafRecompressWALData+0x22d>
+  11be2a:	sub    $0x2,%eax
+  11be2d:	cmp    $0x1,%eax
+  11be30:	ja     11bec3 <computeLeafRecompressWALData+0x22d>
+  11be36:	jmp    11be98 <computeLeafRecompressWALData+0x202>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:938
+		{
+			case GIN_SEGMENT_DELETE:
+				datalen = 0;
+  11be38:	movl   $0x0,-0x1c(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:939
+				break;
+  11be3f:	jmp    11bf13 <computeLeafRecompressWALData+0x27d>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:942
+
+			case GIN_SEGMENT_ADDITEMS:
+				datalen = seginfo->nmodifieditems * sizeof(ItemPointerData);
+  11be44:	mov    -0x38(%rbp),%rax
+  11be48:	movzwl 0x20(%rax),%eax
+  11be4c:	movzwl %ax,%edx
+  11be4f:	mov    %edx,%eax
+  11be51:	add    %eax,%eax
+  11be53:	add    %edx,%eax
+  11be55:	add    %eax,%eax
+  11be57:	mov    %eax,-0x1c(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:943
+				memcpy(walbufend, &seginfo->nmodifieditems, sizeof(uint16));
+  11be5a:	mov    -0x38(%rbp),%rax
+  11be5e:	add    $0x20,%rax
+  11be62:	movzwl (%rax),%edx
+  11be65:	mov    -0x10(%rbp),%rax
+  11be69:	mov    %dx,(%rax)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:944
+				memcpy(walbufend + sizeof(uint16), seginfo->modifieditems, datalen);
+  11be6c:	mov    -0x1c(%rbp),%eax
+  11be6f:	movslq %eax,%rdx
+  11be72:	mov    -0x38(%rbp),%rax
+  11be76:	mov    0x18(%rax),%rax
+  11be7a:	mov    -0x10(%rbp),%rcx
+  11be7e:	add    $0x2,%rcx
+  11be82:	mov    %rax,%rsi
+  11be85:	mov    %rcx,%rdi
+  11be88:	call   e8f90 <memcpy@plt>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:945
+				datalen += sizeof(uint16);
+  11be8d:	mov    -0x1c(%rbp),%eax
+  11be90:	add    $0x2,%eax
+  11be93:	mov    %eax,-0x1c(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:946
+				break;
+  11be96:	jmp    11bf13 <computeLeafRecompressWALData+0x27d>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:950
+
+			case GIN_SEGMENT_INSERT:
+			case GIN_SEGMENT_REPLACE:
+				datalen = SHORTALIGN(segsize);
+  11be98:	mov    -0x18(%rbp),%eax
+  11be9b:	add    $0x1,%eax
+  11be9e:	and    $0xfffffffe,%eax
+  11bea1:	mov    %eax,-0x1c(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:951
+				memcpy(walbufend, seginfo->seg, segsize);
+  11bea4:	mov    -0x18(%rbp),%eax
+  11bea7:	movslq %eax,%rdx
+  11beaa:	mov    -0x38(%rbp),%rax
+  11beae:	mov    0x28(%rax),%rcx
+  11beb2:	mov    -0x10(%rbp),%rax
+  11beb6:	mov    %rcx,%rsi
+  11beb9:	mov    %rax,%rdi
+  11bebc:	call   e8f90 <memcpy@plt>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:952
+				break;
+  11bec1:	jmp    11bf13 <computeLeafRecompressWALData+0x27d>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:955
+
+			default:
+				elog(ERROR, "unexpected GIN leaf action %d", action);
+  11bec3:	mov    $0x0,%esi
+  11bec8:	mov    $0x15,%edi
+  11becd:	call   92a9ea <errstart_cold>
+  11bed2:	test   %al,%al
+  11bed4:	je     11bf0e <computeLeafRecompressWALData+0x278>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:955 (discriminator 1)
+  11bed6:	movzbl -0x1d(%rbp),%eax
+  11beda:	mov    %eax,%esi
+  11bedc:	lea    0x8a693e(%rip),%rax        # 9c2821 <__func__.0+0x5f1>
+  11bee3:	mov    %rax,%rdi
+  11bee6:	mov    $0x0,%eax
+  11beeb:	call   92b93c <errmsg_internal>
+  11bef0:	lea    0x8a6b49(%rip),%rax        # 9c2a40 <__func__.2>
+  11bef7:	mov    %rax,%rdx
+  11befa:	mov    $0x3bb,%esi
+  11beff:	lea    0x8a652a(%rip),%rax        # 9c2430 <__func__.0+0x200>
+  11bf06:	mov    %rax,%rdi
+  11bf09:	call   92abe3 <errfinish>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:955 (discriminator 4)
+  11bf0e:	call   e81f0 <abort@plt>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:957
+		}
+		walbufend += datalen;
+  11bf13:	mov    -0x1c(%rbp),%eax
+  11bf16:	cltq
+  11bf18:	add    %rax,-0x10(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:959
+
+		if (action != GIN_SEGMENT_INSERT)
+  11bf1c:	cmpb   $0x2,-0x1d(%rbp)
+  11bf20:	je     11bf26 <computeLeafRecompressWALData+0x290>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:960
+			segno++;
+  11bf22:	addl   $0x1,-0x14(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:904 (discriminator 6)
+	dlist_foreach(iter, &leaf->segments)
+  11bf26:	mov    -0x50(%rbp),%rax
+  11bf2a:	mov    0x8(%rax),%rax
+  11bf2e:	mov    %rax,-0x50(%rbp)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:904 (discriminator 5)
+  11bf32:	mov    -0x50(%rbp),%rdx
+  11bf36:	mov    -0x48(%rbp),%rax
+  11bf3a:	cmp    %rax,%rdx
+  11bf3d:	jne    11bd70 <computeLeafRecompressWALData+0xda>
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:964
+	}
+
+	/* Pass back the constructed info via *leaf */
+	leaf->walinfo = walbufbegin;
+  11bf43:	mov    -0x58(%rbp),%rax
+  11bf47:	mov    -0x28(%rbp),%rdx
+  11bf4b:	mov    %rdx,0x28(%rax)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:965
+	leaf->walinfolen = walbufend - walbufbegin;
+  11bf4f:	mov    -0x10(%rbp),%rax
+  11bf53:	sub    -0x28(%rbp),%rax
+  11bf57:	mov    %eax,%edx
+  11bf59:	mov    -0x58(%rbp),%rax
+  11bf5d:	mov    %edx,0x30(%rax)
+/tmp/postgres-master/src/backend/access/gin/gindatapage.c:966
+}
+  11bf60:	nop
+  11bf61:	leave
+  11bf62:	ret
+
+Disassembly of section .fini:

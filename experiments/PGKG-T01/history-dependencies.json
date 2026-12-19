@@ -1,0 +1,91 @@
+{
+  "schema": "pgkg-t01-history-dependencies-v1",
+  "entries": [
+    {
+      "revision": "6e2f3ae8842392c46ccc91a9ce4bba92296890cb",
+      "consumer": "generate_wildcard_trgm / GIN and GiST LIKE, ILIKE",
+      "required_property": "Every trigram required from a literal wildcard fragment must occur in the transformed whole indexed word for every matching row.",
+      "assumption": "Whole-word and isolated-fragment lowercase transforms are compatible; original regression literals are ASCII.",
+      "revision_effect": "Established the query-filter obligation.",
+      "regression_test": "ICU und Greek final versus medial sigma: seq LIKE '%ΟΔΟΣ%' versus fresh GIN/GiST; include escaped wildcard controls."
+    },
+    {
+      "revision": "b2a01b9ad1c6b074df1c4bc75ca988230dfa3cf0",
+      "consumer": "get_wildcard_part",
+      "required_property": "LIKE escape syntax must not turn escaped literal characters or adjacent bytes into an unsafe required key.",
+      "assumption": "Pattern parsing preserves the exact literal substring semantics.",
+      "revision_effect": "Fixed an earlier source of incorrect index results; independent of Unicode case mapping.",
+      "regression_test": "Keep historical escape cases and run seq/GIN/GiST equality."
+    },
+    {
+      "revision": "3ccae48f44d993351e1f881761bd6c556ebd6638",
+      "consumer": "createTrgmNFA / convertPgWchar",
+      "required_property": "A regex character/color may be discarded only if every string accepted by the real regex still satisfies the resulting monotone trigram filter.",
+      "assumption": "The regex engine's internal case folding is compatible with str_tolower applied to indexed text and individual characters.",
+      "revision_effect": "Introduced regex GIN analysis and explicitly documented the case-fold dependency.",
+      "regression_test": "glibc tr_TR.UTF-8 s ~ 'ISTANBUL' and ICU sigma; record REG_ICASE, per-character lower and whole-word lower."
+    },
+    {
+      "revision": "6f5b8beb64d481c28a483090d10099c8d619c797",
+      "consumer": "gtrgm_consistent / trigramsMatchGraph",
+      "required_property": "The same monotone regex filter must remain conservative at GiST leaf and internal signature nodes; false-positive signature bits may not become false negatives.",
+      "assumption": "GIN-derived graph semantics transfer to GiST signatures.",
+      "revision_effect": "Extended the regex obligation to GiST.",
+      "regression_test": "Repeat regex controls on a confirmed multi-page GiST and inspect leaf/internal verdicts."
+    },
+    {
+      "revision": "9e43e8714c9e976e41b7429fa7c426c9a6e5e8e6",
+      "consumer": "regex graph simplification",
+      "required_property": "Removing a color trigram must not merge initial and final states or otherwise change the required monotone language.",
+      "assumption": "Tentative state merges are tracked transitively.",
+      "revision_effect": "Fixed a non-Unicode source of empty index results.",
+      "regression_test": "Retain the bug #14563 expressions; do not use them as Unicode controls."
+    },
+    {
+      "revision": "1dffabed49054a81b6005a363ab2da4aee0aab9e",
+      "consumer": "regex graph simplification",
+      "required_property": "Tentative flag additions as well as tentative parent links must participate in subsequent merge decisions.",
+      "assumption": "Merge order cannot hide an initial/final collision.",
+      "revision_effect": "Completed the preceding graph-simplification fix.",
+      "regression_test": "Retain both merge-order regression families."
+    },
+    {
+      "revision": "935f6666502250abde8615bc7805a6e5aa05a066",
+      "consumer": "gin_extract_query_trgm and gtrgm_consistent, strategy 11",
+      "required_property": "If s = q under the expression collation, every trigram required from q must be present in T(s), or the scan must use a conservative fallback.",
+      "assumption": "Equality implies compatible trigram-producing representations.",
+      "revision_effect": "Added equality support after nondeterministic ICU collations already existed; the universal statement was not valid for that full domain.",
+      "regression_test": "libc database, ICU nondeterministic ci column, IDs for ﬁle/FILE/file; compare seq/GIN/GiST and empty-key fallback."
+    },
+    {
+      "revision": "fb1a18810f07fc3b722392103d67ce8ed188b63d",
+      "parent": "d3aad4ac57c5592ade77916404e6d8a989a1d6a1",
+      "consumer": "generate_trgm_only, generate_wildcard_trgm, convertPgWchar",
+      "required_property": "Changing the lowercase provider must preserve or conservatively weaken every stored/query filter obligation and must trigger index migration where T(s) changes.",
+      "assumption": "Using DEFAULT_COLLATION_OID is consistent for these paths; column-specific collation is left to later work.",
+      "revision_effect": "Replaced global-libc lowerstr with the default locale provider; exact parent/after run proves the sigma behavior boundary.",
+      "regression_test": "Two-row ICU sigma on parent and commit with fresh indexes; PG18 REINDEX guidance for affected pg_upgrade clusters."
+    },
+    {
+      "revision": "CF6454-v10-0001",
+      "consumer": "all lowercasing pg_trgm paths",
+      "required_property": "Use the expression/collation OID consistently; rebuild stored keys when their transform changes.",
+      "assumption": "Correct OID is necessary but not sufficient for context-sensitive mapping or nondeterministic equality.",
+      "revision_effect": "Observed repair of icu_db_col_tr only; sigma and nondeterministic losses remain.",
+      "regression_test": "base/0001/0001+0002 plus old-index/REINDEX contrast."
+    },
+    {
+      "revision": "CF6454-v10-0002",
+      "consumer": "find_word and t_isalnum_with_len callers",
+      "required_property": "Word classification must use the same collation as key generation, including positional word-similarity bounds.",
+      "assumption": "Correct word-boundary OID does not repair lowercase context or ICU equality.",
+      "revision_effect": "Adds word-boundary collation propagation; not a universal repair in the frozen matrix.",
+      "regression_test": "Combining-dot and word-boundary cases plus all word-similarity and distance strategies."
+    }
+  ],
+  "warning_before_literals": {
+    "possible": true,
+    "basis": "A ChangeSet touching lowercase mapping, word classification, regex case folding, collation equality or trigram transform has registered reverse dependencies to opclass obligations and regression families.",
+    "limit": "This is registered dependency closure, not automatic open-world discovery; an unregistered opclass or unmapped code change can be missed."
+  }
+}

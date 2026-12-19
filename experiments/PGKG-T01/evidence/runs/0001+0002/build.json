@@ -1,0 +1,10 @@
+{
+  "configure": "'--prefix=/tmp/tg-trgm-00012-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+  "pg_trgm": "/tmp/tg-trgm-00012-install/lib/postgresql/pg_trgm.so",
+  "pg_trgm_sha256": "3a7683a55deaca727bccc6a34ec2734e3916d94ce4450505880ba23b93ad1176",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "postgres": "/tmp/tg-trgm-00012-install/bin/postgres",
+  "postgres_sha256": "6a71a7bdd426ae4cbf1377b1c4a479c3e31f026b0f3a1a9ed1b7dcf548b902e7",
+  "variant": "0001+0002",
+  "version": "postgres (PostgreSQL) 20devel"
+}

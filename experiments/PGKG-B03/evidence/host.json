@@ -1,0 +1,21 @@
+{
+  "cpu_count": 2,
+  "limitations": [
+    "Virtual host storage and two CPUs; no cross-host or production-general claim."
+  ],
+  "memory_bytes": 4200775680,
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+  "python": "3.12.12",
+  "root_mount": "/dev/vdb / ext4 rw,relatime,noinit_itable 0 0",
+  "schema": "pgkg-b03-host-v1",
+  "uname": [
+    "Linux",
+    "localhost",
+    "6.18.62",
+    "#1 SMP PREEMPT_DYNAMIC Tue Dec 15 11:03:10 UTC 2026",
+    "x86_64",
+    ""
+  ],
+  "vdb_rotational": "1",
+  "vdb_scheduler": "none [mq-deadline] kyber bfq"
+}

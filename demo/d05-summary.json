@@ -1,0 +1,39 @@
+{
+  "commits": 34,
+  "object_kinds": {
+    "Assessment": 7,
+    "BuildArtifact": 3,
+    "ChangeSet": 2,
+    "ClaimVersion": 8,
+    "ConfigurationState": 9,
+    "Evidence": 273,
+    "Excitation": 15,
+    "HarnessRevision": 3,
+    "KnowledgeVersion": 4,
+    "LoadedImage": 6,
+    "MechanismCandidate": 1,
+    "ObligationCandidate": 1,
+    "Observation": 18,
+    "SourceRevision": 3,
+    "StateEstimate": 6,
+    "StructuralModel": 1
+  },
+  "objects": 360,
+  "relation_kinds": {
+    "affects": 2,
+    "applies_to": 11,
+    "assesses": 7,
+    "built_from": 3,
+    "contains": 14,
+    "depends_on": 16,
+    "derived_from": 237,
+    "generated_by": 6,
+    "loads": 6,
+    "models": 1,
+    "observes": 18,
+    "supersedes": 3,
+    "supported_by": 46,
+    "uses": 39
+  },
+  "relations": 409
+}

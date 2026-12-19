@@ -1,0 +1,21 @@
+{
+  "base_source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "binary": {
+    "path": "build/postgres-mutant-v2",
+    "sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+    "size": 37079304
+  },
+  "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+  "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "configure": [
+    "--prefix=/tmp/tg-d05-mutant-install",
+    "--without-readline",
+    "--without-zlib",
+    "--without-icu",
+    "--enable-debug",
+    "--enable-cassert"
+  ],
+  "machine": "x86_64",
+  "patch_sha256": "a70925552babddc1f95c1988acd8c7853fc1c0ea7b2ff2c1e9560823d2e423ef",
+  "schema": "pgkg-d05-mutant-build-v2"
+}

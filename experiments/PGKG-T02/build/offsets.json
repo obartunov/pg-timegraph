@@ -1,0 +1,23 @@
+{
+  "GinScanKeyData.nentries": 0,
+  "GinScanKeyData.nuserentries": 4,
+  "GinScanKeyData.scanEntry": 8,
+  "GinScanKeyData.requiredEntries": 16,
+  "GinScanKeyData.nrequired": 24,
+  "GinScanKeyData.additionalEntries": 32,
+  "GinScanKeyData.nadditional": 40,
+  "GinScanKeyData.entryRes": 48,
+  "GinScanKeyData.curItem": 140,
+  "GinScanKeyData.curItemMatches": 146,
+  "GinScanKeyData.recheckCurItem": 147,
+  "GinScanKeyData.isFinished": 148,
+  "GinScanEntryData.queryKey": 0,
+  "GinScanEntryData.queryCategory": 8,
+  "GinScanEntryData.strategy": 24,
+  "GinScanEntryData.attnum": 32,
+  "GinScanEntryData.curItem": 40,
+  "GinScanEntryData.predictNumberResult": 688,
+  "sizeof.ItemPointerData": 6,
+  "sizeof.GinScanKeyData": 152,
+  "sizeof.GinScanEntryData": 824
+}

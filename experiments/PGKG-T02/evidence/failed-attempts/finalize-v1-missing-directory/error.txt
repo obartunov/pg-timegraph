@@ -1,0 +1,1 @@
+FileNotFoundError: evidence/failed-attempts did not exist before manifest copy; no graph commit occurred. Added mkdir before finalization.

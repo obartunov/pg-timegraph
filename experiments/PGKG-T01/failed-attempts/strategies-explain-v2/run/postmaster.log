@@ -1,0 +1,13 @@
+2026-12-17 01:59:59.807 CST [57025] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-17 01:59:59.807 CST [57025] LOG:  listening on Unix socket "/tmp/.s.PGSQL.55439"
+2026-12-17 01:59:59.810 CST [57030] LOG:  database system was shut down at 2026-12-17 01:59:59 CST
+2026-12-17 01:59:59.812 CST [57025] LOG:  database system is ready to accept connections
+2026-12-17 02:00:00.112 CST [57045] ERROR:  syntax error at or near "SET" at character 53
+2026-12-17 02:00:00.112 CST [57045] STATEMENT:  SET enable_seqscan=off; EXPLAIN (ANALYZE,COSTS OFF) SET pg_trgm.similarity_threshold=0.25; SELECT id FROM t01_all WHERE s % 'ΟΔΟΣ'
+2026-12-17 02:00:00.113 CST [57025] LOG:  received fast shutdown request
+2026-12-17 02:00:00.113 CST [57025] LOG:  aborting any active transactions
+2026-12-17 02:00:00.114 CST [57025] LOG:  background worker "logical replication launcher" (PID 57033) exited with exit code 1
+2026-12-17 02:00:00.115 CST [57028] LOG:  shutting down
+2026-12-17 02:00:00.115 CST [57028] LOG:  checkpoint starting: shutdown fast
+2026-12-17 02:00:00.137 CST [57028] LOG:  checkpoint complete: shutdown fast: wrote 969 buffers (5.9%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.019 s, sync=0.004 s, total=0.023 s; sync files=308, longest=0.001 s, average=0.001 s; distance=4623 kB, estimate=4623 kB; lsn=0/01BE77B8, redo lsn=0/01BE77B8
+2026-12-17 02:00:00.147 CST [57025] LOG:  database system is shut down

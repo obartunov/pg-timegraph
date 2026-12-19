@@ -1,0 +1,52 @@
+{
+  "boolean_witness_oracle": {
+    "conclusion": "Case-sensitive LIKE cannot simultaneously satisfy uppercase ΟΔΟΣ and lowercase οδο on the registered rows. The witness and its BitmapOr expectation are refuted before any index repair claim.",
+    "predicate": "s LIKE '%ΟΔΟΣ%' AND s LIKE '%οδο%' AND (s LIKE '%δος%' OR s LIKE '%δοσ%')",
+    "registered_ids": [
+      0,
+      1,
+      3,
+      4,
+      6
+    ],
+    "sequential_ids": []
+  },
+  "followup_boundary": "Any corrected false-positive row or Boolean rewrite requires a new preregistered claim; this diagnostic does not rewrite TRGM-FILTER-01 predictions.",
+  "predictions_changed": false,
+  "safe_ascii_candidate_oracle": {
+    "conclusion": "The candidate oracle is refuted: rows 5 and 6 lack the necessary gre trigram and need not reach heap recheck. Returned SQL IDs still equal the sequential oracle.",
+    "missing": [
+      "gre"
+    ],
+    "observed_candidate_ids": [
+      2,
+      3,
+      4
+    ],
+    "present": [
+      "pos",
+      "ost",
+      "stg",
+      "tgr",
+      "res"
+    ],
+    "registered_candidate_ids": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "required_retained_trigrams": [
+      "pos",
+      "ost",
+      "stg",
+      "tgr",
+      "gre",
+      "res"
+    ],
+    "row_id": 5,
+    "value": "postgrres"
+  },
+  "schema": "trgm-filter-01-refutation-diagnostics-v1"
+}

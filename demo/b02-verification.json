@@ -1,0 +1,15 @@
+{
+  "b02_external_evidence": {
+    "build_binaries_verified": true,
+    "checked": 46,
+    "mismatched": [],
+    "missing": [],
+    "note": "All packaged evidence including the exact loaded postgres executable is rehashed; runtime semantic checks live in experiments/PGKG-B02/verify.py.",
+    "valid": true
+  },
+  "store": {
+    "commits": 11,
+    "head": "5e95bc6b5abe341b0543a15cd9ee400df283e7286f5ef7569fcbad97880adb56",
+    "valid": true
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "all_predictions_supported": false,
+  "contexts": {
+    "composite": {
+      "candidate_keys": [
+        "0x564fac66ea40",
+        "0x564fac66ead8"
+      ],
+      "final_ids": [
+        0
+      ],
+      "start_keys": [
+        "0x564fac66ea40",
+        "0x564fac66ead8"
+      ]
+    },
+    "exact-trgm-control": {
+      "all_exact": true,
+      "entries": 10,
+      "lossy_events": 0
+    },
+    "extraction": {
+      "candidate_ids": [
+        "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+        "obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1"
+      ],
+      "extractor_sha256": "1a0aaffacda9d0b25800047fd20f91fa374a2d2a2505a0be0f5446261c8c13e5",
+      "known_transfer": true,
+      "new_wrapper_obligation": true,
+      "unchanged_from_t02": true
+    },
+    "lossy-tsvector": {
+      "lossy_recheck_returns": 519,
+      "precheck_events": 519,
+      "sample_prechecks": [
+        {
+          "caller": {
+            "address": "0x564f7955ab5b",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126b5b",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1201",
+            "symbol": "0x564f7955ab5b postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1203:6"
+          },
+          "check_codes": [
+            2
+          ],
+          "tid": {
+            "block": 0,
+            "ctid": "(0,65535)",
+            "exact": false,
+            "lossy_page": true,
+            "offset": 65535
+          }
+        },
+        {
+          "caller": {
+            "address": "0x564f7955ab5b",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126b5b",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1201",
+            "symbol": "0x564f7955ab5b postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1203:6"
+          },
+          "check_codes": [
+            2
+          ],
+          "tid": {
+            "block": 3,
+            "ctid": "(3,65535)",
+            "exact": false,
+            "lossy_page": true,
+            "offset": 65535
+          }
+        },
+        {
+          "caller": {
+            "address": "0x564f7955ab5b",
+            "function_name": "keyGetItem",
+            "module": "postgres",
+            "module_relative": "0x126b5b",
+            "resolved_function": "keyGetItem",
+            "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1201",
+            "symbol": "0x564f7955ab5b postgres!keyGetItem /tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1203:6"
+          },
+          "check_codes": [
+            2
+          ],
+          "tid": {
+            "block": 6,
+            "ctid": "(6,65535)",
+            "exact": false,
+            "lossy_page": true,
+            "offset": 65535
+          }
+        }
+      ]
+    },
+    "main-bool-only-shim": {
+      "inner_calls_per_wrapper": {
+        "51": 16,
+        "87": 1,
+        "94": 1
+      },
+      "shim_exact_candidates": 2,
+      "shim_scan_organization": 2
+    },
+    "pending-direct": {
+      "callback_results": {
+        "1": 1,
+        "2": 0
+      },
+      "main_candidate_ids": [
+        0
+      ],
+      "prefilter_false_ids": [
+        3
+      ]
+    },
+    "pending-tri-only": {
+      "callback_results": {
+        "1": 2,
+        "2": 0
+      },
+      "shim_results": {
+        "1": {
+          "call_id": 23,
+          "key": "0x564fac66ea40",
+          "outer_wrapper": "shimBoolConsistentFn",
+          "phase": "pending_heap_row",
+          "recheck_cur_item_code": 1,
+          "result_code": 1,
+          "tid": {
+            "block": 0,
+            "ctid": "(0,2)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 2
+          }
+        },
+        "2": {
+          "call_id": 28,
+          "key": "0x564fac66ea40",
+          "outer_wrapper": "shimBoolConsistentFn",
+          "phase": "pending_heap_row",
+          "recheck_cur_item_code": 0,
+          "result_code": -1402541568,
+          "tid": {
+            "block": 0,
+            "ctid": "(0,3)",
+            "exact": true,
+            "lossy_page": false,
+            "offset": 3
+          }
+        }
+      }
+    }
+  },
+  "event_counts": {
+    "collectMatchesForHeapRow": 6,
+    "gin_trgm_consistent": 40,
+    "gin_trgm_triconsistent": 24,
+    "gin_tsquery_triconsistent": 22354,
+    "keyGetItem": 22380,
+    "scanGetItem": 11187,
+    "scanPendingInsert": 10,
+    "shimBoolConsistentFn": 4,
+    "shimTriConsistentFn": 8,
+    "startScanKey": 12
+  },
+  "events": 56025,
+  "extractor_modified_after_observation": false,
+  "predictions": {
+    "composite-keys-remain-distinct": {
+      "status": "supported_in"
+    },
+    "exact-trgm-does-not-activate-lossy-precheck": {
+      "scope": "observed exact-entry mechanism only",
+      "status": "supported_in"
+    },
+    "frozen-extractor-transfers-and-finds-wrapper-context": {
+      "status": "supported_in"
+    },
+    "lossy-precheck-is-page-context": {
+      "status": "supported_in"
+    },
+    "main-shim-tri-preserves-two-level-evidence": {
+      "status": "supported_in"
+    },
+    "pending-direct-bool-context": {
+      "status": "supported_in"
+    },
+    "pending-shim-bool-maybe": {
+      "status": "refuted_in"
+    }
+  },
+  "protocol_sha256": "1044797cec18b3379b816b6ed6a5724014caa5e6cddac5611e4d7db1a647741c",
+  "schema": "pgkg-t03-evaluation-v1",
+  "sql_valid": true,
+  "valid": true
+}

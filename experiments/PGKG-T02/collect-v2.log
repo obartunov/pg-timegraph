@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/collect.py", line 247, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/collect.py", line 79, in main
+    run([str(bindir / "pg_ctl"), "-D", str(cluster), "-l", str(out / "postmaster.log"), "-w", "start"], env=env, log=setup_log)
+  File "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/collect.py", line 35, in run
+    raise RuntimeError(f"command failed ({result.returncode}): {argv}; see {log}")
+RuntimeError: command failed (1): ['/tmp/tg-trgm-base-install/bin/pg_ctl', '-D', '/tmp/tg-t02-gin-55442', '-l', '/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/evidence/runs/base-gin-context/postmaster.log', '-w', 'start']; see /mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/evidence/runs/base-gin-context/setup.log

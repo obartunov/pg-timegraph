@@ -1,0 +1,66 @@
+{
+  "attempts": [
+    {
+      "kind": "build",
+      "path": "build-flex-b5-make.log",
+      "reason": "flex b5 required GLIBC_2.38; rebuilt with compatible flex 2.6.4; final binary SHA exactly matched T01"
+    },
+    {
+      "kind": "storage",
+      "path": "preregister-v1",
+      "reason": "transient SQLite disk I/O error at demo path; direct storage smoke tests passed; experiment-local graph used"
+    },
+    {
+      "kind": "observer",
+      "path": "collect-v1",
+      "reason": "ItemPointerData advancePast was passed by value but read as a pointer; no semantic assessment made"
+    },
+    {
+      "kind": "setup",
+      "path": "collect-v2-stale-socket",
+      "reason": "stale test socket lock after teardown; new port used"
+    },
+    {
+      "kind": "observer",
+      "path": "collect-v3-uint64-api",
+      "reason": "NativePointer.toUInt64 unavailable in this Frida API; raw pointer text decoded through BigInt"
+    },
+    {
+      "kind": "observer",
+      "path": "collect-v4-fmgr-backtrace",
+      "reason": "Frida backtrace contained only repeated FunctionCall7Coll; rejected for source attribution"
+    },
+    {
+      "kind": "observer",
+      "path": "collect-v5-ginlogic-shim",
+      "reason": "FunctionCall7Coll caller resolved to directTriConsistentFn in ginlogic.c, not the outer scan callsite; directTriConsistentFn hook added"
+    },
+    {
+      "kind": "analysis",
+      "path": "analysis-v1-packed-byte-order",
+      "reason": "T01 byte-order label was mixed with numeric packed keys; all-zero derived maps rejected and recomputed"
+    },
+    {
+      "kind": "finalization",
+      "path": "finalize-v1-missing-directory",
+      "reason": "missing evidence/failed-attempts directory; no graph commit occurred; mkdir added"
+    },
+    {
+      "kind": "storage",
+      "path": "finalize-v2-sqlite-io",
+      "reason": "portal SQLite I/O error after several finalization commits; partial chain preserved; resumed from SQLite backup on local storage"
+    },
+    {
+      "kind": "verification",
+      "path": "verify-v1-evidence-path-reuse",
+      "reason": "three Evidence paths were reused during resume; historical bytes archived by SHA and packaging repair registered"
+    },
+    {
+      "kind": "packaging",
+      "path": "repair-v1-relocation-count",
+      "reason": "updated manifest was not yet synchronized into Evidence; repair refused three instead of four relocations and made no commit"
+    }
+  ],
+  "schema": "pgkg-t02-failed-attempts-v1",
+  "semantic_failures_accepted_as_refutation": 0
+}

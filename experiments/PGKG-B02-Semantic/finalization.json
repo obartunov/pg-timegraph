@@ -1,0 +1,70 @@
+{
+  "assessments": {
+    "completeness": "assessment:pgkg-b02:completeness:k2",
+    "counterexamples": "assessment:pgkg-b02:counterexamples:k2",
+    "draft_false_negative_oracle": "assessment:pgkg-b02:draft-false-negative-oracle:k2",
+    "index_compatibility": "assessment:pgkg-b02:index_compatibility:k2",
+    "missing": "assessment:pgkg-b02:missing:k2",
+    "operations": "assessment:pgkg-b02:operations:k2",
+    "recheck": "assessment:pgkg-b02:recheck:k2"
+  },
+  "automatic_open_world_discovery": false,
+  "head": "584d5adb6ef70419ebc37e4993846064851f3527db4656346c9a862803780a66",
+  "history_projections": [
+    "execution_history",
+    "object_history",
+    "design_history"
+  ],
+  "knowledge": "knowledge:pgkg-b02-semantic:k2",
+  "observation": "observation:pgkg-b02:static-k-only-analysis:v1",
+  "postgresql_executed": false,
+  "previous_knowledge": "knowledge:pgkg-b02-semantic:k1",
+  "runtime_observations": 0,
+  "schema": "pgkg-b02-semantic-finalization-v1",
+  "state_estimate": "state-estimate:pgkg-b02:k-only-static:v1",
+  "store_summary": {
+    "commits": 16,
+    "object_kinds": {
+      "AnalysisResult": 1,
+      "Assessment": 9,
+      "ChangeSet": 1,
+      "ClaimVersion": 9,
+      "Counterexample": 6,
+      "DesignVersion": 2,
+      "Evidence": 30,
+      "Excitation": 2,
+      "FailedAttempt": 1,
+      "HistoryProjection": 3,
+      "KnowledgeVersion": 2,
+      "Observation": 2,
+      "Operation": 4,
+      "RepresentationVersion": 5,
+      "SemanticObligation": 8,
+      "SourceFunction": 5,
+      "SourceRevision": 1,
+      "StateEstimate": 1
+    },
+    "objects": 92,
+    "relation_kinds": {
+      "affects": 1,
+      "alias_of": 1,
+      "assesses": 9,
+      "calls": 2,
+      "contains": 9,
+      "derived_from": 22,
+      "generated_by": 2,
+      "guarantees": 2,
+      "interprets": 4,
+      "justified_by": 2,
+      "preserves": 6,
+      "produces": 6,
+      "refuted_by": 2,
+      "requires": 7,
+      "supersedes": 4,
+      "supported_by": 18,
+      "uses": 2
+    },
+    "relations": 99
+  },
+  "valid": true
+}

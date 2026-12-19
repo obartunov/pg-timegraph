@@ -1,0 +1,52 @@
+2026-12-16 10:00:54.583 GMT [26904] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 10:00:54.586 GMT [26904] LOG:  listening on Unix socket "/tmp/tg-d01-work-v2/socket-mutant-concurrent-invalidated/.s.PGSQL.55434"
+2026-12-16 10:00:54.589 GMT [26909] LOG:  database system was shut down at 2026-12-16 10:00:54 GMT
+2026-12-16 10:00:54.591 GMT [26904] LOG:  database system is ready to accept connections
+TRAP: failed Assert("attnum >= 0 && attnum < outerslot->tts_nvalid"), File: "execExprInterp.c", Line: 822, PID: 26917
+postgres: kimi postgres [local] UPDATE(ExceptionalCondition+0xa8)[0x556f50e81da3]
+postgres: kimi postgres [local] UPDATE(+0x408fe8)[0x556f50960fe8]
+postgres: kimi postgres [local] UPDATE(+0x466c62)[0x556f509bec62]
+postgres: kimi postgres [local] UPDATE(+0x466d20)[0x556f509bed20]
+postgres: kimi postgres [local] UPDATE(+0x466d81)[0x556f509bed81]
+postgres: kimi postgres [local] UPDATE(ExecGetUpdateNewTuple+0xee)[0x556f509c01ab]
+postgres: kimi postgres [local] UPDATE(+0x46ae58)[0x556f509c2e58]
+postgres: kimi postgres [local] UPDATE(+0x46e7fe)[0x556f509c67fe]
+postgres: kimi postgres [local] UPDATE(+0x426007)[0x556f5097e007]
+postgres: kimi postgres [local] UPDATE(+0x418042)[0x556f50970042]
+postgres: kimi postgres [local] UPDATE(+0x41b0c9)[0x556f509730c9]
+postgres: kimi postgres [local] UPDATE(standard_ExecutorRun+0x19b)[0x556f50970715]
+postgres: kimi postgres [local] UPDATE(ExecutorRun+0x50)[0x556f50970577]
+postgres: kimi postgres [local] UPDATE(+0x7358c9)[0x556f50c8d8c9]
+postgres: kimi postgres [local] UPDATE(+0x73726f)[0x556f50c8f26f]
+postgres: kimi postgres [local] UPDATE(+0x736dad)[0x556f50c8edad]
+postgres: kimi postgres [local] UPDATE(PortalRun+0x217)[0x556f50c8e738]
+postgres: kimi postgres [local] UPDATE(+0x72ecad)[0x556f50c86cad]
+postgres: kimi postgres [local] UPDATE(PostgresMain+0xae3)[0x556f50c8c4f1]
+postgres: kimi postgres [local] UPDATE(+0x72a36f)[0x556f50c8236f]
+postgres: kimi postgres [local] UPDATE(postmaster_child_launch+0x179)[0x556f50b7837f]
+postgres: kimi postgres [local] UPDATE(+0x626b10)[0x556f50b7eb10]
+postgres: kimi postgres [local] UPDATE(+0x62415f)[0x556f50b7c15f]
+postgres: kimi postgres [local] UPDATE(PostmasterMain+0x15a6)[0x556f50b7baac]
+postgres: kimi postgres [local] UPDATE(main+0x387)[0x556f50a04dae]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2724a)[0x7f46b450524a]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85)[0x7f46b4505305]
+postgres: kimi postgres [local] UPDATE(_start+0x21)[0x556f50640fc1]
+2026-12-16 10:00:56.174 GMT [26904] LOG:  client backend (PID 26917) was terminated by signal 6: Aborted
+2026-12-16 10:00:56.174 GMT [26904] DETAIL:  Failed process was running: UPDATE tg_d01 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;
+2026-12-16 10:00:56.175 GMT [26904] LOG:  terminating any other active server processes
+2026-12-16 10:00:56.177 GMT [26904] LOG:  all server processes terminated; reinitializing
+2026-12-16 10:00:56.211 GMT [26937] LOG:  database system was interrupted; last known up at 2026-12-16 10:00:54 GMT
+2026-12-16 10:00:56.222 GMT [26937] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-16 10:00:56.223 GMT [26937] LOG:  redo starts at 0/016FE6E0
+2026-12-16 10:00:56.225 GMT [26937] LOG:  invalid record length at 0/0172EE58: expected at least 24, got 0
+2026-12-16 10:00:56.225 GMT [26937] LOG:  redo done at 0/0172EE30 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-16 10:00:56.226 GMT [26938] LOG:  checkpoint starting: end-of-recovery fast wait
+2026-12-16 10:00:56.230 GMT [26938] LOG:  checkpoint complete: end-of-recovery fast wait: wrote 37 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.004 s; sync files=35, longest=0.001 s, average=0.001 s; distance=194 kB, estimate=194 kB; lsn=0/0172EE58, redo lsn=0/0172EE58
+2026-12-16 10:00:56.231 GMT [26904] LOG:  database system is ready to accept connections
+2026-12-16 10:00:56.415 GMT [26904] LOG:  received fast shutdown request
+2026-12-16 10:00:56.416 GMT [26904] LOG:  aborting any active transactions
+2026-12-16 10:00:56.417 GMT [26904] LOG:  background worker "logical replication launcher" (PID 26941) exited with exit code 1
+2026-12-16 10:00:56.417 GMT [26938] LOG:  shutting down
+2026-12-16 10:00:56.417 GMT [26938] LOG:  checkpoint starting: shutdown fast
+2026-12-16 10:00:56.419 GMT [26938] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=174 kB; lsn=0/0172EEE0, redo lsn=0/0172EEE0
+2026-12-16 10:00:56.423 GMT [26904] LOG:  database system is shut down

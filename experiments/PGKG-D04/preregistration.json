@@ -1,0 +1,82 @@
+{
+  "builds": {
+    "intact": {
+      "binary_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+      "id": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+    },
+    "mutant": {
+      "binary_sha256": "e3474da89bab8d171206dc390f9fd7c547e865fe9f885fd878e6348f6c5ccb0c",
+      "id": "build:e3474da89bab8d171206dc390f9fd7c547e865fe9f885fd878e6348f6c5ccb0c"
+    }
+  },
+  "commit_seq": 5,
+  "documented_claim": "claim:pgkg-d04:documented-read-committed:v1",
+  "evidence": {
+    "builds/intact/build.json": "evidence-pgkg-d04:c465b775c28c0b27e4b347b8",
+    "builds/intact/postgres": "evidence-pgkg-d04:08f18763ff566e479dabf91f",
+    "builds/mutant/build.json": "evidence-pgkg-d04:c3083c16350f34633c976ea2",
+    "builds/mutant/postgres": "evidence-pgkg-d04:2de9403fec1884264b601531",
+    "host.json": "evidence-pgkg-d04:40ee1e411ffd72473d45cd35",
+    "protocol/analysis.py": "evidence-pgkg-d04:1dd2f0ffe48f62d608a0de27",
+    "protocol/collect.py": "evidence-pgkg-d04:119bb6acca5f72cac32b8ae2",
+    "protocol/finalize.py": "evidence-pgkg-d04:9fdb05e452a24fe5fc3788ed",
+    "protocol/frida_agent.js": "evidence-pgkg-d04:f2aa712eecdfc05b8f5162a6",
+    "protocol/pgkg_d04_adapter.py": "evidence-pgkg-d04:7b9e6d799d1dec180da9e7c8",
+    "protocol/preregister.py": "evidence-pgkg-d04:a72ce7c46196f2f4e23013c6",
+    "protocol/protocol.json": "evidence-pgkg-d04:6918639307823ca012bdd8ea",
+    "protocol/skip-epq-recheck.patch": "evidence-pgkg-d04:0acfa47d06b9bfcc70df20ad",
+    "protocol/verify.py": "evidence-pgkg-d04:0b6517269d740c9e4d0f0285",
+    "source/doc/src/sgml/mvcc.sgml": "evidence-pgkg-d04:11cca3f7042dd7a7656fd069",
+    "source/src/backend/executor/README": "evidence-pgkg-d04:c424e10aff5ffbf9c197b02b",
+    "source/src/backend/executor/execMain.c": "evidence-pgkg-d04:01740ea74ad8976e27328588",
+    "source/src/backend/executor/nodeModifyTable.c": "evidence-pgkg-d04:026704f53a068b309112dc01"
+  },
+  "head": "32f3f77ed74470dd7be168542be08a217329a3143dffaf174de3bf5abbac091f",
+  "knowledge": "knowledge:pgkg-d04:k0",
+  "knowledge_assessment": "assessment:pgkg-d04:documented-semantics:k0",
+  "model": "structure:pgkg-d04:read-committed-update:v1",
+  "obligation": "obligation:pgkg-d04:re-evaluate-concurrent-update:v1",
+  "planned_configuration": "config:pgkg-d04:fixed:planned",
+  "planned_workloads": {
+    "concurrent-invalidated": "activity:pgkg-d04:concurrent-invalidated:planned",
+    "concurrent-retained": "activity:pgkg-d04:concurrent-retained:planned",
+    "sequential": "activity:pgkg-d04:sequential:planned"
+  },
+  "predictions": {
+    "activation-conditions": "claim:pgkg-d04:prediction:activation-conditions:v1",
+    "invalidated-semantics": "claim:pgkg-d04:prediction:invalidated-semantics:v1",
+    "obligation-candidate": "claim:pgkg-d04:prediction:obligation-candidate:v1",
+    "retained-control": "claim:pgkg-d04:prediction:retained-control:v1"
+  },
+  "protocol_sha256": "5e4e0f4c664f0d95e5a3551ef22763bbd867a2fe2fb29fa313f5cd093636f6f8",
+  "schema": "pgkg-d04-preregistration-v1",
+  "source": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "store_summary": {
+    "commits": 5,
+    "object_kinds": {
+      "Assessment": 1,
+      "BuildArtifact": 2,
+      "ClaimVersion": 5,
+      "ConfigurationState": 1,
+      "Evidence": 18,
+      "Excitation": 3,
+      "KnowledgeVersion": 1,
+      "ObligationCandidate": 1,
+      "SourceRevision": 1,
+      "StructuralModel": 1
+    },
+    "objects": 34,
+    "relation_kinds": {
+      "applies_to": 10,
+      "assesses": 1,
+      "built_from": 2,
+      "contains": 1,
+      "depends_on": 9,
+      "derived_from": 17,
+      "models": 1,
+      "supported_by": 2,
+      "uses": 15
+    },
+    "relations": 58
+  }
+}

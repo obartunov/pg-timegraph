@@ -1,0 +1,34 @@
+{
+  "ΟΔΟΣ": {
+    "lower": "οδος",
+    "lower_codepoints": [
+      "U+03BF",
+      "U+03B4",
+      "U+03BF",
+      "U+03C2"
+    ],
+    "source_codepoints": [
+      "U+039F",
+      "U+0394",
+      "U+039F",
+      "U+03A3"
+    ]
+  },
+  "ΟΔΟΣΑ": {
+    "lower": "οδοσα",
+    "lower_codepoints": [
+      "U+03BF",
+      "U+03B4",
+      "U+03BF",
+      "U+03C3",
+      "U+03B1"
+    ],
+    "source_codepoints": [
+      "U+039F",
+      "U+0394",
+      "U+039F",
+      "U+03A3",
+      "U+0391"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "nondet-build-gin": [],
+  "nondet-build-gist": [],
+  "nondet-drop-gin": [],
+  "nondet-drop-gist": [],
+  "nondet-equal-gin": [
+    "16",
+    "17"
+  ],
+  "nondet-equal-gist": [
+    "16",
+    "17"
+  ],
+  "nondet-like-gin": [
+    "16",
+    "17"
+  ],
+  "nondet-like-gist": [
+    "16",
+    "17"
+  ],
+  "nondet-operator-equal": [
+    "15",
+    "16",
+    "17"
+  ],
+  "nondet-operator-like": [
+    "15",
+    "16",
+    "17"
+  ],
+  "nondet-show": [
+    "15|ﬁle|{0x2c0cb0,0x46ffdf,\"le \",0x7bf5b5}|{0x2c0cb0,0x46ffdf,\"le \",0x7bf5b5}",
+    "16|FILE|{\"  f\",\" fi\",fil,ile,\"le \"}|{\"  f\",\" fi\",fil,ile,\"le \"}",
+    "17|file|{\"  f\",\" fi\",fil,ile,\"le \"}|{\"  f\",\" fi\",fil,ile,\"le \"}"
+  ],
+  "turkish-build-gin": [],
+  "turkish-build-gist": [],
+  "turkish-drop-gin": [],
+  "turkish-drop-gist": [],
+  "turkish-ilike-gin": [
+    "9"
+  ],
+  "turkish-ilike-gist": [
+    "9"
+  ],
+  "turkish-operator-ilike": [
+    "8",
+    "9"
+  ],
+  "turkish-show": [
+    "8|İSTANBUL|{0xd1d563,0xe13723,\"  i\",0x2996b6,anb,bul,nbu,sta,tan,\"ul \"}|{\"  i\",\" is\",anb,bul,ist,nbu,sta,tan,\"ul \"}",
+    "9|istanbul|{\"  i\",\" is\",anb,bul,ist,nbu,sta,tan,\"ul \"}|{\"  i\",\" is\",anb,bul,ist,nbu,sta,tan,\"ul \"}"
+  ],
+  "unicode-fast-build-gin": [],
+  "unicode-fast-build-gist": [],
+  "unicode-fast-drop-gin": [],
+  "unicode-fast-drop-gist": [],
+  "unicode-fast-ilike-gin": [],
+  "unicode-fast-ilike-gist": [],
+  "unicode-fast-operator-ilike": [
+    "8"
+  ],
+  "unicode-fast-show": [
+    "8|İSTANBUL|{0xd1d563,0xe13723,\"  i\",0x2996b6,anb,bul,nbu,sta,tan,\"ul \"}|{\"  i\",\"  s\",\" i \",\" st\",anb,bul,nbu,sta,tan,\"ul \"}",
+    "9|istanbul|{\"  i\",\" is\",anb,bul,ist,nbu,sta,tan,\"ul \"}|{\"  i\",\" is\",anb,bul,ist,nbu,sta,tan,\"ul \"}"
+  ]
+}

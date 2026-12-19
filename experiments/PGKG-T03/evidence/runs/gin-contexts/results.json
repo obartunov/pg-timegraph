@@ -1,0 +1,84 @@
+{
+  "composite": {
+    "ctid_to_id": {
+      "(0,1)": 0,
+      "(0,2)": 1,
+      "(0,3)": 2,
+      "(0,4)": 3
+    },
+    "gin": [
+      0
+    ],
+    "plan": "Bitmap Heap Scan on t03_composite\n  Recheck Cond: ((s ~~ '%post%'::text) AND (s ~~ '%gres%'::text))\n  ->  Bitmap Index Scan on t03_composite_gin\n        Index Cond: ((s ~~ '%post%'::text) AND (s ~~ '%gres%'::text))",
+    "plan_uses_required_index": true,
+    "predicate": "s LIKE '%post%' AND s LIKE '%gres%'",
+    "seq": [
+      0
+    ]
+  },
+  "lossy-tsvector": {
+    "gin_count": 20000,
+    "plan": "Aggregate\n  ->  Bitmap Heap Scan on t03_lossy\n        Recheck Cond: (to_tsvector('simple'::regconfig, s) @@ '''post'':*'::tsquery)\n        ->  Bitmap Index Scan on t03_lossy_gin\n              Index Cond: (to_tsvector('simple'::regconfig, s) @@ '''post'':*'::tsquery)",
+    "plan_uses_required_index": true,
+    "row_count": 20000,
+    "seq_count": 20000,
+    "work_mem_kb": 64
+  },
+  "main-bool-only-shim": {
+    "ctid_to_id": {
+      "(0,1)": 0,
+      "(0,2)": 1,
+      "(0,3)": 2,
+      "(0,4)": 3
+    },
+    "gin": [
+      0,
+      1
+    ],
+    "plan": "Bitmap Heap Scan on t03_main_bool_only_shim\n  Recheck Cond: (s ~~ '%postgres%'::text)\n  ->  Bitmap Index Scan on t03_main_bool_only_shim_gin\n        Index Cond: (s ~~ '%postgres%'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s LIKE '%postgres%'",
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "pending-direct": {
+    "ctid_to_id": {
+      "(0,1)": 0,
+      "(0,2)": 1,
+      "(0,3)": 2,
+      "(0,4)": 3
+    },
+    "gin": [
+      0,
+      1
+    ],
+    "plan": "Bitmap Heap Scan on t03_pending_direct\n  Recheck Cond: (s ~~ '%postgres%'::text)\n  ->  Bitmap Index Scan on t03_pending_direct_gin\n        Index Cond: (s ~~ '%postgres%'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s LIKE '%postgres%'",
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "pending-tri-only": {
+    "ctid_to_id": {
+      "(0,1)": 0,
+      "(0,2)": 1,
+      "(0,3)": 2,
+      "(0,4)": 3
+    },
+    "gin": [
+      0,
+      1
+    ],
+    "plan": "Bitmap Heap Scan on t03_pending_tri_only\n  Recheck Cond: (s ~~ '%postgres%'::text)\n  ->  Bitmap Index Scan on t03_pending_tri_only_gin\n        Index Cond: (s ~~ '%postgres%'::text)",
+    "plan_uses_required_index": true,
+    "predicate": "s LIKE '%postgres%'",
+    "seq": [
+      0,
+      1
+    ]
+  }
+}

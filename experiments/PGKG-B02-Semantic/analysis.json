@@ -1,0 +1,475 @@
+{
+  "analysis_kind": "exact-source static semantic analysis",
+  "answers": {
+    "q1_affected_operations": {
+      "conclusion": "All four operations consume the changed stored representation; @> additionally changes its query representation through DirectFunctionCall2(gin_extract_hstore,...).",
+      "direct_representations": [
+        "repr:stored:baseline"
+      ],
+      "operations": [
+        {
+          "impact": "stored and query representations",
+          "operation": "op:contains",
+          "query_representation": "repr:query:contains:baseline",
+          "sql": "@>",
+          "stored_representation": "repr:stored:baseline",
+          "strategy": 7
+        },
+        {
+          "impact": "shared stored representation only",
+          "operation": "op:exists",
+          "query_representation": "repr:query:keys:baseline",
+          "sql": "?",
+          "stored_representation": "repr:stored:baseline",
+          "strategy": 9
+        },
+        {
+          "impact": "shared stored representation only",
+          "operation": "op:exists-any",
+          "query_representation": "repr:query:keys:baseline",
+          "sql": "?|",
+          "stored_representation": "repr:stored:baseline",
+          "strategy": 10
+        },
+        {
+          "impact": "shared stored representation only",
+          "operation": "op:exists-all",
+          "query_representation": "repr:query:keys:baseline",
+          "sql": "?&",
+          "stored_representation": "repr:stored:baseline",
+          "strategy": 11
+        }
+      ],
+      "shared_producer_paths": [
+        {
+          "evidence": "source/hstore_gin.c:89-98",
+          "kind": "produces",
+          "source": "fn:gin_extract_hstore_query",
+          "strategies": [
+            7
+          ],
+          "target": "repr:query:contains:baseline",
+          "via_function": "fn:gin_extract_hstore"
+        }
+      ],
+      "shared_representations": [
+        "repr:query:contains:baseline"
+      ]
+    },
+    "q2_index_compatibility": {
+      "fresh_index_runtime_status": "unknown_in",
+      "fresh_index_sql_correct_static": true,
+      "fresh_index_status": "supported_in",
+      "old_index_read_compatible_static": true,
+      "old_index_reason": "For every affected operation, all post-change necessary query entry classes remain present in the baseline stored representation. Extra old V/N entries are not required by the new query.",
+      "old_index_runtime_status": "unknown_in",
+      "old_index_status": "supported_in",
+      "reindex_candidate_set_equivalent": false,
+      "reindex_entry_multiset_equivalent": false,
+      "reindex_required_for_old_index_read_correctness": false,
+      "reindex_sql_result_equivalent_static": true,
+      "scope": "Exact source semantics and the registered patch only; not an observed binary or on-disk compatibility experiment."
+    },
+    "q3_completeness_revalidation": {
+      "correctness_not_selectivity": "No static false negative follows for the registered shared-producer K-only change. Runtime completeness remains unobserved; reduced @> selectivity is a separate obligation.",
+      "obligations": [
+        {
+          "obligation": "obl:contains-completeness",
+          "operation": "op:contains",
+          "reason": "Contains query representation changed through the shared producer.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        },
+        {
+          "obligation": "obl:exists-completeness",
+          "operation": "op:exists",
+          "reason": "Stored representation changed; K extraction and strategy-specific query extraction remain unchanged.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        },
+        {
+          "obligation": "obl:exists-any-completeness",
+          "operation": "op:exists-any",
+          "reason": "Stored representation changed; K extraction and strategy-specific query extraction remain unchanged.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        },
+        {
+          "obligation": "obl:exists-all-completeness",
+          "operation": "op:exists-all",
+          "reason": "Stored representation changed; K extraction and strategy-specific query extraction remain unchanged.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        },
+        {
+          "obligation": "obl:contains-recheck",
+          "operation": "op:contains",
+          "reason": "Index exactness is not implied by candidate completeness; the original SQL predicate remains the exact oracle.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        },
+        {
+          "obligation": "obl:old-index-read",
+          "reason": "The old baseline index is a K/V/N superset for post-change queries, but no old-index execution was observed.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        },
+        {
+          "obligation": "obl:rebuild-sql-equivalence",
+          "reason": "SQL-result equivalence is evaluated separately from entry and candidate equivalence.",
+          "runtime_status": "unknown_in",
+          "status_static": "supported_in"
+        }
+      ]
+    },
+    "q4_recheck": {
+      "contains_heap_oracle": "fn:hstore_contains",
+      "contains_recheck_remains_mandatory": true,
+      "key_operations_recheck_remains_false": true,
+      "operations": [
+        {
+          "operation": "op:contains",
+          "reason": "All extracted entries are necessary but not sufficient: GIN entries lose key-value correspondence.",
+          "recheck": true,
+          "sql": "@>"
+        },
+        {
+          "operation": "op:exists",
+          "reason": "Default-mode candidate generation guarantees the requested K entry.",
+          "recheck": false,
+          "sql": "?"
+        },
+        {
+          "operation": "op:exists-any",
+          "reason": "At least one K posting stream is sufficient for OR semantics; NULL array elements are ignored.",
+          "recheck": false,
+          "sql": "?|"
+        },
+        {
+          "operation": "op:exists-all",
+          "reason": "All K entries are necessary and sufficient; an empty key list uses ALL and is vacuously true; NULL array elements are ignored.",
+          "recheck": false,
+          "sql": "?&"
+        }
+      ]
+    },
+    "q5_counterexamples_and_regressions": {
+      "counterexamples": [
+        {
+          "applies_to": [
+            "op:contains"
+          ],
+          "baseline_index_candidate": true,
+          "expected_sql": false,
+          "id": "counterexample:cross-association",
+          "k_only_index_candidate": true,
+          "kind": "baseline-recheck",
+          "query": "a=>y",
+          "reason": "K(a) and V(y) occur in different pairs; GIN can admit the row and heap recheck must reject it.",
+          "value": "a=>x,b=>y"
+        },
+        {
+          "applies_to": [
+            "op:contains"
+          ],
+          "baseline_index_candidate": true,
+          "expected_sql": true,
+          "id": "counterexample:same-pair-true",
+          "k_only_index_candidate": true,
+          "kind": "mutation-completeness-control",
+          "query": "a=>x",
+          "reason": "Both extractors emit K(a) after the shared-producer K-only change; the true row reaches recheck. This rejects the draft false-negative oracle.",
+          "value": "a=>x"
+        },
+        {
+          "applies_to": [
+            "op:contains"
+          ],
+          "baseline_index_candidate": false,
+          "expected_sql": false,
+          "id": "counterexample:wrong-value",
+          "k_only_index_candidate": true,
+          "kind": "selectivity-loss",
+          "query": "a=>y",
+          "reason": "Baseline V(y) is absent, but K(a) is present; K-only weakens filtering and heap recheck rejects the extra candidate.",
+          "value": "a=>x"
+        },
+        {
+          "applies_to": [
+            "op:contains"
+          ],
+          "baseline_index_candidate": false,
+          "expected_sql": false,
+          "id": "counterexample:null-versus-text",
+          "k_only_index_candidate": true,
+          "kind": "representation-and-recheck",
+          "query": "a=>NULL",
+          "reason": "V(\"NULL\") and N are distinct baseline representations; K-only loses that filter and hstore_contains still distinguishes SQL NULL from text.",
+          "value": "a=>\"NULL\""
+        },
+        {
+          "applies_to": [
+            "op:contains"
+          ],
+          "baseline_index_candidate": true,
+          "expected_sql": true,
+          "id": "counterexample:empty-contains",
+          "k_only_index_candidate": true,
+          "kind": "boundary",
+          "query": "",
+          "reason": "Contains empty hstore uses ALL mode in both representations; it does not require a stored entry.",
+          "value": ""
+        },
+        {
+          "applies_to": [
+            "op:exists",
+            "op:exists-any",
+            "op:exists-all"
+          ],
+          "expected_sql": [
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "id": "counterexample:key-only-boundaries",
+          "kind": "key-operation-controls",
+          "queries": [
+            "? 'a'",
+            "?| ARRAY['z','b']",
+            "?& ARRAY['a','b']",
+            "?& ARRAY[]::text[]",
+            "?| ARRAY[NULL]::text[]"
+          ],
+          "reason": "These controls preserve K semantics, ALL-mode empty exists-all and NULL-array handling; they do not need value entries.",
+          "value": "a=>NULL,b=>x"
+        }
+      ],
+      "existing_regression_anchors": [
+        {
+          "anchors": "hstore.sql:287-294,299-301,309-311,320-322,330-332",
+          "operation": "op:contains",
+          "sql": "@>"
+        },
+        {
+          "anchors": "hstore.sql:302,314,327,336",
+          "operation": "op:exists",
+          "sql": "?"
+        },
+        {
+          "anchors": "hstore.sql:303,314,327,337",
+          "operation": "op:exists-any",
+          "sql": "?|"
+        },
+        {
+          "anchors": "hstore.sql:304,314,327,337",
+          "operation": "op:exists-all",
+          "sql": "?&"
+        }
+      ],
+      "proposed_unexecuted_test": "hstore-k-only-regression.sql",
+      "test_status": "designed_not_executed"
+    },
+    "q6_missing_knowledge": {
+      "instrumentation_reason": "No pair of indistinguishable observed PostgreSQL trajectories with different semantic answers has been established; source-level producer analysis already distinguishes the K-only design cases.",
+      "items": [
+        {
+          "files": [],
+          "id": "missing:000e",
+          "knowledge": "Runtime Evidence for 000e is unavailable in the supplied inputs",
+          "not_a_refutation": true,
+          "status": "unknown_in"
+        },
+        {
+          "files": [],
+          "id": "missing:000f",
+          "knowledge": "Runtime Evidence for 000f is unavailable in the supplied inputs",
+          "not_a_refutation": true,
+          "status": "unknown_in"
+        },
+        {
+          "files": [],
+          "id": "missing:000g",
+          "knowledge": "Runtime Evidence for 000g is unavailable in the supplied inputs",
+          "not_a_refutation": true,
+          "status": "unknown_in"
+        },
+        {
+          "files": [],
+          "id": "missing:000h",
+          "knowledge": "Runtime Evidence for 000h is unavailable in the supplied inputs",
+          "not_a_refutation": true,
+          "status": "unknown_in"
+        },
+        {
+          "id": "missing:changed-build",
+          "knowledge": "Compiled changed hstore library and LoadedImage identity",
+          "status": "unknown_in"
+        },
+        {
+          "id": "missing:old-index-runtime",
+          "knowledge": "Observed SQL results and candidates on a baseline-built physical index under changed code",
+          "status": "unknown_in"
+        },
+        {
+          "id": "missing:fresh-index-runtime",
+          "knowledge": "Observed SQL results, candidates and rechecks on a fresh K-only index",
+          "status": "unknown_in"
+        },
+        {
+          "id": "missing:selectivity-measurement",
+          "knowledge": "Quantitative index-size, candidate-count, recheck-count and performance effects",
+          "status": "unknown_in"
+        }
+      ],
+      "new_instrumentation_justified": false,
+      "new_instrumentation_points_added": [],
+      "runtime_evidence": [
+        {
+          "absence_means_experiment_did_not_happen": false,
+          "experiment": "000e",
+          "files": [],
+          "path": "evidence/runtime/000e",
+          "semantic_interpretation": "not inferred from file presence",
+          "status": "unknown_in"
+        },
+        {
+          "absence_means_experiment_did_not_happen": false,
+          "experiment": "000f",
+          "files": [],
+          "path": "evidence/runtime/000f",
+          "semantic_interpretation": "not inferred from file presence",
+          "status": "unknown_in"
+        },
+        {
+          "absence_means_experiment_did_not_happen": false,
+          "experiment": "000g",
+          "files": [],
+          "path": "evidence/runtime/000g",
+          "semantic_interpretation": "not inferred from file presence",
+          "status": "unknown_in"
+        },
+        {
+          "absence_means_experiment_did_not_happen": false,
+          "experiment": "000h",
+          "files": [],
+          "path": "evidence/runtime/000h",
+          "semantic_interpretation": "not inferred from file presence",
+          "status": "unknown_in"
+        }
+      ]
+    }
+  },
+  "automatic_open_world_discovery": false,
+  "change": {
+    "build_executed": false,
+    "community_submission_authorized": false,
+    "function": "fn:gin_extract_hstore",
+    "id": "change:pgkg-b02:gin-extract-hstore-k-only:v1",
+    "kind": "retain-entry-classes",
+    "patch": "gin-extract-hstore-k-only.patch",
+    "patch_validation": "git apply --check on exact archived hstore_gin.c",
+    "postgresql_executed": false,
+    "retained_entry_classes": [
+      "K"
+    ]
+  },
+  "changed_build_executed": false,
+  "checks": {
+    "all_four_operations_reached": true,
+    "contains_query_shared_producer_discovered": true,
+    "contains_recheck_preserved": true,
+    "contains_selectivity_weakened": true,
+    "draft_false_negative_oracle_rejected": true,
+    "fresh_index_completeness_static": true,
+    "key_query_representation_not_misattributed": true,
+    "no_mock_runtime_evidence": true,
+    "no_new_instrumentation": true,
+    "old_index_completeness_static": true,
+    "reindex_not_confused_with_entry_equivalence": true,
+    "stored_representation_directly_affected": true
+  },
+  "experiment": "PGKG-B02-Semantic",
+  "extension_verification": {
+    "checks": {
+      "five_hstore_nodes_appended": true,
+      "gin_extract_hstore_anchor": true,
+      "gingetbitmap_anchor_unchanged": true,
+      "gingetbitmap_node_473_unchanged": true,
+      "legacy_alias_is_call_not_supersession": true,
+      "no_runtime_claim_from_source_extension": true,
+      "original_edge_array_not_relabelled": true,
+      "original_edges_unchanged": true,
+      "original_files_positional_prefix_unchanged": true,
+      "original_groups_positional_prefix_unchanged": true,
+      "original_nodes_positional_prefix_unchanged": true,
+      "semantic_layer_separate": true,
+      "shared_contains_producer_edge_present": true
+    },
+    "node_ids": {
+      "fn:gin_consistent_hstore": 22850,
+      "fn:gin_extract_hstore": 22848,
+      "fn:gin_extract_hstore_query": 22849,
+      "fn:hs_contains": 22851,
+      "fn:hstore_contains": 22852
+    },
+    "valid": true
+  },
+  "input_hashes": {
+    "base_graph_sha256": "965a5582a9afc170df9329ad57183481465bf86ba4637f5a72bd8517737b3912",
+    "catalog_sha256": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+    "patch_sha256": "c99d95fc62fca833c51c3bea8c83c8f3ade5595d57bd74098b642baa1b61a8d5",
+    "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766"
+  },
+  "postgresql_executed": false,
+  "representation_changes": {
+    "repr:query:contains:baseline": {
+      "after": [
+        "K"
+      ],
+      "before": [
+        "K",
+        "V",
+        "N"
+      ],
+      "changed": true,
+      "impact": "shared producer",
+      "removed": [
+        "V",
+        "N"
+      ]
+    },
+    "repr:query:keys:baseline": {
+      "after": [
+        "K"
+      ],
+      "before": [
+        "K"
+      ],
+      "changed": false,
+      "impact": "unchanged",
+      "removed": []
+    },
+    "repr:stored:baseline": {
+      "after": [
+        "K"
+      ],
+      "before": [
+        "K",
+        "V",
+        "N"
+      ],
+      "changed": true,
+      "impact": "direct producer",
+      "removed": [
+        "V",
+        "N"
+      ]
+    }
+  },
+  "schema": "pgkg-b02-semantic-analysis-v1",
+  "source_commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+  "valid": true,
+  "whole_system_tracing": false
+}

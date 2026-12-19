@@ -1,0 +1,62 @@
+{
+  "predictions_modified": false,
+  "raw_workloads_rerun": 0,
+  "repairs": [
+    {
+      "after": {
+        "completion": "error",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": "23505",
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:667\n",
+        "success": false
+      },
+      "before": {
+        "completion": "exited-without-sqlstate",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": null,
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:667\n",
+        "success": false
+      },
+      "raw_sha256": {
+        "final-rows.json": "9d79d19f33bf24b80d15d1493a666c71ce9a54949fa1ea4ce2c780ef5a1572a4",
+        "frida-messages.json": "b30fe885128ab275411f50e88ffc37715f098b75c9ea9ee0ac77e67a9ba555da",
+        "second-inserter.stderr": "903ca42b0aa9a0c3c7bc2b920a65fe54adab1afecf9b019fe2b39d9c3bad0761",
+        "second-inserter.stdout": "605311f5e7e77ff8b0fbba59788ead525a6d569b87a574834510e20bfee970f6"
+      },
+      "run_id": "intact-sequential-duplicate",
+      "valid_after": true,
+      "valid_before": false
+    },
+    {
+      "after": {
+        "completion": "error",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": "23505",
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:667\n",
+        "success": false
+      },
+      "before": {
+        "completion": "exited-without-sqlstate",
+        "raw_psql_lines": [],
+        "returned_ids": [],
+        "sqlstate": null,
+        "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:667\n",
+        "success": false
+      },
+      "raw_sha256": {
+        "final-rows.json": "9e540f6f0eb614e16ddc88c004fd720ebc8eee11ebe49b1090488d6052b4569a",
+        "frida-messages.json": "82d9e830d7a8c3acfddd5489333be4a84d6e36a7cff52a376320a0bf1c3ac38b",
+        "second-inserter.stderr": "903ca42b0aa9a0c3c7bc2b920a65fe54adab1afecf9b019fe2b39d9c3bad0761",
+        "second-inserter.stdout": "c808fb3f10f351c84a0ff8596b4c82b8cb9d05efaa95afec12d43ebde3d946bc"
+      },
+      "run_id": "intact-concurrent-unique",
+      "valid_after": true,
+      "valid_before": false
+    }
+  ],
+  "schema": "pgkg-d05-sqlstate-repair-v1",
+  "uncontrolled_mechanism_disclosure": "psql verbose stderr contains LOCATION: _bt_check_unique; blinding was not executed."
+}

@@ -1,0 +1,12 @@
+{
+  "defect": "dict.get eagerly evaluated fallback_candidates even for ASCII rows that only register safe_candidates",
+  "failed_evaluation": "failed-attempts/analysis-v2-eager-default/analysis.log",
+  "new_evaluator_sha256": "89d2d1b7968afd8eecb7708c4b42866bda376a2a2fcb7516514fab50d3286146",
+  "old_evaluator_sha256": "97b01a4852ab35856c24db0013104224efe68255aafeda8c5cf254804cff99c6",
+  "oracles_changed": false,
+  "predictions_changed": false,
+  "previous_revision": "evaluator-revision-v3.json",
+  "protocol_changed": false,
+  "repair": "Select the registered candidate array with an explicit conditional",
+  "schema": "trgm-filter-01-evaluator-revision-v1"
+}

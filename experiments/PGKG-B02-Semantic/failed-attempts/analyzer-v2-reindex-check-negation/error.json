@@ -1,0 +1,14 @@
+{
+  "answers_still_recorded": true,
+  "cause": "The self-check used not stored_changed although the intended condition is stored_changed with SQL equivalence and without entry equivalence.",
+  "command": "python3 experiments/PGKG-B02-Semantic/analyze.py",
+  "error": "valid=false; reindex_not_confused_with_entry_equivalence=false",
+  "exit_code": 1,
+  "failure_plane": "harness self-check",
+  "id": "analyzer-v2-reindex-check-negation",
+  "postgresql_executed": false,
+  "repair": "Negate the erroneous condition in the harness self-check only; answers, protocol, patch, catalog and claims unchanged.",
+  "runtime_observation_created": false,
+  "schema": "pgkg-b02-failed-analyzer-run-v1",
+  "semantic_support": false
+}

@@ -1,0 +1,25 @@
+{
+  "analysis_outputs_observed": false,
+  "automatic_open_world_discovery": false,
+  "base_graph_sha256": "965a5582a9afc170df9329ad57183481465bf86ba4637f5a72bd8517737b3912",
+  "baseline_observation": "observation:pgkg-b02:exact-source-reading:v1",
+  "catalog_sha256": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+  "change_analysis_observations": 0,
+  "claims": {
+    "completeness": "claim:pgkg-b02-semantic:completeness:v1",
+    "counterexamples": "claim:pgkg-b02-semantic:counterexamples:v1",
+    "index_compatibility": "claim:pgkg-b02-semantic:index_compatibility:v1",
+    "missing": "claim:pgkg-b02-semantic:missing:v1",
+    "operations": "claim:pgkg-b02-semantic:operations:v1",
+    "recheck": "claim:pgkg-b02-semantic:recheck:v1"
+  },
+  "database": "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B02-Semantic/semantic-timegraph.db",
+  "head": "74cdec2b1fc45469c2797121d7057788dce487527e0183d1859452455b5a8abd",
+  "knowledge": "knowledge:pgkg-b02-semantic:k2",
+  "patch_sha256": "c99d95fc62fca833c51c3bea8c83c8f3ade5595d57bd74098b642baa1b61a8d5",
+  "patch_validation_sha256": "aec59488c8e251dcf8cabf79025b47c93f8e3c917d3b4ebabb4600cc1f0e7317",
+  "postgresql_runtime_observations": 0,
+  "previous_knowledge": "knowledge:pgkg-b02-semantic:k1",
+  "protocol_sha256": "e6cb1f58b3860c37d8aa44ce70d965844e5f0109246edecbdb6d98d66eba8766",
+  "schema": "pgkg-b02-semantic-preregistration-v1"
+}

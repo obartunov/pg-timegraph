@@ -1,0 +1,11 @@
+{
+  "relation_bytes": 958464,
+  "root_is_leaf": false,
+  "root_opaque": "0/01E84820|0/00000000|4294967295|{}",
+  "sigma-like": [
+    0
+  ],
+  "sigma-regex": [
+    1
+  ]
+}

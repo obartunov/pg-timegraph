@@ -1,0 +1,25 @@
+{
+  "binary": {
+    "build_id": "610128fe6789318621f626cd520f0b4dd1a209f6",
+    "path": "builds/mutant/postgres",
+    "sha256": "dc3c0f8af69dc35f921f6e349d349db921f4c0591b4d76a58daaf80313593756",
+    "size": 37079712
+  },
+  "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+  "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "configure": [
+    "--prefix=/tmp/tg-d01-mutant-install",
+    "--without-readline",
+    "--without-zlib",
+    "--without-icu",
+    "--enable-debug",
+    "--enable-cassert"
+  ],
+  "machine": "x86_64",
+  "name": "mutant",
+  "schema": "pgkg-d01-build-v1",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "source_tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+  "synthetic_violation": true,
+  "version": "postgres (PostgreSQL) 20devel"
+}

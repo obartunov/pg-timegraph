@@ -1,0 +1,9 @@
+{
+  "new_evaluator_sha256": "67938d3befa4e987da2dddd27654d682731325a80ed2c2fcdfb60009f6ae991f",
+  "old_evaluator_sha256": "f00e278e04808735ac599f58bba71411ffc0c62a513a25bf7dbeebea4655b716",
+  "oracles_changed": false,
+  "predictions_changed": false,
+  "protocol_changed": false,
+  "reason": "Representation correction only: ASCII show_trgm keys are printable trigrams, while non-ASCII keys retain 0x%06x form.",
+  "schema": "trgm-filter-02-evaluator-revision-v1"
+}

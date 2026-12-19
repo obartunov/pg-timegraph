@@ -1,0 +1,23 @@
+[
+  "/tmp/tg-pg-install/bin/pgbench",
+  "-n",
+  "-M",
+  "prepared",
+  "-c",
+  "2",
+  "-j",
+  "2",
+  "-T",
+  "30",
+  "-P",
+  "5",
+  "-l",
+  "--log-prefix=/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B03/evidence/runs/r2-churn-aggressive/transactions",
+  "-f",
+  "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B03/evidence/runs/r2-churn-aggressive/pgbench.script",
+  "-h",
+  "/tmp/tg-b03-work/socket-r2-churn-aggressive",
+  "-p",
+  "55433",
+  "postgres"
+]

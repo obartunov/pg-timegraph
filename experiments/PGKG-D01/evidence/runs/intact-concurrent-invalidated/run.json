@@ -1,0 +1,89 @@
+{
+  "build": {
+    "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+    "elf_type": "ET_DYN",
+    "machine": "EM_X86_64",
+    "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+  },
+  "build_name": "intact",
+  "errors": [],
+  "final_row": {
+    "eligible": false,
+    "id": 1,
+    "v": 1
+  },
+  "first_commit_sent_after_wait_guard": true,
+  "interval": {
+    "ended_at": "2026-12-16T10:00:41.913612Z",
+    "started_at": "2026-12-16T10:00:41.853672Z"
+  },
+  "loaded_image": {
+    "exe_link": "/tmp/tg-pg-install/bin/postgres",
+    "exe_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "packaged_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+    "postmaster_pid": 26725
+  },
+  "result": {
+    "raw_psql_lines": [
+      "UPDATE 0"
+    ],
+    "returned_row_count": 0,
+    "returned_v": []
+  },
+  "run_id": "intact-concurrent-invalidated",
+  "schema": "pgkg-d01-run-v1",
+  "scope": "One fresh cluster per run; activation and SQL semantics are observations, not universal proofs.",
+  "second_update": "UPDATE tg_d01 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+  "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+  "trace": {
+    "agent_errors": [
+      {
+        "description": "script is destroyed",
+        "type": "unload-error"
+      }
+    ],
+    "backend_pid": 26738,
+    "entry_count": 1,
+    "frida_version": "17.31.1",
+    "leave_count": 1,
+    "observer": "Frida Interceptor entry/exit in the second updater backend only",
+    "raw_messages": {
+      "path": "frida-messages.json",
+      "sha256": "e367eb3e235e43637ba23b8731c3c026c29ff8d0aeaa66f65562fb244569b340"
+    },
+    "ready": true,
+    "target": "EvalPlanQual",
+    "target_rva": 4312550,
+    "whole_system_trace": false
+  },
+  "valid": true,
+  "validity_checks": {
+    "balanced_target_events": true,
+    "concurrency_guard": true,
+    "final_row_observed": true,
+    "first_updater_succeeded": true,
+    "frida_ready": true,
+    "loaded_binary_matches": true,
+    "no_agent_errors": true,
+    "no_collection_errors": true,
+    "second_updater_succeeded": true,
+    "setup_succeeded": true,
+    "update_result_parsed": true
+  },
+  "validity_derivation": {
+    "ignored_teardown_errors": [
+      {
+        "description": "script is destroyed",
+        "type": "unload-error"
+      }
+    ],
+    "original_derived_file": "run.derived-v1.json",
+    "raw_messages_modified": false,
+    "reason": "Collector v1 closed psql before unloading Frida; script-is-destroyed is a teardown artifact after complete SQL and raw entry/exit collection.",
+    "remaining_agent_errors": [],
+    "rule": "Ignore only unload-error/script-is-destroyed; all SQL, readiness, raw-message, lock-order and balanced-event guards remain unchanged.",
+    "version": "v2"
+  },
+  "wait_guard": true,
+  "workload": "concurrent-invalidated"
+}

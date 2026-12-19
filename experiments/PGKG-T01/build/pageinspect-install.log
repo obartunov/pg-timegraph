@@ -1,0 +1,35 @@
+make: Entering directory '/tmp/tg-trgm-src/contrib/pageinspect'
+make -C ../../src/backend generated-headers
+make[1]: Entering directory '/tmp/tg-trgm-src/src/backend'
+make -C ../include/catalog generated-headers
+make[2]: Entering directory '/tmp/tg-trgm-src/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/include/catalog'
+make -C nodes generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-src/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/backend/nodes'
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-src/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[3]: Entering directory '/tmp/tg-trgm-src/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/tmp/tg-trgm-src/src/backend/utils/adt'
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/backend/utils'
+make[1]: Leaving directory '/tmp/tg-trgm-src/src/backend'
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o brinfuncs.o brinfuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o btreefuncs.o btreefuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o fsmfuncs.o fsmfuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o ginfuncs.o ginfuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o gistfuncs.o gistfuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o hashfuncs.o hashfuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o heapfuncs.o heapfuncs.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o rawpage.o rawpage.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -shared -o pageinspect.so  brinfuncs.o btreefuncs.o fsmfuncs.o ginfuncs.o gistfuncs.o hashfuncs.o heapfuncs.o rawpage.o -L../../src/port -L../../src/common    -Wl,--as-needed -Wl,-rpath,'/tmp/tg-trgm-base-install/lib',--enable-new-dtags -fvisibility=hidden 
+/usr/bin/mkdir -p '/tmp/tg-trgm-base-install/lib/postgresql'
+/usr/bin/mkdir -p '/tmp/tg-trgm-base-install/share/postgresql/extension'
+/usr/bin/mkdir -p '/tmp/tg-trgm-base-install/share/postgresql/extension'
+/usr/bin/install -c -m 755  pageinspect.so '/tmp/tg-trgm-base-install/lib/postgresql/pageinspect.so'
+/usr/bin/install -c -m 644 ./pageinspect.control '/tmp/tg-trgm-base-install/share/postgresql/extension/'
+/usr/bin/install -c -m 644 ./pageinspect--1.12--1.13.sql ./pageinspect--1.11--1.12.sql ./pageinspect--1.10--1.11.sql ./pageinspect--1.9--1.10.sql ./pageinspect--1.8--1.9.sql ./pageinspect--1.7--1.8.sql ./pageinspect--1.6--1.7.sql ./pageinspect--1.5.sql ./pageinspect--1.5--1.6.sql ./pageinspect--1.4--1.5.sql ./pageinspect--1.3--1.4.sql ./pageinspect--1.2--1.3.sql ./pageinspect--1.1--1.2.sql ./pageinspect--1.0--1.1.sql  '/tmp/tg-trgm-base-install/share/postgresql/extension/'
+make: Leaving directory '/tmp/tg-trgm-src/contrib/pageinspect'

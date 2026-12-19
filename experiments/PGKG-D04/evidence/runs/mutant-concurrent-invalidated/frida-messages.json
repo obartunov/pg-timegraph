@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "ready",
+    "module": {
+      "base": "0x55b2d1b60000",
+      "name": "postgres",
+      "path": "/tmp/tg-d04-mutant-install/bin/postgres"
+    },
+    "scope": "entry/exit only in the attached backend; no whole-system trace",
+    "target": "EvalPlanQual"
+  },
+  {
+    "kind": "enter",
+    "target": "EvalPlanQual",
+    "threadId": 44227,
+    "timestampMs": 1797415971491
+  },
+  {
+    "kind": "leave",
+    "target": "EvalPlanQual",
+    "threadId": 44227,
+    "timestampMs": 1797415971491
+  }
+]

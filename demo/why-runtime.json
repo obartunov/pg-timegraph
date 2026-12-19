@@ -1,0 +1,276 @@
+{
+  "missing": [],
+  "objects": [
+    {
+      "commit_seq": 1,
+      "id": "activity:frida:O0:case0",
+      "kind": "Excitation",
+      "payload": {
+        "argv": [
+          "/tmp/pgkg-runtime/O0/fixture"
+        ],
+        "case": "case0",
+        "kind": "owned-process-invocation",
+        "optimization_evidence": "O0"
+      }
+    },
+    {
+      "commit_seq": 4,
+      "id": "assessment:runtime-o0-case0-main-decide:initial",
+      "kind": "Assessment",
+      "payload": {
+        "model": null,
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "case": "case0",
+          "loaded_image": "loaded:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04:0x55b63187f000:case0"
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "build:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04",
+      "kind": "BuildArtifact",
+      "payload": {
+        "binary": "/tmp/pgkg-runtime/O0/fixture",
+        "binarySha256": "451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04",
+        "buildCommand": "gcc -O0 -g -fPIE -pie -fno-inline -fno-omit-frame-pointer fixture.c -o /tmp/pgkg-runtime/O0/fixture",
+        "buildId": "e0ab02a8f3f5fd8e6af2e554d229ebb36b4f7540",
+        "compilerComment": [
+          "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0"
+        ],
+        "elfType": "ET_DYN",
+        "fridaVersion": "17.31.1",
+        "id": "451d6f85da215398",
+        "optimization": "O0",
+        "scope": "exact GCC runtime build; not equivalent to Clang static analyzer build",
+        "source_sha256": "9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294",
+        "symbolMainRva": "0x117e"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "claim:runtime-o0-case0-main-decide:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "demo_control": true,
+        "quantifier": "single-observed-execution",
+        "statement": "One main to decide call was observed in PGKG-B01 O0 case0"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence:frida:O0:case0:01371c70b7a057b2",
+      "kind": "Evidence",
+      "payload": {
+        "media_type": "application/json",
+        "path": "runtime/O0/case0-runtime.json",
+        "sha256": "01371c70b7a057b2f74b8daa7620a12e5b4e2963f604cfa279d841d8bb388963"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "loaded:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04:0x55b63187f000:case0",
+      "kind": "LoadedImage",
+      "payload": {
+        "case": "case0",
+        "machine": "x86_64",
+        "module": {
+          "base": "0x55b63187f000",
+          "name": "fixture",
+          "path": "/tmp/pgkg-runtime/O0/fixture",
+          "size": 16408
+        },
+        "platform": "Linux-6.18.62-x86_64-with-glibc2.36"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "observation:frida:O0:case0",
+      "kind": "Observation",
+      "payload": {
+        "activation": [
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:1186",
+            "sequence": 22
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:11af",
+            "sequence": 23
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:1133",
+            "sequence": 25
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:114a",
+            "sequence": 26
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:1154",
+            "sequence": 27
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:115f",
+            "sequence": 28
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:1129",
+            "sequence": 30
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:1176",
+            "sequence": 31
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:11c2",
+            "sequence": 32
+          },
+          {
+            "node": "pgkg-runtime:451d6f85da215398:block:122f",
+            "sequence": 33
+          }
+        ],
+        "agent_errors": [],
+        "case": "case0",
+        "causal_position": {
+          "ordering": "Stalker sequence within observed main thread"
+        },
+        "compile_events_used": false,
+        "consistency": "local",
+        "dynamic_calls": [
+          {
+            "callSiteRvas": [
+              "0x11bd"
+            ],
+            "caller": "main",
+            "caller_node": "pgkg-runtime:451d6f85da215398:function:main",
+            "count": 1,
+            "firstSequence": 24,
+            "target": "decide",
+            "target_node": "pgkg-runtime:451d6f85da215398:function:decide"
+          },
+          {
+            "callSiteRvas": [
+              "0x1171"
+            ],
+            "caller": "decide",
+            "caller_node": "pgkg-runtime:451d6f85da215398:function:decide",
+            "count": 1,
+            "firstSequence": 29,
+            "target": "record_action",
+            "target_node": "pgkg-runtime:451d6f85da215398:function:record_action"
+          }
+        ],
+        "event_counts": {
+          "block": 31,
+          "call": 6
+        },
+        "instrumentation": "main thread from main entry to return; target module plus calls touching it",
+        "interval": null,
+        "limitations": [
+          "Execution observation, not semantic proof or a complete PostgreSQL graph",
+          "Main thread only; helper threads and signal handlers are outside this prototype",
+          "Only execution events are used; Stalker compile events are excluded",
+          "Machine block IDs are build-specific and are not Clang analyzer CFG IDs",
+          "DWARF joins are source-location relations, not automatic branch-outcome proof",
+          "Line-only and multi-atom relations remain line-only or ambiguous",
+          "Non-module execution is counted but not exported as a full system trace"
+        ],
+        "observer": {
+          "kind": "Frida Stalker",
+          "version": "17.31.1"
+        },
+        "projection": "ordered-machine-execution"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "source:9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294",
+      "kind": "SourceRevision",
+      "payload": {
+        "path": "fixture.c",
+        "scope": "PGKG-B01 reduced C fixture; not a PostgreSQL server source revision",
+        "sha256": "9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "commit_seq": 1,
+      "id": "relation:144df6d05e06bc30f8548072",
+      "kind": "loads",
+      "payload": {},
+      "source": "loaded:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04:0x55b63187f000:case0",
+      "target": "build:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:2a6c5d0ab394fd6368a2bc9b",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:runtime-o0-case0-main-decide:v1",
+      "target": "loaded:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04:0x55b63187f000:case0"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:36985a44cc5aa92132fbcc37",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:frida:O0:case0",
+      "target": "loaded:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04:0x55b63187f000:case0"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:6437a8486dfd340daa355508",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:runtime-o0-case0-main-decide:initial",
+      "target": "observation:frida:O0:case0"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:9da3955270794f5d81c32400",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "observation:frida:O0:case0",
+      "target": "evidence:frida:O0:case0:01371c70b7a057b2"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:ab3669c043d61ce6c22c707a",
+      "kind": "generated_by",
+      "payload": {},
+      "source": "observation:frida:O0:case0",
+      "target": "activity:frida:O0:case0"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:bbb1ff893173502787f17533",
+      "kind": "built_from",
+      "payload": {
+        "status": "recorded-source-hash-match"
+      },
+      "source": "build:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04",
+      "target": "source:9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:bea0efa109c4ce56d832ef6f",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:runtime-o0-case0-main-decide:initial",
+      "target": "claim:runtime-o0-case0-main-decide:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:c02596f9fade0e11589485eb",
+      "kind": "observes",
+      "payload": {},
+      "source": "observation:frida:O0:case0",
+      "target": "loaded:451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04:0x55b63187f000:case0"
+    }
+  ],
+  "start": "assessment:runtime-o0-case0-main-decide:initial"
+}

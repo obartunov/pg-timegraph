@@ -1,0 +1,355 @@
+[
+  {
+    "build": {
+      "build_id": "dd30f0b94ea67c8528e75e62841ef9015ff1df90",
+      "sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4"
+    },
+    "build_name": "mutant",
+    "completed_before_first_commit": false,
+    "errors": [],
+    "final_rows": [
+      {
+        "id": 1,
+        "note": "existing"
+      }
+    ],
+    "first_commit_sent": false,
+    "interval": {
+      "ended_at": "2026-12-16T16:46:39.714460Z",
+      "started_at": "2026-12-16T16:46:39.683041Z"
+    },
+    "loaded_image": {
+      "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+      "exe_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+      "packaged_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+      "postmaster_pid": 22514
+    },
+    "result": {
+      "completion": "error",
+      "raw_psql_lines": [],
+      "returned_ids": [],
+      "sqlstate": "23505",
+      "stderr": "ERROR:  23505: duplicate key value violates unique constraint \"tg_d05_pkey\"\nDETAIL:  Key (id)=(1) already exists.\nSCHEMA NAME:  public\nTABLE NAME:  tg_d05\nCONSTRAINT NAME:  tg_d05_pkey\nLOCATION:  _bt_check_unique, nbtinsert.c:677\n",
+      "success": false
+    },
+    "run_id": "mutant-sequential-duplicate",
+    "schema": "pgkg-d05-run-v1",
+    "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+    "second_insert": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+    "second_returncode": 3,
+    "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "trace": {
+      "agent_errors": [],
+      "attached_count": 196,
+      "backend_pid": 22527,
+      "candidate_count": 196,
+      "entry_count": 1478,
+      "frida_version": "17.31.1",
+      "leave_count": 1473,
+      "raw_messages": {
+        "path": "frida-messages.json",
+        "sha256": "83c06474a2f2d3cada5c6cd0e2c8feec2183916739b98df714f7e326c279711e"
+      },
+      "ready": true,
+      "target_entry_counts": {
+        "ExecInsert": 1,
+        "ExecInsertIndexTuples": 1,
+        "LockAcquire": 1,
+        "_bt_binsrch": 49,
+        "_bt_binsrch_insert": 1,
+        "_bt_check_compare": 60,
+        "_bt_check_natts": 272,
+        "_bt_check_unique": 1,
+        "_bt_checkkeys": 60,
+        "_bt_checkpage": 55,
+        "_bt_compare": 272,
+        "_bt_doinsert": 1,
+        "_bt_drop_lock_and_maybe_pin": 27,
+        "_bt_first": 28,
+        "_bt_fix_scankey_strategy": 44,
+        "_bt_getbuf": 34,
+        "_bt_getmeta": 5,
+        "_bt_getroot": 29,
+        "_bt_lockbuf": 56,
+        "_bt_mark_scankey_required": 44,
+        "_bt_metaversion": 29,
+        "_bt_mkscankey": 1,
+        "_bt_moveright": 51,
+        "_bt_next": 15,
+        "_bt_num_array_keys": 28,
+        "_bt_parallel_done": 5,
+        "_bt_preprocess_array_keys": 28,
+        "_bt_preprocess_keys": 28,
+        "_bt_readfirstpage": 28,
+        "_bt_readnextpage": 5,
+        "_bt_readpage": 28,
+        "_bt_relandgetbuf": 21,
+        "_bt_relbuf": 54,
+        "_bt_returnitem": 38,
+        "_bt_saveitem": 38,
+        "_bt_search": 29,
+        "_bt_search_insert": 1,
+        "_bt_steppage": 5,
+        "_bt_unlockbuf": 2,
+        "heap_insert": 1,
+        "index_insert": 1,
+        "table_tuple_insert": 1
+      },
+      "whole_system_trace": false
+    },
+    "valid": true,
+    "validity_checks": {
+      "all_candidates_attached": true,
+      "causal_ordering_valid": true,
+      "final_rows_observed": true,
+      "first_inserter_succeeded": true,
+      "loaded_binary_matches": true,
+      "no_agent_errors": true,
+      "no_collection_errors": true,
+      "observer_ready": true,
+      "setup_succeeded": true,
+      "sql_result_observed": true
+    },
+    "wait_guard": false,
+    "workload": "sequential-duplicate"
+  },
+  {
+    "build": {
+      "build_id": "dd30f0b94ea67c8528e75e62841ef9015ff1df90",
+      "sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4"
+    },
+    "build_name": "mutant",
+    "completed_before_first_commit": false,
+    "errors": [
+      "CalledProcessError: Command '['/tmp/tg-d05-mutant-install/bin/psql', '-X', '-A', '-t', '-v', 'ON_ERROR_STOP=1', '-h', '/tmp/tg-d05-violation-work-v2/socket-mutant-concurrent-unique', '-p', '55440', '-d', 'postgres', '-c', \"SELECT COALESCE(json_agg(row_to_json(r) ORDER BY id), '[]'::json) FROM (SELECT id, note FROM tg_d05) r\"]' returned non-zero exit status 2."
+    ],
+    "final_rows": null,
+    "first_commit_sent": true,
+    "interval": {
+      "ended_at": "2026-12-16T16:46:42.397286Z",
+      "started_at": "2026-12-16T16:46:42.212595Z"
+    },
+    "loaded_image": {
+      "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+      "exe_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+      "packaged_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+      "postmaster_pid": 22576
+    },
+    "result": {
+      "completion": "exited-without-sqlstate",
+      "raw_psql_lines": [],
+      "returned_ids": [],
+      "sqlstate": null,
+      "stderr": "server closed the connection unexpectedly\n\tThis probably means the server terminated abnormally\n\tbefore or while processing the request.\nconnection to server was lost\n",
+      "success": false
+    },
+    "run_id": "mutant-concurrent-unique",
+    "schema": "pgkg-d05-run-v1",
+    "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+    "second_insert": "INSERT INTO tg_d05 VALUES (1, 'second') RETURNING id;",
+    "second_returncode": 2,
+    "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "trace": {
+      "agent_errors": [],
+      "attached_count": 196,
+      "backend_pid": 22592,
+      "candidate_count": 196,
+      "entry_count": 1359,
+      "frida_version": "17.31.1",
+      "leave_count": 1354,
+      "raw_messages": {
+        "path": "frida-messages.json",
+        "sha256": "559dcf75d28306f01e7e5a143360ff2c7617ad3f325c97e82a0149a9bc03c037"
+      },
+      "ready": true,
+      "target_entry_counts": {
+        "ExecInsert": 1,
+        "ExecInsertIndexTuples": 1,
+        "LockAcquire": 2,
+        "ProcSleep": 1,
+        "WaitOnLock": 1,
+        "_bt_binsrch": 44,
+        "_bt_binsrch_insert": 1,
+        "_bt_check_compare": 55,
+        "_bt_check_natts": 250,
+        "_bt_check_unique": 1,
+        "_bt_checkkeys": 55,
+        "_bt_checkpage": 50,
+        "_bt_compare": 250,
+        "_bt_doinsert": 1,
+        "_bt_drop_lock_and_maybe_pin": 24,
+        "_bt_findinsertloc": 1,
+        "_bt_first": 25,
+        "_bt_fix_scankey_strategy": 40,
+        "_bt_getbuf": 31,
+        "_bt_getmeta": 4,
+        "_bt_getroot": 27,
+        "_bt_lockbuf": 52,
+        "_bt_mark_scankey_required": 40,
+        "_bt_metaversion": 26,
+        "_bt_mkscankey": 1,
+        "_bt_moveright": 48,
+        "_bt_next": 15,
+        "_bt_num_array_keys": 25,
+        "_bt_parallel_done": 5,
+        "_bt_preprocess_array_keys": 25,
+        "_bt_preprocess_keys": 25,
+        "_bt_readfirstpage": 25,
+        "_bt_readnextpage": 5,
+        "_bt_readpage": 25,
+        "_bt_relandgetbuf": 19,
+        "_bt_relbuf": 48,
+        "_bt_returnitem": 35,
+        "_bt_saveitem": 35,
+        "_bt_search": 27,
+        "_bt_search_insert": 2,
+        "_bt_steppage": 5,
+        "_bt_unlockbuf": 3,
+        "heap_insert": 1,
+        "index_insert": 1,
+        "table_tuple_insert": 1
+      },
+      "whole_system_trace": false
+    },
+    "valid": false,
+    "validity_checks": {
+      "all_candidates_attached": true,
+      "causal_ordering_valid": true,
+      "final_rows_observed": false,
+      "first_inserter_succeeded": true,
+      "loaded_binary_matches": true,
+      "no_agent_errors": true,
+      "no_collection_errors": false,
+      "observer_ready": true,
+      "setup_succeeded": true,
+      "sql_result_observed": false
+    },
+    "wait_guard": true,
+    "workload": "concurrent-unique"
+  },
+  {
+    "build": {
+      "build_id": "dd30f0b94ea67c8528e75e62841ef9015ff1df90",
+      "sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4"
+    },
+    "build_name": "mutant",
+    "completed_before_first_commit": true,
+    "errors": [],
+    "final_rows": [
+      {
+        "id": 1,
+        "note": "first"
+      },
+      {
+        "id": 2,
+        "note": "second"
+      }
+    ],
+    "first_commit_sent": true,
+    "interval": {
+      "ended_at": "2026-12-16T16:46:45.143991Z",
+      "started_at": "2026-12-16T16:46:45.080664Z"
+    },
+    "loaded_image": {
+      "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+      "exe_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+      "packaged_sha256": "e9da8e8df58584d9bb70708e0d80aa7056584efbc7d7bccff5e0d8a208dc63e4",
+      "postmaster_pid": 22637
+    },
+    "result": {
+      "completion": "success",
+      "raw_psql_lines": [
+        "2",
+        "INSERT 0 1"
+      ],
+      "returned_ids": [
+        2
+      ],
+      "sqlstate": null,
+      "stderr": "",
+      "success": true
+    },
+    "run_id": "mutant-concurrent-distinct",
+    "schema": "pgkg-d05-run-v1",
+    "scope": "One fresh cluster and one broadly observed second backend; no whole-system trace or necessity claim.",
+    "second_insert": "INSERT INTO tg_d05 VALUES (2, 'second') RETURNING id;",
+    "second_returncode": 0,
+    "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "trace": {
+      "agent_errors": [],
+      "attached_count": 196,
+      "backend_pid": 22650,
+      "candidate_count": 196,
+      "entry_count": 1346,
+      "frida_version": "17.31.1",
+      "leave_count": 1346,
+      "raw_messages": {
+        "path": "frida-messages.json",
+        "sha256": "ecc3b1e4950a4ea8a5e817b808d3029f1cff440d44ff979e55113c243b2c0d28"
+      },
+      "ready": true,
+      "target_entry_counts": {
+        "ExecInsert": 1,
+        "ExecInsertIndexTuples": 1,
+        "LockAcquire": 1,
+        "_bt_binsrch": 44,
+        "_bt_binsrch_insert": 2,
+        "_bt_check_compare": 55,
+        "_bt_check_natts": 249,
+        "_bt_check_unique": 1,
+        "_bt_checkkeys": 55,
+        "_bt_checkpage": 49,
+        "_bt_compare": 249,
+        "_bt_doinsert": 1,
+        "_bt_drop_lock_and_maybe_pin": 24,
+        "_bt_findinsertloc": 1,
+        "_bt_first": 25,
+        "_bt_fix_scankey_strategy": 40,
+        "_bt_getbuf": 30,
+        "_bt_getmeta": 4,
+        "_bt_getroot": 26,
+        "_bt_insertonpg": 1,
+        "_bt_lockbuf": 50,
+        "_bt_mark_scankey_required": 40,
+        "_bt_metaversion": 26,
+        "_bt_mkscankey": 1,
+        "_bt_moveright": 46,
+        "_bt_next": 15,
+        "_bt_num_array_keys": 25,
+        "_bt_parallel_done": 5,
+        "_bt_preprocess_array_keys": 25,
+        "_bt_preprocess_keys": 25,
+        "_bt_readfirstpage": 25,
+        "_bt_readnextpage": 5,
+        "_bt_readpage": 25,
+        "_bt_relandgetbuf": 19,
+        "_bt_relbuf": 48,
+        "_bt_returnitem": 35,
+        "_bt_saveitem": 35,
+        "_bt_search": 26,
+        "_bt_search_insert": 1,
+        "_bt_steppage": 5,
+        "_bt_unlockbuf": 2,
+        "heap_insert": 1,
+        "index_insert": 1,
+        "table_tuple_insert": 1
+      },
+      "whole_system_trace": false
+    },
+    "valid": true,
+    "validity_checks": {
+      "all_candidates_attached": true,
+      "causal_ordering_valid": true,
+      "final_rows_observed": true,
+      "first_inserter_succeeded": true,
+      "loaded_binary_matches": true,
+      "no_agent_errors": true,
+      "no_collection_errors": true,
+      "observer_ready": true,
+      "setup_succeeded": true,
+      "sql_result_observed": true
+    },
+    "wait_guard": false,
+    "workload": "concurrent-distinct"
+  }
+]

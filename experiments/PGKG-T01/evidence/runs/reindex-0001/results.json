@@ -1,0 +1,56 @@
+{
+  "after_reindex": {
+    "t01_gin": {
+      "index": [
+        8,
+        9
+      ],
+      "plan": "Bitmap Heap Scan on t01_gin (actual time=0.033..0.035 rows=2.00 loops=1)\n  Recheck Cond: (s ~~* '%istanbul%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=8\n  ->  Bitmap Index Scan on t01_gin_idx (actual time=0.018..0.018 rows=2.00 loops=1)\n        Index Cond: (s ~~* '%istanbul%'::text)\n        Index Searches: 1\n        Buffers: shared hit=7\nPlanning:\n  Buffers: shared hit=90\nPlanning Time: 0.651 ms\nExecution Time: 0.154 ms",
+      "plan_uses_required_index": true,
+      "seq": [
+        8,
+        9
+      ]
+    },
+    "t01_gist": {
+      "index": [
+        8,
+        9
+      ],
+      "plan": "Index Scan using t01_gist_idx on t01_gist (actual time=0.144..0.146 rows=2.00 loops=1)\n  Index Cond: (s ~~* '%istanbul%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.571 ms\nExecution Time: 0.196 ms",
+      "plan_uses_required_index": true,
+      "seq": [
+        8,
+        9
+      ]
+    }
+  },
+  "base_pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+  "base_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+  "old_index": {
+    "t01_gin": {
+      "index": [
+        9
+      ],
+      "plan": "Bitmap Heap Scan on t01_gin (actual time=0.040..0.041 rows=1.00 loops=1)\n  Recheck Cond: (s ~~* '%istanbul%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=8\n  ->  Bitmap Index Scan on t01_gin_idx (actual time=0.023..0.023 rows=1.00 loops=1)\n        Index Cond: (s ~~* '%istanbul%'::text)\n        Index Searches: 1\n        Buffers: shared hit=7\nPlanning:\n  Buffers: shared hit=90\nPlanning Time: 0.662 ms\nExecution Time: 0.159 ms",
+      "plan_uses_required_index": true,
+      "seq": [
+        8,
+        9
+      ]
+    },
+    "t01_gist": {
+      "index": [
+        9
+      ],
+      "plan": "Index Scan using t01_gist_idx on t01_gist (actual time=0.156..0.157 rows=1.00 loops=1)\n  Index Cond: (s ~~* '%istanbul%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.638 ms\nExecution Time: 0.201 ms",
+      "plan_uses_required_index": true,
+      "seq": [
+        8,
+        9
+      ]
+    }
+  },
+  "patched_pg_trgm_sha256": "920ac45030faa4e94283f3de4e3cb0bdb2db1ca4e69533c402ea44ddae48c008",
+  "patched_postgres_sha256": "0fe6953572de151ccadec9ad100812d24ee47d63abec9a4db50fa64393aabb92"
+}

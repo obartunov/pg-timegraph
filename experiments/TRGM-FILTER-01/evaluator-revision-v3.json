@@ -1,0 +1,12 @@
+{
+  "defect": "Terminal scanGetItem(found=false) has item=null; lossy projection called get on None",
+  "failed_evaluation": "failed-attempts/analysis-v1-null-item/analysis.log",
+  "new_evaluator_sha256": "97b01a4852ab35856c24db0013104224efe68255aafeda8c5cf254804cff99c6",
+  "old_evaluator_sha256": "083a7ee428866755b3ec7896ea52f9fdddec2a94262f85a8f290705e66125c8d",
+  "oracles_changed": false,
+  "predictions_changed": false,
+  "previous_revision": "evaluator-revision-v2.json",
+  "protocol_changed": false,
+  "repair": "Use an empty dictionary only for the null item projection",
+  "schema": "trgm-filter-01-evaluator-revision-v1"
+}

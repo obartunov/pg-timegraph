@@ -1,0 +1,6 @@
+{
+  "exe_link": "/tmp/tg-d05-mutant-install/bin/postgres",
+  "exe_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+  "packaged_sha256": "5645afbe125074c7abb39ed088e6d27fe93804a9d3f99f8165722846eb37391b",
+  "postmaster_pid": 10723
+}

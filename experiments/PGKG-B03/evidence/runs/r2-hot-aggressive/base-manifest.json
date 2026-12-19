@@ -1,0 +1,8 @@
+{
+  "binary_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+  "created_at": "2026-12-16T06:06:22.704964Z",
+  "dataset_query": "SELECT json_agg(row_to_json(s)) FROM (\nSELECT 'tg_b03_hot' AS relation, count(*) AS rows, pg_relation_size('tg_b03_hot') AS heap_bytes,\n       pg_relation_size('tg_b03_hot_pkey') AS index_bytes, sum(counter) AS counter_sum FROM tg_b03_hot\nUNION ALL\nSELECT 'tg_b03_churn', count(*), pg_relation_size('tg_b03_churn'),\n       pg_relation_size('tg_b03_churn_pkey'), sum(counter) FROM tg_b03_churn) s",
+  "identity_scope": "One stopped clean cluster copied before every run; per-run relation sizes and settings are observed again.",
+  "protocol_sha256": "e955db101f1bd98a85b94e6ad2c41a80c14f790c29ad685751e06f2181452ba8",
+  "schema": "pgkg-b03-base-v1"
+}

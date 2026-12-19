@@ -1,0 +1,20 @@
+{
+  "all_runs_valid": true,
+  "evidence": {
+    "checked": 272,
+    "mismatched": [
+      "violation/preregister_violation.py"
+    ],
+    "missing": [],
+    "valid": false
+  },
+  "harness_registration_order_valid": true,
+  "no_mutant_observations_at_prereg": true,
+  "prediction_observation_assessment_order_valid": true,
+  "predictions_unchanged": true,
+  "store": {
+    "commits": 34,
+    "head": "201ecab494f1ba0dde91914cd0c931d65ab7b333e897d14f09d716e88254143e",
+    "valid": true
+  }
+}

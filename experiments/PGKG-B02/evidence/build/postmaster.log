@@ -1,0 +1,12 @@
+2026-12-16 00:23:52.254 CST [14107] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-16 00:23:52.254 CST [14107] LOG:  listening on IPv6 address "::1", port 55432
+2026-12-16 00:23:52.254 CST [14107] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-16 00:23:52.255 CST [14107] LOG:  listening on Unix socket "/tmp/tg-pg-socket/.s.PGSQL.55432"
+2026-12-16 00:23:52.257 CST [14112] LOG:  database system was shut down at 2026-12-16 00:23:52 CST
+2026-12-16 00:23:52.258 CST [14107] LOG:  database system is ready to accept connections
+2026-12-16 00:28:52.355 CST [14110] LOG:  checkpoint starting: time
+2026-12-16 00:29:11.893 CST [14110] LOG:  checkpoint complete: time: wrote 83 buffers (0.5%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=19.535 s, sync=0.001 s, total=19.539 s; sync files=63, longest=0.001 s, average=0.001 s; distance=3124 kB, estimate=3124 kB; lsn=0/01AD7618, redo lsn=0/01A0B7E8
+2026-12-16 00:33:52.991 CST [14110] LOG:  checkpoint starting: time
+2026-12-16 00:34:00.008 CST [14110] LOG:  checkpoint complete: time: wrote 70 buffers (0.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=7.016 s, sync=0.001 s, total=7.018 s; sync files=16, longest=0.001 s, average=0.001 s; distance=818 kB, estimate=2893 kB; lsn=0/01AD8328, redo lsn=0/01AD8290
+2026-12-16 00:38:52.106 CST [14110] LOG:  checkpoint starting: time
+2026-12-16 00:39:01.158 CST [14110] LOG:  checkpoint complete: time: wrote 90 buffers (0.5%), wrote 1 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=9.020 s, sync=0.001 s, total=9.053 s; sync files=41, longest=0.001 s, average=0.001 s; distance=1373 kB, estimate=2741 kB; lsn=0/01C35798, redo lsn=0/01C2F728

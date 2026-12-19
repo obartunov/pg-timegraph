@@ -1,0 +1,22 @@
+
+digraph packedGraph {
+ s0 [label = <s0>];
+  s0 -> s2 [label = "trigram 0"];
+ s1 [shape = doublecircle] [label = <s1>];
+ s2 [label = <s2>];
+  s2 -> s3 [label = "trigram 1"];
+ s3 [label = <s3>];
+  s3 -> s5 [label = "trigram 2"];
+ s4 [label = <s4>];
+  s4 -> s6 [label = "trigram 4"];
+ s5 [label = <s5>];
+  s5 -> s4 [label = "trigram 3"];
+ s6 [label = <s6>];
+  s6 -> s1 [label = "trigram 5"];
+ node [shape = point ]; initial;
+ initial -> s0;
+ { rank = sink;
+  Trigrams [shape = none, margin=0, label=<
+<br/>Trigram 0: "ist"<br/>Trigram 1: "sta"<br/>Trigram 2: "tan"<br/>Trigram 3: "anb"<br/>Trigram 4: "nbu"<br/>Trigram 5: "bul"  >];
+ }
+}

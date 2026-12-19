@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "calibration_not_new_mechanism": true,
+    "evaluation_recomputed_exactly": true,
+    "evidence": {
+      "checked": 122,
+      "mismatched": [],
+      "missing": [],
+      "valid": true
+    },
+    "failed_attempts_preserved_without_target_results": true,
+    "final_head_matches": true,
+    "harness_ordering": true,
+    "invalid_runs_produce_unknown": true,
+    "no_open_world_claim": true,
+    "ordering": true,
+    "predictions_preregistered": true,
+    "predictions_unchanged": true,
+    "protocol_hash_matches": true,
+    "registration_commit_valid": true,
+    "report_pass": true,
+    "six_runs": true,
+    "store": {
+      "commits": 22,
+      "head": "69f9945d278ea3280b20fd9523ac77c36b676641517d7d4aa86ea26112ffa405",
+      "valid": true
+    }
+  },
+  "statuses": {
+    "activation-conditions": "supported_in",
+    "invalidated-semantics": "unknown_in",
+    "obligation-candidate": "unknown_in",
+    "retained-control": "unknown_in"
+  },
+  "valid": true
+}

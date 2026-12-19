@@ -1,0 +1,2413 @@
+{
+  "schema": "pgkg-b01-runtime-graph",
+  "builds": [
+    {
+      "id": "451d6f85da215398",
+      "optimization": "O0",
+      "binary": "/tmp/pgkg-runtime/O0/fixture",
+      "binarySha256": "451d6f85da215398d9e3cfd3ffb5e7bf631969f729a1185ab7fcd28dbe872a04",
+      "buildId": "e0ab02a8f3f5fd8e6af2e554d229ebb36b4f7540",
+      "elfType": "ET_DYN",
+      "compilerComment": [
+        "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0"
+      ],
+      "buildCommand": "gcc -O0 -g -fPIE -pie -fno-inline -fno-omit-frame-pointer fixture.c -o /tmp/pgkg-runtime/O0/fixture",
+      "symbolMainRva": "0x117e",
+      "staticProvenance": {
+        "graph": "/mnt/agents/output/PGKG-B01/O0/graph.json",
+        "graphSha256": "8cdbe708f8d0501d1a0459dbd2813b29d2ad56dd706562938994e9da322aadf2",
+        "source": "fixture.c",
+        "sourceSha256": "9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294",
+        "staticCompiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+      },
+      "fridaVersion": "17.31.1"
+    },
+    {
+      "id": "0b625f8c09dd5672",
+      "optimization": "O2",
+      "binary": "/tmp/pgkg-runtime/O2/fixture",
+      "binarySha256": "0b625f8c09dd567275d9805da27bb3f1df59cc361e8b4b07b8de117d8076d8d0",
+      "buildId": "87c06c2b32a189556252af733bf969ce9ff5ddf0",
+      "elfType": "ET_DYN",
+      "compilerComment": [
+        "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0"
+      ],
+      "buildCommand": "gcc -O2 -g -fPIE -pie -fno-inline -fno-omit-frame-pointer fixture.c -o /tmp/pgkg-runtime/O2/fixture",
+      "symbolMainRva": "0x1040",
+      "staticProvenance": {
+        "graph": "/mnt/agents/output/PGKG-B01/O2/graph.json",
+        "graphSha256": "8cdbe708f8d0501d1a0459dbd2813b29d2ad56dd706562938994e9da322aadf2",
+        "source": "fixture.c",
+        "sourceSha256": "9e2dc1bd7b79e023585aeba8c6c817d74d2df57eac32474a38aef3d728842294",
+        "staticCompiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+      },
+      "fridaVersion": "17.31.1"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "451d6f85da215398:function:main",
+      "kind": "runtime-function",
+      "build": "451d6f85da215398",
+      "name": "main",
+      "symbolRva": null,
+      "observedCases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "blockCount": 12,
+      "sourceRelation": {
+        "status": "candidate-by-source-hash-and-unique-name",
+        "sourceFunction": "fixture.c:13:5:main",
+        "pgkgJoinKey": [
+          "fixture.c",
+          13,
+          5,
+          "main"
+        ]
+      }
+    },
+    {
+      "id": "451d6f85da215398:function:decide",
+      "kind": "runtime-function",
+      "build": "451d6f85da215398",
+      "name": "decide",
+      "symbolRva": 4403,
+      "observedCases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "blockCount": 6,
+      "sourceRelation": {
+        "status": "candidate-by-source-hash-and-unique-name",
+        "sourceFunction": "fixture.c:6:5:decide",
+        "pgkgJoinKey": [
+          "fixture.c",
+          6,
+          5,
+          "decide"
+        ]
+      }
+    },
+    {
+      "id": "451d6f85da215398:function:record_action",
+      "kind": "runtime-function",
+      "build": "451d6f85da215398",
+      "name": "record_action",
+      "symbolRva": 4393,
+      "observedCases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "blockCount": 1,
+      "sourceRelation": {
+        "status": "candidate-by-source-hash-and-unique-name",
+        "sourceFunction": "fixture.c:5:13:record_action",
+        "pgkgJoinKey": [
+          "fixture.c",
+          5,
+          13,
+          "record_action"
+        ]
+      }
+    },
+    {
+      "id": "0b625f8c09dd5672:function:main",
+      "kind": "runtime-function",
+      "build": "0b625f8c09dd5672",
+      "name": "main",
+      "symbolRva": null,
+      "observedCases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "blockCount": 9,
+      "sourceRelation": {
+        "status": "candidate-by-source-hash-and-unique-name",
+        "sourceFunction": "fixture.c:13:5:main",
+        "pgkgJoinKey": [
+          "fixture.c",
+          13,
+          5,
+          "main"
+        ]
+      }
+    },
+    {
+      "id": "0b625f8c09dd5672:function:decide",
+      "kind": "runtime-function",
+      "build": "0b625f8c09dd5672",
+      "name": "decide",
+      "symbolRva": 4528,
+      "observedCases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "blockCount": 5,
+      "sourceRelation": {
+        "status": "candidate-by-source-hash-and-unique-name",
+        "sourceFunction": "fixture.c:6:5:decide",
+        "pgkgJoinKey": [
+          "fixture.c",
+          6,
+          5,
+          "decide"
+        ]
+      }
+    },
+    {
+      "id": "451d6f85da215398:block:1186",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4486,
+      "endRva": 4527,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 14,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 14,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 16,
+          "column": 18,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 16,
+          "column": 29,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 17,
+          "column": 20,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 17,
+          "column": 36,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 18,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11af",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4527,
+      "endRva": 4546,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 18,
+        "column": 27,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 18,
+          "column": 27,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case0"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1133",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4403,
+      "endRva": 4426,
+      "function": "451d6f85da215398:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 7,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 7,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:114a",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4426,
+      "endRva": 4436,
+      "function": "451d6f85da215398:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 8,
+        "column": 23,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 23,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 15,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case3"
+      ],
+      "predicateRelations": {
+        "mapped": [
+          "fixture.c:6:5:decide:if:8:9:1"
+        ]
+      },
+      "conditionRelations": {
+        "mapped-group": [
+          "fixture.c:6:5:decide:if:8:9"
+        ]
+      }
+    },
+    {
+      "id": "451d6f85da215398:block:1154",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4436,
+      "endRva": 4447,
+      "function": "451d6f85da215398:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 8,
+        "column": 45,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 2
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 45,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 2
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 35,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 2
+        }
+      ],
+      "cases": [
+        "case0",
+        "case3"
+      ],
+      "predicateRelations": {
+        "mapped": [
+          "fixture.c:6:5:decide:if:8:9:2"
+        ]
+      },
+      "conditionRelations": {
+        "mapped-group": [
+          "fixture.c:6:5:decide:if:8:9"
+        ]
+      }
+    },
+    {
+      "id": "451d6f85da215398:block:115f",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4447,
+      "endRva": 4470,
+      "function": "451d6f85da215398:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 9,
+        "column": 25,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 9,
+          "column": 25,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 10,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1129",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4393,
+      "endRva": 4403,
+      "function": "451d6f85da215398:function:record_action",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 5,
+        "column": 39,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 5,
+          "column": 39,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 5,
+          "column": 55,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1176",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4470,
+      "endRva": 4478,
+      "function": "451d6f85da215398:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 11,
+        "column": 19,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 11,
+          "column": 19,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 12,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11c2",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4546,
+      "endRva": 4557,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 18,
+        "column": 43,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 18,
+          "column": 43,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case0"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:122f",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4655,
+      "endRva": 4657,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 22,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 22,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11cd",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4557,
+      "endRva": 4563,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 19,
+        "column": 8,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11d3",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4563,
+      "endRva": 4582,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 19,
+        "column": 27,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 27,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case1"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1169",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4457,
+      "endRva": 4470,
+      "function": "451d6f85da215398:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 10,
+        "column": 5,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 10,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11e6",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4582,
+      "endRva": 4593,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 19,
+        "column": 44,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 44,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case1"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11f1",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4593,
+      "endRva": 4599,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 8,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 8,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:11f7",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4599,
+      "endRva": 4616,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 27,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 27,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case2"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1208",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4616,
+      "endRva": 4627,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 41,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 41,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case2"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1213",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4627,
+      "endRva": 4646,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 21,
+        "column": 12,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 21,
+          "column": 12,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "451d6f85da215398:block:1226",
+      "kind": "runtime-machine-block",
+      "build": "451d6f85da215398",
+      "startRva": 4646,
+      "endRva": 4657,
+      "function": "451d6f85da215398:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 21,
+        "column": 28,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 21,
+          "column": 28,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 22,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:1048",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4168,
+      "endRva": 4205,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 18,
+        "column": 27,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 18,
+          "column": 27,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 16,
+          "column": 18,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 16,
+          "column": 29,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 17,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 17,
+          "column": 36,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 18,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:107b",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4219,
+      "endRva": 4228,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 21,
+        "column": 12,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 21,
+          "column": 12,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:11b0",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4528,
+      "endRva": 4535,
+      "function": "0b625f8c09dd5672:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 7,
+        "column": 1,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 7,
+          "column": 1,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 8,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:11b7",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4535,
+      "endRva": 4541,
+      "function": "0b625f8c09dd5672:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 8,
+        "column": 15,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 15,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case0",
+        "case1",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {
+        "mapped-group": [
+          "fixture.c:6:5:decide:if:8:9"
+        ]
+      }
+    },
+    {
+      "id": "0b625f8c09dd5672:block:11bd",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4541,
+      "endRva": 4546,
+      "function": "0b625f8c09dd5672:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 8,
+        "column": 35,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 2
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 8,
+          "column": 35,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 2
+        }
+      ],
+      "cases": [
+        "case0",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {
+        "mapped-group": [
+          "fixture.c:6:5:decide:if:8:9"
+        ]
+      }
+    },
+    {
+      "id": "0b625f8c09dd5672:block:11c8",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4552,
+      "endRva": 4564,
+      "function": "0b625f8c09dd5672:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 9,
+        "column": 9,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 9,
+          "column": 9,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 10,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:1084",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4228,
+      "endRva": 4239,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 22,
+        "column": 1,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 22,
+          "column": 1,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 21,
+          "column": 28,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case0",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:106d",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4205,
+      "endRva": 4210,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 19,
+        "column": 5,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:10a5",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4261,
+      "endRva": 4274,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 19,
+        "column": 20,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 20,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 27,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case1"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:11c2",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4546,
+      "endRva": 4547,
+      "function": "0b625f8c09dd5672:function:decide",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 12,
+        "column": 1,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 12,
+          "column": 1,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:10b2",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4274,
+      "endRva": 4285,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 22,
+        "column": 1,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 22,
+          "column": 1,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 19,
+          "column": 44,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case1"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:1072",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4210,
+      "endRva": 4219,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 5,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 0
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 5,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 8,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 0
+        }
+      ],
+      "cases": [
+        "case2",
+        "case3"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:108f",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4239,
+      "endRva": 4250,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 20,
+        "column": 20,
+        "is_stmt": true,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 20,
+          "is_stmt": true,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 27,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case2"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    },
+    {
+      "id": "0b625f8c09dd5672:block:109a",
+      "kind": "runtime-machine-block",
+      "build": "0b625f8c09dd5672",
+      "startRva": 4250,
+      "endRva": 4261,
+      "function": "0b625f8c09dd5672:function:main",
+      "startSource": {
+        "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+        "line": 22,
+        "column": 1,
+        "is_stmt": false,
+        "basic_block": false,
+        "prologue_end": false,
+        "epilogue_begin": false,
+        "discriminator": 1
+      },
+      "sourceLocations": [
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 22,
+          "column": 1,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        },
+        {
+          "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+          "line": 20,
+          "column": 41,
+          "is_stmt": false,
+          "basic_block": false,
+          "prologue_end": false,
+          "epilogue_begin": false,
+          "discriminator": 1
+        }
+      ],
+      "cases": [
+        "case2"
+      ],
+      "predicateRelations": {},
+      "conditionRelations": {}
+    }
+  ],
+  "callEdges": [
+    {
+      "kind": "OBSERVED_CALL",
+      "build": "451d6f85da215398",
+      "caller": "451d6f85da215398:function:main",
+      "target": "451d6f85da215398:function:decide",
+      "count": 4,
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "callSites": [
+        {
+          "locationRva": 4541,
+          "source": {
+            "basic_block": false,
+            "column": 27,
+            "discriminator": 1,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": true,
+            "line": 18,
+            "prologue_end": false
+          }
+        },
+        {
+          "locationRva": 4577,
+          "source": {
+            "basic_block": false,
+            "column": 27,
+            "discriminator": 1,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": true,
+            "line": 19,
+            "prologue_end": false
+          }
+        },
+        {
+          "locationRva": 4611,
+          "source": {
+            "basic_block": false,
+            "column": 27,
+            "discriminator": 1,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": true,
+            "line": 20,
+            "prologue_end": false
+          }
+        },
+        {
+          "locationRva": 4641,
+          "source": {
+            "basic_block": false,
+            "column": 12,
+            "discriminator": 0,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": true,
+            "line": 21,
+            "prologue_end": false
+          }
+        }
+      ]
+    },
+    {
+      "kind": "OBSERVED_CALL",
+      "build": "451d6f85da215398",
+      "caller": "451d6f85da215398:function:decide",
+      "target": "451d6f85da215398:function:record_action",
+      "count": 4,
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "callSites": [
+        {
+          "locationRva": 4465,
+          "source": {
+            "basic_block": false,
+            "column": 5,
+            "discriminator": 0,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": true,
+            "line": 10,
+            "prologue_end": false
+          }
+        }
+      ]
+    },
+    {
+      "kind": "OBSERVED_CALL",
+      "build": "0b625f8c09dd5672",
+      "caller": "0b625f8c09dd5672:function:main",
+      "target": "0b625f8c09dd5672:function:decide",
+      "count": 4,
+      "cases": [
+        "case0",
+        "case1",
+        "case2",
+        "case3"
+      ],
+      "callSites": [
+        {
+          "locationRva": 4223,
+          "source": {
+            "basic_block": false,
+            "column": 12,
+            "discriminator": 0,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": false,
+            "line": 21,
+            "prologue_end": false
+          }
+        },
+        {
+          "locationRva": 4245,
+          "source": {
+            "basic_block": false,
+            "column": 27,
+            "discriminator": 1,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": false,
+            "line": 20,
+            "prologue_end": false
+          }
+        },
+        {
+          "locationRva": 4269,
+          "source": {
+            "basic_block": false,
+            "column": 27,
+            "discriminator": 1,
+            "epilogue_begin": false,
+            "file": "/mnt/agents/output/PGKG-B01/fixture.c",
+            "is_stmt": false,
+            "line": 19,
+            "prologue_end": false
+          }
+        }
+      ]
+    }
+  ],
+  "orderedTransitions": [
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:1186",
+      "to": "451d6f85da215398:block:11af",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:11af",
+      "to": "451d6f85da215398:block:1133",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:1133",
+      "to": "451d6f85da215398:block:114a",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:114a",
+      "to": "451d6f85da215398:block:1154",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:1154",
+      "to": "451d6f85da215398:block:115f",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:115f",
+      "to": "451d6f85da215398:block:1129",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:1129",
+      "to": "451d6f85da215398:block:1176",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:1176",
+      "to": "451d6f85da215398:block:11c2",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case0",
+      "from": "451d6f85da215398:block:11c2",
+      "to": "451d6f85da215398:block:122f",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:1186",
+      "to": "451d6f85da215398:block:11cd",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:11cd",
+      "to": "451d6f85da215398:block:11d3",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:11d3",
+      "to": "451d6f85da215398:block:1133",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:1133",
+      "to": "451d6f85da215398:block:114a",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:114a",
+      "to": "451d6f85da215398:block:1169",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:1169",
+      "to": "451d6f85da215398:block:1129",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:1129",
+      "to": "451d6f85da215398:block:1176",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:1176",
+      "to": "451d6f85da215398:block:11e6",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case1",
+      "from": "451d6f85da215398:block:11e6",
+      "to": "451d6f85da215398:block:122f",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:1186",
+      "to": "451d6f85da215398:block:11cd",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:11cd",
+      "to": "451d6f85da215398:block:11f1",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:11f1",
+      "to": "451d6f85da215398:block:11f7",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:11f7",
+      "to": "451d6f85da215398:block:1133",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:1133",
+      "to": "451d6f85da215398:block:1169",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:1169",
+      "to": "451d6f85da215398:block:1129",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:1129",
+      "to": "451d6f85da215398:block:1176",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:1176",
+      "to": "451d6f85da215398:block:1208",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case2",
+      "from": "451d6f85da215398:block:1208",
+      "to": "451d6f85da215398:block:122f",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1186",
+      "to": "451d6f85da215398:block:11cd",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:11cd",
+      "to": "451d6f85da215398:block:11f1",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:11f1",
+      "to": "451d6f85da215398:block:1213",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1213",
+      "to": "451d6f85da215398:block:1133",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1133",
+      "to": "451d6f85da215398:block:114a",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:114a",
+      "to": "451d6f85da215398:block:1154",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1154",
+      "to": "451d6f85da215398:block:1169",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1169",
+      "to": "451d6f85da215398:block:1129",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1129",
+      "to": "451d6f85da215398:block:1176",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "451d6f85da215398",
+      "case": "case3",
+      "from": "451d6f85da215398:block:1176",
+      "to": "451d6f85da215398:block:1226",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case0",
+      "from": "0b625f8c09dd5672:block:1048",
+      "to": "0b625f8c09dd5672:block:107b",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case0",
+      "from": "0b625f8c09dd5672:block:107b",
+      "to": "0b625f8c09dd5672:block:11b0",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case0",
+      "from": "0b625f8c09dd5672:block:11b0",
+      "to": "0b625f8c09dd5672:block:11b7",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case0",
+      "from": "0b625f8c09dd5672:block:11b7",
+      "to": "0b625f8c09dd5672:block:11bd",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case0",
+      "from": "0b625f8c09dd5672:block:11bd",
+      "to": "0b625f8c09dd5672:block:11c8",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case0",
+      "from": "0b625f8c09dd5672:block:11c8",
+      "to": "0b625f8c09dd5672:block:1084",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case1",
+      "from": "0b625f8c09dd5672:block:1048",
+      "to": "0b625f8c09dd5672:block:106d",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case1",
+      "from": "0b625f8c09dd5672:block:106d",
+      "to": "0b625f8c09dd5672:block:10a5",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case1",
+      "from": "0b625f8c09dd5672:block:10a5",
+      "to": "0b625f8c09dd5672:block:11b0",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case1",
+      "from": "0b625f8c09dd5672:block:11b0",
+      "to": "0b625f8c09dd5672:block:11b7",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case1",
+      "from": "0b625f8c09dd5672:block:11b7",
+      "to": "0b625f8c09dd5672:block:11c2",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case1",
+      "from": "0b625f8c09dd5672:block:11c2",
+      "to": "0b625f8c09dd5672:block:10b2",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case2",
+      "from": "0b625f8c09dd5672:block:1048",
+      "to": "0b625f8c09dd5672:block:106d",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case2",
+      "from": "0b625f8c09dd5672:block:106d",
+      "to": "0b625f8c09dd5672:block:1072",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case2",
+      "from": "0b625f8c09dd5672:block:1072",
+      "to": "0b625f8c09dd5672:block:108f",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case2",
+      "from": "0b625f8c09dd5672:block:108f",
+      "to": "0b625f8c09dd5672:block:11b0",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case2",
+      "from": "0b625f8c09dd5672:block:11b0",
+      "to": "0b625f8c09dd5672:block:11c2",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case2",
+      "from": "0b625f8c09dd5672:block:11c2",
+      "to": "0b625f8c09dd5672:block:109a",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:1048",
+      "to": "0b625f8c09dd5672:block:106d",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:106d",
+      "to": "0b625f8c09dd5672:block:1072",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:1072",
+      "to": "0b625f8c09dd5672:block:107b",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:107b",
+      "to": "0b625f8c09dd5672:block:11b0",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:11b0",
+      "to": "0b625f8c09dd5672:block:11b7",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:11b7",
+      "to": "0b625f8c09dd5672:block:11bd",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:11bd",
+      "to": "0b625f8c09dd5672:block:11c2",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    },
+    {
+      "kind": "NEXT_OBSERVED_IN_MODULE",
+      "build": "0b625f8c09dd5672",
+      "case": "case3",
+      "from": "0b625f8c09dd5672:block:11c2",
+      "to": "0b625f8c09dd5672:block:1084",
+      "directMachineEdge": null,
+      "reason": "non-module execution and return events are outside the exported trace"
+    }
+  ],
+  "cases": [
+    {
+      "optimization": "O0",
+      "case": "case0",
+      "path": "runtime/O0/case0-runtime.json",
+      "sha256": "01371c70b7a057b2f74b8daa7620a12e5b4e2963f604cfa279d841d8bb388963"
+    },
+    {
+      "optimization": "O0",
+      "case": "case1",
+      "path": "runtime/O0/case1-runtime.json",
+      "sha256": "ebbaa589e1953c4bb723003421d345b2002355ea1cc4d24f809408c9416f301a"
+    },
+    {
+      "optimization": "O0",
+      "case": "case2",
+      "path": "runtime/O0/case2-runtime.json",
+      "sha256": "216280bb9a41cc82e952d4c3aa68c2526bd169ce57901a683a890e23043a76a3"
+    },
+    {
+      "optimization": "O0",
+      "case": "case3",
+      "path": "runtime/O0/case3-runtime.json",
+      "sha256": "a38d897404238a2684a92e4eab0b7b21ad24c537da141fc22a65cb0078466804"
+    },
+    {
+      "optimization": "O2",
+      "case": "case0",
+      "path": "runtime/O2/case0-runtime.json",
+      "sha256": "2ee77269a600a155c847926f0d4b966e1f73e838028e474a40b30e800bccbc9f"
+    },
+    {
+      "optimization": "O2",
+      "case": "case1",
+      "path": "runtime/O2/case1-runtime.json",
+      "sha256": "9bebc749bb174a88880cc16e03cf697e3be7ddeb4b11b0f8afcf90ae94b1c812"
+    },
+    {
+      "optimization": "O2",
+      "case": "case2",
+      "path": "runtime/O2/case2-runtime.json",
+      "sha256": "a1bff5f95bca3d1fbfe23b2a2b50d0b885beb75aff5d37cfd59db15131337bc3"
+    },
+    {
+      "optimization": "O2",
+      "case": "case3",
+      "path": "runtime/O2/case3-runtime.json",
+      "sha256": "d036476af1519477c9000c34bcb8a4d050104eb17763b6131b115e5535690a00"
+    }
+  ],
+  "limitations": [
+    "Function and block node IDs are build-specific",
+    "Source function relations are candidates, not verified joins to original PGKG IDs",
+    "OBSERVED_CALL comes from execution call events",
+    "NEXT_OBSERVED_IN_MODULE is ordering, not a proven direct CFG edge",
+    "Coverage predicates remain an independent source-level control"
+  ]
+}

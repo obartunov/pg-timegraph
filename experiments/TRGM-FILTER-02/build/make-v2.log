@@ -1,0 +1,24 @@
+make: Entering directory '/tmp/tg-trgm-src/contrib/pg_trgm'
+make -C ../../src/backend generated-headers
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_gin.o trgm_gin.c
+make[1]: Entering directory '/tmp/tg-trgm-src/src/backend'
+make -C ../include/catalog generated-headers
+make[2]: Entering directory '/tmp/tg-trgm-src/src/include/catalog'
+make[2]: Nothing to be done for 'generated-headers'.
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/include/catalog'
+make -C nodes generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-src/src/backend/nodes'
+make[2]: Nothing to be done for 'generated-header-symlinks'.
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/backend/nodes'
+make -C utils generated-header-symlinks
+make[2]: Entering directory '/tmp/tg-trgm-src/src/backend/utils'
+make -C adt jsonpath_gram.h
+make[3]: Entering directory '/tmp/tg-trgm-src/src/backend/utils/adt'
+make[3]: 'jsonpath_gram.h' is up to date.
+make[3]: Leaving directory '/tmp/tg-trgm-src/src/backend/utils/adt'
+make[2]: Leaving directory '/tmp/tg-trgm-src/src/backend/utils'
+make[1]: Leaving directory '/tmp/tg-trgm-src/src/backend'
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_gist.o trgm_gist.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -I. -I. -I../../src/include -D_GNU_SOURCE      -c -o trgm_op.o trgm_op.c
+gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -O0 -g3 -Wstrict-prototypes -Wold-style-definition -fPIC -fvisibility=hidden -shared -o pg_trgm.so  trgm_gin.o trgm_gist.o trgm_op.o trgm_regexp.o -L../../src/port -L../../src/common    -Wl,--as-needed -Wl,-rpath,'/tmp/tg-trgm-base-install/lib',--enable-new-dtags -fvisibility=hidden 
+make: Leaving directory '/tmp/tg-trgm-src/contrib/pg_trgm'

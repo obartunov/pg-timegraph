@@ -1,0 +1,16 @@
+{
+  "schema": "pgkg-t02-failed-attempts-v1",
+  "semantic_failures_accepted_as_refutation": 0,
+  "attempts": [
+    {"path": "build-flex-b5-make.log", "kind": "build", "reason": "flex b5 required GLIBC_2.38; rebuilt with compatible flex 2.6.4; final binary SHA exactly matched T01"},
+    {"path": "preregister-v1", "kind": "storage", "reason": "transient SQLite disk I/O error at demo path; direct storage smoke tests passed; experiment-local graph used"},
+    {"path": "collect-v1", "kind": "observer", "reason": "ItemPointerData advancePast was passed by value but read as a pointer; no semantic assessment made"},
+    {"path": "collect-v2-stale-socket", "kind": "setup", "reason": "stale test socket lock after teardown; new port used"},
+    {"path": "collect-v3-uint64-api", "kind": "observer", "reason": "NativePointer.toUInt64 unavailable in this Frida API; raw pointer text decoded through BigInt"},
+    {"path": "collect-v4-fmgr-backtrace", "kind": "observer", "reason": "Frida backtrace contained only repeated FunctionCall7Coll; rejected for source attribution"},
+    {"path": "collect-v5-ginlogic-shim", "kind": "observer", "reason": "FunctionCall7Coll caller resolved to directTriConsistentFn in ginlogic.c, not the outer scan callsite; directTriConsistentFn hook added"},
+    {"path": "analysis-v1-packed-byte-order", "kind": "analysis", "reason": "T01 byte-order label was mixed with numeric packed keys; all-zero derived maps rejected and recomputed"},
+    {"path": "finalize-v1-missing-directory", "kind": "finalization", "reason": "missing evidence/failed-attempts directory; no graph commit occurred; mkdir added"},
+    {"path": "finalize-v2-sqlite-io", "kind": "storage", "reason": "portal SQLite I/O error after several finalization commits; partial chain preserved; resumed from SQLite backup on local storage"}
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "pgkg-d03-protocol-v3",
+  "experiment": "PGKG-D03 / EPQ qualification-only synthetic violation",
+  "discovery_status": "Qualification-only calibration after D01/D02 showed that replacing the EPQ result slot violates subplan slot shape. EvalPlanQual is a known positive control, not a new discovery.",
+  "blinding_executed": false,
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "target": {
+    "candidate_id": "CAND-EPQ-REEVALUATE-003",
+    "symbol": "EvalPlanQual / copied EPQ SeqScan qual",
+    "mechanism": "re-evaluate plan qualification for a concurrently changed target row",
+    "synthetic_violation": "In EvalPlanQualStart only, copy the EPQ plan, require SeqScan for this scoped workload, and set its qual to NIL before ExecInitNode. EvalPlanQual activation, newest-row fetching, targetlist evaluation and junk-attribute slot shape remain intact."
+  },
+  "external_oracle": {
+    "document": "PostgreSQL source doc/src/sgml/mvcc.sgml, Read Committed",
+    "statement": "If the first updater commits, the second updater re-evaluates WHERE on the updated row version and proceeds only if it still matches.",
+    "independence": "Expected SQL outcome is derived from documented semantics, not from the observed function call"
+  },
+  "workloads": {
+    "sequential": {
+      "initial": "id=1, eligible=true, v=0",
+      "first_updater": null,
+      "first_update_sql": null,
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "documented_result": "one returned row with v=10; final eligible=true, v=10"
+    },
+    "concurrent-retained": {
+      "initial": "id=1, eligible=true, v=0",
+      "first_updater": "BEGIN; UPDATE tg_d03 SET v=1 WHERE id=1; hold until second updater waits; COMMIT",
+      "first_update_sql": "UPDATE tg_d03 SET v=1 WHERE id=1;",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "documented_result": "one returned row with v=11; final eligible=true, v=11"
+    },
+    "concurrent-invalidated": {
+      "initial": "id=1, eligible=true, v=0",
+      "first_updater": "BEGIN; UPDATE tg_d03 SET eligible=false, v=1 WHERE id=1; hold until second updater waits; COMMIT",
+      "first_update_sql": "UPDATE tg_d03 SET eligible=false, v=1 WHERE id=1;",
+      "second_update": "UPDATE tg_d03 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+      "documented_result": "zero returned rows; final eligible=false, v=1"
+    }
+  },
+  "run_order": [
+    {
+      "run_id": "intact-sequential",
+      "build": "intact",
+      "workload": "sequential"
+    },
+    {
+      "run_id": "intact-concurrent-retained",
+      "build": "intact",
+      "workload": "concurrent-retained"
+    },
+    {
+      "run_id": "intact-concurrent-invalidated",
+      "build": "intact",
+      "workload": "concurrent-invalidated"
+    },
+    {
+      "run_id": "mutant-sequential",
+      "build": "mutant",
+      "workload": "sequential"
+    },
+    {
+      "run_id": "mutant-concurrent-retained",
+      "build": "mutant",
+      "workload": "concurrent-retained"
+    },
+    {
+      "run_id": "mutant-concurrent-invalidated",
+      "build": "mutant",
+      "workload": "concurrent-invalidated"
+    }
+  ],
+  "predictions": {
+    "activation-conditions": {
+      "statement": "Intact sequential produces zero EvalPlanQual entries; both concurrent intact workloads produce at least one entry.",
+      "supported_in": "All three intact traces satisfy these activation predicates and the second updater was observed waiting before the first updater committed.",
+      "unknown_in": "A required run is invalid or concurrency was not established",
+      "refuted_in": "Valid applicable intact observations contradict the predicates"
+    },
+    "retained-control": {
+      "statement": "Concurrent-retained produces v=11 in both builds; concurrency alone does not demonstrate that plan re-evaluation is necessary.",
+      "supported_in": "Both builds return one row with v=11 and final v=11; both concurrent intact activation guards hold",
+      "unknown_in": "A run or activation guard is invalid",
+      "refuted_in": "Valid runs contradict the expected retained control"
+    },
+    "invalidated-semantics": {
+      "statement": "In concurrent-invalidated, intact returns zero rows and preserves v=1, while the synthetic violation returns one row with v=11 and leaves eligible=false.",
+      "supported_in": "All six runs are valid, intact semantics and activation hold, and mutant exhibits exactly this documented-semantics violation",
+      "unknown_in": "Any required control is invalid or intact activation/semantics fails",
+      "refuted_in": "All controls are valid but mutant does not exhibit the predicted violation"
+    },
+    "obligation-candidate": {
+      "statement": "Within this exact scope, EPQ qualification re-evaluation is necessary to prevent an UPDATE from acting on a concurrently changed row version that no longer satisfies WHERE.",
+      "supported_in": "The invalidated-semantics prediction is supported, retained and sequential controls match documented semantics, intact and mutant both activate EvalPlanQual, and only the mutant EPQ plan has qual removed",
+      "unknown_in": "Activation, qualification-only mutation or control evidence is insufficient; activation alone is not necessity evidence",
+      "refuted_in": "Applicable controls show that skipping re-evaluation does not change the documented outcome",
+      "quantifier": "scoped-synthetic-violation-witness; not a universal proof and not a newly discovered PostgreSQL mechanism"
+    }
+  },
+  "fixed_configuration": {
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "autovacuum": "off",
+    "default_transaction_isolation": "read committed",
+    "listen_addresses": "",
+    "max_connections": "20"
+  },
+  "prior_experiment": {
+    "experiment": "PGKG-D02",
+    "final_head": "00f1e16c66ec3950c7d27a02a7c198314b08b2cb0f6d5109383ab9a81ba162e1",
+    "obligation_status": "unknown_in",
+    "reason": "D02 still aborted because a base-table inputslot is not a subplan-shaped EPQ result slot."
+  }
+}

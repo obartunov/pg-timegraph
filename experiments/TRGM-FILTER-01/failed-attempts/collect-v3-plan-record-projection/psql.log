@@ -1,0 +1,102 @@
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d postgres -c CREATE DATABASE k_und TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'und' LOCALE 'C.UTF-8'
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d postgres -c CREATE DATABASE k_libc TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER libc LOCALE 'C.UTF-8'
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE EXTENSION pg_trgm
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c CREATE EXTENSION pg_trgm
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c CREATE COLLATION filter_ci (provider=icu, locale='und-u-ks-level2', deterministic=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE TABLE filter_main_gin(id integer PRIMARY KEY,s text NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c INSERT INTO filter_main_gin VALUES (0,'ΟΔΟΣ'),(1,'ΟΔΟΣΑ'),(2,'postgres'),(3,'ΟΔΟΣΑpostgres'),(4,'ΟΔΟΣpostgres'),(5,'postgrres'),(6,'ΟΔΟΣpostgrres'),(7,'unrelated')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE INDEX filter_main_gin_idx ON filter_main_gin USING gin(s gin_trgm_ops)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT id,ctid FROM filter_main_gin ORDER BY id
+0|(0,1)
+1|(0,2)
+2|(0,3)
+3|(0,4)
+4|(0,5)
+5|(0,6)
+6|(0,7)
+7|(0,8)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT pg_relation_filepath('filter_main_gin_idx'::regclass)
+base/16384/16558
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE TABLE filter_main_gist(id integer PRIMARY KEY,s text NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c INSERT INTO filter_main_gist VALUES (0,'ΟΔΟΣ'),(1,'ΟΔΟΣΑ'),(2,'postgres'),(3,'ΟΔΟΣΑpostgres'),(4,'ΟΔΟΣpostgres'),(5,'postgrres'),(6,'ΟΔΟΣpostgrres'),(7,'unrelated')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE INDEX filter_main_gist_idx ON filter_main_gist USING gist(s gist_trgm_ops)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT id,ctid FROM filter_main_gist ORDER BY id
+0|(0,1)
+1|(0,2)
+2|(0,3)
+3|(0,4)
+4|(0,5)
+5|(0,6)
+6|(0,7)
+7|(0,8)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT pg_relation_filepath('filter_main_gist_idx'::regclass)
+base/16384/16568
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE TABLE filter_turkish_gin(id integer PRIMARY KEY,s text COLLATE "tr-x-icu" NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c INSERT INTO filter_turkish_gin VALUES (8,'İSTANBUL'),(9,'istanbul')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE INDEX filter_turkish_gin_idx ON filter_turkish_gin USING gin(s gin_trgm_ops)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT id,ctid FROM filter_turkish_gin ORDER BY id
+8|(0,1)
+9|(0,2)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT pg_relation_filepath('filter_turkish_gin_idx'::regclass)
+base/16384/16578
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE TABLE filter_turkish_gist(id integer PRIMARY KEY,s text COLLATE "tr-x-icu" NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c INSERT INTO filter_turkish_gist VALUES (8,'İSTANBUL'),(9,'istanbul')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c CREATE INDEX filter_turkish_gist_idx ON filter_turkish_gist USING gist(s gist_trgm_ops)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT id,ctid FROM filter_turkish_gist ORDER BY id
+8|(0,1)
+9|(0,2)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_und -c SELECT pg_relation_filepath('filter_turkish_gist_idx'::regclass)
+base/16384/16588
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c CREATE TABLE filter_ci_gin(id integer PRIMARY KEY,s text COLLATE filter_ci NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c INSERT INTO filter_ci_gin VALUES (15,'ﬁle'),(16,'FILE'),(17,'file')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c CREATE INDEX filter_ci_gin_idx ON filter_ci_gin USING gin(s gin_trgm_ops)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c SELECT id,ctid FROM filter_ci_gin ORDER BY id
+15|(0,1)
+16|(0,2)
+17|(0,3)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c SELECT pg_relation_filepath('filter_ci_gin_idx'::regclass)
+base/16385/16598
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c CREATE TABLE filter_ci_gist(id integer PRIMARY KEY,s text COLLATE filter_ci NOT NULL) WITH (autovacuum_enabled=false)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c INSERT INTO filter_ci_gist VALUES (15,'ﬁle'),(16,'FILE'),(17,'file')
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c CREATE INDEX filter_ci_gist_idx ON filter_ci_gist USING gist(s gist_trgm_ops)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c SELECT id,ctid FROM filter_ci_gist ORDER BY id
+15|(0,1)
+16|(0,2)
+17|(0,3)
+
+$ /tmp/tg-trgm-base-install/bin/psql -X -q -At -v ON_ERROR_STOP=1 -d k_libc -c SELECT pg_relation_filepath('filter_ci_gist_idx'::regclass)
+base/16385/16608
+

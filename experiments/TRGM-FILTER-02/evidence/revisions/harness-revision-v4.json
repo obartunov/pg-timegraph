@@ -1,0 +1,9 @@
+{
+  "new_collector_sha256": "cde9f0823dcf2b7d853c0014721bc6f104107037994db96493a827facd0e3a74",
+  "old_collector_sha256": "7930a8df1bd7fc8a1a6db4d93ea47920f829bc93b15ae22a2eeca1d4a64822a0",
+  "oracles_changed": false,
+  "predictions_changed": false,
+  "protocol_changed": false,
+  "reason": "Run-directory I/O location and guaranteed Evidence archiving only; SQL, tags, observer and oracles unchanged.",
+  "schema": "trgm-filter-02-harness-revision-v1"
+}

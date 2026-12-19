@@ -1,0 +1,65 @@
+{
+  "events": 78,
+  "resolved_callsites": {
+    "0x125782": {
+      "resolved_function": "startScanKey",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:569"
+    },
+    "0x126c8d": {
+      "resolved_function": "keyGetItem",
+      "source_location": "/tmp/tg-trgm-src/src/backend/access/gin/ginget.c:1249"
+    }
+  },
+  "results": {
+    "nondet-equality": {
+      "gin": [
+        16,
+        17
+      ],
+      "seq": [
+        15,
+        16,
+        17
+      ]
+    },
+    "nondet-like": {
+      "gin": [
+        16,
+        17
+      ],
+      "seq": [
+        15,
+        16,
+        17
+      ]
+    },
+    "sigma-like": {
+      "gin": [
+        0
+      ],
+      "seq": [
+        0,
+        1
+      ]
+    },
+    "sigma-regex": {
+      "gin": [
+        1
+      ],
+      "seq": [
+        0,
+        1
+      ]
+    },
+    "turkish-ilike": {
+      "gin": [
+        9
+      ],
+      "seq": [
+        8,
+        9
+      ]
+    }
+  },
+  "valid": true
+}

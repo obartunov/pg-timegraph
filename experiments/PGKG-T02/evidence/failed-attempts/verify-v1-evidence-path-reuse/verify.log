@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "all_frozen_predictions_supported": true,
+    "candidate_absent_before_extraction": true,
+    "candidate_present_after_extraction": true,
+    "derived_maps_match_independent_key_contrast": true,
+    "evaluation_valid": true,
+    "failed_attempts_preserved": true,
+    "final_head_matches": true,
+    "guided_not_open_world": true,
+    "hash_chain_valid": true,
+    "knowledge_revision_supersedes_old": true,
+    "lost_documents_have_no_candidate_calls": true,
+    "old_per_tid_interpretation_refuted": true,
+    "original_t01_report_preserved": true,
+    "preregistration_had_zero_runtime_observations": true
+  },
+  "commits": 27,
+  "evidence_checked": 81,
+  "failed_attempts": 10,
+  "head": "7263e15a24eef77f7d045e17d162d042cf821e91636a23f2925070cd81750fb8",
+  "mismatched": [
+    "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/evidence/failed-attempts/manifest.json",
+    "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/evidence/harness/frida_agent_t02.js",
+    "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T02/evidence/harness/finalize.py"
+  ],
+  "missing": [],
+  "schema": "pgkg-t02-independent-verification-v1",
+  "store_summary": {
+    "commits": 27,
+    "object_kinds": {
+      "Assessment": 10,
+      "BuildArtifact": 1,
+      "ClaimVersion": 9,
+      "Evidence": 81,
+      "Excitation": 7,
+      "KnowledgeVersion": 2,
+      "ObligationCandidate": 1,
+      "Observation": 2,
+      "SourceRevision": 1,
+      "StateEstimate": 1,
+      "StructuralModel": 1
+    },
+    "objects": 116,
+    "relation_kinds": {
+      "applies_to": 12,
+      "assesses": 10,
+      "built_from": 1,
+      "contains": 10,
+      "depends_on": 9,
+      "derived_from": 22,
+      "generated_by": 2,
+      "models": 1,
+      "supersedes": 1,
+      "supported_by": 13,
+      "uses": 41
+    },
+    "relations": 122
+  },
+  "valid": false
+}

@@ -1,0 +1,41 @@
+{
+  "build": {
+    "configure": "'--prefix=/tmp/tg-trgm-00012-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+    "pg_trgm": "/tmp/tg-trgm-00012-install/lib/postgresql/pg_trgm.so",
+    "pg_trgm_sha256": "3a7683a55deaca727bccc6a34ec2734e3916d94ce4450505880ba23b93ad1176",
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+    "postgres": "/tmp/tg-trgm-00012-install/bin/postgres",
+    "postgres_sha256": "6a71a7bdd426ae4cbf1377b1c4a479c3e31f026b0f3a1a9ed1b7dcf548b902e7",
+    "variant": "0001+0002",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "errors": [],
+  "loaded_image": {
+    "backend_pid": 34267,
+    "icu_maps": [
+      "7f79382f3000-7f79382f4000 r--p 00000000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1",
+      "7f79382f4000-7f79382f5000 r-xp 00001000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1",
+      "7f79382f5000-7f793a0c3000 r--p 00002000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1",
+      "7f793a0c3000-7f793a0c4000 r--p 01dcf000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1",
+      "7f793a0c4000-7f793a0c5000 rw-p 01dd0000 fe:10 20361                      /usr/lib/x86_64-linux-gnu/libicudata.so.72.1",
+      "7f793a4e3000-7f793a54c000 r--p 00000000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1",
+      "7f793a54c000-7f793a63d000 r-xp 00069000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1",
+      "7f793a63d000-7f793a6cb000 r--p 0015a000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1",
+      "7f793a6cb000-7f793a6de000 r--p 001e8000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1",
+      "7f793a6de000-7f793a6df000 rw-p 001fb000 fe:10 20381                      /usr/lib/x86_64-linux-gnu/libicuuc.so.72.1",
+      "7f793a6e1000-7f793a7d4000 r--p 00000000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1",
+      "7f793a7d4000-7f793a967000 r-xp 000f3000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1",
+      "7f793a967000-7f793a9f8000 r--p 00286000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1",
+      "7f793a9f8000-7f793aa09000 r--p 00316000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1",
+      "7f793aa09000-7f793aa0a000 rw-p 00327000 fe:10 20365                      /usr/lib/x86_64-linux-gnu/libicui18n.so.72.1"
+    ]
+  },
+  "results_file": "results.json",
+  "schema": "pgkg-t01-run-v1",
+  "valid": true,
+  "validity_checks": {
+    "all_five_workloads": true,
+    "required_index_in_every_index_plan": true
+  },
+  "variant": "0001+0002"
+}

@@ -1,0 +1,14 @@
+{
+  "build": {
+    "baseline_pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+    "baseline_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "observer_sha256": "2c136066d73f6341eb44eaea5745b380932e127d59a2d6b273f15a76ed7c3d00",
+    "patched_pg_trgm_sha256": "7d6cdf045a01e60f6e63bf5b3e9617b1e333fcaa7402c0c35d7d1a5a5848e9ff",
+    "patched_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+    "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca"
+  },
+  "error": "RuntimeError: command failed (1): ['/tmp/tg-trgm-base-install/bin/pg_ctl', '-D', '/tmp/tg-filter-old-55461', '-l', '/mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/evidence/runs/old-index/postmaster-baseline.log', '-w', 'start']; see /mnt/agents/output/TimeGraph-MVP/experiments/TRGM-FILTER-01/evidence/runs/old-index/setup.log",
+  "observer_errors": [],
+  "schema": "trgm-filter-01-run-v1",
+  "valid": false
+}

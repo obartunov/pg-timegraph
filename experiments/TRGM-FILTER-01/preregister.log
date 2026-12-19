@@ -1,0 +1,16 @@
+{
+  "commit_seq": 5,
+  "exact_t02_baseline_reproduction": true,
+  "head": "bb564dcb1a54fe37093b2ae38ac96bb48575e98beaf53c1f629946935a27f73e",
+  "predictions": {
+    "baseline-and-base-mode-preserve-known-results": "claim:trgm-filter-01:prediction:baseline-and-base-mode-preserve-known-results:v1",
+    "boolean-alternative-is-a-valid-narrow-witness": "claim:trgm-filter-01:prediction:boolean-alternative-is-a-valid-narrow-witness:v1",
+    "fallback-cost-is-complete-candidate-stream": "claim:trgm-filter-01:prediction:fallback-cost-is-complete-candidate-stream:v1",
+    "fallback-repairs-covered-strategies-without-reindex": "claim:trgm-filter-01:prediction:fallback-repairs-covered-strategies-without-reindex:v1",
+    "old-index-bytes-and-identity-are-unchanged": "claim:trgm-filter-01:prediction:old-index-bytes-and-identity-are-unchanged:v1",
+    "safe-ascii-is-correct-and-selective": "claim:trgm-filter-01:prediction:safe-ascii-is-correct-and-selective:v1",
+    "uncertified-syntax-falls-back": "claim:trgm-filter-01:prediction:uncertified-syntax-falls-back:v1",
+    "unsupported-similarity-is-unchanged": "claim:trgm-filter-01:prediction:unsupported-similarity-is-unchanged:v1"
+  },
+  "runtime_observations_recorded": 0
+}

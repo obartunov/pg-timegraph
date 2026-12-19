@@ -1,0 +1,18 @@
+58aecdd064c5f156e04e96c3fa4074f4ae3e19ca
+fda5de69a9ee760a2313489de4d15f39859de567
+commit 58aecdd064c5f156e04e96c3fa4074f4ae3e19ca
+Author:     Etsuro Fujita <efujita@postgresql.org>
+AuthorDate: Tue Nov 10 15:15:00 2026 +0900
+Commit:     Etsuro Fujita <efujita@postgresql.org>
+CommitDate: Tue Nov 10 15:15:00 2026 +0900
+
+    Improve comments for ExecAppendAsyncEventWait.
+    
+    We previously commented inside this function about when to wait and when
+    to poll; to improve readability, move this explanation to the top of the
+    function with some modifications, and replace the old comment with a
+    brief note.
+    
+    Author: Chao Li <lic@highgo.com>
+    Reviewed-by: Etsuro Fujita <etsuro.fujita@gmail.com>
+    Discussion: https://postgr.es/m/C05FA422-F3E6-4198-AB7F-70570C157001%40gmail.com

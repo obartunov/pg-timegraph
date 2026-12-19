@@ -1,0 +1,19 @@
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_und TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'und' LOCALE 'C.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE EXTENSION pg_trgm; CREATE EXTENSION pageinspect"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE TABLE t01_all(id integer PRIMARY KEY,s text NOT NULL); INSERT INTO t01_all VALUES (0,'ΟΔΟΣ'),(1,'ΟΔΟΣΑ'),(20,''),(21,'!'),(22,'A')"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET pg_trgm.similarity_threshold=0.25; SELECT id FROM t01_all WHERE s % 'ΟΔΟΣ'"]
+0
+1
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "DROP INDEX IF EXISTS t01_all_gin; DROP INDEX IF EXISTS t01_all_gist; CREATE INDEX t01_all_gin ON t01_all USING gin(s gin_trgm_ops)"]
+NOTICE:  index "t01_all_gin" does not exist, skipping
+NOTICE:  index "t01_all_gist" does not exist, skipping
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SET enable_seqscan=off; EXPLAIN (ANALYZE,COSTS OFF) SET pg_trgm.similarity_threshold=0.25; SELECT id FROM t01_all WHERE s % 'ΟΔΟΣ'"]
+ERROR:  syntax error at or near "SET"
+LINE 1: ...T enable_seqscan=off; EXPLAIN (ANALYZE,COSTS OFF) SET pg_trg...
+                                                             ^
+exit=1

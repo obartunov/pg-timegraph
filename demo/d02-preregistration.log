@@ -1,0 +1,22 @@
+{
+  "builds": {
+    "intact": {
+      "binary_sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+      "id": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+    },
+    "mutant": {
+      "binary_sha256": "33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+      "id": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841"
+    }
+  },
+  "commit_seq": 5,
+  "head": "864e4cce133c63b978352f7eb61e094b352dc8afdd7b8ae444f50830bf217b25",
+  "predictions": {
+    "activation-conditions": "claim:pgkg-d02:prediction:activation-conditions:v1",
+    "invalidated-semantics": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+    "obligation-candidate": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+    "retained-control": "claim:pgkg-d02:prediction:retained-control:v1"
+  },
+  "protocol_sha256": "9972354690cb4324ca88d351c59d1f5437deed0ef42b44f61ce1cf9594779c73",
+  "runtime_observations_recorded": 0
+}

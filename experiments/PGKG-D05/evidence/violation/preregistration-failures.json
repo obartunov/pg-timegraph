@@ -1,0 +1,7 @@
+{
+  "action": "Verify hash chain, preserve identity and append a new registration commit; do not repeat or delete history.",
+  "failure": "sqlite3.OperationalError: disk I/O error on the first prediction-registration attempt",
+  "mutant_sql_executed_before_resume": false,
+  "preserved_identity_head": "3ac65564bfc9f2ff0d9e4808a63e1e4044a5ff4443617b358ad3175baca7dbd4",
+  "schema": "pgkg-d05-violation-preregistration-failure-v1"
+}

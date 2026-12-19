@@ -1,0 +1,1 @@
+INSERT INTO tg_d05 VALUES (2, 'second') RETURNING id;

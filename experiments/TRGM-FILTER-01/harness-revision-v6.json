@@ -1,0 +1,15 @@
+{
+  "defect": "Instrumented idle backends ignored fast shutdown after psql exit, leaving the patched postmaster alive",
+  "failed_run": "failed-attempts/collect-v5-frida-shutdown",
+  "new_collector_sha256": "4edf0cbea090f8c38209a8c66d0ae2b42b7b754f4dde44a70694bfd53b069d80",
+  "observations_preserved_as_invalid": true,
+  "observer_changed": false,
+  "old_collector_sha256": "9b660f18a58bb97c1559f0f5c88796ab35f4596d98ab2460ca6188fb8b7dc32d",
+  "predictions_changed": false,
+  "previous_revision": "harness-revision-v5.json",
+  "protocol_changed": false,
+  "repair": "Record fast shutdown and use an explicit immediate fallback; preserve the cluster if both fail",
+  "schema": "trgm-filter-01-harness-revision-v1",
+  "semantic_changes": false,
+  "stage": "after_observations_invalid_shutdown"
+}

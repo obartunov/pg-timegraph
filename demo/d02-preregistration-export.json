@@ -1,0 +1,1085 @@
+{
+  "commits": [
+    {
+      "commit_hash": "6c51e71a574cb5a7e9d50f1cf2c8158ed156efed608b4f2b2ec82aba0a367406",
+      "metadata": {
+        "experiment": "PGKG-D02",
+        "operation": "pgkg_d02_preregister_identity"
+      },
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recorded_at": "2026-12-16T10:05:25.148250Z",
+      "seq": 1
+    },
+    {
+      "commit_hash": "31057a5939be9a5d7c3ad95193db63ed4290b25406d3cb8b7882d1346218a2e0",
+      "metadata": {
+        "operation": "pgkg_d02_preregister_excitation"
+      },
+      "previous_hash": "6c51e71a574cb5a7e9d50f1cf2c8158ed156efed608b4f2b2ec82aba0a367406",
+      "recorded_at": "2026-12-16T10:05:25.200886Z",
+      "seq": 2
+    },
+    {
+      "commit_hash": "1e0edb2a1664a5c2b3b820efd9a7456d4b141f1b438abc4cc27b879b2ce30e9d",
+      "metadata": {
+        "operation": "assess"
+      },
+      "previous_hash": "31057a5939be9a5d7c3ad95193db63ed4290b25406d3cb8b7882d1346218a2e0",
+      "recorded_at": "2026-12-16T10:05:25.365398Z",
+      "seq": 3
+    },
+    {
+      "commit_hash": "a6ff77c8850b5457de928867d76abddfad906fb1246e72b4d1810ddef43cb07a",
+      "metadata": {
+        "operation": "knowledge_revision"
+      },
+      "previous_hash": "1e0edb2a1664a5c2b3b820efd9a7456d4b141f1b438abc4cc27b879b2ce30e9d",
+      "recorded_at": "2026-12-16T10:05:25.444976Z",
+      "seq": 4
+    },
+    {
+      "commit_hash": "864e4cce133c63b978352f7eb61e094b352dc8afdd7b8ae444f50830bf217b25",
+      "metadata": {
+        "operation": "pgkg_d02_preregister_predictions",
+        "predictions": [
+          "claim:pgkg-d02:prediction:activation-conditions:v1",
+          "claim:pgkg-d02:prediction:retained-control:v1",
+          "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+          "claim:pgkg-d02:prediction:obligation-candidate:v1"
+        ],
+        "runtime_observations_recorded": 0
+      },
+      "previous_hash": "a6ff77c8850b5457de928867d76abddfad906fb1246e72b4d1810ddef43cb07a",
+      "recorded_at": "2026-12-16T10:05:25.484317Z",
+      "seq": 5
+    }
+  ],
+  "objects": [
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-d02:concurrent-invalidated:planned",
+      "kind": "Excitation",
+      "payload": {
+        "documented_result": "zero returned rows; final eligible=false, v=1",
+        "first_update_sql": "UPDATE tg_d02 SET eligible=false, v=1 WHERE id=1;",
+        "first_updater": "BEGIN; UPDATE tg_d02 SET eligible=false, v=1 WHERE id=1; hold until second updater waits; COMMIT",
+        "initial": "id=1, eligible=true, v=0",
+        "kind": "two-backend-update-with-lock-synchronization",
+        "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+        "stage": "planned",
+        "workload": "concurrent-invalidated"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-d02:concurrent-retained:planned",
+      "kind": "Excitation",
+      "payload": {
+        "documented_result": "one returned row with v=11; final eligible=true, v=11",
+        "first_update_sql": "UPDATE tg_d02 SET v=1 WHERE id=1;",
+        "first_updater": "BEGIN; UPDATE tg_d02 SET v=1 WHERE id=1; hold until second updater waits; COMMIT",
+        "initial": "id=1, eligible=true, v=0",
+        "kind": "two-backend-update-with-lock-synchronization",
+        "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+        "stage": "planned",
+        "workload": "concurrent-retained"
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "activity:pgkg-d02:sequential:planned",
+      "kind": "Excitation",
+      "payload": {
+        "documented_result": "one returned row with v=10; final eligible=true, v=10",
+        "first_update_sql": null,
+        "first_updater": null,
+        "initial": "id=1, eligible=true, v=0",
+        "kind": "single-backend-update",
+        "second_update": "UPDATE tg_d02 SET v=v+10 WHERE id=1 AND eligible=true RETURNING v;",
+        "stage": "planned",
+        "workload": "sequential"
+      }
+    },
+    {
+      "commit_seq": 3,
+      "id": "assessment:pgkg-d02:documented-semantics:k0",
+      "kind": "Assessment",
+      "payload": {
+        "model": null,
+        "note": "assessment is scoped; evidence and epistemic status are distinct",
+        "scope": {
+          "runtime_assessment": false,
+          "source": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+        },
+        "status": "supported_in"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+      "kind": "BuildArtifact",
+      "payload": {
+        "binary": {
+          "build_id": "2c9d5f97162f3513196a7d4e0032f482e2223d51",
+          "path": "builds/mutant/postgres",
+          "sha256": "33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+          "size": 37079240
+        },
+        "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+        "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+        "configure": [
+          "--prefix=/tmp/tg-d02-mutant-install",
+          "--without-readline",
+          "--without-zlib",
+          "--without-icu",
+          "--enable-debug",
+          "--enable-cassert"
+        ],
+        "machine": "x86_64",
+        "name": "mutant",
+        "schema": "pgkg-d02-build-v1",
+        "scope": "Exact mutant executable selected for the frozen D02 matrix.",
+        "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+        "source_tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+        "synthetic_violation": true,
+        "version": "postgres (PostgreSQL) 20devel"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+      "kind": "BuildArtifact",
+      "payload": {
+        "binary": {
+          "build_id": "341bed608909d60cf5e6c34a0286f5fd2f84ebe4",
+          "path": "builds/intact/postgres",
+          "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+          "size": 37079160
+        },
+        "cflags": "-O0 -g -fno-omit-frame-pointer -fno-inline",
+        "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+        "configure": [
+          "--prefix=/tmp/tg-pg-install",
+          "--without-readline",
+          "--without-zlib",
+          "--without-icu",
+          "--enable-debug",
+          "--enable-cassert"
+        ],
+        "machine": "x86_64",
+        "name": "intact",
+        "schema": "pgkg-d02-build-v1",
+        "scope": "Exact intact executable selected for the frozen D02 matrix.",
+        "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+        "source_tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+        "synthetic_violation": false,
+        "version": "postgres (PostgreSQL) 20devel"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "claim:pgkg-d02:documented-read-committed:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "prediction": false,
+        "quantifier": "documented-source-semantics",
+        "statement": "If the first updater commits, the second updater re-evaluates WHERE on the updated row version and proceeds only if it still matches."
+      }
+    },
+    {
+      "commit_seq": 5,
+      "id": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "refuted_in": "Valid applicable intact observations contradict the predicates",
+          "supported_in": "All three intact traces satisfy these activation predicates and the second updater was observed waiting before the first updater committed.",
+          "unknown_in": "A required run is invalid or concurrency was not established"
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "scoped-preregistered-prediction",
+        "statement": "Intact sequential produces zero EvalPlanQual entries; both concurrent intact workloads produce at least one entry."
+      }
+    },
+    {
+      "commit_seq": 5,
+      "id": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "refuted_in": "All controls are valid but mutant does not exhibit the predicted violation",
+          "supported_in": "All six runs are valid, intact semantics and activation hold, and mutant exhibits exactly this documented-semantics violation",
+          "unknown_in": "Any required control is invalid or intact activation/semantics fails"
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "scoped-preregistered-prediction",
+        "statement": "In concurrent-invalidated, intact returns zero rows and preserves v=1, while the synthetic violation returns one row with v=11 and leaves eligible=false."
+      }
+    },
+    {
+      "commit_seq": 5,
+      "id": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "quantifier": "scoped-synthetic-violation-witness; not a universal proof and not a newly discovered PostgreSQL mechanism",
+          "refuted_in": "Applicable controls show that skipping re-evaluation does not change the documented outcome",
+          "supported_in": "The invalidated-semantics prediction is supported, retained and sequential controls match documented semantics, intact EvalPlanQual activation is observed, and mutant skips it",
+          "unknown_in": "Activation or control evidence is insufficient; activation alone is not necessity evidence"
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "scoped-synthetic-violation-witness; not a universal proof and not a newly discovered PostgreSQL mechanism",
+        "statement": "Within this exact scope, plan re-evaluation is necessary to prevent an UPDATE from acting on a concurrently changed row version that no longer satisfies WHERE."
+      }
+    },
+    {
+      "commit_seq": 5,
+      "id": "claim:pgkg-d02:prediction:retained-control:v1",
+      "kind": "ClaimVersion",
+      "payload": {
+        "automatic_open_world_discovery": false,
+        "observations_used_at_registration": 0,
+        "oracle": {
+          "refuted_in": "Valid runs contradict the expected retained control",
+          "supported_in": "Both builds return one row with v=11 and final v=11; both concurrent intact activation guards hold",
+          "unknown_in": "A run or activation guard is invalid"
+        },
+        "prediction": true,
+        "preregistered": true,
+        "quantifier": "scoped-preregistered-prediction",
+        "statement": "Concurrent-retained produces v=11 in both builds; concurrency alone does not demonstrate that plan re-evaluation is necessary."
+      }
+    },
+    {
+      "commit_seq": 2,
+      "id": "config:pgkg-d02:fixed:planned",
+      "kind": "ConfigurationState",
+      "payload": {
+        "adapter": "postgresql",
+        "entries": {
+          "autovacuum": {
+            "provenance": {
+              "source": "protocol"
+            },
+            "value": "off"
+          },
+          "default_transaction_isolation": {
+            "provenance": {
+              "source": "protocol"
+            },
+            "value": "read committed"
+          },
+          "fsync": {
+            "provenance": {
+              "source": "protocol"
+            },
+            "value": "on"
+          },
+          "listen_addresses": {
+            "provenance": {
+              "source": "protocol"
+            },
+            "value": ""
+          },
+          "max_connections": {
+            "provenance": {
+              "source": "protocol"
+            },
+            "value": "20"
+          },
+          "synchronous_commit": {
+            "provenance": {
+              "source": "protocol"
+            },
+            "value": "on"
+          }
+        },
+        "stage": "planned"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:01740ea74ad8976e27328588",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "source/src/backend/executor/execMain.c",
+        "sha256": "35449f5a5340c84290246ccd500213239d37bd01524b4f1fb8091d4e4a443719",
+        "size": 101665
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:026704f53a068b309112dc01",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "source/src/backend/executor/nodeModifyTable.c",
+        "sha256": "ebd3e0746f71f22cc297ce49ea37605e4424ea372c53116556b79171d4a067ff",
+        "size": 183809
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:08f18763ff566e479dabf91f",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "application/octet-stream",
+        "path": "builds/intact/postgres",
+        "sha256": "e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+        "size": 37079160
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:11cca3f7042dd7a7656fd069",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "source/doc/src/sgml/mvcc.sgml",
+        "sha256": "f10cc57919fb0492fe9cbc0e40ad8f03afc385b4e8debbf3bb3c85b3e0e50dac",
+        "size": 85249
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:1697a357a2221455189be693",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/pgkg_d02_adapter.py",
+        "sha256": "a220487bf7b8d219412ff9e49611fa91780f3678ca6abbca35b5107c76fa8af4",
+        "size": 24217
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:3952b3606d9cbc19ebcbe0d8",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/finalize.py",
+        "sha256": "4de19a8b3f53c9083e3b9bfa478eb453e2361b92d05ac492381fc0323c88b651",
+        "size": 5968
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:3dd9f1c6d585a3bc694fd041",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "application/json",
+        "path": "protocol/protocol.json",
+        "sha256": "9972354690cb4324ca88d351c59d1f5437deed0ef42b44f61ce1cf9594779c73",
+        "size": 6060
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:604f1c755909f7209f30d4b4",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/collect.py",
+        "sha256": "d81f6379dc445c92f4d8875f5ed559c3d03de308326bb43c850af7f72fdeaee9",
+        "size": 22343
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:7e906d178a8813326b51e74e",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "application/json",
+        "path": "host.json",
+        "sha256": "430b77c0eb80bf29d392abf8e914337382f679d8b4b6c7b97c8542e218983261",
+        "size": 408
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:9c42135520a3073488a91035",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/verify.py",
+        "sha256": "8adcc5fb36c762787eedcbb99d2a965f971dd5a40ab1599d58862a66012e9fcd",
+        "size": 3975
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:b0349d6fd565c9ef38b85898",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/preregister.py",
+        "sha256": "5ce02802b03971f7fbaae3f4226d6630c8602c89e6d9e3f5150f43e97e337241",
+        "size": 1932
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:b489292632f972242fc5f7b1",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/skip-epq-recheck.patch",
+        "sha256": "17dcf15f198c0c17bff06ad64b4727b404aa4c4517f71887832fd5b4edb23efd",
+        "size": 726
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:c424e10aff5ffbf9c197b02b",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "source/src/backend/executor/README",
+        "sha256": "e2edbd8e0623631eae302503425cd3d0dfefbc0fec9373277b3ec715754d6e16",
+        "size": 22829
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:d1c6935bc2dc69d2b494d569",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "application/json",
+        "path": "builds/mutant/build.json",
+        "sha256": "11c54b17829abd4ffb12957d922b601048b7245ab00479683108e1c43a9e8fbd",
+        "size": 792
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:d6ad679cddc96df4614bc02e",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "application/octet-stream",
+        "path": "builds/mutant/postgres",
+        "sha256": "33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+        "size": 37079240
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:e0fe76346ea71680ec61b42c",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "application/json",
+        "path": "builds/intact/build.json",
+        "sha256": "0c3a72cb868ed0db33f5b040d2b25fc0a7d358dadbb7a3eb3271aab45e8db321",
+        "size": 785
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "evidence-pgkg-d02:f2aa712eecdfc05b8f5162a6",
+      "kind": "Evidence",
+      "payload": {
+        "experiment": "PGKG-D02",
+        "media_type": "text/plain",
+        "path": "protocol/frida_agent.js",
+        "sha256": "0eae81da822035ae429d6c1d99ad1e15ef42eb6f69ec592b6f425fc909379bd2",
+        "size": 831
+      }
+    },
+    {
+      "commit_seq": 4,
+      "id": "knowledge:pgkg-d02:k0",
+      "kind": "KnowledgeVersion",
+      "payload": {
+        "reason": "Pre-workload knowledge: documented semantics and a known mechanism candidate; no D02 runtime observations yet."
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1",
+      "kind": "ObligationCandidate",
+      "payload": {
+        "candidate_mechanism": "EvalPlanQual in ExecUpdate",
+        "contract": {
+          "assumptions": [
+            "READ COMMITTED",
+            "the second statement initially selects the target row",
+            "the first updater commits while the second updater waits",
+            "the concurrent version may change whether WHERE matches"
+          ],
+          "guarantee": "re-evaluate qualification and do not update a newest version that no longer satisfies WHERE",
+          "transition": "the second UPDATE resumes with the latest committed target version"
+        },
+        "external_oracle": {
+          "document": "PostgreSQL source doc/src/sgml/mvcc.sgml, Read Committed",
+          "independence": "Expected SQL outcome is derived from documented semantics, not from the observed function call",
+          "statement": "If the first updater commits, the second updater re-evaluates WHERE on the updated row version and proceeds only if it still matches."
+        },
+        "status": "known-mechanism calibration; not a new discovery claim"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+      "kind": "SourceRevision",
+      "payload": {
+        "branch": "master",
+        "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+        "repository": "https://github.com/postgres/postgres.git",
+        "scope": "Exact official source revision for both D02 builds.",
+        "tree": "05dd6bb03cb140db2cb5ee5067135dd1f3608ea4",
+        "version": "postgres (PostgreSQL) 20devel"
+      }
+    },
+    {
+      "commit_seq": 1,
+      "id": "structure:pgkg-d02:read-committed-update:v1",
+      "kind": "StructuralModel",
+      "payload": {
+        "candidate_edges": [
+          [
+            "concurrent updater",
+            "tuple lock",
+            "blocks second updater"
+          ],
+          [
+            "tuple lock",
+            "latest committed row version",
+            "fetches after first commit"
+          ],
+          [
+            "latest committed row version",
+            "EvalPlanQual",
+            "candidate input"
+          ],
+          [
+            "EvalPlanQual",
+            "plan and WHERE re-evaluation",
+            "re-checks qualification"
+          ],
+          [
+            "plan and WHERE re-evaluation",
+            "new UPDATE version",
+            "only if still qualified"
+          ]
+        ],
+        "limitations": [
+          "EvalPlanQual is a known positive control, not an automatically discovered mechanism.",
+          "A structural edge or observed activation does not alone prove necessity."
+        ],
+        "nodes": [
+          "statement snapshot",
+          "candidate row",
+          "concurrent updater",
+          "tuple lock",
+          "latest committed row version",
+          "EvalPlanQual",
+          "plan and WHERE re-evaluation",
+          "new UPDATE version"
+        ],
+        "source_commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24",
+        "status": "manual-calibration-candidate"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "commit_seq": 1,
+      "id": "relation:054257993e70df12d4925ca1",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-d02:read-committed-update:v1",
+      "target": "evidence-pgkg-d02:026704f53a068b309112dc01"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:0dd6d06a2bb6c69cc09baed6",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "activity:pgkg-d02:concurrent-invalidated:planned"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:0ec97c5e1a364530b79d1817",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "activity:pgkg-d02:sequential:planned"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:0f3146d5167f4e700d35b09d",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:158c65f02c6fc15e1ac491be",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-d02:documented-semantics:k0",
+      "target": "evidence-pgkg-d02:c424e10aff5ffbf9c197b02b"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:161b95b63bd296285ee63913",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:189be06c5ecb2b85a70b3739",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-d02:sequential:planned",
+      "target": "config:pgkg-d02:fixed:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:1926118edcd9928ea4958a0e",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-d02:read-committed-update:v1",
+      "target": "evidence-pgkg-d02:01740ea74ad8976e27328588"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:1e099787b8731fef993cfaa3",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+      "target": "evidence-pgkg-d02:e0fe76346ea71680ec61b42c"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:1e2d63a59c49176dce12819e",
+      "kind": "assesses",
+      "payload": {},
+      "source": "assessment:pgkg-d02:documented-semantics:k0",
+      "target": "claim:pgkg-d02:documented-read-committed:v1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:24a035ae835f3bf49cac2296",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:2a1bbe5e0d1320f3aaa44364",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "structure:pgkg-d02:read-committed-update:v1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:2bcd24ac4ac78ace3828547e",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:2fae775c473f85c9bce2bc12",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-d02:concurrent-retained:planned",
+      "target": "config:pgkg-d02:fixed:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:33329fc3c08c69859d83b147",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "structure:pgkg-d02:read-committed-update:v1",
+      "target": "evidence-pgkg-d02:c424e10aff5ffbf9c197b02b"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:37077ca8203b92e44535d880",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-d02:documented-read-committed:v1",
+      "target": "evidence-pgkg-d02:c424e10aff5ffbf9c197b02b"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:374aaefa8aab93a0538fb5df",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:3ecc7e7393b76969b46e3871",
+      "kind": "built_from",
+      "payload": {
+        "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+      },
+      "source": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+      "target": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:435c24eff13e865d36dbe18d",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:4625ae4ab23f6227d5c43e34",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:5196b419291b1cd523ae47ca",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1",
+      "target": "evidence-pgkg-d02:026704f53a068b309112dc01"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:52c2f85e5e8bb253d88d3a8f",
+      "kind": "models",
+      "payload": {},
+      "source": "structure:pgkg-d02:read-committed-update:v1",
+      "target": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:54764652ab4752bae9b99f1c",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "activity:pgkg-d02:concurrent-retained:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:58fa7b72d4e6043e7f471d7d",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1",
+      "target": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:5b99a82de4092997f5adcee8",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "structure:pgkg-d02:read-committed-update:v1"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:5bc7ef919ad3366106635970",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+      "target": "evidence-pgkg-d02:b489292632f972242fc5f7b1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:5db8d379783df4ab6c61030b",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "activity:pgkg-d02:concurrent-retained:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:5dfecc2ba07235e8add98b68",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1",
+      "target": "structure:pgkg-d02:read-committed-update:v1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:625fad666077c82b26286888",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "activity:pgkg-d02:concurrent-invalidated:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:6c27d945676eaa1bb53577c6",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf",
+      "target": "evidence-pgkg-d02:08f18763ff566e479dabf91f"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:6f91fff55de874ef7891b6ff",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:documented-read-committed:v1",
+      "target": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:73deeb75d446430a62fe6fe6",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841"
+    },
+    {
+      "commit_seq": 3,
+      "id": "relation:74d7a5dbb41be8b5828573fd",
+      "kind": "supported_by",
+      "payload": {},
+      "source": "assessment:pgkg-d02:documented-semantics:k0",
+      "target": "evidence-pgkg-d02:11cca3f7042dd7a7656fd069"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:75851e405e38c4fa83bcffa2",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "structure:pgkg-d02:read-committed-update:v1"
+    },
+    {
+      "commit_seq": 4,
+      "id": "relation:8704536083d3328d8a2f65d9",
+      "kind": "contains",
+      "payload": {},
+      "source": "knowledge:pgkg-d02:k0",
+      "target": "assessment:pgkg-d02:documented-semantics:k0"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:8dc5be236c7d3d02ab115ec9",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "activity:pgkg-d02:concurrent-invalidated:planned"
+    },
+    {
+      "commit_seq": 2,
+      "id": "relation:8fdc806a678d5f30ebd38742",
+      "kind": "uses",
+      "payload": {},
+      "source": "activity:pgkg-d02:concurrent-invalidated:planned",
+      "target": "config:pgkg-d02:fixed:planned"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:94da32b929a1a10b80f97d0e",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "evidence-pgkg-d02:3dd9f1c6d585a3bc694fd041"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:94f800b625dca11ce6e81230",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "activity:pgkg-d02:sequential:planned"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:a0003cef9c1f7d162a25318c",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "activity:pgkg-d02:sequential:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:a05de100a4cb58c22fbe281f",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1",
+      "target": "evidence-pgkg-d02:11cca3f7042dd7a7656fd069"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:b04c91bc4b896b76b4439037",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-d02:documented-read-committed:v1",
+      "target": "evidence-pgkg-d02:11cca3f7042dd7a7656fd069"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:b25ec7226bae516d74a0054c",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "activity:pgkg-d02:concurrent-retained:planned"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:b4757a5072344210753ac270",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "activity:pgkg-d02:concurrent-retained:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:bc6a6d01cadbf388212fe934",
+      "kind": "built_from",
+      "payload": {
+        "commit": "2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+      },
+      "source": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+      "target": "source:postgresql:2f2e51e9a28be3e7f2febd41d9a404c02462ae24"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:c2ecb7ba9ef15f416757f713",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:obligation-candidate:v1",
+      "target": "activity:pgkg-d02:concurrent-invalidated:planned"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:c485b3c007e7ce5d63e80933",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+      "target": "evidence-pgkg-d02:d6ad679cddc96df4614bc02e"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:c844ca16206e1254cc8b0aac",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:cac205f04cb1cc2d81bd6d7f",
+      "kind": "uses",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "activity:pgkg-d02:sequential:planned"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:d289dda993ee415cea664124",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "evidence-pgkg-d02:3dd9f1c6d585a3bc694fd041"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:d6ce0eb2f017bff713c17223",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:d73f16e20d5e2a1f887c9939",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "build:e2e506f01ee4445aa803c71ec5c278c83f4baef19cb9e967da1aafd3e65df7cf"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:da83538e5f6ec68efd7d76eb",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841",
+      "target": "evidence-pgkg-d02:d1c6935bc2dc69d2b494d569"
+    },
+    {
+      "commit_seq": 1,
+      "id": "relation:df0f34375cf4a151191a41b2",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "obligation:pgkg-d02:re-evaluate-concurrent-update:v1",
+      "target": "evidence-pgkg-d02:01740ea74ad8976e27328588"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:ee99d747e6ee5b1e8e7736cb",
+      "kind": "applies_to",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:activation-conditions:v1",
+      "target": "build:33bf688f4c40f4c117bc332a2dd4229d772b4c3e96baf610c353cd17cd64a841"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:f10ef129e8961c02c7798e11",
+      "kind": "depends_on",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "structure:pgkg-d02:read-committed-update:v1"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:f3e2aa7969e6cb0a772d394c",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:retained-control:v1",
+      "target": "evidence-pgkg-d02:3dd9f1c6d585a3bc694fd041"
+    },
+    {
+      "commit_seq": 5,
+      "id": "relation:f932335219170523500d7d30",
+      "kind": "derived_from",
+      "payload": {},
+      "source": "claim:pgkg-d02:prediction:invalidated-semantics:v1",
+      "target": "evidence-pgkg-d02:3dd9f1c6d585a3bc694fd041"
+    }
+  ],
+  "schema": "timegraph-mvp-export-v1",
+  "verification": {
+    "commits": 5,
+    "head": "864e4cce133c63b978352f7eb61e094b352dc8afdd7b8ae444f50830bf217b25",
+    "valid": true
+  }
+}

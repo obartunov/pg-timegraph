@@ -1,0 +1,11 @@
+2026-12-17 12:12:59.186 CST [22435] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2026-12-17 12:12:59.186 CST [22435] LOG:  listening on Unix socket "/tmp/.s.PGSQL.55461"
+2026-12-17 12:12:59.190 CST [22440] LOG:  database system was shut down at 2026-12-17 12:12:59 CST
+2026-12-17 12:12:59.192 CST [22435] LOG:  database system is ready to accept connections
+2026-12-17 12:13:01.822 CST [22435] LOG:  client backend (PID 22504) was terminated by signal 11: Segmentation fault
+2026-12-17 12:13:01.822 CST [22435] LOG:  terminating any other active server processes
+2026-12-17 12:13:02.176 CST [22435] LOG:  all server processes terminated; reinitializing
+2026-12-17 12:13:02.220 CST [22520] LOG:  database system was interrupted; last known up at 2026-12-17 12:12:59 CST
+2026-12-17 12:13:02.220 CST [22435] LOG:  received fast shutdown request
+2026-12-17 12:13:02.222 CST [22435] LOG:  abnormal database system shutdown
+2026-12-17 12:13:02.226 CST [22435] LOG:  database system is shut down

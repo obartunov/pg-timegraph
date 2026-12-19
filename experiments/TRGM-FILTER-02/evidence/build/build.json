@@ -1,0 +1,18 @@
+{
+  "baseline_pg_trgm_sha256": "791fef221410c1c44d1ff2c1e4eddd9cd5b48577ff90383cba628d1661f94b18",
+  "baseline_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+  "configure_baseline": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+  "configure_v1": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+  "configure_v2": "'--prefix=/tmp/tg-trgm-base-install' '--with-icu' '--without-readline' '--without-zlib' '--enable-debug' '--enable-cassert' 'CFLAGS=-O0 -g3'",
+  "exact_filter01_baseline_reproduction": true,
+  "exact_filter01_v1_reproduction": true,
+  "observer_sha256": "a07f26f1ef989871e0aad5daaea1f5f2e7096769f665b4b73e044d86ed0810ac",
+  "postgres_executable_unchanged": true,
+  "schema": "trgm-filter-02-build-v1",
+  "source_commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+  "source_tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+  "v1_pg_trgm_sha256": "7d6cdf045a01e60f6e63bf5b3e9617b1e333fcaa7402c0c35d7d1a5a5848e9ff",
+  "v1_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d",
+  "v2_pg_trgm_sha256": "1ec13a5582bfd66ab2851737ba370c2373aeccc4e5fc888a9587ca1517495d18",
+  "v2_postgres_sha256": "ad9cd070a49f496f60c5dc11a51c13a75e6a61603c9b22ab430518889355f56d"
+}

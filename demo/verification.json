@@ -1,0 +1,15 @@
+{
+  "external_evidence": {
+    "build_binaries_verified": false,
+    "checked": 19,
+    "mismatched": [],
+    "missing": [],
+    "note": "recorded build identities are retained, but original /tmp binaries are not evidence files in this package",
+    "valid": true
+  },
+  "store": {
+    "commits": 12,
+    "head": "d61aec9758b8457b95fe17be6daf9760fb69f1bb4faec51612b2689b7c31d7c1",
+    "valid": true
+  }
+}

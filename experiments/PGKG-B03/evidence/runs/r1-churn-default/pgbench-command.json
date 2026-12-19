@@ -1,0 +1,23 @@
+[
+  "/tmp/tg-pg-install/bin/pgbench",
+  "-n",
+  "-M",
+  "prepared",
+  "-c",
+  "2",
+  "-j",
+  "2",
+  "-T",
+  "30",
+  "-P",
+  "5",
+  "-l",
+  "--log-prefix=/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B03/evidence/runs/r1-churn-default/transactions",
+  "-f",
+  "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-B03/evidence/runs/r1-churn-default/pgbench.script",
+  "-h",
+  "/tmp/tg-b03-work/socket-r1-churn-default",
+  "-p",
+  "55433",
+  "postgres"
+]

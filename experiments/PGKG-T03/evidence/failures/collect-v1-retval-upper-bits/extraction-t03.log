@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+    "obligation:pgkg-t02:callback-context:shimTriConsistentFn:v1"
+  ],
+  "insufficient": [],
+  "negative_controls": [
+    {
+      "function": "gin_trgm_consistent",
+      "reason": "no scan-organization/candidate contrast satisfying the frozen rule"
+    },
+    {
+      "function": "gin_tsquery_triconsistent",
+      "reason": "no scan-organization/candidate contrast satisfying the frozen rule"
+    },
+    {
+      "function": "shimBoolConsistentFn",
+      "reason": "no scan-organization/candidate contrast satisfying the frozen rule"
+    }
+  ],
+  "status": "candidate_emitted"
+}

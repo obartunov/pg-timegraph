@@ -1,0 +1,4196 @@
+{
+  "bgwriter": [
+    {
+      "buffers_alloc": 1657,
+      "buffers_clean": 0,
+      "maxwritten_clean": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      }
+    }
+  ],
+  "checkpointer": [
+    {
+      "buffers_written": 0,
+      "num_done": 0,
+      "num_requested": 0,
+      "num_timed": 0,
+      "restartpoints_done": 0,
+      "restartpoints_req": 0,
+      "restartpoints_timed": 0,
+      "slru_written": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "sync_time": 0,
+      "write_time": 0
+    }
+  ],
+  "io": [
+    {
+      "backend_type": {
+        "after": "autovacuum launcher",
+        "before": "autovacuum launcher"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum launcher",
+        "before": "autovacuum launcher"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum launcher",
+        "before": "autovacuum launcher"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum launcher",
+        "before": "autovacuum launcher"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum launcher",
+        "before": "autovacuum launcher"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "autovacuum worker",
+        "before": "autovacuum worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0.0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0.0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "temp relation",
+        "before": "temp relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background worker",
+        "before": "background worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background writer",
+        "before": "background writer"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background writer",
+        "before": "background writer"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0.0,
+      "writeback_time": 0.0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background writer",
+        "before": "background writer"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "background writer",
+        "before": "background writer"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "checkpointer",
+        "before": "checkpointer"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "checkpointer",
+        "before": "checkpointer"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0.0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0.0,
+      "writeback_time": 0.0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "checkpointer",
+        "before": "checkpointer"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "checkpointer",
+        "before": "checkpointer"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0.0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0.0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 2119721,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 12337152,
+      "read_time": 35.768,
+      "reads": 1506,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0.0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0.0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0.0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "temp relation",
+        "before": "temp relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "client backend",
+        "before": "client backend"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 352116,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 2950504448,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 352128
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums launcher",
+        "before": "datachecksums launcher"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums launcher",
+        "before": "datachecksums launcher"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums launcher",
+        "before": "datachecksums launcher"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums launcher",
+        "before": "datachecksums launcher"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums worker",
+        "before": "datachecksums worker"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums worker",
+        "before": "datachecksums worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums worker",
+        "before": "datachecksums worker"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums worker",
+        "before": "datachecksums worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "datachecksums worker",
+        "before": "datachecksums worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "temp relation",
+        "before": "temp relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "slotsync worker",
+        "before": "slotsync worker"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "temp relation",
+        "before": "temp relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "standalone backend",
+        "before": "standalone backend"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "startup",
+        "before": "startup"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walreceiver",
+        "before": "walreceiver"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walreceiver",
+        "before": "walreceiver"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "bulkread",
+        "before": "bulkread"
+      },
+      "evictions": 0,
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "bulkwrite",
+        "before": "bulkwrite"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "vacuum",
+        "before": "vacuum"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "relation",
+        "before": "relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": 0,
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": 0,
+      "writebacks": 0,
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": 0,
+      "extend_bytes": 0,
+      "extend_time": 0,
+      "extends": 0,
+      "fsync_time": {
+        "after": null,
+        "before": null
+      },
+      "fsyncs": {
+        "after": null,
+        "before": null
+      },
+      "hits": 0,
+      "object": {
+        "after": "temp relation",
+        "before": "temp relation"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsender",
+        "before": "walsender"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsummarizer",
+        "before": "walsummarizer"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walsummarizer",
+        "before": "walsummarizer"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": 0,
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": 0,
+      "read_time": 0,
+      "reads": 0,
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walwriter",
+        "before": "walwriter"
+      },
+      "context": {
+        "after": "init",
+        "before": "init"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 0,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 0,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 0
+    },
+    {
+      "backend_type": {
+        "after": "walwriter",
+        "before": "walwriter"
+      },
+      "context": {
+        "after": "normal",
+        "before": "normal"
+      },
+      "evictions": {
+        "after": null,
+        "before": null
+      },
+      "extend_bytes": {
+        "after": null,
+        "before": null
+      },
+      "extend_time": {
+        "after": null,
+        "before": null
+      },
+      "extends": {
+        "after": null,
+        "before": null
+      },
+      "fsync_time": 0,
+      "fsyncs": 1,
+      "hits": {
+        "after": null,
+        "before": null
+      },
+      "object": {
+        "after": "wal",
+        "before": "wal"
+      },
+      "read_bytes": {
+        "after": null,
+        "before": null
+      },
+      "read_time": {
+        "after": null,
+        "before": null
+      },
+      "reads": {
+        "after": null,
+        "before": null
+      },
+      "reuses": {
+        "after": null,
+        "before": null
+      },
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "write_bytes": 8192,
+      "write_time": 0,
+      "writeback_time": {
+        "after": null,
+        "before": null
+      },
+      "writebacks": {
+        "after": null,
+        "before": null
+      },
+      "writes": 1
+    }
+  ],
+  "wal": [
+    {
+      "stats_reset": {
+        "after": "2026-12-16T06:06:16.580164+00:00",
+        "before": "2026-12-16T06:06:16.580164+00:00"
+      },
+      "wal_buffers_full": 0,
+      "wal_bytes": 65377341,
+      "wal_fpi": 1431,
+      "wal_fpi_bytes": 6495032,
+      "wal_records": 1058607
+    }
+  ]
+}

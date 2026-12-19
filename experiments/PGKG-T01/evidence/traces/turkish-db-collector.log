@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "results": {
+    "operator-regex": [
+      "11"
+    ],
+    "show-trgm": [
+      "11|ISTANBUL|ıstanbul|{0xf31e1a,0xfe581d,0x3efd30,anb,bul,nbu,sta,tan,\"ul \"}|{0xf31e1a,0xfe581d,0x3efd30,anb,bul,nbu,sta,tan,\"ul \"}"
+    ],
+    "build-gin": [],
+    "regex-gin": [],
+    "drop-gin": [],
+    "build-gist": [],
+    "regex-gist": []
+  }
+}

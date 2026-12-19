@@ -1,0 +1,33 @@
+diff --git a/contrib/hstore/hstore_gin.c b/contrib/hstore/hstore_gin.c
+--- a/contrib/hstore/hstore_gin.c
++++ b/contrib/hstore/hstore_gin.c
+@@ -51,26 +51,18 @@ gin_extract_hstore(PG_FUNCTION_ARGS)
+ 	int			count = HS_COUNT(hs);
+ 	int			i;
+ 
+-	*nentries = 2 * count;
++	*nentries = count;
+ 	if (count)
+-		entries = palloc_array(Datum, 2 * count);
++		entries = palloc_array(Datum, count);
+ 
+ 	for (i = 0; i < count; ++i)
+ 	{
+ 		text	   *item;
+ 
+ 		item = makeitem(HSTORE_KEY(hsent, ptr, i),
+ 						HSTORE_KEYLEN(hsent, i),
+ 						KEYFLAG);
+-		entries[2 * i] = PointerGetDatum(item);
+-
+-		if (HSTORE_VALISNULL(hsent, i))
+-			item = makeitem(NULL, 0, NULLFLAG);
+-		else
+-			item = makeitem(HSTORE_VAL(hsent, ptr, i),
+-							HSTORE_VALLEN(hsent, i),
+-							VALFLAG);
+-		entries[2 * i + 1] = PointerGetDatum(item);
++		entries[i] = PointerGetDatum(item);
+ 	}
+ 
+ 	PG_RETURN_POINTER(entries);

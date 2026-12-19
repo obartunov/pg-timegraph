@@ -1,0 +1,224 @@
+fb1a1881 Remove ts_locale.c's lowerstr()
+ contrib/dict_xsyn/dict_xsyn.c        |  6 ++-
+ contrib/pg_trgm/trgm_op.c            |  6 ++-
+ contrib/pg_trgm/trgm_regexp.c        | 16 ++++---
+ src/backend/snowball/dict_snowball.c |  8 ++--
+ src/backend/tsearch/dict_ispell.c    |  7 +--
+ src/backend/tsearch/dict_simple.c    |  7 +--
+ src/backend/tsearch/dict_synonym.c   |  8 ++--
+ src/backend/tsearch/spell.c          |  7 +--
+ src/backend/tsearch/ts_locale.c      | 89 ------------------------------------
+ src/backend/tsearch/ts_utils.c       |  5 +-
+ src/include/tsearch/ts_locale.h      |  3 --
+ src/include/tsearch/ts_public.h      |  2 +-
+ 12 files changed, 43 insertions(+), 121 deletions(-)
+commit fb1a18810f07fc3b722392103d67ce8ed188b63d
+Author:     Peter Eisentraut <peter@eisentraut.org>
+AuthorDate: Tue Dec 17 14:04:55 2024 +0100
+Commit:     Peter Eisentraut <peter@eisentraut.org>
+CommitDate: Tue Dec 17 14:04:55 2024 +0100
+
+    Remove ts_locale.c's lowerstr()
+    
+    lowerstr() and lowerstr_with_len() in ts_locale.c do the same thing as
+    str_tolower() that the rest of the system uses, except that the former
+    don't use the common locale provider framework but instead use the
+    global libc locale settings.
+    
+    This patch replaces uses of lowerstr*() with str_tolower(...,
+    DEFAULT_COLLATION_OID).  For instances that use a libc locale
+    globally, this will result in exactly the same behavior.  For
+    instances that use other locale providers, you now get consistent
+    behavior and are no longer dependent on the libc locale settings (for
+    this case; there are others).
+    
+    Most uses of these functions are for processing dictionary and
+    configuration files.  In those cases, using the default collation
+    seems appropriate.  At least we don't have a more specific collation
+    available.  But the code in contrib/pg_trgm should really depend on
+    the collation of the columns being processed.  This is not done here,
+    this can be done in a separate patch.
+    
+    (You can probably construct some edge cases where this change would
+    create some locale-related upgrade incompatibility, for example if
+    before you used a combination of ICU and a differently-behaving libc
+    locale.  We can document this in the release notes, but I don't think
+    there is anything more we can do about this.)
+    
+    Reviewed-by: Jeff Davis <pgsql@j-davis.com>
+    Discussion: https://www.postgresql.org/message-id/flat/653f3b84-fc87-45a7-9a0c-bfb4fcab3e7d%40eisentraut.org
+
+diff --git a/contrib/pg_trgm/trgm_op.c b/contrib/pg_trgm/trgm_op.c
+index c509d15e..d0833b3e 100644
+--- a/contrib/pg_trgm/trgm_op.c
++++ b/contrib/pg_trgm/trgm_op.c
+@@ -5,12 +5,14 @@
+ 
+ #include <ctype.h>
+ 
++#include "catalog/pg_collation_d.h"
+ #include "catalog/pg_type.h"
+ #include "common/int.h"
+ #include "lib/qunique.h"
+ #include "miscadmin.h"
+ #include "trgm.h"
+ #include "tsearch/ts_locale.h"
++#include "utils/formatting.h"
+ #include "utils/guc.h"
+ #include "utils/lsyscache.h"
+ #include "utils/memutils.h"
+@@ -303,7 +305,7 @@ generate_trgm_only(trgm *trg, char *str, int slen, TrgmBound *bounds)
+ 	while ((bword = find_word(eword, slen - (eword - str), &eword, &charlen)) != NULL)
+ 	{
+ #ifdef IGNORECASE
+-		bword = lowerstr_with_len(bword, eword - bword);
++		bword = str_tolower(bword, eword - bword, DEFAULT_COLLATION_OID);
+ 		bytelen = strlen(bword);
+ #else
+ 		bytelen = eword - bword;
+@@ -899,7 +901,7 @@ generate_wildcard_trgm(const char *str, int slen)
+ 									  buf, &bytelen, &charlen)) != NULL)
+ 	{
+ #ifdef IGNORECASE
+-		buf2 = lowerstr_with_len(buf, bytelen);
++		buf2 = str_tolower(buf, bytelen, DEFAULT_COLLATION_OID);
+ 		bytelen = strlen(buf2);
+ #else
+ 		buf2 = buf;
+diff --git a/contrib/pg_trgm/trgm_regexp.c b/contrib/pg_trgm/trgm_regexp.c
+index 75d6d1d4..11488b2b 100644
+--- a/contrib/pg_trgm/trgm_regexp.c
++++ b/contrib/pg_trgm/trgm_regexp.c
+@@ -191,9 +191,11 @@
+  */
+ #include "postgres.h"
+ 
++#include "catalog/pg_collation_d.h"
+ #include "regex/regexport.h"
+ #include "trgm.h"
+ #include "tsearch/ts_locale.h"
++#include "utils/formatting.h"
+ #include "utils/hsearch.h"
+ #include "utils/memutils.h"
+ #include "varatt.h"
+@@ -847,16 +849,16 @@ convertPgWchar(pg_wchar c, trgm_mb_char *result)
+ 	 * within each color, since we used the REG_ICASE option; so there's no
+ 	 * need to process the uppercase version.
+ 	 *
+-	 * XXX this code is dependent on the assumption that lowerstr() works the
+-	 * same as the regex engine's internal case folding machinery.  Might be
+-	 * wiser to expose pg_wc_tolower and test whether c == pg_wc_tolower(c).
+-	 * On the other hand, the trigrams in the index were created using
+-	 * lowerstr(), so we're probably screwed if there's any incompatibility
+-	 * anyway.
++	 * XXX this code is dependent on the assumption that str_tolower() works
++	 * the same as the regex engine's internal case folding machinery.  Might
++	 * be wiser to expose pg_wc_tolower and test whether c ==
++	 * pg_wc_tolower(c). On the other hand, the trigrams in the index were
++	 * created using str_tolower(), so we're probably screwed if there's any
++	 * incompatibility anyway.
+ 	 */
+ #ifdef IGNORECASE
+ 	{
+-		char	   *lowerCased = lowerstr(s);
++		char	   *lowerCased = str_tolower(s, strlen(s), DEFAULT_COLLATION_OID);
+ 
+ 		if (strcmp(lowerCased, s) != 0)
+ 		{
+diff --git a/src/backend/tsearch/ts_locale.c b/src/backend/tsearch/ts_locale.c
+index a61fd360..b2aefa31 100644
+--- a/src/backend/tsearch/ts_locale.c
++++ b/src/backend/tsearch/ts_locale.c
+@@ -197,92 +197,3 @@ tsearch_readline_callback(void *arg)
+ 				   stp->lineno,
+ 				   stp->filename);
+ }
+-
+-
+-/*
+- * lowerstr --- fold null-terminated string to lower case
+- *
+- * Returned string is palloc'd
+- */
+-char *
+-lowerstr(const char *str)
+-{
+-	return lowerstr_with_len(str, strlen(str));
+-}
+-
+-/*
+- * lowerstr_with_len --- fold string to lower case
+- *
+- * Input string need not be null-terminated.
+- *
+- * Returned string is palloc'd
+- */
+-char *
+-lowerstr_with_len(const char *str, int len)
+-{
+-	char	   *out;
+-	pg_locale_t mylocale = 0;	/* TODO */
+-
+-	if (len == 0)
+-		return pstrdup("");
+-
+-	/*
+-	 * Use wide char code only when max encoding length > 1 and ctype != C.
+-	 * Some operating systems fail with multi-byte encodings and a C locale.
+-	 * Also, for a C locale there is no need to process as multibyte. From
+-	 * backend/utils/adt/oracle_compat.c Teodor
+-	 */
+-	if (pg_database_encoding_max_length() > 1 && !database_ctype_is_c)
+-	{
+-		wchar_t    *wstr,
+-				   *wptr;
+-		int			wlen;
+-
+-		/*
+-		 * alloc number of wchar_t for worst case, len contains number of
+-		 * bytes >= number of characters and alloc 1 wchar_t for 0, because
+-		 * wchar2char wants zero-terminated string
+-		 */
+-		wptr = wstr = (wchar_t *) palloc(sizeof(wchar_t) * (len + 1));
+-
+-		wlen = char2wchar(wstr, len + 1, str, len, mylocale);
+-		Assert(wlen <= len);
+-
+-		while (*wptr)
+-		{
+-			*wptr = towlower((wint_t) *wptr);
+-			wptr++;
+-		}
+-
+-		/*
+-		 * Alloc result string for worst case + '\0'
+-		 */
+-		len = pg_database_encoding_max_length() * wlen + 1;
+-		out = (char *) palloc(len);
+-
+-		wlen = wchar2char(out, wstr, len, mylocale);
+-
+-		pfree(wstr);
+-
+-		if (wlen < 0)
+-			ereport(ERROR,
+-					(errcode(ERRCODE_CHARACTER_NOT_IN_REPERTOIRE),
+-					 errmsg("conversion from wchar_t to server encoding failed: %m")));
+-		Assert(wlen < len);
+-	}
+-	else
+-	{
+-		const char *ptr = str;
+-		char	   *outptr;
+-
+-		outptr = out = (char *) palloc(sizeof(char) * (len + 1));
+-		while ((ptr - str) < len && *ptr)
+-		{
+-			*outptr++ = tolower(TOUCHAR(ptr));
+-			ptr++;
+-		}
+-		*outptr = '\0';
+-	}
+-
+-	return out;
+-}

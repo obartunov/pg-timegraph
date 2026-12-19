@@ -1,0 +1,39 @@
+--- a/src/backend/access/nbtree/nbtinsert.c
++++ b/src/backend/access/nbtree/nbtinsert.c
+@@ -111,6 +111,7 @@
+ 	BTScanInsert itup_key;
+ 	BTStack		stack;
+ 	bool		checkingunique = (checkUnique != UNIQUE_CHECK_NO);
++	bool		pgkg_skip_postwait_recheck = false;
+ 
+ 	/* we need an insertion scan key to do our search, so build one */
+ 	itup_key = _bt_mkscankey(rel, itup);
+@@ -210,8 +211,18 @@
+ 		TransactionId xwait;
+ 		uint32		speculativeToken;
+ 
+-		xwait = _bt_check_unique(rel, &insertstate, heapRel, checkUnique,
+-								 &is_unique, &speculativeToken);
++		/* PGKG-D05: remove only the post-wait uniqueness recheck. */
++		if (pgkg_skip_postwait_recheck)
++		{
++			/* Preserve insertion bounds without the conflict recheck. */
++			(void) _bt_binsrch_insert(rel, &insertstate);
++			is_unique = true;
++			xwait = InvalidTransactionId;
++			speculativeToken = 0;
++		}
++		else
++			xwait = _bt_check_unique(rel, &insertstate, heapRel, checkUnique,
++									 &is_unique, &speculativeToken);
+ 
+ 		if (unlikely(TransactionIdIsValid(xwait)))
+ 		{
+@@ -232,6 +243,7 @@
+ 			/* start over... */
+ 			if (stack)
+ 				_bt_freestack(stack);
++			pgkg_skip_postwait_recheck = true;
+ 			goto search;
+ 		}
+ 

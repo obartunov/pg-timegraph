@@ -1,0 +1,1473 @@
+{
+  "all_predictions_supported": false,
+  "artifacts_unchanged": true,
+  "details": {
+    "baseline-and-base": {
+      "ascii-like": {
+        "gin": {
+          "base": [
+            2,
+            3,
+            4
+          ],
+          "baseline": [
+            2,
+            3,
+            4
+          ],
+          "expected": [
+            2,
+            3,
+            4
+          ],
+          "ok": true,
+          "seq": [
+            2,
+            3,
+            4
+          ]
+        },
+        "gist": {
+          "base": [
+            2,
+            3,
+            4
+          ],
+          "baseline": [
+            2,
+            3,
+            4
+          ],
+          "expected": [
+            2,
+            3,
+            4
+          ],
+          "ok": true,
+          "seq": [
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "greek-like": {
+        "gin": {
+          "base": [
+            0
+          ],
+          "baseline": [
+            0
+          ],
+          "expected": [
+            0
+          ],
+          "ok": true,
+          "seq": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        "gist": {
+          "base": [
+            0
+          ],
+          "baseline": [
+            0
+          ],
+          "expected": [
+            0
+          ],
+          "ok": true,
+          "seq": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      "mixed-like": {
+        "gin": {
+          "base": [],
+          "baseline": [],
+          "expected": [],
+          "ok": true,
+          "seq": [
+            3,
+            4
+          ]
+        },
+        "gist": {
+          "base": [],
+          "baseline": [],
+          "expected": [],
+          "ok": true,
+          "seq": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "boolean-witness": {
+      "bitmap_or_present": false,
+      "candidates": {
+        "exact_events": 1,
+        "ids": [
+          0
+        ],
+        "lossy_events": 0,
+        "observed": true,
+        "scan_events": 2
+      },
+      "case_specific": true,
+      "ids": [],
+      "seq": []
+    },
+    "descriptive-costs": {
+      "base": {
+        "ascii-like": {
+          "gin": {
+            "execution_time_ms": 0.701,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 7,
+            "shared_read_blocks": 1,
+            "startup_cost": 30.57,
+            "total_cost": 34.58
+          },
+          "gist": {
+            "execution_time_ms": 0.589,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 21,
+            "shared_read_blocks": 5,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-like": {
+          "gin": {
+            "execution_time_ms": 0.381,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 12.94,
+            "total_cost": 16.95
+          },
+          "gist": {
+            "execution_time_ms": 0.494,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-regex": {
+          "gin": {
+            "execution_time_ms": 0.862,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 12.94,
+            "total_cost": 16.95
+          },
+          "gist": {
+            "execution_time_ms": 0.874,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "mixed-like": {
+          "gin": {
+            "execution_time_ms": 0.298,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 9,
+            "shared_read_blocks": 0,
+            "startup_cost": 39.39,
+            "total_cost": 43.4
+          },
+          "gist": {
+            "execution_time_ms": 0.463,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 1,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "nondet-equality": {
+          "gin": {
+            "execution_time_ms": 0.891,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 6,
+            "shared_read_blocks": 1,
+            "startup_cost": 26.12,
+            "total_cost": 35.59
+          },
+          "gist": {
+            "execution_time_ms": 0.29,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 1,
+            "shared_read_blocks": 1,
+            "startup_cost": 4.19,
+            "total_cost": 13.66
+          }
+        },
+        "similarity": {
+          "gin": {
+            "execution_time_ms": 0.177,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 11,
+            "shared_read_blocks": 0,
+            "startup_cost": 43.86,
+            "total_cost": 54.56
+          },
+          "gist": {
+            "execution_time_ms": 0.164,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.25,
+            "total_cost": 14.94
+          }
+        },
+        "turkish-ilike": {
+          "gin": {
+            "execution_time_ms": 0.136,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 7,
+            "shared_read_blocks": 1,
+            "startup_cost": 30.51,
+            "total_cost": 34.52
+          },
+          "gist": {
+            "execution_time_ms": 0.115,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 1,
+            "shared_read_blocks": 1,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        }
+      },
+      "baseline": {
+        "ascii-like": {
+          "gin": {
+            "execution_time_ms": 0.151,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 8,
+            "shared_read_blocks": 0,
+            "startup_cost": 30.57,
+            "total_cost": 34.58
+          },
+          "gist": {
+            "execution_time_ms": 0.144,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 26,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-like": {
+          "gin": {
+            "execution_time_ms": 0.029,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 12.94,
+            "total_cost": 16.95
+          },
+          "gist": {
+            "execution_time_ms": 0.031,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-regex": {
+          "gin": {
+            "execution_time_ms": 0.062,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 12.94,
+            "total_cost": 16.95
+          },
+          "gist": {
+            "execution_time_ms": 0.09,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "mixed-like": {
+          "gin": {
+            "execution_time_ms": 0.03,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 9,
+            "shared_read_blocks": 0,
+            "startup_cost": 39.39,
+            "total_cost": 43.4
+          },
+          "gist": {
+            "execution_time_ms": 0.019,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 1,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "nondet-equality": {
+          "gin": {
+            "execution_time_ms": 0.127,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 7,
+            "shared_read_blocks": 0,
+            "startup_cost": 26.12,
+            "total_cost": 35.59
+          },
+          "gist": {
+            "execution_time_ms": 0.145,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.19,
+            "total_cost": 13.66
+          }
+        },
+        "similarity": {
+          "gin": {
+            "execution_time_ms": 0.054,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 11,
+            "shared_read_blocks": 0,
+            "startup_cost": 43.86,
+            "total_cost": 54.56
+          },
+          "gist": {
+            "execution_time_ms": 0.029,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.25,
+            "total_cost": 14.94
+          }
+        },
+        "turkish-ilike": {
+          "gin": {
+            "execution_time_ms": 0.035,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 8,
+            "shared_read_blocks": 0,
+            "startup_cost": 30.51,
+            "total_cost": 34.52
+          },
+          "gist": {
+            "execution_time_ms": 0.029,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        }
+      },
+      "fallback": {
+        "ascii-like": {
+          "gin": {
+            "execution_time_ms": 0.633,
+            "rows_removed_by_index_recheck": 5,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 149.57,
+            "total_cost": 153.59
+          },
+          "gist": {
+            "execution_time_ms": 0.374,
+            "rows_removed_by_index_recheck": 5,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-like": {
+          "gin": {
+            "execution_time_ms": 0.185,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 149.57,
+            "total_cost": 153.59
+          },
+          "gist": {
+            "execution_time_ms": 0.163,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-regex": {
+          "gin": {
+            "execution_time_ms": 0.9,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 149.57,
+            "total_cost": 153.59
+          },
+          "gist": {
+            "execution_time_ms": 0.487,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "mixed-like": {
+          "gin": {
+            "execution_time_ms": 0.199,
+            "rows_removed_by_index_recheck": 6,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 149.57,
+            "total_cost": 153.59
+          },
+          "gist": {
+            "execution_time_ms": 0.156,
+            "rows_removed_by_index_recheck": 6,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "nondet-equality": {
+          "gin": {
+            "execution_time_ms": 0.245,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 39.3,
+            "total_cost": 48.77
+          },
+          "gist": {
+            "execution_time_ms": 0.224,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.19,
+            "total_cost": 13.66
+          }
+        },
+        "similarity": {
+          "gin": {
+            "execution_time_ms": 0.171,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 11,
+            "shared_read_blocks": 0,
+            "startup_cost": 43.86,
+            "total_cost": 54.56
+          },
+          "gist": {
+            "execution_time_ms": 0.397,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.25,
+            "total_cost": 14.94
+          }
+        },
+        "turkish-ilike": {
+          "gin": {
+            "execution_time_ms": 0.108,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 56.9,
+            "total_cost": 60.91
+          },
+          "gist": {
+            "execution_time_ms": 0.095,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        }
+      },
+      "safe_ascii": {
+        "ascii-like": {
+          "gin": {
+            "execution_time_ms": 0.614,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 8,
+            "shared_read_blocks": 0,
+            "startup_cost": 30.57,
+            "total_cost": 34.58
+          },
+          "gist": {
+            "execution_time_ms": 0.37,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-like": {
+          "gin": {
+            "execution_time_ms": 0.876,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 149.57,
+            "total_cost": 153.59
+          },
+          "gist": {
+            "execution_time_ms": 0.499,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "greek-regex": {
+          "gin": {
+            "execution_time_ms": 0.66,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 149.57,
+            "total_cost": 153.59
+          },
+          "gist": {
+            "execution_time_ms": 0.393,
+            "rows_removed_by_index_recheck": 3,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "mixed-like": {
+          "gin": {
+            "execution_time_ms": 0.446,
+            "rows_removed_by_index_recheck": 1,
+            "shared_hit_blocks": 8,
+            "shared_read_blocks": 0,
+            "startup_cost": 30.57,
+            "total_cost": 34.58
+          },
+          "gist": {
+            "execution_time_ms": 0.408,
+            "rows_removed_by_index_recheck": 1,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        },
+        "nondet-equality": {
+          "gin": {
+            "execution_time_ms": 0.39,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 39.3,
+            "total_cost": 48.77
+          },
+          "gist": {
+            "execution_time_ms": 0.121,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.19,
+            "total_cost": 13.66
+          }
+        },
+        "similarity": {
+          "gin": {
+            "execution_time_ms": 0.665,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 11,
+            "shared_read_blocks": 0,
+            "startup_cost": 43.86,
+            "total_cost": 54.56
+          },
+          "gist": {
+            "execution_time_ms": 0.525,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 4.25,
+            "total_cost": 14.94
+          }
+        },
+        "turkish-ilike": {
+          "gin": {
+            "execution_time_ms": 0.409,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 4,
+            "shared_read_blocks": 0,
+            "startup_cost": 56.9,
+            "total_cost": 60.91
+          },
+          "gist": {
+            "execution_time_ms": 0.087,
+            "rows_removed_by_index_recheck": 0,
+            "shared_hit_blocks": 2,
+            "shared_read_blocks": 0,
+            "startup_cost": 0.14,
+            "total_cost": 8.16
+          }
+        }
+      }
+    },
+    "fallback-cost": {
+      "ascii-like": {
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25706f73746772657325",
+            "utf8": "%postgres%",
+            "varlena_size": 14
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true,
+        "recheck": {
+          "candidates": {
+            "exact_events": 8,
+            "ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "lossy_events": 0,
+            "observed": true,
+            "scan_events": 9
+          },
+          "plan_rows_removed_by_index_recheck": 5,
+          "removal_count_matches_plan": true,
+          "removed_ids": [
+            0,
+            1,
+            5,
+            6,
+            7
+          ],
+          "returned_ids": [
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "greek-like": {
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25ce9fce94ce9fcea325",
+            "utf8": "%ΟΔΟΣ%",
+            "varlena_size": 14
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true,
+        "recheck": {
+          "candidates": {
+            "exact_events": 8,
+            "ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "lossy_events": 0,
+            "observed": true,
+            "scan_events": 9
+          },
+          "plan_rows_removed_by_index_recheck": 3,
+          "removal_count_matches_plan": true,
+          "removed_ids": [
+            2,
+            5,
+            7
+          ],
+          "returned_ids": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      "mixed-like": {
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25ce9fce94ce9fcea325706f73746772657325",
+            "utf8": "%ΟΔΟΣ%postgres%",
+            "varlena_size": 23
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true,
+        "recheck": {
+          "candidates": {
+            "exact_events": 8,
+            "ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "lossy_events": 0,
+            "observed": true,
+            "scan_events": 9
+          },
+          "plan_rows_removed_by_index_recheck": 6,
+          "removal_count_matches_plan": true,
+          "removed_ids": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "returned_ids": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "fallback-covered": {
+      "ascii-like": {
+        "gin": {
+          "gist_recheck_only": null,
+          "ids": [
+            2,
+            3,
+            4
+          ],
+          "ok": true,
+          "seq": [
+            2,
+            3,
+            4
+          ]
+        },
+        "gist": {
+          "gist_recheck_only": true,
+          "ids": [
+            2,
+            3,
+            4
+          ],
+          "ok": true,
+          "seq": [
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "greek-like": {
+        "gin": {
+          "gist_recheck_only": null,
+          "ids": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ],
+          "ok": true,
+          "seq": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        "gist": {
+          "gist_recheck_only": true,
+          "ids": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ],
+          "ok": true,
+          "seq": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      "greek-regex": {
+        "gin": {
+          "gist_recheck_only": null,
+          "ids": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ],
+          "ok": true,
+          "seq": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        "gist": {
+          "gist_recheck_only": true,
+          "ids": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ],
+          "ok": true,
+          "seq": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      "mixed-like": {
+        "gin": {
+          "gist_recheck_only": null,
+          "ids": [
+            3,
+            4
+          ],
+          "ok": true,
+          "seq": [
+            3,
+            4
+          ]
+        },
+        "gist": {
+          "gist_recheck_only": true,
+          "ids": [
+            3,
+            4
+          ],
+          "ok": true,
+          "seq": [
+            3,
+            4
+          ]
+        }
+      },
+      "nondet-equality": {
+        "gin": {
+          "gist_recheck_only": null,
+          "ids": [
+            15,
+            16,
+            17
+          ],
+          "ok": true,
+          "seq": [
+            15,
+            16,
+            17
+          ]
+        },
+        "gist": {
+          "gist_recheck_only": true,
+          "ids": [
+            15,
+            16,
+            17
+          ],
+          "ok": true,
+          "seq": [
+            15,
+            16,
+            17
+          ]
+        }
+      },
+      "turkish-ilike": {
+        "gin": {
+          "gist_recheck_only": null,
+          "ids": [
+            8,
+            9
+          ],
+          "ok": true,
+          "seq": [
+            8,
+            9
+          ]
+        },
+        "gist": {
+          "gist_recheck_only": true,
+          "ids": [
+            8,
+            9
+          ],
+          "ok": true,
+          "seq": [
+            8,
+            9
+          ]
+        }
+      }
+    },
+    "old-index": {
+      "after": {
+        "filter_ci_gin_idx": {
+          "relative_path": "base/16385/16598",
+          "sha256": "8bf0150f0c7ba0437ad928fe832b72d42ee2312d9933296d10c43dc3774d0759",
+          "size": 16384
+        },
+        "filter_ci_gist_idx": {
+          "relative_path": "base/16385/16608",
+          "sha256": "e49c97899f67d39d95bd8e8f706a7ba2b494d2ef564acda4e77bddce0b079174",
+          "size": 8192
+        },
+        "filter_main_gin_idx": {
+          "relative_path": "base/16384/16558",
+          "sha256": "b8b039a7ec8c0af1abef44df774d2065eae4d4e6385de183072444c578bd351d",
+          "size": 16384
+        },
+        "filter_main_gist_idx": {
+          "relative_path": "base/16384/16568",
+          "sha256": "9b6f58d5f46da4fadbc0a0c4d73fb20e3d47c5b309506986afd6ce81d14718f4",
+          "size": 8192
+        },
+        "filter_turkish_gin_idx": {
+          "relative_path": "base/16384/16578",
+          "sha256": "2a76f1f2e60d32ee3631bb8ccbbae2197def4cfe0eef1cdc9914e8e7ad6a0bc7",
+          "size": 16384
+        },
+        "filter_turkish_gist_idx": {
+          "relative_path": "base/16384/16588",
+          "sha256": "430974039ff7cd6dd928b016b7a62010e8897d3ff32a732406b166002b3543a7",
+          "size": 8192
+        }
+      },
+      "before": {
+        "filter_ci_gin_idx": {
+          "relative_path": "base/16385/16598",
+          "sha256": "8bf0150f0c7ba0437ad928fe832b72d42ee2312d9933296d10c43dc3774d0759",
+          "size": 16384
+        },
+        "filter_ci_gist_idx": {
+          "relative_path": "base/16385/16608",
+          "sha256": "e49c97899f67d39d95bd8e8f706a7ba2b494d2ef564acda4e77bddce0b079174",
+          "size": 8192
+        },
+        "filter_main_gin_idx": {
+          "relative_path": "base/16384/16558",
+          "sha256": "b8b039a7ec8c0af1abef44df774d2065eae4d4e6385de183072444c578bd351d",
+          "size": 16384
+        },
+        "filter_main_gist_idx": {
+          "relative_path": "base/16384/16568",
+          "sha256": "9b6f58d5f46da4fadbc0a0c4d73fb20e3d47c5b309506986afd6ce81d14718f4",
+          "size": 8192
+        },
+        "filter_turkish_gin_idx": {
+          "relative_path": "base/16384/16578",
+          "sha256": "2a76f1f2e60d32ee3631bb8ccbbae2197def4cfe0eef1cdc9914e8e7ad6a0bc7",
+          "size": 16384
+        },
+        "filter_turkish_gist_idx": {
+          "relative_path": "base/16384/16588",
+          "sha256": "430974039ff7cd6dd928b016b7a62010e8897d3ff32a732406b166002b3543a7",
+          "size": 8192
+        }
+      },
+      "inserts_after_index_build": false,
+      "paths": {
+        "filter_ci_gin_idx": "base/16385/16598",
+        "filter_ci_gist_idx": "base/16385/16608",
+        "filter_main_gin_idx": "base/16384/16558",
+        "filter_main_gist_idx": "base/16384/16568",
+        "filter_turkish_gin_idx": "base/16384/16578",
+        "filter_turkish_gist_idx": "base/16384/16588"
+      },
+      "reindex_executed": false,
+      "unchanged": true
+    },
+    "safe-ascii": {
+      "ascii-like": {
+        "expected_candidates": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "expected_removed": [
+          5,
+          6
+        ],
+        "extract": {
+          "keys_uint32_le": [
+            6779493,
+            7304052,
+            7368563,
+            7497075,
+            7566439,
+            7628658
+          ],
+          "nentries": 6,
+          "query": {
+            "hex": "25706f73746772657325",
+            "utf8": "%postgres%",
+            "varlena_size": 14
+          },
+          "return_is_null": false,
+          "search_mode": 0,
+          "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+          "strategy": 3
+        },
+        "ok": false,
+        "recheck": {
+          "candidates": {
+            "exact_events": 3,
+            "ids": [
+              2,
+              3,
+              4
+            ],
+            "lossy_events": 0,
+            "observed": true,
+            "scan_events": 4
+          },
+          "plan_rows_removed_by_index_recheck": 0,
+          "removal_count_matches_plan": true,
+          "removed_ids": [],
+          "returned_ids": [
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "greek-like": {
+        "expected_candidates": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "expected_removed": [
+          2,
+          5,
+          7
+        ],
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25ce9fce94ce9fcea325",
+            "utf8": "%ΟΔΟΣ%",
+            "varlena_size": 14
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true,
+        "recheck": {
+          "candidates": {
+            "exact_events": 8,
+            "ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "lossy_events": 0,
+            "observed": true,
+            "scan_events": 9
+          },
+          "plan_rows_removed_by_index_recheck": 3,
+          "removal_count_matches_plan": true,
+          "removed_ids": [
+            2,
+            5,
+            7
+          ],
+          "returned_ids": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      "mixed-like": {
+        "expected_candidates": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "expected_removed": [
+          2,
+          5,
+          6
+        ],
+        "extract": {
+          "keys_uint32_le": [
+            6779493,
+            7304052,
+            7368563,
+            7497075,
+            7566439,
+            7628658
+          ],
+          "nentries": 6,
+          "query": {
+            "hex": "25ce9fce94ce9fcea325706f73746772657325",
+            "utf8": "%ΟΔΟΣ%postgres%",
+            "varlena_size": 23
+          },
+          "return_is_null": false,
+          "search_mode": 0,
+          "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+          "strategy": 3
+        },
+        "ok": false,
+        "recheck": {
+          "candidates": {
+            "exact_events": 3,
+            "ids": [
+              2,
+              3,
+              4
+            ],
+            "lossy_events": 0,
+            "observed": true,
+            "scan_events": 4
+          },
+          "plan_rows_removed_by_index_recheck": 1,
+          "removal_count_matches_plan": true,
+          "removed_ids": [
+            2
+          ],
+          "returned_ids": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "similarity": {
+      "base": {
+        "extract": {
+          "keys_uint32_le": [
+            2105456,
+            2125935,
+            6648608,
+            6779493,
+            7304052,
+            7368563,
+            7497075,
+            7566439,
+            7628658
+          ],
+          "nentries": 9,
+          "query": {
+            "hex": "706f737467726573",
+            "utf8": "postgres",
+            "varlena_size": 12
+          },
+          "return_is_null": false,
+          "search_mode": 0,
+          "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+          "strategy": 1
+        },
+        "ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ok": true,
+        "seq": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "baseline": {
+        "extract": null,
+        "ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ok": true,
+        "seq": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "fallback": {
+        "extract": {
+          "keys_uint32_le": [
+            2105456,
+            2125935,
+            6648608,
+            6779493,
+            7304052,
+            7368563,
+            7497075,
+            7566439,
+            7628658
+          ],
+          "nentries": 9,
+          "query": {
+            "hex": "706f737467726573",
+            "utf8": "postgres",
+            "varlena_size": 12
+          },
+          "return_is_null": false,
+          "search_mode": 0,
+          "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+          "strategy": 1
+        },
+        "ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ok": true,
+        "seq": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "safe_ascii": {
+        "extract": {
+          "keys_uint32_le": [
+            2105456,
+            2125935,
+            6648608,
+            6779493,
+            7304052,
+            7368563,
+            7497075,
+            7566439,
+            7628658
+          ],
+          "nentries": 9,
+          "query": {
+            "hex": "706f737467726573",
+            "utf8": "postgres",
+            "varlena_size": 12
+          },
+          "return_is_null": false,
+          "search_mode": 0,
+          "search_mode_name": "GIN_SEARCH_MODE_DEFAULT",
+          "strategy": 1
+        },
+        "ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ok": true,
+        "seq": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "syntax": {
+      "syntax-escape": {
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25706f73745c5f72657325",
+            "utf8": "%post\\_res%",
+            "varlena_size": 15
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true
+      },
+      "syntax-underscore": {
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25706f73745f72657325",
+            "utf8": "%post_res%",
+            "varlena_size": 14
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true
+      },
+      "syntax-uppercase": {
+        "extract": {
+          "keys_uint32_le": [],
+          "nentries": 0,
+          "query": {
+            "hex": "25504f53544752455325",
+            "utf8": "%POSTGRES%",
+            "varlena_size": 14
+          },
+          "return_is_null": true,
+          "search_mode": 2,
+          "search_mode_name": "GIN_SEARCH_MODE_ALL",
+          "strategy": 3
+        },
+        "ok": true
+      }
+    }
+  },
+  "event_counts": {
+    "gin_extract_query_trgm": 296,
+    "gtrgm_consistent": 270,
+    "scanGetItem": 280
+  },
+  "events": 846,
+  "observer_revision_valid": true,
+  "predictions": {
+    "baseline-and-base-mode-preserve-known-results": {
+      "evidence_complete": true,
+      "status": "supported_in"
+    },
+    "boolean-alternative-is-a-valid-narrow-witness": {
+      "evidence_complete": true,
+      "status": "refuted_in"
+    },
+    "fallback-cost-is-complete-candidate-stream": {
+      "evidence_complete": true,
+      "status": "supported_in"
+    },
+    "fallback-repairs-covered-strategies-without-reindex": {
+      "evidence_complete": true,
+      "status": "supported_in"
+    },
+    "old-index-bytes-and-identity-are-unchanged": {
+      "evidence_complete": true,
+      "status": "supported_in"
+    },
+    "safe-ascii-is-correct-and-selective": {
+      "evidence_complete": true,
+      "status": "refuted_in"
+    },
+    "uncertified-syntax-falls-back": {
+      "evidence_complete": true,
+      "status": "supported_in"
+    },
+    "unsupported-similarity-is-unchanged": {
+      "evidence_complete": true,
+      "status": "supported_in"
+    }
+  },
+  "predictions_modified_after_observation": false,
+  "protocol_sha256": "3fb2a416d4799d92f083d9deffce6a8b3ff1468d430f29e82924cc78758a0560",
+  "run_valid": true,
+  "schema": "trgm-filter-01-evaluation-v1",
+  "valid": true
+}

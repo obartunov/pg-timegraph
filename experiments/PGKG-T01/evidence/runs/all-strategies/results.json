@@ -1,0 +1,404 @@
+{
+  "1-similarity": {
+    "gin": {
+      "ids": [
+        0,
+        1
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.034..0.037 rows=2.00 loops=1)\n  Recheck Cond: (s % 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=7\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.020..0.020 rows=2.00 loops=1)\n        Index Cond: (s % 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=86\nPlanning Time: 0.622 ms\nExecution Time: 0.142 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0,
+        1
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.153..0.154 rows=2.00 loops=1)\n  Index Cond: (s % 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=85\nPlanning Time: 0.572 ms\nExecution Time: 0.197 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "10-strict-word-distance": {
+    "gist": [
+      {
+        "distance": 0.0,
+        "id": 0
+      },
+      {
+        "distance": 0.625,
+        "id": 1
+      },
+      {
+        "distance": 1.0,
+        "id": 20
+      },
+      {
+        "distance": 1.0,
+        "id": 21
+      },
+      {
+        "distance": 1.0,
+        "id": 22
+      }
+    ],
+    "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.172..0.190 rows=5.00 loops=1)\n  Order By: (s <->>> 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=104\nPlanning Time: 0.665 ms\nExecution Time: 0.279 ms",
+    "plan_uses_required_index": true,
+    "same_distance_order": true,
+    "seq": [
+      {
+        "distance": 0.0,
+        "id": 0
+      },
+      {
+        "distance": 0.625,
+        "id": 1
+      },
+      {
+        "distance": 1.0,
+        "id": 20
+      },
+      {
+        "distance": 1.0,
+        "id": 21
+      },
+      {
+        "distance": 1.0,
+        "id": 22
+      }
+    ]
+  },
+  "11-equality": {
+    "gin": {
+      "ids": [
+        0
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.030..0.031 rows=1.00 loops=1)\n  Recheck Cond: (s = 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=7\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.020..0.020 rows=1.00 loops=1)\n        Index Cond: (s = 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=94\nPlanning Time: 0.577 ms\nExecution Time: 0.155 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.162..0.163 rows=1.00 loops=1)\n  Index Cond: (s = 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=91\nPlanning Time: 0.575 ms\nExecution Time: 0.205 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0
+    ]
+  },
+  "2-distance": {
+    "gist": [
+      {
+        "distance": 0.0,
+        "id": 0
+      },
+      {
+        "distance": 0.625,
+        "id": 1
+      },
+      {
+        "distance": 1.0,
+        "id": 20
+      },
+      {
+        "distance": 1.0,
+        "id": 21
+      },
+      {
+        "distance": 1.0,
+        "id": 22
+      }
+    ],
+    "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.142..0.150 rows=5.00 loops=1)\n  Order By: (s <-> 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=104\nPlanning Time: 0.600 ms\nExecution Time: 0.224 ms",
+    "plan_uses_required_index": true,
+    "same_distance_order": true,
+    "seq": [
+      {
+        "distance": 0.0,
+        "id": 0
+      },
+      {
+        "distance": 0.625,
+        "id": 1
+      },
+      {
+        "distance": 1.0,
+        "id": 20
+      },
+      {
+        "distance": 1.0,
+        "id": 21
+      },
+      {
+        "distance": 1.0,
+        "id": 22
+      }
+    ]
+  },
+  "3-like": {
+    "gin": {
+      "ids": [
+        0
+      ],
+      "losses": [
+        1
+      ],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.025..0.026 rows=1.00 loops=1)\n  Recheck Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.014..0.015 rows=1.00 loops=1)\n        Index Cond: (s ~~ '%ΟΔΟΣ%'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.564 ms\nExecution Time: 0.140 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0
+      ],
+      "losses": [
+        1
+      ],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.157..0.158 rows=1.00 loops=1)\n  Index Cond: (s ~~ '%ΟΔΟΣ%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=84\nPlanning Time: 0.536 ms\nExecution Time: 0.199 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "4-ilike": {
+    "gin": {
+      "ids": [
+        0
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.025..0.026 rows=1.00 loops=1)\n  Recheck Cond: (s ~~* '%ΟΔΟΣ%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.013..0.013 rows=1.00 loops=1)\n        Index Cond: (s ~~* '%ΟΔΟΣ%'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.563 ms\nExecution Time: 0.143 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.165..0.166 rows=1.00 loops=1)\n  Index Cond: (s ~~* '%ΟΔΟΣ%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=85\nPlanning Time: 0.543 ms\nExecution Time: 0.207 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0
+    ]
+  },
+  "5-regex": {
+    "gin": {
+      "ids": [
+        1
+      ],
+      "losses": [
+        0
+      ],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.067..0.068 rows=1.00 loops=1)\n  Recheck Cond: (s ~ 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.046..0.046 rows=1.00 loops=1)\n        Index Cond: (s ~ 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=89\nPlanning Time: 0.690 ms\nExecution Time: 0.168 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        1
+      ],
+      "losses": [
+        0
+      ],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.228..0.229 rows=1.00 loops=1)\n  Index Cond: (s ~ 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.568 ms\nExecution Time: 0.269 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "6-iregex": {
+    "gin": {
+      "ids": [
+        1
+      ],
+      "losses": [
+        0
+      ],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.065..0.066 rows=1.00 loops=1)\n  Recheck Cond: (s ~* 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.046..0.047 rows=1.00 loops=1)\n        Index Cond: (s ~* 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.644 ms\nExecution Time: 0.164 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        1
+      ],
+      "losses": [
+        0
+      ],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.218..0.218 rows=1.00 loops=1)\n  Index Cond: (s ~* 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=84\nPlanning Time: 0.577 ms\nExecution Time: 0.259 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "7-word-similarity": {
+    "gin": {
+      "ids": [
+        0,
+        1
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.031..0.035 rows=2.00 loops=1)\n  Recheck Cond: (s %> 'ΟΔΟΣ'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=7\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.018..0.018 rows=2.00 loops=1)\n        Index Cond: (s %> 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.556 ms\nExecution Time: 0.134 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0,
+        1
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.153..0.157 rows=2.00 loops=1)\n  Index Cond: (s %> 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=84\nPlanning Time: 0.538 ms\nExecution Time: 0.198 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1
+    ]
+  },
+  "8-word-distance": {
+    "gist": [
+      {
+        "distance": 0.0,
+        "id": 0
+      },
+      {
+        "distance": 0.39999998,
+        "id": 1
+      },
+      {
+        "distance": 1.0,
+        "id": 20
+      },
+      {
+        "distance": 1.0,
+        "id": 21
+      },
+      {
+        "distance": 1.0,
+        "id": 22
+      }
+    ],
+    "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.150..0.166 rows=5.00 loops=1)\n  Order By: (s <->> 'ΟΔΟΣ'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=104\nPlanning Time: 0.614 ms\nExecution Time: 0.242 ms",
+    "plan_uses_required_index": true,
+    "same_distance_order": true,
+    "seq": [
+      {
+        "distance": 0.0,
+        "id": 0
+      },
+      {
+        "distance": 0.39999998,
+        "id": 1
+      },
+      {
+        "distance": 1.0,
+        "id": 20
+      },
+      {
+        "distance": 1.0,
+        "id": 21
+      },
+      {
+        "distance": 1.0,
+        "id": 22
+      }
+    ]
+  },
+  "9-strict-word-similarity": {
+    "gin": {
+      "ids": [
+        0
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.038..0.042 rows=1.00 loops=1)\n  Recheck Cond: (s %>> 'ΟΔΟΣ'::text)\n  Rows Removed by Index Recheck: 1\n  Heap Blocks: exact=1\n  Buffers: shared hit=7\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.023..0.023 rows=2.00 loops=1)\n        Index Cond: (s %>> 'ΟΔΟΣ'::text)\n        Index Searches: 1\n        Buffers: shared hit=6\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.587 ms\nExecution Time: 0.147 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.155..0.160 rows=1.00 loops=1)\n  Index Cond: (s %>> 'ΟΔΟΣ'::text)\n  Rows Removed by Index Recheck: 1\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=84\nPlanning Time: 0.537 ms\nExecution Time: 0.200 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0
+    ]
+  },
+  "empty-like": {
+    "gin": {
+      "ids": [
+        0,
+        1,
+        20,
+        21,
+        22
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.033..0.035 rows=5.00 loops=1)\n  Recheck Cond: (s ~~ '%%'::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.020..0.020 rows=5.00 loops=1)\n        Index Cond: (s ~~ '%%'::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=89\nPlanning Time: 0.610 ms\nExecution Time: 0.156 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0,
+        1,
+        20,
+        21,
+        22
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.151..0.154 rows=5.00 loops=1)\n  Index Cond: (s ~~ '%%'::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=85\nPlanning Time: 0.594 ms\nExecution Time: 0.197 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1,
+      20,
+      21,
+      22
+    ]
+  },
+  "empty-regex": {
+    "gin": {
+      "ids": [
+        0,
+        1,
+        20,
+        21,
+        22
+      ],
+      "losses": [],
+      "plan": "Bitmap Heap Scan on t01_all (actual time=0.056..0.058 rows=5.00 loops=1)\n  Recheck Cond: (s ~ ''::text)\n  Heap Blocks: exact=1\n  Buffers: shared hit=4\n  ->  Bitmap Index Scan on t01_all_gin (actual time=0.040..0.040 rows=5.00 loops=1)\n        Index Cond: (s ~ ''::text)\n        Index Searches: 1\n        Buffers: shared hit=3\nPlanning:\n  Buffers: shared hit=88\nPlanning Time: 0.654 ms\nExecution Time: 0.158 ms",
+      "plan_uses_required_index": true
+    },
+    "gist": {
+      "ids": [
+        0,
+        1,
+        20,
+        21,
+        22
+      ],
+      "losses": [],
+      "plan": "Index Scan using t01_all_gist on t01_all (actual time=0.198..0.202 rows=5.00 loops=1)\n  Index Cond: (s ~ ''::text)\n  Index Searches: 1\n  Buffers: shared hit=26\nPlanning:\n  Buffers: shared hit=84\nPlanning Time: 0.634 ms\nExecution Time: 0.245 ms",
+      "plan_uses_required_index": true
+    },
+    "seq": [
+      0,
+      1,
+      20,
+      21,
+      22
+    ]
+  }
+}

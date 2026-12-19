@@ -1,0 +1,48 @@
+{
+  "head": "00f1e16c66ec3950c7d27a02a7c198314b08b2cb0f6d5109383ab9a81ba162e1",
+  "import": {
+    "observations": {
+      "intact-concurrent-invalidated": {
+        "configuration": "observation:pgkg-d02:intact-concurrent-invalidated:configuration",
+        "runtime": "observation:pgkg-d02:intact-concurrent-invalidated:runtime"
+      },
+      "intact-concurrent-retained": {
+        "configuration": "observation:pgkg-d02:intact-concurrent-retained:configuration",
+        "runtime": "observation:pgkg-d02:intact-concurrent-retained:runtime"
+      },
+      "intact-sequential": {
+        "configuration": "observation:pgkg-d02:intact-sequential:configuration",
+        "runtime": "observation:pgkg-d02:intact-sequential:runtime"
+      },
+      "mutant-concurrent-invalidated": {
+        "configuration": "observation:pgkg-d02:mutant-concurrent-invalidated:configuration",
+        "runtime": "observation:pgkg-d02:mutant-concurrent-invalidated:runtime"
+      },
+      "mutant-concurrent-retained": {
+        "configuration": "observation:pgkg-d02:mutant-concurrent-retained:configuration",
+        "runtime": "observation:pgkg-d02:mutant-concurrent-retained:runtime"
+      },
+      "mutant-sequential": {
+        "configuration": "observation:pgkg-d02:mutant-sequential:configuration",
+        "runtime": "observation:pgkg-d02:mutant-sequential:runtime"
+      }
+    },
+    "state_estimates": {
+      "intact-concurrent-invalidated": "state-estimate:pgkg-d02:intact-concurrent-invalidated",
+      "intact-concurrent-retained": "state-estimate:pgkg-d02:intact-concurrent-retained",
+      "intact-sequential": "state-estimate:pgkg-d02:intact-sequential",
+      "mutant-concurrent-invalidated": "state-estimate:pgkg-d02:mutant-concurrent-invalidated",
+      "mutant-concurrent-retained": "state-estimate:pgkg-d02:mutant-concurrent-retained",
+      "mutant-sequential": "state-estimate:pgkg-d02:mutant-sequential"
+    }
+  },
+  "knowledge": {
+    "assessments": {
+      "activation-conditions": "assessment:pgkg-d02:activation-conditions:k1",
+      "invalidated-semantics": "assessment:pgkg-d02:invalidated-semantics:k1",
+      "obligation-candidate": "assessment:pgkg-d02:obligation-candidate:k1",
+      "retained-control": "assessment:pgkg-d02:retained-control:k1"
+    },
+    "knowledge": "knowledge:pgkg-d02:k1"
+  }
+}

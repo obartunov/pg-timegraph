@@ -1,0 +1,8 @@
+{
+  "assessments": 9,
+  "extracted_obligation": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+  "head": "7263e15a24eef77f7d045e17d162d042cf821e91636a23f2925070cd81750fb8",
+  "objects": 116,
+  "old_t01_interpretation": "refuted_in",
+  "relations": 122
+}

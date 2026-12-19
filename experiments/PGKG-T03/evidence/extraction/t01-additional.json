@@ -1,0 +1,15 @@
+{
+  "automatic_open_world_discovery": false,
+  "candidates": [],
+  "guided_by_external_review": true,
+  "insufficient": [
+    {
+      "function": "gin_trgm_triconsistent",
+      "reason": "missing lossless raw ternary values"
+    }
+  ],
+  "negative_controls": [],
+  "schema": "callback-context-contrast-v1",
+  "status": "insufficient_evidence",
+  "trace": "/mnt/agents/output/TimeGraph-MVP/experiments/PGKG-T03/evidence/t01-traces/additional-cases.jsonl"
+}

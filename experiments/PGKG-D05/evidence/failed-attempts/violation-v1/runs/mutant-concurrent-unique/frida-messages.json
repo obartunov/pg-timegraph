@@ -1,0 +1,158 @@
+[
+  {
+    "error": "Error: unable to intercept function at 0x56273fafae10; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_insertonpg"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fafde87; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_pgaddtup"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273faffcea; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_getroot"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb010b5; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_lockbuf"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb02226; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_leftsib_splitflag"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb056c3; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_fix_scankey_strategy"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb061bd; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_saoparray_shrink"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb07f67; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_preprocess_array_keys_final"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb08782; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_find_extreme_element"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb097ad; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_readpage"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0a5a0; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_start_array_keys"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0a713; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_set_startikey"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0b64e; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_checkkeys"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0d7bf; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_array_increment"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0e051; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_skiparray_set_element"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0e1b6; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_skiparray_set_isnull"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb0eb4f; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_verify_keys_with_arraykeys"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb10ba2; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_parallel_release"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb14aeb; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_returnitem"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb150c6; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_readnextpage"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb15bdc; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_endpoint"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb172cb; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_sortaddtup"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb1a6ef; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_afternewitemoff"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb1a98f; please file a bug",
+    "kind": "attach-error",
+    "target": "_bt_adjacenthtid"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb1b139; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_split_lastleft"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb1c81b; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_vacuum_cycleid"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb1cdb3; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_truncate"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x56273fb1d0f5; no instruction could be decoded there",
+    "kind": "attach-error",
+    "target": "_bt_keep_natts"
+  },
+  {
+    "error": "Error: unable to intercept function at 0x562740074db1; please file a bug",
+    "kind": "attach-error",
+    "target": "WaitOnLock"
+  },
+  {
+    "attached": 167,
+    "candidateCount": 196,
+    "kind": "ready",
+    "module": {
+      "base": "0x56273f96a000",
+      "name": "postgres",
+      "path": "/tmp/tg-d05-mutant-install/bin/postgres"
+    },
+    "scope": "entry/exit in one backend over the registered broad symbol pool"
+  }
+]

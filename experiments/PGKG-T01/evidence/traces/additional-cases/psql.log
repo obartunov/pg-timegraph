@@ -1,0 +1,13 @@
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_und TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'und' LOCALE 'C.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "postgres", "-c", "CREATE DATABASE k_libc TEMPLATE template0 ENCODING 'UTF8' LOCALE_PROVIDER libc LOCALE 'C.UTF-8'"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE EXTENSION pg_trgm; CREATE TABLE t01_tr(id integer PRIMARY KEY, s text COLLATE \"tr-x-icu\" NOT NULL); INSERT INTO t01_tr VALUES (8,'İSTANBUL'),(9,'istanbul')"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "SELECT count(*) FROM pg_collation WHERE collname='pg_unicode_fast'"]
+1
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_und", "-c", "CREATE TABLE t01_uf(id integer PRIMARY KEY, s text COLLATE pg_unicode_fast NOT NULL); INSERT INTO t01_uf VALUES (8,'İSTANBUL'),(9,'istanbul')"]
+exit=0
+$ ["/tmp/tg-trgm-base-install/bin/psql", "-X", "-q", "-At", "-v", "ON_ERROR_STOP=1", "-d", "k_libc", "-c", "CREATE EXTENSION pg_trgm; CREATE COLLATION t01_ci(provider=icu,locale='und-u-ks-level2',deterministic=false); CREATE TABLE t01_ci(id integer PRIMARY KEY,s text COLLATE t01_ci NOT NULL); INSERT INTO t01_ci VALUES (15,'ﬁle'),(16,'FILE'),(17,'file')"]
+exit=0

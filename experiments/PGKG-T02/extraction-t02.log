@@ -1,0 +1,8 @@
+{
+  "candidates": [
+    "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1"
+  ],
+  "insufficient": [],
+  "negative_controls": [],
+  "status": "candidate_emitted"
+}

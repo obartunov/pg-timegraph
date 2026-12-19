@@ -1,0 +1,76 @@
+{
+  "schema": "pgkg-t02-protocol-v1",
+  "experiment": "PGKG-T02",
+  "title": "GIN callback context, ternary evidence and guided obligation extraction",
+  "mode": "targeted_review_repair_and_guided_closed_world_extraction",
+  "parent_experiment": "PGKG-T01",
+  "automatic_open_world_discovery": false,
+  "blinding_executed": false,
+  "known_outcome_disclosure": "External review identified the T01 nonzero-to-bool projection and proposed the startScanKey/GIN_MAYBE interpretation before T02. T02 tests that hypothesis; it is not blind Discovery.",
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "58aecdd064c5f156e04e96c3fa4074f4ae3e19ca",
+    "tree": "fda5de69a9ee760a2313489de4d15f39859de567",
+    "version": "postgres (PostgreSQL) 20devel"
+  },
+  "observer_contract": {
+    "raw_check_values": "Preserve each unsigned byte as 0, 1 or 2; never project GIN_MAYBE to true.",
+    "raw_result_values": "Preserve numeric GinTernaryValue without a boolean alias.",
+    "caller": "Record module-relative return address, containing function and addr2line source location for every triConsistent call.",
+    "phase": "Classify startScanKey as scan_organization; keyGetItem lossy precheck as candidate_lossy_precheck; keyGetItem final call as candidate_exact_or_page. Unknown callers remain unknown.",
+    "tid": "For candidate contexts read GinScanKeyData.curItem and map ctid to SQL id recorded before the query. scan_organization has tid=null, not a fabricated document identity.",
+    "entries": "Record scanEntry pointers and query keys; after startScanKey record requiredEntries/additionalEntries and their query keys. Candidate calls carry the finalized partition.",
+    "scope": "Fresh, non-lossy main-index GIN scans on one backend. Pending-list and lossy-page semantics are not generalized from this run."
+  },
+  "workloads": {
+    "sigma-like": {"rows": {"0": "ΟΔΟΣ", "1": "ΟΔΟΣΑ"}, "predicate": "s LIKE '%ΟΔΟΣ%'", "expected_seq": [0, 1], "expected_gin": [0], "lost_id": 1},
+    "sigma-regex": {"rows": {"0": "ΟΔΟΣ", "1": "ΟΔΟΣΑ"}, "predicate": "s ~ 'ΟΔΟΣ'", "expected_seq": [0, 1], "expected_gin": [1], "lost_id": 0},
+    "turkish-ilike": {"rows": {"8": "İSTANBUL", "9": "istanbul"}, "collation": "tr-x-icu", "predicate": "s ILIKE '%istanbul%'", "expected_seq": [8, 9], "expected_gin": [9], "lost_id": 8},
+    "nondet-equality": {"rows": {"15": "ﬁle", "16": "FILE", "17": "file"}, "collation": "ICU und-u-ks-level2 deterministic=false", "predicate": "s = 'file'", "expected_seq": [15, 16, 17], "expected_gin": [16, 17], "lost_id": 15},
+    "nondet-like": {"rows": {"15": "ﬁle", "16": "FILE", "17": "file"}, "collation": "ICU und-u-ks-level2 deterministic=false", "predicate": "s LIKE '%file%'", "expected_seq": [15, 16, 17], "expected_gin": [16, 17], "lost_id": 15}
+  },
+  "predictions": {
+    "scan-organization-is-not-document-check": {
+      "statement": "For each fixed multi-key workload, the first gin_trgm_triconsistent call comes from startScanKey, has tid=null and contains at least one raw GIN_MAYBE=2. T01's true values are therefore insufficient to identify document presence.",
+      "oracle": "Every workload has a leading scan_organization event with raw 2 and no TID; source location resolves to ginget.c:startScanKey."
+    },
+    "lost-row-never-reaches-candidate-consistent": {
+      "statement": "The lost row in each fixed workload has no candidate-phase gin_trgm_triconsistent event; the T01 per-TID rejection interpretation is refuted even though the SQL loss remains reproduced.",
+      "oracle": "No candidate event TID maps to the lost_id, while at least one returned row has a candidate event and SQL seq/GIN results match the frozen workload oracle."
+    },
+    "candidate-maps-are-exact-in-this-scope": {
+      "statement": "In these fresh non-lossy main-index scans, candidate_exact_or_page events have only raw 0/1 check values and a valid exact ctid.",
+      "oracle": "No candidate_exact_or_page event contains 2 or a lossy/invalid TID; this is not generalized to lossy or pending-list scans."
+    },
+    "required-additional-partition-is-observable": {
+      "statement": "startScanKey finalizes a required/additional partition whose sizes sum to nentries and whose entries resolve to the original scanEntry query keys; candidate calls observe the same partition.",
+      "oracle": "Partition invariants hold for every workload and candidate partition fingerprint equals the finalized scan-organization fingerprint."
+    },
+    "t01-per-tid-gin-claims-require-retraction": {
+      "statement": "The T01 statements assigning the first GIN false verdict to the lost document are refuted_in as per-TID trajectory claims for sigma LIKE, sigma regex, Turkish ILIKE, nondeterministic equality and nondeterministic LIKE.",
+      "oracle": "Caller/TID evidence identifies those first calls as scan organization; corrected KnowledgeVersion supersedes rather than deletes the old interpretation."
+    },
+    "t01-bool-traces-cannot-support-new-ternary-extraction": {
+      "statement": "The frozen context extractor, when applied to T01 bool-only traces without caller/source fields, returns insufficient_evidence for the ternary callback-context obligation.",
+      "oracle": "No candidate is emitted from T01 and the reason names missing raw ternary values and caller context."
+    },
+    "t02-contrast-extracts-unregistered-obligation": {
+      "statement": "The same frozen extractor applied to T02 emits an ObligationCandidate stating that gin_trgm_triconsistent entryRes interpretation requires caller/source context and that GIN_MAYBE is not document presence; this candidate was absent from the pre-extraction graph.",
+      "oracle": "Candidate provenance names observed startScanKey/keyGetItem contrasts; candidate id is absent before extraction and present afterward; extraction is labeled guided, not open-world."
+    }
+  },
+  "extraction_contract": {
+    "name": "callback-context-contrast-v1",
+    "semantic_seed": "External human review; the extractor tests and formalizes the seed rather than discovering it autonomously.",
+    "inputs": "Raw callback events only, with caller/source, phase, TID, check codes and function names.",
+    "rule": "If one function has a scan_organization call containing raw 2 with tid=null and a distinct candidate-phase call from another source location with a TID, emit a context-dependence ObligationCandidate for that function.",
+    "negative_control": "Do not emit for functions lacking both contrasting contexts; T01 bool-only events must yield insufficient_evidence.",
+    "registration_boundary": "Check the pre-extraction TimeGraph for the candidate and equivalent SemanticRule before recording; retain the pre/post exports."
+  },
+  "limits": [
+    "External review supplied the semantic hypothesis; no claim of autonomous open-world Discovery.",
+    "SQL loss and index key generation remain valid T01 results, but per-document GIN callback attribution does not.",
+    "No whole-system tracing and no universal statement about all GIN scans.",
+    "No emails or patches will be sent to the community."
+  ]
+}

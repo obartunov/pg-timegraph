@@ -1,0 +1,58 @@
+{
+  "assessments": {
+    "candidate-maps-are-exact-in-this-scope": "assessment:pgkg-t02:candidate-maps-are-exact-in-this-scope:k2",
+    "lost-row-never-reaches-candidate-consistent": "assessment:pgkg-t02:lost-row-never-reaches-candidate-consistent:k2",
+    "required-additional-partition-is-observable": "assessment:pgkg-t02:required-additional-partition-is-observable:k2",
+    "scan-organization-is-not-document-check": "assessment:pgkg-t02:scan-organization-is-not-document-check:k2",
+    "t01-bool-traces-cannot-support-new-ternary-extraction": "assessment:pgkg-t02:t01-bool-traces-cannot-support-new-ternary-extraction:k2",
+    "t01-per-tid-gin-claims-require-retraction": "assessment:pgkg-t02:t01-per-tid-gin-claims-require-retraction:k2",
+    "t02-contrast-extracts-unregistered-obligation": "assessment:pgkg-t02:t02-contrast-extracts-unregistered-obligation:k2"
+  },
+  "automatic_open_world_discovery": false,
+  "evaluation_valid": true,
+  "evidence_relocations": 4,
+  "extracted_claim": "claim:pgkg-t02:extracted:callback-context:v1",
+  "extracted_obligation": "obligation:pgkg-t02:callback-context:gin_trgm_triconsistent:v1",
+  "extraction_observation": "observation:pgkg-t02:guided-extraction",
+  "failed_attempts": 10,
+  "head": "edc4bd9270ffbd1920a87140472e916489dca027a322529756f0a9c7031ad176",
+  "knowledge": "knowledge:pgkg-t02:k2",
+  "observation": "observation:pgkg-t02:base-gin-context",
+  "old_t01_assessment_refuted": "assessment:pgkg-t01:interpretation:gin-per-tid-rejections:k2",
+  "packaging_repair": "packaging-repair:pgkg-t02:content-addressed-evidence:v1",
+  "pre_packaging_repair_head": "7263e15a24eef77f7d045e17d162d042cf821e91636a23f2925070cd81750fb8",
+  "previous_knowledge": "knowledge:pgkg-t02:k1",
+  "schema": "pgkg-t02-finalization-v1",
+  "store_summary": {
+    "commits": 28,
+    "object_kinds": {
+      "Assessment": 10,
+      "BuildArtifact": 1,
+      "ClaimVersion": 9,
+      "Evidence": 91,
+      "Excitation": 7,
+      "KnowledgeVersion": 2,
+      "ObligationCandidate": 1,
+      "Observation": 2,
+      "PackagingRepair": 1,
+      "SourceRevision": 1,
+      "StateEstimate": 1,
+      "StructuralModel": 1
+    },
+    "objects": 127,
+    "relation_kinds": {
+      "applies_to": 12,
+      "assesses": 10,
+      "built_from": 1,
+      "contains": 10,
+      "depends_on": 9,
+      "derived_from": 26,
+      "generated_by": 2,
+      "models": 1,
+      "supersedes": 1,
+      "supported_by": 13,
+      "uses": 45
+    },
+    "relations": 130
+  }
+}

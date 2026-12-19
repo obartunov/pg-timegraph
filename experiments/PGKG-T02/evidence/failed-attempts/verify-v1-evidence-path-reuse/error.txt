@@ -1,0 +1,1 @@
+Independent verifier rejected three reused Evidence paths after resume. No semantic oracle failed. Historical bytes are being preserved in a content-addressed archive with a relocation index and packaging repair commit.
