@@ -11,3 +11,7 @@ TG-008: selective native recorder and same-build Frida equivalence.
 - [TG-009b/C2](experiments/TG-009b-C2/STATE.md) — tuple versions, WAL order and the original failed hypothesis.
 
 Run `python3 experiments/verify_20261219.py` from the repository root to verify the imported evidence offline. Use `--integrity-only` for the archive and checksum checks alone.
+
+## Historical Trefor toolchain
+
+[C Trefor 5.2.3](third_party/OpenStella/) includes the original C sources, examples, manual, upstream license and build instructions. Run `python3 experiments/verify_trefor.py` to build it and compare the regenerated outputs with the archived experiments. No network or PostgreSQL installation is needed for this check.
