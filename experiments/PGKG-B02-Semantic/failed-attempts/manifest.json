@@ -1,0 +1,18 @@
+{
+  "attempts": [
+    {
+      "defects": [
+        "Assumed query-side contains extraction stays K/V/N when gin_extract_hstore changes; contradicted by DirectFunctionCall2 at hstore_gin.c:93.",
+        "Encoded a K-only fresh-index false-negative oracle that does not follow from the actual shared producer.",
+        "Used supersedes for the hs_contains compatibility alias; the macro defines a forwarding wrapper, not design replacement."
+      ],
+      "id": "semantic-catalog-v1",
+      "kind": "design-interpretation-failure",
+      "path": "semantic-catalog-v1/semantic-catalog.json",
+      "preserved": true,
+      "semantic_support": false,
+      "sha256": "c61a0bba26fa59b046793315f960429820360b78b3193961f11925a937da768b"
+    }
+  ],
+  "schema": "pgkg-b02-failed-attempts-v1"
+}
