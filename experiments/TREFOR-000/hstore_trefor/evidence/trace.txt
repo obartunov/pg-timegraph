@@ -1,0 +1,88 @@
+h @> 'a=>1'
+SeqScan {1}
+GIN {1}
+Bitmap Heap Scan on pair (actual rows=1.00 loops=1)
+  Recheck Cond: (h @> '"a"=>"1"'::hstore)
+  Rows Removed by Index Recheck: 1
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h @> '"a"=>"1"'::hstore)
+        Index Searches: 1
+TRF use=_value_allocate body=_value_allocate
+TRF use=_value_key body=_value_key
+TRF use=_value_payload body=_value_payload
+TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0
+TRF use=_value_allocate body=_value_allocate
+TRF use=_value_key body=_value_key
+TRF use=_value_payload body=_value_payload
+TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1
+
+h ?& ARRAY['a','b']
+SeqScan {1,2}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h ?& '{a,b}'::text[])
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h ?& '{a,b}'::text[])
+        Index Searches: 1
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_empty body=_query_array_empty
+TRF use=_query_array body=_query_array strategy=11 n=2 mode=0
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_empty body=_query_array_empty
+TRF use=_query_array body=_query_array strategy=11 n=2 mode=0
+TRF use=_decide_all_test body=_decide_contains_test
+TRF use=_decide_all body=_decide_all strategy=11 n=2 res=0 recheck=0 check0=0 check1=0
+TRF use=_decide_all_test body=_decide_contains_test
+TRF use=_decide_all body=_decide_all strategy=11 n=2 res=0 recheck=0 check0=0 check1=1
+TRF use=_decide_all_test body=_decide_contains_test
+TRF use=_decide_all body=_decide_all strategy=11 n=2 res=1 recheck=0 check0=1 check1=1
+TRF use=_decide_all_test body=_decide_contains_test
+TRF use=_decide_all body=_decide_all strategy=11 n=2 res=1 recheck=0 check0=1 check1=1
+
+h ? 'a'
+SeqScan {1,2}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h ? 'a'::text)
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h ? 'a'::text)
+        Index Searches: 1
+TRF use=_query_one body=_query_one strategy=9 n=1 mode=0
+TRF use=_query_one body=_query_one strategy=9 n=1 mode=0
+TRF use=_decide_one body=_decide_one strategy=9 n=1 res=1 recheck=0 check0=1 check1=-1
+TRF use=_decide_one body=_decide_one strategy=9 n=1 res=1 recheck=0 check0=1 check1=-1
+
+h ?| ARRAY['a','c']
+SeqScan {1,2}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h ?| '{a,c}'::text[])
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h ?| '{a,c}'::text[])
+        Index Searches: 1
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_empty body=_query_array_empty
+TRF use=_query_array body=_query_array strategy=10 n=2 mode=0
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_key body=_query_array_key
+TRF use=_query_array_empty body=_query_array_empty
+TRF use=_query_array body=_query_array strategy=10 n=2 mode=0
+TRF use=_decide_any body=_decide_one strategy=10 n=2 res=1 recheck=0 check0=0 check1=0
+TRF use=_decide_any body=_decide_one strategy=10 n=2 res=1 recheck=0 check0=1 check1=0
+TRF use=_decide_any body=_decide_one strategy=10 n=2 res=1 recheck=0 check0=1 check1=0
+TRF use=_decide_any body=_decide_one strategy=10 n=2 res=1 recheck=0 check0=1 check1=0

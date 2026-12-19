@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "root": {
+      "deletions": 2048,
+      "unknown_000b": 6144,
+      "unknown_with_hit_edges": 6144
+    },
+    "I1": {
+      "deletions": 2048,
+      "unknown_000b": 4096,
+      "unknown_with_hit_edges": 0
+    },
+    "I2": {
+      "deletions": 2048,
+      "unknown_000b": 2048,
+      "unknown_with_hit_edges": 0
+    },
+    "I3": {
+      "deletions": 2048,
+      "unknown_000b": 0,
+      "unknown_with_hit_edges": 0
+    }
+  },
+  "indistinguishable_root_pairs": 1024,
+  "roots_plus_hits_exact": 256
+}

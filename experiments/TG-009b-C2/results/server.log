@@ -1,0 +1,27 @@
+2026-12-05 09:26:26.294 UTC [567] LOG:  starting PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 09:26:26.295 UTC [567] LOG:  listening on Unix socket "/mnt/data/tg-c2/lab/socket/.s.PGSQL.55912"
+2026-12-05 09:26:26.297 UTC [572] LOG:  database system was shut down at 2026-12-05 09:26:25 UTC
+2026-12-05 09:26:26.299 UTC [567] LOG:  database system is ready to accept connections
+2026-12-05 09:27:13.561 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.574 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 102 buffers (0.6%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.010 s, total=0.014 s; sync files=53, longest=0.001 s, average=0.001 s; distance=627 kB, estimate=627 kB; lsn=0/0180D030, redo lsn=0/0180CF98
+2026-12-05 09:27:13.607 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.612 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.006 s; sync files=7, longest=0.001 s, average=0.001 s; distance=21 kB, estimate=567 kB; lsn=0/01812610, redo lsn=0/018125B0
+2026-12-05 09:27:13.628 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.637 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.006 s, total=0.010 s; sync files=7, longest=0.004 s, average=0.001 s; distance=21 kB, estimate=512 kB; lsn=0/01817DC8, redo lsn=0/01817D68
+2026-12-05 09:27:13.654 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.659 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.002 s, total=0.006 s; sync files=7, longest=0.001 s, average=0.001 s; distance=22 kB, estimate=463 kB; lsn=0/0181D788, redo lsn=0/0181D728
+2026-12-05 09:27:13.673 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.677 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.002 s, total=0.004 s; sync files=7, longest=0.001 s, average=0.001 s; distance=22 kB, estimate=419 kB; lsn=0/01823338, redo lsn=0/018232D8
+2026-12-05 09:27:13.693 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.697 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.002 s, total=0.004 s; sync files=7, longest=0.001 s, average=0.001 s; distance=23 kB, estimate=380 kB; lsn=0/01829128, redo lsn=0/018290C8
+2026-12-05 09:27:13.711 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.715 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.002 s, total=0.004 s; sync files=7, longest=0.001 s, average=0.001 s; distance=22 kB, estimate=344 kB; lsn=0/0182E9D8, redo lsn=0/0182E978
+2026-12-05 09:27:13.729 UTC [570] LOG:  checkpoint starting: fast force wait
+2026-12-05 09:27:13.733 UTC [570] LOG:  checkpoint complete: fast force wait: wrote 7 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.002 s, total=0.004 s; sync files=7, longest=0.001 s, average=0.001 s; distance=22 kB, estimate=312 kB; lsn=0/01834478, redo lsn=0/01834418
+2026-12-05 09:28:07.536 UTC [567] LOG:  received fast shutdown request
+2026-12-05 09:28:07.537 UTC [567] LOG:  aborting any active transactions
+2026-12-05 09:28:07.538 UTC [567] LOG:  background worker "logical replication launcher" (PID 574) exited with exit code 1
+2026-12-05 09:28:07.538 UTC [570] LOG:  shutting down
+2026-12-05 09:28:07.538 UTC [570] LOG:  checkpoint starting: shutdown fast
+2026-12-05 09:28:07.540 UTC [570] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.003 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=280 kB; lsn=0/01834538, redo lsn=0/01834538
+2026-12-05 09:28:07.543 UTC [567] LOG:  database system is shut down

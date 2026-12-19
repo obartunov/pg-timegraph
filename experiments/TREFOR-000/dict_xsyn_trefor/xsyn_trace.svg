@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="940" viewBox="0 0 720 940" font-family="DejaVu Sans, sans-serif" fill="#192d3e">
+<title>Три результата обработки sn в PostgreSQL</title>
+<desc>Трассы dict_xsyn для слова sn и результат работы цепочки словарей xsyn, simple над строкой sn grb.</desc>
+<rect width="720" height="940" fill="#faf9f5"/>
+<text x="34" y="46" font-weight="bold" font-size="21" fill="#526476">TREFOR    /    dict_xsyn    /    PostgreSQL 20devel</text>
+<text x="32" y="106" font-size="46" font-weight="bold">Что стало с «sn» ?</text>
+<text x="34" y="154" font-size="27">Правило   <tspan font-family="DejaVu Sans Mono">supernova sn sne 1987a</tspan></text>
+<text x="34" y="196" font-size="27">Вход   <tspan font-family="DejaVu Sans Mono">sn grb</tspan><tspan dx="38">Словари   xsyn → simple</tspan></text>
+<g transform="translate(30,228)">
+<rect width="660" height="192" fill="#e1edf7" rx="14"/>
+<text x="22" y="42" font-size="29" font-weight="bold" fill="#1d5283">1   Слово не найдено</text>
+<text x="22" y="88" font-size="27" font-family="DejaVu Sans Mono">lookup → NULL</text>
+<text x="22" y="129" font-size="27">Следующий словарь сохраняет sn.</text>
+<text x="22" y="170" font-family="DejaVu Sans Mono" font-size="28" fill="#1d5283">'grb':2 'sn':1</text>
+</g>
+<g transform="translate(30,436)">
+<rect width="660" height="192" fill="#faedd7" rx="14"/>
+<text x="22" y="42" font-size="29" font-weight="bold" fill="#914410">2   Слово найдено и отброшено</text>
+<text x="22" y="88" font-size="27" font-family="DejaVu Sans Mono">lookup → emit → finish → {}</text>
+<text x="22" y="129" font-size="27">До simple доходит только grb.</text>
+<text x="22" y="170" font-family="DejaVu Sans Mono" font-size="28" fill="#914410">'grb':2</text>
+</g>
+<g transform="translate(30,644)">
+<rect width="660" height="223" fill="#dff1e8" rx="14"/>
+<text x="22" y="42" font-size="29" font-weight="bold" fill="#17634c">3   Слово раскрыто в синонимы</text>
+<text x="22" y="88" font-size="25" font-family="DejaVu Sans Mono">lookup → emit → append × 4 → finish</text>
+<text x="22" y="129" font-size="27">Все четыре лексемы на позиции 1.</text>
+<g font-family="DejaVu Sans Mono" font-size="27" fill="#17634c">
+<text x="22" y="168">'1987a':1 'grb':2 'sn':1</text>
+<text x="22" y="201">'sne':1 'supernova':1</text>
+</g></g>
+<text x="33" y="901" font-size="21" fill="#526476">В трассе sn показаны входы в основные узлы.</text>
+<text x="33" y="928" font-size="21" fill="#526476">Последняя строка каждого примера — tsvector.</text>
+</svg>

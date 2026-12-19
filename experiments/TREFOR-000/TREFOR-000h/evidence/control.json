@@ -1,0 +1,104 @@
+{
+  "seq": {
+    "answer": "{3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on ctrl (actual rows=1.00 loops=1)",
+      "              Filter: (h ?& '{a,b}'::text[])",
+      "              Rows Removed by Filter: 3"
+    ]
+  },
+  "split": {
+    "answer": "{3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on ctrl (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ?& '{a,b}'::text[])",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on ctrl_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ?& '{a,b}'::text[])",
+      "                    Index Searches: 1"
+    ]
+  },
+  "keys": {
+    "answer": "{3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on ctrl (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ?& '{a,b}'::text[])",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on ctrl_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ?& '{a,b}'::text[])",
+      "                    Index Searches: 1"
+    ]
+  },
+  "copies": {
+    "answer": "{3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on ctrl (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ?& '{a,b}'::text[])",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on ctrl_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ?& '{a,b}'::text[])",
+      "                    Index Searches: 1"
+    ]
+  },
+  "shared": {
+    "answer": "{1,2,3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=3.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on ctrl (actual rows=3.00 loops=1)",
+      "              Recheck Cond: (h ?& '{a,b}'::text[])",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on ctrl_gin (actual rows=3.00 loops=1)",
+      "                    Index Cond: (h ?& '{a,b}'::text[])",
+      "                    Index Searches: 1"
+    ]
+  },
+  "separate": {
+    "answer": "{3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on ctrl (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ?& '{a,b}'::text[])",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on ctrl_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ?& '{a,b}'::text[])",
+      "                    Index Searches: 1"
+    ]
+  },
+  "normalized": {
+    "answer": "{3}",
+    "plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on ctrl (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ?& '{a,b}'::text[])",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on ctrl_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ?& '{a,b}'::text[])",
+      "                    Index Searches: 1"
+    ]
+  }
+}

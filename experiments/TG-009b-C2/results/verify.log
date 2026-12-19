@@ -1,0 +1,3 @@
+PASS: 8 histories; 336 typed edge instances; 7 negative controls
+[['same payload, wrong tuple version', 'FAIL'], ['wrong WAL new offset', 'FAIL'], ['wrong physical relation', 'FAIL'], ['missing status evidence', 'UNKNOWN'], ['wrong WAL terminal', 'FAIL'], ['wrong global WAL predecessor (both streams)', 'FAIL'], ['missing unfiltered WAL evidence', 'UNKNOWN']]
+intervening WAL records: 0

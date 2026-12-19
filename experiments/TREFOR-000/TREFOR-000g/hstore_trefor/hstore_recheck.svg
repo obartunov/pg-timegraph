@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="924" viewBox="0 0 720 924">
+<title>Почему hstore требует recheck для @&gt;</title>
+<desc>Две записи с разными связями между ключами и значениями дают одинаковый набор элементов GIN. В первом запросе одна строка отсеяна повторной проверкой. Во втором обе подходят.</desc>
+<style>
+text{font-family:DejaVu Sans,sans-serif;fill:#16344b;font-size:27px}
+.code{font-family:DejaVu Sans Mono,monospace;font-size:29px}
+.t{font-size:21px;letter-spacing:1.6px;font-weight:bold;fill:#486375}
+.main{font-size:38px;font-weight:bold}
+.a{fill:#93401e}.b{fill:#006350}.muted{font-size:23px;fill:#435b6a}
+.arrow{fill:none;stroke:#718694;stroke-width:3}
+</style>
+<rect width="720" height="924" fill="#faf9f5"/>
+<text x="32" y="46" class="t">POSTGRESQL 20devel   /   gin_hstore_ops</text>
+<text x="32" y="106" class="main">К какому ключу относится 1?</text>
+<g text-anchor="middle">
+<rect x="30" y="143" width="316" height="102" rx="14" fill="#e1ecf6"/>
+<rect x="374" y="143" width="316" height="102" rx="14" fill="#e1ecf6"/>
+<text x="188" y="181" class="t">СТРОКА 1</text>
+<text x="532" y="181" class="t">СТРОКА 2</text>
+<text x="188" y="223" class="code">a=&gt;1, b=&gt;2</text>
+<text x="532" y="223" class="code">a=&gt;2, b=&gt;1</text>
+<path d="M188 245 V265 H532 V245 M360 265 V285" class="arrow"/>
+<path d="M352 280 H368 L360 292Z" fill="#718694"/>
+<text x="360" y="326" class="t">ОДИНАКОВЫЙ НАБОР ЭЛЕМЕНТОВ GIN</text>
+<g fill="#e3e9ee">
+<rect x="123" y="349" width="106" height="59" rx="10"/><rect x="246" y="349" width="106" height="59" rx="10"/>
+<rect x="369" y="349" width="106" height="59" rx="10"/><rect x="492" y="349" width="106" height="59" rx="10"/>
+</g>
+<text x="176" y="389" class="code">Ka</text><text x="299" y="389" class="code">Kb</text>
+<text x="422" y="389" class="code">V1</text><text x="545" y="389" class="code">V2</text>
+</g>
+<rect x="30" y="445" width="660" height="191" rx="15" fill="#fbe8da"/>
+<text x="55" y="490" class="code a">h @&gt; 'a=&gt;1'</text>
+<text x="55" y="532">Ka и V1 есть в обеих строках.</text>
+<text x="55" y="573" class="code a">check = [1,1]   recheck = true</text>
+<text x="55" y="613" font-weight="bold">После перепроверки осталась строка 1.</text>
+<rect x="30" y="657" width="660" height="191" rx="15" fill="#dff1e8"/>
+<text x="55" y="702" class="code b">h ?&amp; ARRAY['a','b']</text>
+<text x="55" y="744">Ka и Kb есть в обеих строках.</text>
+<text x="55" y="785" class="code b">check = [1,1]   recheck = false</text>
+<text x="55" y="825" font-weight="bold">Подошли обе строки.</text>
+<text x="32" y="887" class="muted">Показаны успешные вызовы consistent для точного</text>
+<text x="32" y="915" class="muted">bitmap. Оба запроса используют один цикл проверки.</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "source_archive_sha256": "f99c45f34db085ba2f812d65a604e724bac4d245b9addf049efef70e5fb1e71e",
+  "kit_sha256": "4b784e158eaced17683a6f4c294505b0d2d6cc6fafc7b93ccb3ed59d4e6705b9",
+  "hstore_gin_sha256": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+  "git_archive_pax_comment": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+  "manifest_excerpt": "Source archive (original, unconfigured):\nf99c45f34db085ba2f812d65a604e724bac4d245b9addf049efef70e5fb1e71e  /mnt/data/files/postgres-f03a0f8.tar.gz\n\nConfigure options:\n'--prefix=/tmp/pg-dev-kit/install' '--enable-debug' '--enable-cassert' '--without-readline'\n\n",
+  "kit_executables_verified": {
+    "postgres": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+    "initdb": "a221d1adb044abaec76f96fb75d1e95fdede796819aff11b1510eb0a08779142",
+    "pg_config": "8663c9196e785ecad8e6e3619c01f9e606ac9595e5d29853e7f3602b20d5c333"
+  }
+}

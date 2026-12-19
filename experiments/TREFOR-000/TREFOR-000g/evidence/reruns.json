@@ -1,0 +1,34 @@
+{
+  "TREFOR-000e": {
+    "archive_sha256": "9a73522bbdff9573e958eb4cee5356137fe36eb16306938c45025bb476407a0b",
+    "identical_after_full_SQL_rerun": {
+      "mixed_seq.plans": "b09a5f55eb1a588c274bd1614523f6a5dd1e1077e786943a3d2fc44693af150b",
+      "seq.plans": "b09a5f55eb1a588c274bd1614523f6a5dd1e1077e786943a3d2fc44693af150b",
+      "twins.json": "0f24439d4ba48c8c4c6144beb34334509563b590254bdf712d0af961c0396dcc",
+      "history.json": "132036d4d7fb517619aae0e5d308db3379631baac624ab1433ad4ba283faec73",
+      "rebuilt.plans": "49a58a46ca6df2c3cc936ec127c7545ebda785f61523e830830a125adc218c54",
+      "split_skip.plans": "a55d9b42aac985e14371ca7a2634735f8a6d7562f2d4e4b08426505f40126f78",
+      "pair_check.plans": "49a58a46ca6df2c3cc936ec127c7545ebda785f61523e830830a125adc218c54",
+      "split_check.plans": "536f823f5f7f3b167811166afea15aa4d8784ca44acb7cd923130bf55b912c58",
+      "corpus.tsv": "f7f16f67417426ee5f1fc1f75f6e1d203ed032b01f6a5fcf5a9a5e70b0825e8f",
+      "mixed.plans": "85e44b3f96c7d626c1d8985904509f0426a5caafa7458801c842d1b01f480f2b",
+      "results.json": "a6902b520ee0cec6c700039cf93d67c9618d4d873894464f0da067f31116971c",
+      "twins.tsv": "98b7e1fc889f543aa2bf5ebf241ed43c42a5d79a5700a50d806207e759c39eb0",
+      "pair_skip.plans": "49a58a46ca6df2c3cc936ec127c7545ebda785f61523e830830a125adc218c54"
+    }
+  },
+  "TREFOR-000f": {
+    "archive_sha256": "0b33b599266beee542565d2c8b069e06a571af0930fd58b2b6032795c5a18eef",
+    "identical_after_full_SQL_rerun": {
+      "seq.plans": "3a0ba6a19c8b3a565446b6ef1edd41c6967590d07932529688d4e1f5b27bd1a7",
+      "keys.plans": "8f8972935e64eee9e3ce82557b7bb74f510c42ba05696a476082d96300f8c9a0",
+      "pair.plans": "031866714c613e7e9b9d2dbfc41578ee31f4ddf777434992560b57a8fcacd414",
+      "keys3.plans": "67756c0617ec7cf760bc8ceb22ba53b890211fffd4263f438e685a5be5991e4d",
+      "keys_skip.plans": "9016dc423179a6ed6e9aa1a98afac56a62a93e5fb9622352fda008f1059bf860",
+      "answers.tsv": "bb69074e230b06e8bc33ae9225a3dcf9ae87f651b7c806b93d1141d95f4b3a24",
+      "summary.json": "c60946f2b97d40748b804e2b0e569a0b5067dde055832950489dbae88b5f8887",
+      "seq3.plans": "6212860b8dde7d6b837f71fc86e8f517ff2ce257f435034f4dd8565855dd616b",
+      "split.plans": "e495e7e5455afaffb3c33afba6979c2888188a8ccdcfee20b17cd556df9d6cb8"
+    }
+  }
+}

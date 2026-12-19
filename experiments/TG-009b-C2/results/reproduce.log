@@ -1,0 +1,11 @@
+/mnt/data/files/pg-dev-kit-f03a0f8-full.tar.gz: OK
+/mnt/data/tg-c2/repro-parent/fresh-v2/pg-dev-kit/install/bin/postgres: OK
+waiting for server to start.... done
+server started
+NOTICE:  table "tg_c2_row" does not exist, skipping
+captured 8 cases 200 SQL command completions
+PASS: 8 histories; 340 typed edge instances; 5 negative controls
+[['same payload, wrong tuple version', 'FAIL'], ['wrong WAL new offset', 'FAIL'], ['wrong physical relation', 'FAIL'], ['missing status evidence', 'UNKNOWN'], ['wrong WAL terminal', 'FAIL']]
+intervening WAL records: 4
+waiting for server to shut down.... done
+server stopped

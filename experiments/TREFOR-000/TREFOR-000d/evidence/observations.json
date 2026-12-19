@@ -1,0 +1,1694 @@
+{
+  "before-base-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_ABORT P7001",
+      "OBS A_LEAVE"
+    ]
+  },
+  "before-base-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_ABORT P7001",
+      "OBS A_LEAVE"
+    ]
+  },
+  "before-A-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14090,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_ABORT P7001",
+      "OBS A_LEAVE"
+    ]
+  },
+  "before-A-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_ABORT P7001",
+      "OBS A_LEAVE"
+    ]
+  },
+  "before-B-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_ABORT P7001",
+      "OBS A_LEAVE"
+    ]
+  },
+  "before-B-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_ABORT P7001",
+      "OBS A_LEAVE"
+    ]
+  },
+  "after-base-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 1,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS B_ABORT P7001",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "after-base-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS B_ABORT P7001",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "after-A-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14090,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 1,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS B_ABORT P7001",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "after-A-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS B_ABORT P7001",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "after-B-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 1,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS B_ABORT P7001",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "after-B-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS B_ABORT P7001",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "release-base-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 1,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_RELEASE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "release-base-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_RELEASE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "release-A-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14090,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 1,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_RELEASE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "release-A-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_RELEASE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "release-B-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14090,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 1,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_RELEASE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "release-B-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS INSERT 42 {1}",
+      "OBS W_LEAVE",
+      "OBS B_RELEASE",
+      "OBS A_LEAVE"
+    ]
+  },
+  "partial-base-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS B_ABORT P7002",
+      "OBS A_LEAVE"
+    ]
+  },
+  "partial-base-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14086,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS B_ABORT P7002",
+      "OBS A_LEAVE"
+    ]
+  },
+  "partial-A-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14090,
+    "is_called": "t",
+    "observed_next": 43,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS B_ABORT P7002",
+      "OBS A_LEAVE"
+    ]
+  },
+  "partial-A-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14090,
+        42,
+        "t"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS B_ABORT P7002",
+      "OBS A_LEAVE"
+    ]
+  },
+  "partial-B-COMMIT": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ]
+    },
+    "outer_status": "committed",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS B_ABORT P7002",
+      "OBS A_LEAVE"
+    ]
+  },
+  "partial-B-ROLLBACK": {
+    "points": {
+      "initial": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ],
+      "in_B": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "before_next": [
+        14086,
+        14090,
+        42,
+        "f"
+      ],
+      "after_next": [
+        14086,
+        14090,
+        42,
+        "t"
+      ],
+      "back_in_A": [
+        14086,
+        14086,
+        42,
+        "f"
+      ]
+    },
+    "outer_status": "aborted",
+    "final_file": 14086,
+    "is_called": "f",
+    "observed_next": 42,
+    "audit_rows": 0,
+    "events": [
+      "OBS A_ENTER",
+      "OBS B_ENTER",
+      "OBS W_ENTER",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_value_allocate body=_value_allocate",
+      "TRF use=_value_key body=_value_key",
+      "TRF use=_value_payload body=_value_payload",
+      "TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "TRF use=_decide_contains_test body=_decide_contains_test",
+      "TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1",
+      "OBS NEXT 42",
+      "OBS B_ABORT P7002",
+      "OBS A_LEAVE"
+    ]
+  }
+}

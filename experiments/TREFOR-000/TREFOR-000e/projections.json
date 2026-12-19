@@ -1,0 +1,22 @@
+{
+  "revision": 1,
+  "format": {
+    "split": [["key"], ["value"]],
+    "pair":  [["key"], ["key", "value"]]
+  },
+  "query": {
+    "contains": {"split": [["key"], ["value"]], "pair": [["key"], ["key", "value"]]},
+    "key": {"split": [["key"]], "pair": [["key"]]}
+  },
+  "history": {
+    "rows": {"1":{"a":"1","b":"2"}, "2":{"a":"1","b":"2"}},
+    "probe": {"a":"1"},
+    "writes": {
+      "built_split": {"1":"split"},
+      "read_split_with_pair": {},
+      "added_copy_with_pair": {"2":"pair"},
+      "read_mixed_with_split": {},
+      "rebuilt_pair": {"1":"pair","2":"pair"}
+    }
+  }
+}

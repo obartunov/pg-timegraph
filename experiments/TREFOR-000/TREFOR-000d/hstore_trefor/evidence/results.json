@@ -1,0 +1,54 @@
+{
+  "version": "PostgreSQL 20devel",
+  "rows": 129,
+  "predicates": 312,
+  "variants": {
+    "original": {
+      "upstream_counts": [
+        1,
+        15,
+        2,
+        194,
+        337,
+        42
+      ],
+      "match": 312
+    },
+    "native": {
+      "upstream_counts": [
+        1,
+        15,
+        2,
+        194,
+        337,
+        42
+      ],
+      "match": 312
+    },
+    "trace": {
+      "upstream_counts": [
+        1,
+        15,
+        2,
+        194,
+        337,
+        42
+      ],
+      "match": 312
+    }
+  },
+  "negative_control": {
+    "upstream_counts": [
+      1,
+      30,
+      5,
+      194,
+      337,
+      42
+    ],
+    "changed": 124,
+    "contains": 128,
+    "extra_rows": 2213
+  },
+  "original_index_read_by_native": 312
+}

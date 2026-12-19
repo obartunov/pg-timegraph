@@ -1,0 +1,2 @@
+generated/native.c matches original after preprocessing and normalization
+generated/dict_xsyn.c matches original after preprocessing and normalization

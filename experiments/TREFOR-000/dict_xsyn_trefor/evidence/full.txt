@@ -1,0 +1,35 @@
+ALTER TEXT SEARCH DICTIONARY xsyn (RULES='xsyn_sample', MATCHORIG=true, MATCHSYNONYMS=true, KEEPORIG=true, KEEPSYNONYMS=true);
+SELECT ts_lexize('xsyn','sn');
+{supernova,sn,sne,1987a}
++ _lex_lookup
+- _lex_lookup
++ _lex_emit
++ _scan_skip
+- _scan_skip
++ _scan_span
+- _scan_span
++ _lex_emit_append
+- _lex_emit_append
++ _scan_skip
+- _scan_skip
++ _scan_span
+- _scan_span
++ _lex_emit_append
+- _lex_emit_append
++ _scan_skip
+- _scan_skip
++ _scan_span
+- _scan_span
++ _lex_emit_append
+- _lex_emit_append
++ _scan_skip
+- _scan_skip
++ _scan_span
+- _scan_span
++ _lex_emit_append
+- _lex_emit_append
++ _scan_skip
+- _scan_skip
++ _lex_emit_finish
+- _lex_emit_finish
+- _lex_emit

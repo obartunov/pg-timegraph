@@ -1,0 +1,1280 @@
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=254.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=254.00 loops=1)
+              Recheck Cond: (h @> ''::hstore)
+              Heap Blocks: exact=3
+              ->  Bitmap Index Scan on twins_gin (actual rows=254.00 loops=1)
+                    Index Cond: (h @> ''::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"c"=>NULL'::hstore)
+              Filter: (qid = 1)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"c"=>"1"'::hstore)
+              Filter: (qid = 2)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"c"=>"2"'::hstore)
+              Filter: (qid = 3)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"c"=>"a"'::hstore)
+              Filter: (qid = 4)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>NULL'::hstore)
+              Filter: (qid = 5)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>NULL, "c"=>NULL'::hstore)
+              Filter: (qid = 6)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>NULL, "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>NULL, "c"=>"1"'::hstore)
+              Filter: (qid = 7)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>NULL, "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>NULL, "c"=>"2"'::hstore)
+              Filter: (qid = 8)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>NULL, "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>NULL, "c"=>"a"'::hstore)
+              Filter: (qid = 9)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>NULL, "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"1"'::hstore)
+              Filter: (qid = 10)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"1", "c"=>NULL'::hstore)
+              Filter: (qid = 11)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"1", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"1", "c"=>"1"'::hstore)
+              Filter: (qid = 12)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"1", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"1", "c"=>"2"'::hstore)
+              Filter: (qid = 13)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"1", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"1", "c"=>"a"'::hstore)
+              Filter: (qid = 14)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"1", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"2"'::hstore)
+              Filter: (qid = 15)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"2", "c"=>NULL'::hstore)
+              Filter: (qid = 16)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"2", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"2", "c"=>"1"'::hstore)
+              Filter: (qid = 17)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"2", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"2", "c"=>"2"'::hstore)
+              Filter: (qid = 18)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"2", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"2", "c"=>"a"'::hstore)
+              Filter: (qid = 19)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"2", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"a"'::hstore)
+              Filter: (qid = 20)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"a", "c"=>NULL'::hstore)
+              Filter: (qid = 21)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"a", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"a", "c"=>"1"'::hstore)
+              Filter: (qid = 22)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"a", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"a", "c"=>"2"'::hstore)
+              Filter: (qid = 23)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"a", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"b"=>"a", "c"=>"a"'::hstore)
+              Filter: (qid = 24)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"b"=>"a", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL'::hstore)
+              Filter: (qid = 25)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "c"=>NULL'::hstore)
+              Filter: (qid = 26)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "c"=>"1"'::hstore)
+              Filter: (qid = 27)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "c"=>"2"'::hstore)
+              Filter: (qid = 28)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "c"=>"a"'::hstore)
+              Filter: (qid = 29)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>NULL'::hstore)
+              Filter: (qid = 30)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>NULL'::hstore)
+              Filter: (qid = 31)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>"1"'::hstore)
+              Filter: (qid = 32)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>"2"'::hstore)
+              Filter: (qid = 33)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>"a"'::hstore)
+              Filter: (qid = 34)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>NULL, "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"1"'::hstore)
+              Filter: (qid = 35)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>NULL'::hstore)
+              Filter: (qid = 36)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>"1"'::hstore)
+              Filter: (qid = 37)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>"2"'::hstore)
+              Filter: (qid = 38)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>"a"'::hstore)
+              Filter: (qid = 39)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"1", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"2"'::hstore)
+              Filter: (qid = 40)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>NULL'::hstore)
+              Filter: (qid = 41)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>"1"'::hstore)
+              Filter: (qid = 42)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>"2"'::hstore)
+              Filter: (qid = 43)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>"a"'::hstore)
+              Filter: (qid = 44)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"2", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"a"'::hstore)
+              Filter: (qid = 45)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>NULL'::hstore)
+              Filter: (qid = 46)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>"1"'::hstore)
+              Filter: (qid = 47)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>"2"'::hstore)
+              Filter: (qid = 48)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>"a"'::hstore)
+              Filter: (qid = 49)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>NULL, "b"=>"a", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1"'::hstore)
+              Filter: (qid = 50)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "c"=>NULL'::hstore)
+              Filter: (qid = 51)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "c"=>"1"'::hstore)
+              Filter: (qid = 52)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "c"=>"2"'::hstore)
+              Filter: (qid = 53)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "c"=>"a"'::hstore)
+              Filter: (qid = 54)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>NULL'::hstore)
+              Filter: (qid = 55)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>NULL'::hstore)
+              Filter: (qid = 56)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>"1"'::hstore)
+              Filter: (qid = 57)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>"2"'::hstore)
+              Filter: (qid = 58)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>"a"'::hstore)
+              Filter: (qid = 59)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>NULL, "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"1"'::hstore)
+              Filter: (qid = 60)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>NULL'::hstore)
+              Filter: (qid = 61)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>"1"'::hstore)
+              Filter: (qid = 62)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>"2"'::hstore)
+              Filter: (qid = 63)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>"a"'::hstore)
+              Filter: (qid = 64)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"1", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"2"'::hstore)
+              Filter: (qid = 65)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>NULL'::hstore)
+              Filter: (qid = 66)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>"1"'::hstore)
+              Filter: (qid = 67)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>"2"'::hstore)
+              Filter: (qid = 68)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>"a"'::hstore)
+              Filter: (qid = 69)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"2", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"a"'::hstore)
+              Filter: (qid = 70)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>NULL'::hstore)
+              Filter: (qid = 71)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>"1"'::hstore)
+              Filter: (qid = 72)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>"2"'::hstore)
+              Filter: (qid = 73)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>"a"'::hstore)
+              Filter: (qid = 74)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"1", "b"=>"a", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2"'::hstore)
+              Filter: (qid = 75)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "c"=>NULL'::hstore)
+              Filter: (qid = 76)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "c"=>"1"'::hstore)
+              Filter: (qid = 77)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "c"=>"2"'::hstore)
+              Filter: (qid = 78)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "c"=>"a"'::hstore)
+              Filter: (qid = 79)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>NULL'::hstore)
+              Filter: (qid = 80)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>NULL'::hstore)
+              Filter: (qid = 81)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>"1"'::hstore)
+              Filter: (qid = 82)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>"2"'::hstore)
+              Filter: (qid = 83)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>"a"'::hstore)
+              Filter: (qid = 84)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>NULL, "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"1"'::hstore)
+              Filter: (qid = 85)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>NULL'::hstore)
+              Filter: (qid = 86)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>"1"'::hstore)
+              Filter: (qid = 87)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>"2"'::hstore)
+              Filter: (qid = 88)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>"a"'::hstore)
+              Filter: (qid = 89)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"1", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"2"'::hstore)
+              Filter: (qid = 90)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>NULL'::hstore)
+              Filter: (qid = 91)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>"1"'::hstore)
+              Filter: (qid = 92)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>"2"'::hstore)
+              Filter: (qid = 93)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>"a"'::hstore)
+              Filter: (qid = 94)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"2", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"a"'::hstore)
+              Filter: (qid = 95)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>NULL'::hstore)
+              Filter: (qid = 96)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>"1"'::hstore)
+              Filter: (qid = 97)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>"2"'::hstore)
+              Filter: (qid = 98)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>"a"'::hstore)
+              Filter: (qid = 99)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"2", "b"=>"a", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a"'::hstore)
+              Filter: (qid = 100)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "c"=>NULL'::hstore)
+              Filter: (qid = 101)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "c"=>"1"'::hstore)
+              Filter: (qid = 102)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "c"=>"2"'::hstore)
+              Filter: (qid = 103)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "c"=>"a"'::hstore)
+              Filter: (qid = 104)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>NULL'::hstore)
+              Filter: (qid = 105)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>NULL'::hstore)
+              Filter: (qid = 106)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>"1"'::hstore)
+              Filter: (qid = 107)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>"2"'::hstore)
+              Filter: (qid = 108)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>"a"'::hstore)
+              Filter: (qid = 109)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>NULL, "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"1"'::hstore)
+              Filter: (qid = 110)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>NULL'::hstore)
+              Filter: (qid = 111)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>"1"'::hstore)
+              Filter: (qid = 112)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>"2"'::hstore)
+              Filter: (qid = 113)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>"a"'::hstore)
+              Filter: (qid = 114)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"1", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"2"'::hstore)
+              Filter: (qid = 115)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>NULL'::hstore)
+              Filter: (qid = 116)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>"1"'::hstore)
+              Filter: (qid = 117)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>"2"'::hstore)
+              Filter: (qid = 118)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>"a"'::hstore)
+              Filter: (qid = 119)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"2", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"a"'::hstore)
+              Filter: (qid = 120)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>NULL'::hstore)
+              Filter: (qid = 121)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>NULL'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>"1"'::hstore)
+              Filter: (qid = 122)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>"1"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>"2"'::hstore)
+              Filter: (qid = 123)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>"2"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>"a"'::hstore)
+              Filter: (qid = 124)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"a"=>"a", "b"=>"a", "c"=>"a"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"ключ"=>"слово"'::hstore)
+              Filter: (qid = 125)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"ключ"=>"слово"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '"x"=>"NULL"'::hstore)
+              Filter: (qid = 126)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '"x"=>"NULL"'::hstore)
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h @> '""=>""'::hstore)
+              Filter: (qid = 127)
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h @> '""=>""'::hstore)
+                    Index Searches: 1

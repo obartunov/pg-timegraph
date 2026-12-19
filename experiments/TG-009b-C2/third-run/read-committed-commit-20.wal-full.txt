@@ -1,0 +1,6 @@
+rmgr: Heap        len (rec/tot):     71/    71, tx:        668, lsn: 0/01803620, prev 0/018035E8, desc: HOT_UPDATE old_xmax: 668, old_off: 1, old_infobits: [], flags: 0x60, new_xmax: 0, new_off: 2, blkref #0: rel 1663/5/16437 blk 0
+rmgr: Heap2       len (rec/tot):     52/    52, tx:          0, lsn: 0/01803668, prev 0/01803620, desc: PRUNE_ON_ACCESS , isCatalogRel: F, nplans: 0, nredirected: 0, ndead: 1, nunused: 0, dead: [12], blkref #0: rel 1663/5/1255 blk 69
+rmgr: Heap2       len (rec/tot):     74/    74, tx:          0, lsn: 0/018036A0, prev 0/01803668, desc: PRUNE_ON_ACCESS , isCatalogRel: F, nplans: 0, nredirected: 3, ndead: 3, nunused: 1, redirected: [1->12, 2->13, 3->14], dead: [4, 10, 11], unused: [16], blkref #0: rel 1663/5/1255 blk 102
+rmgr: Heap2       len (rec/tot):     56/    56, tx:          0, lsn: 0/018036F0, prev 0/018036A0, desc: PRUNE_ON_ACCESS , isCatalogRel: F, nplans: 0, nredirected: 0, ndead: 3, nunused: 0, dead: [13, 31, 32], blkref #0: rel 1663/5/1255 blk 18
+rmgr: Heap2       len (rec/tot):     52/    52, tx:          0, lsn: 0/01803728, prev 0/018036F0, desc: PRUNE_ON_ACCESS , isCatalogRel: F, nplans: 0, nredirected: 0, ndead: 1, nunused: 0, dead: [30], blkref #0: rel 1663/5/1255 blk 89
+rmgr: Transaction len (rec/tot):     34/    34, tx:        668, lsn: 0/01803760, prev 0/01803728, desc: COMMIT 2026-12-05 09:29:53.119611 UTC

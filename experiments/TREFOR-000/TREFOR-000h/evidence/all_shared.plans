@@ -1,0 +1,879 @@
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=762.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=762.00 loops=1)
+              Recheck Cond: (h ?& '{}'::text[])
+              Heap Blocks: exact=8
+              ->  Bitmap Index Scan on twins_gin (actual rows=762.00 loops=1)
+                    Index Cond: (h ?& '{}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=762.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=762.00 loops=1)
+              Recheck Cond: (h ?& '{NULL}'::text[])
+              Heap Blocks: exact=8
+              ->  Bitmap Index Scan on twins_gin (actual rows=762.00 loops=1)
+                    Index Cond: (h ?& '{NULL}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,NULL,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,NULL,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=4.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=4.00 loops=1)
+              Recheck Cond: (h ?& '{ключ,NULL}'::text[])
+              Heap Blocks: exact=4
+              ->  Bitmap Index Scan on twins_gin (actual rows=4.00 loops=1)
+                    Index Cond: (h ?& '{ключ,NULL}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=8.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=8.00 loops=1)
+              Recheck Cond: (h ?& '{"",x}'::text[])
+              Heap Blocks: exact=4
+              ->  Bitmap Index Scan on twins_gin (actual rows=8.00 loops=1)
+                    Index Cond: (h ?& '{"",x}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=508.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=508.00 loops=1)
+              Recheck Cond: (h ?& '{__z}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=508.00 loops=1)
+                    Index Cond: (h ?& '{__z}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=480.00 loops=1)
+              Recheck Cond: (h ?& '{a,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=480.00 loops=1)
+                    Index Cond: (h ?& '{a,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=480.00 loops=1)
+              Recheck Cond: (h ?& '{a,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=480.00 loops=1)
+                    Index Cond: (h ?& '{a,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,missing}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=480.00 loops=1)
+              Recheck Cond: (h ?& '{b,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=480.00 loops=1)
+                    Index Cond: (h ?& '{b,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=480.00 loops=1)
+              Recheck Cond: (h ?& '{b,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=480.00 loops=1)
+                    Index Cond: (h ?& '{b,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,missing}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=480.00 loops=1)
+              Recheck Cond: (h ?& '{c,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=480.00 loops=1)
+                    Index Cond: (h ?& '{c,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=480.00 loops=1)
+              Recheck Cond: (h ?& '{c,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=480.00 loops=1)
+                    Index Cond: (h ?& '{c,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,missing}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{missing,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{missing,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{missing,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{missing,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{missing,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{missing,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,a,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,a,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{a,a,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{a,a,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{a,a,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{a,a,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{a,a,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{a,a,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,b,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,b,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,b,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,b,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=384.00 loops=1)
+              Recheck Cond: (h ?& '{a,b,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=384.00 loops=1)
+                    Index Cond: (h ?& '{a,b,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{a,b,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{a,b,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,c,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,c,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=384.00 loops=1)
+              Recheck Cond: (h ?& '{a,c,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=384.00 loops=1)
+                    Index Cond: (h ?& '{a,c,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,c,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,c,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{a,c,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{a,c,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{a,missing,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{a,missing,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{a,missing,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{a,missing,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{a,missing,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{a,missing,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{a,missing,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{a,missing,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,a,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,a,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,a,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,a,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=384.00 loops=1)
+              Recheck Cond: (h ?& '{b,a,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=384.00 loops=1)
+                    Index Cond: (h ?& '{b,a,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{b,a,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{b,a,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{b,b,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{b,b,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,b,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,b,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{b,b,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{b,b,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{b,b,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{b,b,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=384.00 loops=1)
+              Recheck Cond: (h ?& '{b,c,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=384.00 loops=1)
+                    Index Cond: (h ?& '{b,c,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,c,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,c,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,c,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,c,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{b,c,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{b,c,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{b,missing,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{b,missing,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{b,missing,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{b,missing,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{b,missing,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{b,missing,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{b,missing,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{b,missing,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,a,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,a,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=384.00 loops=1)
+              Recheck Cond: (h ?& '{c,a,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=384.00 loops=1)
+                    Index Cond: (h ?& '{c,a,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,a,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,a,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{c,a,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{c,a,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=384.00 loops=1)
+              Recheck Cond: (h ?& '{c,b,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=384.00 loops=1)
+                    Index Cond: (h ?& '{c,b,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,b,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,b,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,b,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,b,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{c,b,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{c,b,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{c,c,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{c,c,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{c,c,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{c,c,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,c,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,c,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{c,c,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{c,c,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{c,missing,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{c,missing,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{c,missing,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{c,missing,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{c,missing,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{c,missing,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{c,missing,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{c,missing,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{missing,a,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{missing,a,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{missing,a,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{missing,a,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{missing,a,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{missing,a,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,a,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,a,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{missing,b,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{missing,b,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{missing,b,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{missing,b,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{missing,b,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{missing,b,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,b,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,b,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{missing,c,a}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{missing,c,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=320.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=320.00 loops=1)
+              Recheck Cond: (h ?& '{missing,c,b}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=320.00 loops=1)
+                    Index Cond: (h ?& '{missing,c,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=400.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=400.00 loops=1)
+              Recheck Cond: (h ?& '{missing,c,c}'::text[])
+              Heap Blocks: exact=6
+              ->  Bitmap Index Scan on twins_gin (actual rows=400.00 loops=1)
+                    Index Cond: (h ?& '{missing,c,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,c,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,c,missing}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,missing,a}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,missing,a}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,missing,b}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,missing,b}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,missing,c}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,missing,c}'::text[])
+                    Index Searches: 1
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Bitmap Heap Scan on twins (actual rows=0.00 loops=1)
+              Recheck Cond: (h ?& '{missing,missing,missing}'::text[])
+              ->  Bitmap Index Scan on twins_gin (actual rows=0.00 loops=1)
+                    Index Cond: (h ?& '{missing,missing,missing}'::text[])
+                    Index Searches: 1

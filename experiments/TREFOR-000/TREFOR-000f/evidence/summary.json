@@ -1,0 +1,55 @@
+{
+  "version": "PostgreSQL 20devel",
+  "encoding": "UTF8",
+  "locale": "C",
+  "builds": {
+    "split": {
+      "source_sha256": "7727120dbd7b4f330d6ba738c2d7e15f1ae9e7fb95c7b6a0073f97b23f7f1348",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "pair": {
+      "source_sha256": "939e6c7dc92b0c913ae8e9b811047554553ed458b24e381a66d26c1f6eeac411",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "keys": {
+      "source_sha256": "1bce8711f4b2ffd31969b32470dd2c5bc0c511d0778415193fba30171a985025",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "keys_skip": {
+      "source_sha256": "4bb3d9fd5043b2f8829cabc0ba54aeeeb0fbdcca3893036ba1316c16cd7c997d",
+      "consistent_source_sha256": "223f1bd545c3ca9caef237a69892dd2d6de0f96d5e93533ac6ced3d6bf625b88"
+    },
+    "other": {
+      "source_sha256": "a149d07c10955a77f9113433d703956e459dd50a0174791f7f8be81c4e6186ca",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    }
+  },
+  "cases": {
+    "split": {
+      "different": 127,
+      "extra": 0,
+      "missing": 127
+    },
+    "pair": {
+      "different": 127,
+      "extra": 0,
+      "missing": 127
+    },
+    "keys": {
+      "different": 0,
+      "extra": 0,
+      "missing": 0
+    },
+    "keys_skip": {
+      "different": 127,
+      "extra": 254,
+      "missing": 0
+    },
+    "keys3": {
+      "different": 127,
+      "extra": 0,
+      "missing": 127
+    }
+  },
+  "index_oid_and_relfilenode": "{14085,14085}"
+}

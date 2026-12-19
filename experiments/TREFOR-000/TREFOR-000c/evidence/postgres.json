@@ -1,0 +1,40 @@
+{
+  "version": "PostgreSQL 20devel",
+  "before": {
+    "without_abort": {
+      "malformed": true,
+      "attribution": [
+        "B"
+      ]
+    },
+    "with_abort": {
+      "malformed": false,
+      "attribution": [
+        "B"
+      ]
+    },
+    "rows_after_commit": 0
+  },
+  "after": {
+    "without_abort": {
+      "malformed": true,
+      "attribution": [
+        "B"
+      ]
+    },
+    "with_abort": {
+      "malformed": false,
+      "attribution": [
+        "A"
+      ]
+    },
+    "rows_after_commit": 1
+  },
+  "outer_rollback": {
+    "same_OBS_TRF_as_after_including_abort": true,
+    "rows_inside": 1,
+    "rows_after_rollback": 0
+  },
+  "identical_after_projection": true,
+  "projected_events": 22
+}

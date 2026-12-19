@@ -1,0 +1,627 @@
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=762.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=762.00 loops=1)
+              Filter: (h ?& '{}'::text[])
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=762.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=762.00 loops=1)
+              Filter: (h ?& '{NULL}'::text[])
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{a,NULL,a}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=6.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=6.00 loops=1)
+              Filter: (h ?& '{ключ,NULL}'::text[])
+              Rows Removed by Filter: 756
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{"",x}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=762.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=762.00 loops=1)
+              Filter: (h ?& '{__z}'::text[])
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{a}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{b}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{c}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{a,a}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{b,b}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{c,c}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{a,a,a}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,a,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,a,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,a,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,b,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,b,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=384.00 loops=1)
+              Filter: (h ?& '{a,b,c}'::text[])
+              Rows Removed by Filter: 378
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,b,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,c,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=384.00 loops=1)
+              Filter: (h ?& '{a,c,b}'::text[])
+              Rows Removed by Filter: 378
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{a,c,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,c,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,missing,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,missing,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,missing,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{a,missing,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,a,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,a,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=384.00 loops=1)
+              Filter: (h ?& '{b,a,c}'::text[])
+              Rows Removed by Filter: 378
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,a,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,b,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{b,b,b}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,b,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,b,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=384.00 loops=1)
+              Filter: (h ?& '{b,c,a}'::text[])
+              Rows Removed by Filter: 378
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,c,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{b,c,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,c,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,missing,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,missing,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,missing,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{b,missing,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,a,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=384.00 loops=1)
+              Filter: (h ?& '{c,a,b}'::text[])
+              Rows Removed by Filter: 378
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,a,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,a,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=384.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=384.00 loops=1)
+              Filter: (h ?& '{c,b,a}'::text[])
+              Rows Removed by Filter: 378
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,b,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,b,c}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,b,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,c,a}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=480.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=480.00 loops=1)
+              Filter: (h ?& '{c,c,b}'::text[])
+              Rows Removed by Filter: 282
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=600.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=600.00 loops=1)
+              Filter: (h ?& '{c,c,c}'::text[])
+              Rows Removed by Filter: 162
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,c,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,missing,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,missing,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,missing,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{c,missing,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,a,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,a,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,a,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,a,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,b,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,b,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,b,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,b,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,c,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,c,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,c,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,c,missing}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,missing,a}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,missing,b}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,missing,c}'::text[])
+              Rows Removed by Filter: 762
+Aggregate (actual rows=1.00 loops=1)
+  ->  Sort (actual rows=0.00 loops=1)
+        Sort Key: id
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on twins (actual rows=0.00 loops=1)
+              Filter: (h ?& '{missing,missing,missing}'::text[])
+              Rows Removed by Filter: 762

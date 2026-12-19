@@ -1,0 +1,11 @@
+{
+  "distinct_observations": {
+    "legacy": 1,
+    "local": 1,
+    "local_parent": 1,
+    "stack": 256,
+    "parent_map": 256,
+    "expanded_site": 256
+  },
+  "one_missing_parent_tests": 2048
+}

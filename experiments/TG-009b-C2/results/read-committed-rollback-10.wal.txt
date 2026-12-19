@@ -1,0 +1,2 @@
+rmgr: Heap        len (rec/tot):     68/    68, tx:        678, lsn: 0/0181D6B8, prev 0/0181D690, desc: HOT_UPDATE old_xmax: 678, old_off: 1, old_infobits: [], flags: 0x20, new_xmax: 0, new_off: 2, blkref #0: rel 1663/5/16449 blk 0
+rmgr: Transaction len (rec/tot):     34/    34, tx:        678, lsn: 0/0181D700, prev 0/0181D6B8, desc: ABORT 2026-12-05 09:27:13.653167 UTC

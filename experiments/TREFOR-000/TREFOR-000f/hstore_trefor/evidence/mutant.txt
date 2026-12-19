@@ -1,0 +1,39 @@
+h @> 'a=>1'
+SeqScan {1}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h @> '"a"=>"1"'::hstore)
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h @> '"a"=>"1"'::hstore)
+        Index Searches: 1
+
+h ?& ARRAY['a','b']
+SeqScan {1,2}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h ?& '{a,b}'::text[])
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h ?& '{a,b}'::text[])
+        Index Searches: 1
+
+h ? 'a'
+SeqScan {1,2}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h ? 'a'::text)
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h ? 'a'::text)
+        Index Searches: 1
+
+h ?| ARRAY['a','c']
+SeqScan {1,2}
+GIN {1,2}
+Bitmap Heap Scan on pair (actual rows=2.00 loops=1)
+  Recheck Cond: (h ?| '{a,c}'::text[])
+  Heap Blocks: exact=1
+  ->  Bitmap Index Scan on pair_gin (actual rows=2.00 loops=1)
+        Index Cond: (h ?| '{a,c}'::text[])
+        Index Searches: 1

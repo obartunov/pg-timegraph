@@ -1,0 +1,1 @@
+{"server_version":"20devel","debug_assertions":"on","fsync":"on","synchronous_commit":"on","full_page_writes":"on","autovacuum":"off","jit":"off","max_parallel_workers_per_gather":"0"}

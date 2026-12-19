@@ -1,0 +1,81 @@
+{
+  "version": "PostgreSQL 20devel",
+  "encoding": "UTF8",
+  "locale": "C",
+  "builds": {
+    "split": {
+      "source_sha256": "7727120dbd7b4f330d6ba738c2d7e15f1ae9e7fb95c7b6a0073f97b23f7f1348",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "pair": {
+      "source_sha256": "939e6c7dc92b0c913ae8e9b811047554553ed458b24e381a66d26c1f6eeac411",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "keys": {
+      "source_sha256": "1bce8711f4b2ffd31969b32470dd2c5bc0c511d0778415193fba30171a985025",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "other": {
+      "source_sha256": "a149d07c10955a77f9113433d703956e459dd50a0174791f7f8be81c4e6186ca",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "shared": {
+      "source_sha256": "e601b9a5722481c016d8a0440f29278269732b39f9bd8ae0c418d5bcebd11ddb",
+      "consistent_source_sha256": "bb0ab4e3db4db0ab3cd62093bdcac838a98f098cf90ac5ea46fb7936730d717e"
+    },
+    "separate": {
+      "source_sha256": "39afeb174943dcd839b5031ce32ebb8cf891924ae81115302bf57d89a21cbeb9",
+      "consistent_source_sha256": "f97d2a00479d439857782338471416e6323961d6a1214dd6ae4f02c73d37489c"
+    },
+    "no_recheck": {
+      "source_sha256": "bcf834a5a9c9927eedc74d7b09c65ae552144c6a8ec494c23b3f4e4245da4002",
+      "consistent_source_sha256": "5992084abb37c74017cb554ae3773380c48f5381c43e1260d3d9be34b1a37fde"
+    }
+  },
+  "cases": {
+    "keys": {
+      "different": 127,
+      "extra": 0,
+      "missing": 127
+    },
+    "shared": {
+      "different": 0,
+      "extra": 0,
+      "missing": 0
+    },
+    "separate": {
+      "different": 0,
+      "extra": 0,
+      "missing": 0
+    },
+    "no_recheck": {
+      "different": 127,
+      "extra": 381,
+      "missing": 0
+    }
+  },
+  "index_oid_and_relfilenode": "{14085,14085}",
+  "pg_config": {
+    "version": "PostgreSQL 20devel",
+    "configure": "'--prefix=/tmp/pg-dev-kit/install' '--enable-debug' '--enable-cassert' '--without-readline'",
+    "cc": "gcc",
+    "cflags": "-Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wmissing-format-attribute -Wold-style-declaration -Wimplicit-fallthrough=5 -Wcast-function-type -Wformat-security -Wmissing-variable-declarations -Wshadow=local -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fstrict-flex-arrays=1 -Wno-format-truncation -Wno-stringop-truncation -g -O2 -Wstrict-prototypes -Wold-style-definition",
+    "cppflags": "-D_GNU_SOURCE",
+    "ldflags": "-Wl,--as-needed -Wl,-rpath,'/tmp/pg-dev-kit/install/lib',--enable-new-dtags"
+  },
+  "runtime_version": "PostgreSQL 20devel on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "executable_sha256": {
+    "postgres": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+    "initdb": "a221d1adb044abaec76f96fb75d1e95fdede796819aff11b1510eb0a08779142",
+    "pg_config": "8663c9196e785ecad8e6e3619c01f9e606ac9595e5d29853e7f3602b20d5c333"
+  },
+  "extensions_sha256": {
+    "split": "fbdb205530b354c6794a1622d5ffccc5822e3241ce5228d547043c17d63d5d8c",
+    "pair": "0e9982fab36b8ea80422b3e7c62ab6701038dfdb82ddca37440f4e49b59d4c0f",
+    "keys": "0ba346be23e5c146fd06827c2c72747c6d8255c9c34118bfbeaeebea9a35686c",
+    "other": "50998f8c330ca4b529a7fde79fc7727a71763fb13905e9c7dda438d0c0a156b1",
+    "shared": "8bb6722adac9891a5733a940499f290f3468f02e526ebc0c637aaac92acc2cab",
+    "separate": "055f27f885cb224a6d29c009b89debd29184b9700a0cff71be3387c47a949f7d",
+    "no_recheck": "d373f726309f97c7d51ef17c9b4408594e22952e9289b3e826a5081ef9d65b54"
+  }
+}

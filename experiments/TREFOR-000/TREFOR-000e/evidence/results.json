@@ -1,0 +1,105 @@
+{
+  "version": "PostgreSQL 20devel",
+  "encoding": "UTF8",
+  "locale": "C",
+  "builds": {
+    "split_check": {
+      "source_sha256": "7727120dbd7b4f330d6ba738c2d7e15f1ae9e7fb95c7b6a0073f97b23f7f1348",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "split_skip": {
+      "source_sha256": "dd8754022a88a415343ce00a740add1f2f2410ca1f9f6bb8f0176445fffd636e",
+      "consistent_source_sha256": "223f1bd545c3ca9caef237a69892dd2d6de0f96d5e93533ac6ced3d6bf625b88"
+    },
+    "pair_check": {
+      "source_sha256": "939e6c7dc92b0c913ae8e9b811047554553ed458b24e381a66d26c1f6eeac411",
+      "consistent_source_sha256": "c4d70efcc334908f7880a5629bad17e80af1b2bbe118c69051a7643ce1ef86bc"
+    },
+    "pair_skip": {
+      "source_sha256": "36d48ce38bf992ea8c69e4775a93a5017389bb903395e5fc327fca90c41544cf",
+      "consistent_source_sha256": "223f1bd545c3ca9caef237a69892dd2d6de0f96d5e93533ac6ced3d6bf625b88"
+    }
+  },
+  "cases": {
+    "seq": {
+      "twins": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "corpus": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      }
+    },
+    "split_check": {
+      "twins": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "corpus": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      }
+    },
+    "split_skip": {
+      "twins": {
+        "different": 127,
+        "extra": 127,
+        "missing": 0
+      },
+      "corpus": {
+        "different": 124,
+        "extra": 2213,
+        "missing": 0
+      }
+    },
+    "pair_check": {
+      "twins": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "corpus": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      }
+    },
+    "pair_skip": {
+      "twins": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      },
+      "corpus": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      }
+    },
+    "mixed": {
+      "twins": {
+        "different": 127,
+        "extra": 0,
+        "missing": 127
+      }
+    },
+    "rebuilt": {
+      "twins": {
+        "different": 0,
+        "extra": 0,
+        "missing": 0
+      }
+    }
+  },
+  "old_no_difference": [
+    "h @> ''::hstore",
+    "h @> 'ключ=>слово'",
+    "h @> 'x=>\"NULL\"'",
+    "h @> '\"\"=>\"\"'"
+  ]
+}

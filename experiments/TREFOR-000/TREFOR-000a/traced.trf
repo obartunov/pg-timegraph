@@ -1,0 +1,22 @@
+      _C
+      _trace 'log'
+int main(int argc, char **argv){
+  if (argc!=2) return 1;
+  for (const char *p=argv[1]; *p; ++p) {
+    if (*p=='A') {
+      enter('A');
+      <*a: first *>
+      leave();
+    } else {
+      enter('B');
+      <*b: second *>
+      leave();
+    }
+  }
+  return 0;
+}
+%_a:
+      <*inner: common step *>
+%_a_inner:
+      child();
+%_b=_a:

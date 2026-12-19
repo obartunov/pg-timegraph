@@ -1,0 +1,24 @@
+      _C
+      _trace 'log'
+int main(int argc, char **argv){
+  if (argc!=2) return 1;
+  runtime_init();
+  for (const char *p=argv[1]; *p; ++p) {
+    if (*p!='A' && *p!='B') return 2;
+    if (*p=='A') {
+      enter_root('A');
+      <*a: first *>
+      leave_root();
+    } else {
+      enter_root('B');
+      <*b: second *>
+      leave_root();
+    }
+  }
+  return 0;
+}
+%_a:
+      <*inner: common recursive step *>
+%_a_inner:
+      nest(3);
+%_b=_a:

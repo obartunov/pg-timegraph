@@ -1,0 +1,251 @@
+[
+  {
+    "stage": "built_split",
+    "reader": "split_check",
+    "index_oid": 14097,
+    "relfilenode": 14097,
+    "contains_seq": "{1}",
+    "contains_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=1.00 loops=1)",
+      "              Filter: (h @> '\"a\"=>\"1\"'::hstore)"
+    ],
+    "contains_gin": "{1}",
+    "contains_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "                    Index Searches: 1"
+    ],
+    "key_seq": "{1}",
+    "key_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=1.00 loops=1)",
+      "              Filter: (h ? 'a'::text)"
+    ],
+    "key_gin": "{1}",
+    "key_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ? 'a'::text)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ? 'a'::text)",
+      "                    Index Searches: 1"
+    ]
+  },
+  {
+    "stage": "read_split_with_pair",
+    "reader": "pair_check",
+    "index_oid": 14097,
+    "relfilenode": 14097,
+    "contains_seq": "{1}",
+    "contains_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=1.00 loops=1)",
+      "              Filter: (h @> '\"a\"=>\"1\"'::hstore)"
+    ],
+    "contains_gin": "{}",
+    "contains_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=0.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=0.00 loops=1)",
+      "              Recheck Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=0.00 loops=1)",
+      "                    Index Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "                    Index Searches: 1"
+    ],
+    "key_seq": "{1}",
+    "key_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=1.00 loops=1)",
+      "              Filter: (h ? 'a'::text)"
+    ],
+    "key_gin": "{1}",
+    "key_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h ? 'a'::text)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h ? 'a'::text)",
+      "                    Index Searches: 1"
+    ]
+  },
+  {
+    "stage": "added_copy_with_pair",
+    "reader": "pair_check",
+    "index_oid": 14097,
+    "relfilenode": 14097,
+    "contains_seq": "{1,2}",
+    "contains_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=2.00 loops=1)",
+      "              Filter: (h @> '\"a\"=>\"1\"'::hstore)"
+    ],
+    "contains_gin": "{2}",
+    "contains_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "                    Index Searches: 1"
+    ],
+    "key_seq": "{1,2}",
+    "key_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=2.00 loops=1)",
+      "              Filter: (h ? 'a'::text)"
+    ],
+    "key_gin": "{1,2}",
+    "key_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=2.00 loops=1)",
+      "              Recheck Cond: (h ? 'a'::text)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=2.00 loops=1)",
+      "                    Index Cond: (h ? 'a'::text)",
+      "                    Index Searches: 1"
+    ]
+  },
+  {
+    "stage": "read_mixed_with_split",
+    "reader": "split_check",
+    "index_oid": 14097,
+    "relfilenode": 14097,
+    "contains_seq": "{1,2}",
+    "contains_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=2.00 loops=1)",
+      "              Filter: (h @> '\"a\"=>\"1\"'::hstore)"
+    ],
+    "contains_gin": "{1}",
+    "contains_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=1.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=1.00 loops=1)",
+      "              Recheck Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=1.00 loops=1)",
+      "                    Index Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "                    Index Searches: 1"
+    ],
+    "key_seq": "{1,2}",
+    "key_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=2.00 loops=1)",
+      "              Filter: (h ? 'a'::text)"
+    ],
+    "key_gin": "{1,2}",
+    "key_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=2.00 loops=1)",
+      "              Recheck Cond: (h ? 'a'::text)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=2.00 loops=1)",
+      "                    Index Cond: (h ? 'a'::text)",
+      "                    Index Searches: 1"
+    ]
+  },
+  {
+    "stage": "rebuilt_pair",
+    "reader": "pair_check",
+    "index_oid": 14097,
+    "relfilenode": 14098,
+    "contains_seq": "{1,2}",
+    "contains_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=2.00 loops=1)",
+      "              Filter: (h @> '\"a\"=>\"1\"'::hstore)"
+    ],
+    "contains_gin": "{1,2}",
+    "contains_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=2.00 loops=1)",
+      "              Recheck Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=2.00 loops=1)",
+      "                    Index Cond: (h @> '\"a\"=>\"1\"'::hstore)",
+      "                    Index Searches: 1"
+    ],
+    "key_seq": "{1,2}",
+    "key_seq_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Seq Scan on history (actual rows=2.00 loops=1)",
+      "              Filter: (h ? 'a'::text)"
+    ],
+    "key_gin": "{1,2}",
+    "key_gin_plan": [
+      "Aggregate (actual rows=1.00 loops=1)",
+      "  ->  Sort (actual rows=2.00 loops=1)",
+      "        Sort Key: id",
+      "        Sort Method: quicksort  Memory: 25kB",
+      "        ->  Bitmap Heap Scan on history (actual rows=2.00 loops=1)",
+      "              Recheck Cond: (h ? 'a'::text)",
+      "              Heap Blocks: exact=1",
+      "              ->  Bitmap Index Scan on history_gin (actual rows=2.00 loops=1)",
+      "                    Index Cond: (h ? 'a'::text)",
+      "                    Index Searches: 1"
+    ]
+  }
+]

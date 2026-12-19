@@ -1,0 +1,36 @@
+{
+  "recursive": {
+    "distinct_observations": {
+      "legacy": 1,
+      "local": 1,
+      "parent_map": 256,
+      "summary": 256,
+      "expanded": 256
+    },
+    "records_per_run": {
+      "parent_map": 56,
+      "summary": 24,
+      "expanded": 24
+    },
+    "one_deleted_activation_tests": {
+      "root": 2048,
+      "I1": 2048,
+      "I2": 2048,
+      "I3": 2048
+    },
+    "unknown_hits_after_one_deletion": {
+      "root": 6144,
+      "I1": 4096,
+      "I2": 2048,
+      "I3": 0
+    }
+  },
+  "nonlocal": {
+    "sequences": 256,
+    "normal_sequences": 16,
+    "longjmp_sequences": 240,
+    "base_stack_malformed": 240,
+    "base_stack_answer_mismatches": 0,
+    "abort_aware_exact": 256
+  }
+}

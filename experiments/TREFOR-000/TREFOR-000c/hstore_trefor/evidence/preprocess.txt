@@ -1,0 +1,2 @@
+generated/native.c matches original after preprocessing and normalization
+generated/hstore_gin.c matches original after preprocessing and normalization

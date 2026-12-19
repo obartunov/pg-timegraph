@@ -1,0 +1,207 @@
+TR '-->Entering Node %_format:'
+#include "postgres.h"
+#include "access/gin.h"
+#include "access/stratnum.h"
+#include "catalog/pg_type.h"
+#include "hstore.h"
+#define KEYFLAG     'K'
+#define VALFLAG     'V'
+#define NULLFLAG    'N'
+PG_FUNCTION_INFO_V1(gin_extract_hstore);
+TR '<--Leaving  Node %_format:'
+TR '-->Entering Node %_item:'
+static text *
+makeitem(char *str, int len, char flag)
+{
+    text *item;
+    item = (text *) palloc(VARHDRSZ + len + 1);
+    SET_VARSIZE(item, VARHDRSZ + len + 1);
+    *VARDATA(item) = flag;
+    if (str && len > 0)
+        memcpy(VARDATA(item) + 1, str, len);
+    return item;
+}
+TR '<--Leaving  Node %_item:'
+TR '-->Entering Node %_value:'
+Datum
+gin_extract_hstore(PG_FUNCTION_ARGS)
+{
+    HStore *hs = PG_GETARG_HSTORE_P(0);
+    int32 *nentries = (int32 *) PG_GETARG_POINTER(1);
+    Datum *entries = NULL;
+    HEntry *hsent = ARRPTR(hs);
+    char *ptr = STRPTR(hs);
+    int count = HS_COUNT(hs);
+    int i;
+    *nentries = 2 * count;
+    TR '-->Entering Node %_value_allocate:'
+if (count)
+    entries = palloc_array(Datum, 2 * count);
+TR '<--Leaving  Node %_value_allocate:'
+    for (i = 0; i < count; ++i)
+    {
+        text *item;
+        TR '-->Entering Node %_value_key:'
+item = makeitem(HSTORE_KEY(hsent, ptr, i),
+                HSTORE_KEYLEN(hsent, i),
+                KEYFLAG);
+entries[2 * i] = PointerGetDatum(item);
+TR '<--Leaving  Node %_value_key:'
+        TR '-->Entering Node %_value_payload:'
+if (HSTORE_VALISNULL(hsent, i))
+    item = makeitem(NULL, 0, NULLFLAG);
+else
+    item = makeitem(HSTORE_VAL(hsent, ptr, i),
+                    HSTORE_VALLEN(hsent, i),
+                    VALFLAG);
+entries[2 * i + 1] = PointerGetDatum(item);
+TR '<--Leaving  Node %_value_payload:'
+    }
+    PG_RETURN_POINTER(entries);
+}
+TR '<--Leaving  Node %_value:'
+TR '-->Entering Node %_query:'
+PG_FUNCTION_INFO_V1(gin_extract_hstore_query);
+Datum
+gin_extract_hstore_query(PG_FUNCTION_ARGS)
+{
+    int32 *nentries = (int32 *) PG_GETARG_POINTER(1);
+    StrategyNumber strategy = PG_GETARG_UINT16(2);
+    int32 *searchMode = (int32 *) PG_GETARG_POINTER(6);
+    Datum *entries;
+    if (strategy == HStoreContainsStrategyNumber)
+    {
+        TR '-->Entering Node %_query_contains:'
+entries = (Datum *)
+    DatumGetPointer(DirectFunctionCall2(gin_extract_hstore,
+                                        PG_GETARG_DATUM(0),
+                                        PointerGetDatum(nentries)));
+        {
+            int k;
+            *nentries /= 2;
+            for (k = 0; k < *nentries; k++)
+                entries[k] = entries[2 * k];
+        }
+if (entries == NULL)
+    *searchMode = GIN_SEARCH_MODE_ALL;
+TR '<--Leaving  Node %_query_contains:'
+    }
+    else if (strategy == HStoreExistsStrategyNumber)
+    {
+        TR '-->Entering Node %_query_one:'
+text *query = PG_GETARG_TEXT_PP(0);
+text *item;
+*nentries = 1;
+entries = palloc_object(Datum);
+item = makeitem(VARDATA_ANY(query),
+                VARSIZE_ANY_EXHDR(query), KEYFLAG);
+entries[0] = PointerGetDatum(item);
+TR '<--Leaving  Node %_query_one:'
+    }
+    else if (strategy == HStoreExistsAnyStrategyNumber ||
+             strategy == HStoreExistsAllStrategyNumber)
+    {
+        TR '-->Entering Node %_query_array:'
+ArrayType *query = PG_GETARG_ARRAYTYPE_P(0);
+Datum *key_datums;
+bool *key_nulls;
+int key_count;
+int i, j;
+text *item;
+deconstruct_array_builtin(query, TEXTOID, &key_datums,
+                          &key_nulls, &key_count);
+entries = palloc_array(Datum, key_count);
+for (i = 0, j = 0; i < key_count; ++i)
+{
+    if (key_nulls[i])
+        continue;
+    TR '-->Entering Node %_query_array_key:'
+item = makeitem(VARDATA(DatumGetPointer(key_datums[i])),
+                VARSIZE(DatumGetPointer(key_datums[i])) - VARHDRSZ,
+                KEYFLAG);
+entries[j++] = PointerGetDatum(item);
+TR '<--Leaving  Node %_query_array_key:'
+}
+*nentries = j;
+TR '-->Entering Node %_query_array_empty:'
+if (j == 0 && strategy == HStoreExistsAllStrategyNumber)
+    *searchMode = GIN_SEARCH_MODE_ALL;
+TR '<--Leaving  Node %_query_array_empty:'
+TR '<--Leaving  Node %_query_array:'
+    }
+    else
+    {
+        elog(ERROR, "unrecognized strategy number: %d", strategy);
+        entries = NULL;
+    }
+    PG_RETURN_POINTER(entries);
+}
+TR '<--Leaving  Node %_query:'
+TR '-->Entering Node %_decide:'
+PG_FUNCTION_INFO_V1(gin_consistent_hstore);
+Datum
+gin_consistent_hstore(PG_FUNCTION_ARGS)
+{
+    bool *check = (bool *) PG_GETARG_POINTER(0);
+    StrategyNumber strategy = PG_GETARG_UINT16(1);
+#ifdef NOT_USED
+    HStore *query = PG_GETARG_HSTORE_P(2);
+#endif
+    int32 nkeys = PG_GETARG_INT32(3);
+#ifdef NOT_USED
+    Pointer *extra_data = (Pointer *) PG_GETARG_POINTER(4);
+#endif
+    bool *recheck = (bool *) PG_GETARG_POINTER(5);
+    bool res = true;
+    int32 i;
+    if (strategy == HStoreContainsStrategyNumber)
+    {
+        TR '-->Entering Node %_decide_contains:'
+*recheck = true;
+TR '-->Entering Node %_decide_contains_test:'
+for (i = 0; i < nkeys; i++)
+{
+    if (!check[i])
+    {
+        res = false;
+        break;
+    }
+}
+TR '<--Leaving  Node %_decide_contains_test:'
+TR '<--Leaving  Node %_decide_contains:'
+    }
+    else if (strategy == HStoreExistsStrategyNumber)
+    {
+        TR '-->Entering Node %_decide_one:'
+*recheck = false;
+res = true;
+TR '<--Leaving  Node %_decide_one:'
+    }
+    else if (strategy == HStoreExistsAnyStrategyNumber)
+    {
+        TR '-->Entering Node %_decide_one:'
+*recheck = false;
+res = true;
+TR '<--Leaving  Node %_decide_one:'
+    }
+    else if (strategy == HStoreExistsAllStrategyNumber)
+    {
+        TR '-->Entering Node %_decide_all:'
+*recheck = false;
+TR '-->Entering Node %_decide_all_test:'
+for (i = 0; i < nkeys; i++)
+{
+    if (!check[i])
+    {
+        res = false;
+        break;
+    }
+}
+TR '<--Leaving  Node %_decide_all_test:'
+TR '<--Leaving  Node %_decide_all:'
+    }
+    else
+        elog(ERROR, "unrecognized strategy number: %d", strategy);
+    PG_RETURN_BOOL(res);
+}
+TR '<--Leaving  Node %_decide:'

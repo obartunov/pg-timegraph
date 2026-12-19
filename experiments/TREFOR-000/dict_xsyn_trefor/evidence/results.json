@@ -1,0 +1,68 @@
+{
+  "version": "PostgreSQL 20devel",
+  "variants": {
+    "original": {
+      "upstream": 21,
+      "matrix": 672,
+      "states": [
+        "22023",
+        "42601",
+        "F0000"
+      ],
+      "pipeline": [
+        "'grb':2 'sn':1",
+        "'grb':2",
+        "'1987a':1 'grb':2 'sn':1 'sne':1 'supernova':1"
+      ]
+    },
+    "native": {
+      "upstream": 21,
+      "matrix": 672,
+      "states": [
+        "22023",
+        "42601",
+        "F0000"
+      ],
+      "pipeline": [
+        "'grb':2 'sn':1",
+        "'grb':2",
+        "'1987a':1 'grb':2 'sn':1 'sne':1 'supernova':1"
+      ]
+    },
+    "adapted": {
+      "upstream": 21,
+      "matrix": 672,
+      "states": [
+        "22023",
+        "42601",
+        "F0000"
+      ],
+      "pipeline": [
+        "'grb':2 'sn':1",
+        "'grb':2",
+        "'1987a':1 'grb':2 'sn':1 'sne':1 'supernova':1"
+      ]
+    },
+    "trace": {
+      "upstream": 21,
+      "matrix": 672,
+      "states": [
+        "22023",
+        "42601",
+        "F0000"
+      ],
+      "pipeline": [
+        "'grb':2 'sn':1",
+        "'grb':2",
+        "'1987a':1 'grb':2 'sn':1 'sne':1 'supernova':1"
+      ]
+    }
+  },
+  "options": [
+    "MATCHORIG",
+    "MATCHSYNONYMS",
+    "KEEPORIG",
+    "KEEPSYNONYMS"
+  ],
+  "words": 21
+}

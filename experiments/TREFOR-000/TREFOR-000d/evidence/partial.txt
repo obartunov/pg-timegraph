@@ -1,0 +1,22 @@
+OBS A_ENTER
+OBS B_ENTER
+OBS W_ENTER
+TRF use=_value_allocate body=_value_allocate
+TRF use=_value_key body=_value_key
+TRF use=_value_payload body=_value_payload
+TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0
+TRF use=_value_allocate body=_value_allocate
+TRF use=_value_key body=_value_key
+TRF use=_value_payload body=_value_payload
+TRF use=_query_contains body=_query_contains strategy=7 n=2 mode=0
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=0
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=0 recheck=1 check0=0 check1=1
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1
+TRF use=_decide_contains_test body=_decide_contains_test
+TRF use=_decide_contains body=_decide_contains strategy=7 n=2 res=1 recheck=1 check0=1 check1=1
+OBS NEXT 42
+OBS B_ABORT P7002
+OBS A_LEAVE

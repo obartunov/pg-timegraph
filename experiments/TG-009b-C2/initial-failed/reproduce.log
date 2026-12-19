@@ -1,0 +1,16 @@
+/mnt/data/files/pg-dev-kit-f03a0f8-full.tar.gz: OK
+/mnt/data/tg-c2/repro-parent/fresh/pg-dev-kit/install/bin/postgres: OK
+waiting for server to start.... done
+server started
+NOTICE:  table "tg_c2_row" does not exist, skipping
+captured 8 cases 200 SQL command completions
+Traceback (most recent call last):
+  File "/mnt/data/tg-c2/repo/experiments/TG-009b-C2/verify.py", line 71, in <module>
+    gs=[check(r) for r in raw]; assert len({tuple(g['rel']) for g in gs})==8 and len({g['oid'] for g in gs})==1
+        ~~~~~^^^
+  File "/mnt/data/tg-c2/repo/experiments/TG-009b-C2/verify.py", line 34, in check
+    assert t and t.group(1)==xid and t.group(3)==u.group(2) and t.group(4)==('COMMIT' if status=='committed' else 'ABORT')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+waiting for server to shut down.... done
+server stopped

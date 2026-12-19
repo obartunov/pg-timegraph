@@ -1,0 +1,5 @@
+ALTER TEXT SEARCH DICTIONARY xsyn (RULES='xsyn_sample', MATCHORIG=true, MATCHSYNONYMS=false, KEEPORIG=false, KEEPSYNONYMS=false);
+SELECT ts_lexize('xsyn','sn');
+NULL
++ _lex_lookup
+- _lex_lookup

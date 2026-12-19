@@ -1,0 +1,149 @@
+[
+  {
+    "path": "_module",
+    "parent": null,
+    "trf_line": 22,
+    "start": 4,
+    "end": 30
+  },
+  {
+    "path": "_scan",
+    "parent": null,
+    "trf_line": 60,
+    "start": 33,
+    "end": 59
+  },
+  {
+    "path": "_scan_skip",
+    "parent": "_scan",
+    "trf_line": 153,
+    "start": 41,
+    "end": 42
+  },
+  {
+    "path": "_scan_span",
+    "parent": "_scan",
+    "trf_line": 157,
+    "start": 51,
+    "end": 54
+  },
+  {
+    "path": "_order",
+    "parent": null,
+    "trf_line": 75,
+    "start": 62,
+    "end": 66
+  },
+  {
+    "path": "_load",
+    "parent": null,
+    "trf_line": 82,
+    "start": 69,
+    "end": 156
+  },
+  {
+    "path": "_load_open",
+    "parent": "_load",
+    "trf_line": 165,
+    "start": 80,
+    "end": 84
+  },
+  {
+    "path": "_load_fold",
+    "parent": "_load",
+    "trf_line": 172,
+    "start": 99,
+    "end": 100
+  },
+  {
+    "path": "_load_index",
+    "parent": "_load",
+    "trf_line": 176,
+    "start": 107,
+    "end": 139
+  },
+  {
+    "path": "_load_index_room",
+    "parent": "_load_index",
+    "trf_line": 191,
+    "start": 113,
+    "end": 120
+  },
+  {
+    "path": "_load_index_store",
+    "parent": "_load_index",
+    "trf_line": 201,
+    "start": 129,
+    "end": 131
+  },
+  {
+    "path": "_load_seal",
+    "parent": "_load",
+    "trf_line": 207,
+    "start": 150,
+    "end": 151
+  },
+  {
+    "path": "_init",
+    "parent": null,
+    "trf_line": 114,
+    "start": 159,
+    "end": 225
+  },
+  {
+    "path": "_init_defaults",
+    "parent": "_init",
+    "trf_line": 211,
+    "start": 169,
+    "end": 175
+  },
+  {
+    "path": "_init_options",
+    "parent": "_init",
+    "trf_line": 220,
+    "start": 182,
+    "end": 212
+  },
+  {
+    "path": "_init_build",
+    "parent": "_init",
+    "trf_line": 255,
+    "start": 219,
+    "end": 220
+  },
+  {
+    "path": "_lex",
+    "parent": null,
+    "trf_line": 129,
+    "start": 228,
+    "end": 295
+  },
+  {
+    "path": "_lex_lookup",
+    "parent": "_lex",
+    "trf_line": 259,
+    "start": 242,
+    "end": 246
+  },
+  {
+    "path": "_lex_emit",
+    "parent": "_lex",
+    "trf_line": 268,
+    "start": 255,
+    "end": 290
+  },
+  {
+    "path": "_lex_emit_append",
+    "parent": "_lex_emit",
+    "trf_line": 293,
+    "start": 271,
+    "end": 274
+  },
+  {
+    "path": "_lex_emit_finish",
+    "parent": "_lex_emit",
+    "trf_line": 299,
+    "start": 286,
+    "end": 286
+  }
+]
