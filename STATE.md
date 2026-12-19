@@ -64,3 +64,9 @@ This entry supersedes the publication gap recorded above. The full C2 bundle was
 ## 2026-12-19 — preserve the Trefor compiler used for the experiments
 
 [OpenStella/trefor](third_party/OpenStella/) is a complete, unmodified upstream directory from 6c6ad649a9987595da7fc57e735f640c5375e329 with its root license alongside. The original 39-file subtree has Git ID 999915e2820819f2a46ac451508f23b086213dcb. Built C Trefor 5.2.3 on Linux with GCC 14.2 and checked 22 inputs (10 distinct contents). All 72 deterministic output files matched byte for byte, including C and node maps. This verifies regeneration, not identity of the historical executable. Original experiment archives remain unchanged. See [the standalone regeneration check](experiments/verify_trefor.py).
+
+## 2026-12-19 — TimeGraph MVP integration and PGKG-B02 rollback
+
+The integrated tree combines main at 109b879 with the three original commits ending at e370a45. All 3863 paths survived, with only .gitignore combined. The original [semantic snapshot](experiments/PGKG-B02-Semantic/) retains its original static assessment. The [runtime audit](experiments/PGKG-B02-audit/) adds independent measurements from PostgreSQL 20devel f03a0f8 with two PGXS builds of hstore. No core rebuild or new native probes.
+
+The K-only reader matched Seq Scan across all 318 cases on each of the original, mixed and rebuilt indexes. Reverting the reader lost matches in 132 queries on each of the mixed and K-only rebuilt indexes, all for @>. Rebuilding with the original library restored agreement. [Rollback witness and recovery](experiments/PGKG-B02-audit/ROLLBACK.md) and [machine-readable results](experiments/PGKG-B02-audit/rollback.json). Check both directions after writes and after REINDEX. Preserve prior HOLD entries and research priorities.

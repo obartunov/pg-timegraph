@@ -1,0 +1,16 @@
+TREFOR-000 10 checksums OK
+PGKG-B01 18 checksums OK
+TG-009b-C2 126 checksums OK
+Archive members match checked-out files
+TREFOR-000a PASS
+TREFOR-000b PASS
+TREFOR-000c PASS
+TREFOR-000d PASS
+TREFOR-000e PASS
+TREFOR-000f PASS
+TREFOR-000g PASS
+TREFOR-000h PASS
+PGKG-B01 O0/O2 PASS
+results PASS: 8 histories; 336 typed edge instances; 7 negative controls
+second-run PASS: 8 histories; 340 typed edge instances; 7 negative controls
+third-run PASS: 8 histories; 340 typed edge instances; 7 negative controls

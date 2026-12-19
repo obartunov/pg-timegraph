@@ -5,6 +5,7 @@ Research corpus and reproducible experiments for Slonik. See STATE.md for curren
 TG-008: selective native recorder and same-build Frida equivalence.
 
 ## Research collections
+- [TimeGraph MVP and PGKG](timegraph/) — [original B02 semantic analysis](experiments/PGKG-B02-Semantic/), [independent runtime audit](experiments/PGKG-B02-audit/) and [hstore rollback counterexample](experiments/PGKG-B02-audit/ROLLBACK.md).
 
 - [TREFOR-000a–h and two PostgreSQL extension examples](experiments/TREFOR-000/) — start with 000h for the two design trees that expand to identical C.
 - [PGKG-B01](experiments/PGKG-B01/) — conditional structural knowledge on a reduced fixture.

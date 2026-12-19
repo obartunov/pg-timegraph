@@ -1,0 +1,10 @@
+PostgreSQL 20devel
+building old
+building new
+old_old {'reader': 'old', 'index_oid_node_count': '{14085,14085,1268}', 'queries': 318, 'changed': 0, 'errors_by_operator': {'@>': 0, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [1001, 11001], 'candidates': 2, 'rejected': 0}}
+old_new {'reader': 'new', 'index_oid_node_count': '{14085,14085,1268}', 'queries': 318, 'changed': 0, 'errors_by_operator': {'@>': 0, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [1001, 11001], 'candidates': 1000, 'rejected': 998}}
+mixed_new {'reader': 'new', 'index_oid_node_count': '{14091,14091,1268}', 'queries': 318, 'changed': 0, 'errors_by_operator': {'@>': 0, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [1001, 11001], 'candidates': 1000, 'rejected': 998}}
+mixed_old {'reader': 'old', 'index_oid_node_count': '{14091,14091,1268}', 'queries': 318, 'changed': 132, 'errors_by_operator': {'@>': 132, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [1001], 'candidates': 1, 'rejected': 0}}
+fresh_new {'reader': 'new', 'index_oid_node_count': '{14091,14092,1268}', 'queries': 318, 'changed': 0, 'errors_by_operator': {'@>': 0, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [1001, 11001], 'candidates': 1000, 'rejected': 998}}
+fresh_old {'reader': 'old', 'index_oid_node_count': '{14091,14092,1268}', 'queries': 318, 'changed': 132, 'errors_by_operator': {'@>': 132, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [], 'candidates': 0, 'rejected': 0}}
+restored_old {'reader': 'old', 'index_oid_node_count': '{14091,14093,1268}', 'queries': 318, 'changed': 0, 'errors_by_operator': {'@>': 0, '?': 0, '?|': 0, '?&': 0}, 'hot': {'q': "h @> 'hot=>needle'", 'seq': [1001, 11001], 'gin': [1001, 11001], 'candidates': 2, 'rejected': 0}}

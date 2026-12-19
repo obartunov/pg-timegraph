@@ -1,0 +1,289 @@
+
+PostgreSQL stand-alone backend 20devel
+backend> backend> backend> backend> backend> backend> backend> backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h @> '"a"=>"x"'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Rows Removed by Index Recheck: 2"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h @> '"a"=>"x"'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{1,2}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{1,2}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=0.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=0.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h @> '"a"=>"y"'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Rows Removed by Index Recheck: 4"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h @> '"a"=>"y"'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h @> '"a"=>NULL'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Rows Removed by Index Recheck: 3"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h @> '"a"=>NULL'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h @> '"a"=>"NULL"'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Rows Removed by Index Recheck: 3"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h @> '"a"=>"NULL"'::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{3}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{3}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h @> ''::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h @> ''::hstore)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{1,2,3,4,5}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{1,2,3,4,5}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h ? 'a'::text)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=4.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h ? 'a'::text)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{1,2,3,4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{1,2,3,4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h ?| '{z,b}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h ?| '{z,b}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{2,4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{2,4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h ?& '{a,b}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=2.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h ?& '{a,b}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{2,4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{2,4}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h ?& '{}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Heap Blocks: exact=1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h ?& '{}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{1,2,3,4,5}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{1,2,3,4,5}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Aggregate (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  ->  Sort (actual rows=0.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Key: id"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        Sort Method: quicksort  Memory: 25kB"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "        ->  Bitmap Heap Scan on b02_k_only (actual rows=0.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              Recheck Cond: (h ?| '{NULL}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "              ->  Bitmap Index Scan on b02_k_only_idx (actual rows=0.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Cond: (h ?| '{NULL}'::text[])"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "                    Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: answer	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+	 1: answer = "{}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	 2: expected_ids = "{}"	(typeid = 1007, len = -1, typmod = -1, byval = f)
+	----
+backend> backend> backend> backend> backend> 

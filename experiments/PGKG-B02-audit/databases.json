@@ -1,0 +1,116 @@
+[
+  {
+    "name": "demo/b02-timegraph.db",
+    "sha256": "7fc5d1e0a084af7349b8b0bf1f6e0ee641341998b8ffd14774101fc3da0c5c4c",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/b03-timegraph.db",
+    "sha256": "f7ba70f41407affb0ad95eef2fc39472efec422dff476335662bbb89542b6248",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/d01-timegraph.db",
+    "sha256": "3f957765ee02edb32ce63c665d61fa980a78cc55bc66515d41275c9e4e467f68",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/d02-timegraph.db",
+    "sha256": "72a56665a241ed66d824a16ba01092aa30800985400f6ab0abf938677dfa5d67",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/d03-timegraph.db",
+    "sha256": "d8a416dade13a284784ad5bfcf213e289b00d675b8e7f3c640e0da588d80b73f",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/d04-timegraph.db",
+    "sha256": "541b24be2cea59442c635acaff3823d92dbd0d7ba0aec717db55fbd1c72345dd",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/d05-timegraph.db",
+    "sha256": "5c0858c6a0e8d01f43dc46f3a2dcd800caa8788b6d6ff4c95870cb01a56dd7cd",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/t01-timegraph.db",
+    "sha256": "89134a1a1d2bd5fdc7239e153b1a105bc76f903eb23495c0c04aae02a1d9a6fc",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "demo/timegraph.db",
+    "sha256": "2a27a2541b2f3ee76f1a82896565f0a7d593cebe9e0a512b625c84b57c0c3821",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/PGKG-B02-Semantic/semantic-timegraph.db",
+    "sha256": "5a5534dc21eebfd888d7dae8586765b76fa8f8439cda186473d122ef6052c17f",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/PGKG-T01/failed-attempts/preregister-v1/t01-timegraph.db",
+    "sha256": "59ee31b1c70b403d3da1a67620f4c9d4d07af25e5004443ac4fe4ca82ca15a2e",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/PGKG-T02/evidence/failed-attempts/finalize-v2-sqlite-io/partial.db",
+    "sha256": "e5e3f418527a477d2a54100f6a901f619c551f8d621f6958f4aa7bae1928f009",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/PGKG-T02/failed-attempts/finalize-v2-sqlite-io/partial.db",
+    "sha256": "e5e3f418527a477d2a54100f6a901f619c551f8d621f6958f4aa7bae1928f009",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/PGKG-T02/t02-timegraph.db",
+    "sha256": "e558e323bea020a6bb81e0b6efadfe763e34fd5416cea17bc18065b756ad0770",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/PGKG-T03/t03-timegraph.db",
+    "sha256": "6aad47ef1b1c732393691e75eb6d53a4393993f08f21727ed41135e0a0940e0e",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/TRGM-FILTER-01/filter-timegraph.db",
+    "sha256": "e602f131a72855defa2c7a3dcac04e231c55831ac313c11da1ce249fe017cc42",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "experiments/TRGM-FILTER-02/filter02-timegraph.db",
+    "sha256": "e12ac731ca737ff6fbf4801af5915d1b09db20b50d846fb5ddb1b5e5955deda8",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "filter-timegraph.db",
+    "sha256": "e602f131a72855defa2c7a3dcac04e231c55831ac313c11da1ce249fe017cc42",
+    "ok": true,
+    "fk": 0
+  },
+  {
+    "name": "filter02-timegraph.db",
+    "sha256": "e12ac731ca737ff6fbf4801af5915d1b09db20b50d846fb5ddb1b5e5955deda8",
+    "ok": true,
+    "fk": 0
+  }
+]
