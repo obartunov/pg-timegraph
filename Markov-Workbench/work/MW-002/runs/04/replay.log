@@ -1,0 +1,195 @@
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+model.py: OK
+research.py: OK
+evidence.py: OK
+presentation.py: OK
+scenarios.py: OK
+knowledge/catalog.json: OK
+knowledge/observed.json: OK
+knowledge/structure.json: OK
+
+test_deadline (__main__.Test.test_deadline) ... ok
+test_graph (__main__.Test.test_graph) ... ok
+test_invalid (__main__.Test.test_invalid) ... ok
+test_key_order (__main__.Test.test_key_order) ... ok
+test_log (__main__.Test.test_log) ... ok
+test_mask (__main__.Test.test_mask) ... ok
+test_matrix (__main__.Test.test_matrix) ... ok
+test_recheck (__main__.Test.test_recheck) ... ok
+test_renaming (__main__.Test.test_renaming) ... ok
+test_same_order (__main__.Test.test_same_order) ... ok
+test_saved (__main__.Test.test_saved) ... ok
+test_three_programs (__main__.Test.test_three_programs) ... ok
+test_transfer (__main__.Test.test_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.547s
+
+OK
+
+Sealed responses 21dcdd0f3e88a7535604dc97537dda2cdb5ed57bb43ae26c3c21d223d6979e50
+1 time fixed timely [False, True] [['pair']]
+2 time fixed timely True [[]]
+3 time fixed timely False [[]]
+4 identity fixed timely [False, True] [['owner']]
+5 identity fixed timely False [[]]
+6 decision fixed protected [False, True] [['reads'], ['opcode'], ['flip']]
+7 decision fixed protected True [[]]
+8 decision fixed protected False [[]]
+9 decision fixed protected [False, True] [['reads'], ['opcode'], ['flip']]
+10 decision fixed protected True [[]]
+11 gate fixed necessary [False, True] [['bit'], ['flip'], ['swap']]
+12 gate fixed necessary [False, True] [['bit'], ['flip'], ['swap']]
+13 gate fixed necessary True [[]]
+14 gate fixed necessary False [[]]
+15 gate fixed necessary False [[]]
+16 route s1 transfer True [[]]
+17 route s2 transfer [False, True] [['port'], ['receipt']]
+18 route s2 transfer False [[]]
+19 route old transfer True [[]]
+20 route open transfer [False, True] [['port'], ['receipt']]
+21 route new transfer [False, True] [['port'], ['receipt']]
+22 route new transfer False [[]]
+PASS static sets and outcomes 6348 checks including repeated projections
+PASS 20 branch controls (including a common B reference for one-row decisions)
+PASS comparisons 6
+127.0.0.1 - - [20/Dec/2026 04:06:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] code 404, message Not Found
+127.0.0.1 - - [20/Dec/2026 04:06:31] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:31] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:32] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:33] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 04:06:34] "POST /api HTTP/1.1" 200 -
+PASS Chromium 156.0.8078.79 · 22 answers, view.json, view.svg, selectors, matrix, mobile width
+
+PASS MW-002 22 steps, 9 matrices, 6348 projection checks

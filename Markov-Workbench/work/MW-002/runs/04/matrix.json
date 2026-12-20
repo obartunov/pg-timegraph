@@ -1,0 +1,4643 @@
+{
+  "time-fixed": {
+    "area": "time",
+    "knowledge": {
+      "version": "fixed",
+      "coverage": "finite",
+      "stamp": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ]
+        },
+        "history": {
+          "order": [
+            "R",
+            "X",
+            "D",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "1",
+          "operands": [],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": false,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": true
+        }
+      },
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "D",
+            "X"
+          ]
+        },
+        "history": {
+          "order": [
+            "R",
+            "D",
+            "X",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "1",
+          "operands": [],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": false,
+          "read": false,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": true
+        }
+      }
+    ],
+    "tag": "fixed"
+  },
+  "identity-fixed": {
+    "area": "identity",
+    "knowledge": {
+      "version": "fixed",
+      "coverage": "finite",
+      "stamp": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "reads"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "reads"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "reads"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "reads": []
+        },
+        "history": {
+          "order": [
+            "R",
+            "X",
+            "D",
+            "Y",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "Y": {
+              "object": "A@v0",
+              "site": "diagnostic.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "1",
+          "operands": [],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": false,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": true
+        }
+      },
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v0",
+            "site": "diagnostic.slot"
+          },
+          "reads": []
+        },
+        "history": {
+          "order": [
+            "R",
+            "X",
+            "D",
+            "Y",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v0",
+              "site": "diagnostic.slot"
+            },
+            "Y": {
+              "object": "A@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "1",
+          "operands": [],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": false,
+          "read": false,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": true
+        }
+      }
+    ],
+    "tag": "fixed"
+  },
+  "decision-fixed": {
+    "area": "decision",
+    "knowledge": {
+      "version": "fixed",
+      "coverage": "finite",
+      "stamp": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "reads"
+        ],
+        "results": {
+          "timely": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "reads",
+          "opcode"
+        ],
+        "results": {
+          "timely": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "reads",
+          "opcode"
+        ],
+        "results": {
+          "timely": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 3,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "reads": [
+            "X.ret"
+          ],
+          "opcode": "x",
+          "flip": false,
+          "swap": false
+        },
+        "history": {
+          "order": [
+            "R",
+            "X",
+            "D",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "x",
+          "operands": [
+            "X.ret"
+          ],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": true,
+          "necessary": true,
+          "protected": true,
+          "correct": true,
+          "flip_result": false,
+          "swap_result": false
+        }
+      },
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "reads": [],
+          "opcode": "1",
+          "flip": true,
+          "swap": true
+        },
+        "history": {
+          "order": [
+            "R",
+            "X",
+            "D",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "1",
+          "operands": [],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": false,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": true
+        }
+      },
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "reads": [
+            "row.value"
+          ],
+          "opcode": "test(doc[A])",
+          "flip": true,
+          "swap": false
+        },
+        "history": {
+          "order": [
+            "R",
+            "X",
+            "D",
+            "E"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A"
+          ],
+          "program": "test(doc[A])",
+          "operands": [
+            "row.value"
+          ],
+          "register": null,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": false,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": false
+        }
+      }
+    ],
+    "tag": "fixed"
+  },
+  "gate-fixed": {
+    "area": "gate",
+    "knowledge": {
+      "version": "fixed",
+      "coverage": "finite",
+      "stamp": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "reads"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "reads",
+          "opcode"
+        ],
+        "results": {
+          "timely": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "protected": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "correct": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "swap_result": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "reads",
+          "opcode",
+          "bit"
+        ],
+        "results": {
+          "timely": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "read": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "necessary": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "protected": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "correct": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "flip_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "swap_result": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "F": {
+            "kind": "decide",
+            "value": true
+          },
+          "G": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "S": {
+            "kind": "receive",
+            "value": true
+          },
+          "U": {
+            "kind": "load",
+            "value": true
+          },
+          "V": {
+            "kind": "load",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "reads": [
+            "X.ret",
+            "Y.ret",
+            "register"
+          ],
+          "opcode": "x | (b & y)",
+          "bit": 0,
+          "flip": false,
+          "both": false,
+          "swap": false
+        },
+        "history": {
+          "order": [
+            "R",
+            "S",
+            "X",
+            "Y",
+            "U",
+            "V",
+            "D",
+            "F",
+            "E",
+            "G"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "F": {
+              "object": "B@v1",
+              "site": "decide.slot"
+            },
+            "G": {
+              "object": "B@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "S": {
+              "object": "B@v1",
+              "site": "receive.slot"
+            },
+            "U": {
+              "object": "A@v1",
+              "site": "load.slot"
+            },
+            "V": {
+              "object": "B@v1",
+              "site": "load.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "Y": {
+              "object": "B@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            },
+            "B": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A",
+            "B"
+          ],
+          "program": "x | (b & y)",
+          "operands": [
+            "X.ret",
+            "Y.ret",
+            "register"
+          ],
+          "register": 0,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A",
+            "B"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": true,
+          "necessary": true,
+          "protected": true,
+          "correct": true,
+          "flip_result": false,
+          "swap_result": false
+        }
+      },
+      {
+        "events": {
+          "D": {
+            "kind": "decide",
+            "value": true
+          },
+          "E": {
+            "kind": "emit",
+            "value": true
+          },
+          "F": {
+            "kind": "decide",
+            "value": true
+          },
+          "G": {
+            "kind": "emit",
+            "value": true
+          },
+          "R": {
+            "kind": "receive",
+            "value": true
+          },
+          "S": {
+            "kind": "receive",
+            "value": true
+          },
+          "U": {
+            "kind": "load",
+            "value": true
+          },
+          "V": {
+            "kind": "load",
+            "value": true
+          },
+          "X": {
+            "kind": "check",
+            "value": true
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "X",
+            "D"
+          ],
+          "owner": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "reads": [
+            "X.ret",
+            "Y.ret",
+            "register"
+          ],
+          "opcode": "x | (b & y)",
+          "bit": 1,
+          "flip": true,
+          "both": false,
+          "swap": true
+        },
+        "history": {
+          "order": [
+            "R",
+            "S",
+            "X",
+            "Y",
+            "U",
+            "V",
+            "D",
+            "F",
+            "E",
+            "G"
+          ],
+          "bindings": {
+            "D": {
+              "object": "A@v1",
+              "site": "decide.slot"
+            },
+            "E": {
+              "object": "A@v1",
+              "site": "emit.slot"
+            },
+            "F": {
+              "object": "B@v1",
+              "site": "decide.slot"
+            },
+            "G": {
+              "object": "B@v1",
+              "site": "emit.slot"
+            },
+            "R": {
+              "object": "A@v1",
+              "site": "receive.slot"
+            },
+            "S": {
+              "object": "B@v1",
+              "site": "receive.slot"
+            },
+            "U": {
+              "object": "A@v1",
+              "site": "load.slot"
+            },
+            "V": {
+              "object": "B@v1",
+              "site": "load.slot"
+            },
+            "X": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "Y": {
+              "object": "B@v1",
+              "site": "check.slot"
+            }
+          },
+          "documents": {
+            "A": {
+              "a": "2",
+              "b": "1"
+            },
+            "B": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          "returned": [
+            "A",
+            "B"
+          ],
+          "program": "x | (b & y)",
+          "operands": [
+            "X.ret",
+            "Y.ret",
+            "register"
+          ],
+          "register": 1,
+          "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+          "oracle": [
+            "A",
+            "B"
+          ]
+        },
+        "answers": {
+          "timely": true,
+          "read": true,
+          "necessary": false,
+          "protected": false,
+          "correct": true,
+          "flip_result": true,
+          "swap_result": true
+        }
+      }
+    ],
+    "tag": "fixed"
+  },
+  "route-s1": {
+    "area": "route",
+    "knowledge": {
+      "title": "S1 · исходная программа",
+      "study": "change",
+      "system": "S1",
+      "run": "t1",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "verified",
+      "stamp": "0972b8fbfb08bc3a8700de4b32d46a96278ffb015f3734ed5ea6e78c14c36f38",
+      "model_build": "1cbe3aa44fe92071261665bca394650b196894b4bc84238706883fdede39c330",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": true
+        }
+      }
+    ],
+    "tag": "s1"
+  },
+  "route-s2": {
+    "area": "route",
+    "knowledge": {
+      "title": "S2 · добавлен второй вход",
+      "study": "change",
+      "system": "S2",
+      "run": "t2",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "1f8180d1f4862dd7d78c34ce4e727d8b5aeb4dc960a4fee7e72f2f88fcc00675",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": true
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "R",
+          "receipt": false
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1
+            ],
+            "R": [
+              2
+            ]
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": false,
+          "transfer": false,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "R",
+          "receipt": false
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1
+            ],
+            "R": [
+              2
+            ]
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": false,
+          "transfer": false,
+          "completed": true,
+          "match": true
+        }
+      }
+    ],
+    "tag": "s2"
+  },
+  "route-old": {
+    "area": "route",
+    "knowledge": {
+      "title": "S* · прежняя гипотеза",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "assumed",
+      "stamp": "d66b474f52205e822ef76ece4eaae100ba7b686251b5a34b508975256a3a5129",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": true
+        }
+      }
+    ],
+    "tag": "old"
+  },
+  "route-open": {
+    "area": "route",
+    "knowledge": {
+      "title": "S* · охват не доказан",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1-open",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "open",
+      "stamp": "c79f5800bdb9febd85abcf54976839e2103f31d5d9341cb2ddfe9ad541b77baa",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": true
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "R",
+          "receipt": false
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1
+            ],
+            "R": [
+              2
+            ]
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": false,
+          "transfer": false,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "R",
+          "receipt": false
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1
+            ],
+            "R": [
+              2
+            ]
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": false,
+          "transfer": false,
+          "completed": true,
+          "match": true
+        }
+      }
+    ],
+    "tag": "open"
+  },
+  "route-new": {
+    "area": "route",
+    "knowledge": {
+      "title": "S* · исправленный каталог",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "27ad46d22382f681210103f3f66724bdfe75fff605d008083871391e1093bfef",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "version": {
+      "api": "mw-research/3",
+      "rule": "mw-relations/2",
+      "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+      "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+      "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+      "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+    },
+    "rows": [
+      {
+        "level": "events",
+        "columns": [],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "order",
+        "columns": [
+          "pair"
+        ],
+        "results": {
+          "input": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 1,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 1,
+            "mixed": 1,
+            "determines": false,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "level": "binding",
+        "columns": [
+          "pair",
+          "owner"
+        ],
+        "results": {
+          "input": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "transfer": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "completed": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "flow",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "code",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      },
+      {
+        "level": "context",
+        "columns": [
+          "pair",
+          "owner",
+          "port"
+        ],
+        "results": {
+          "input": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "queue": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "transfer": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "completed": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "match": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          }
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "Q",
+          "receipt": true
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1,
+              2
+            ],
+            "R": []
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": true,
+          "transfer": true,
+          "completed": true,
+          "match": true
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "2@v1",
+            "site": "check.slot"
+          },
+          "port": "R",
+          "receipt": false
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1
+            ],
+            "R": [
+              2
+            ]
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 2,
+            "Y": 1,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "2": false,
+            "1": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": false,
+          "transfer": false,
+          "completed": true,
+          "match": false
+        }
+      },
+      {
+        "events": {
+          "R": {
+            "kind": "form"
+          },
+          "S": {
+            "kind": "form"
+          },
+          "U": {
+            "kind": "receive.Q"
+          },
+          "X": {
+            "kind": "check",
+            "value": false
+          },
+          "Y": {
+            "kind": "check",
+            "value": true
+          }
+        },
+        "measure": {
+          "pair": [
+            "S",
+            "X"
+          ],
+          "owner": {
+            "object": "1@v1",
+            "site": "check.slot"
+          },
+          "port": "R",
+          "receipt": false
+        },
+        "history": {
+          "inputs": {
+            "Q": [
+              1
+            ],
+            "R": [
+              2
+            ]
+          },
+          "formed": [
+            1,
+            2
+          ],
+          "checked": [
+            1,
+            2
+          ],
+          "bindings": {
+            "X": 1,
+            "Y": 2,
+            "R": 1,
+            "S": 2,
+            "U": 1
+          },
+          "deadline": "normal",
+          "verdicts": {
+            "1": false,
+            "2": true
+          }
+        },
+        "answers": {
+          "input": true,
+          "queue": false,
+          "transfer": false,
+          "completed": true,
+          "match": true
+        }
+      }
+    ],
+    "tag": "new"
+  }
+}

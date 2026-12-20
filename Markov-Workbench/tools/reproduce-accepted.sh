@@ -17,6 +17,10 @@ replay_stage() (
     echo "PASS $1 JSON"
 )
 
+sha256sum --quiet -c work/MW-002/runs/01/accepted.sha256
+sha256sum --quiet -c work/MW-002/MW002-SHA256SUMS
+echo 'PASS MW-001 and MW-002 manifests'
+
 replay_stage MW-001
 (cd work/MW-001 && python3 -B check_tour.py)
 (
@@ -33,3 +37,13 @@ replay_stage MW-001
     python3 -I -B labels.py
 )
 echo 'PASS MW-001 replay and controls'
+
+replay_stage MW-002
+(
+    cd reviews/mw002
+    sha256sum --quiet -c SHA256SUMS
+    python3 -I -B audit.py
+    python3 -I -B audit.py fixed.sha256
+    python3 -I -B corroborate.py
+)
+echo 'PASS MW-002 replay and controls'

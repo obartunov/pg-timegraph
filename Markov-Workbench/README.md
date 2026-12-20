@@ -16,5 +16,6 @@ python3 -I -B tools/verify.py
 ## Принятые этапы
 
 - [MW-001 · кандидаты и обязательства](work/MW-001/README.md) · [проверки](work/MW-001/runs/04/replay.log) · [Teodor](reviews/MW-001-verdict.md)
+- [MW-002 · порядок и зависимость](work/MW-002/README.md) · [проверки](work/MW-002/runs/04/replay.log) · [Teodor](reviews/MW-002-verdict.md)
 
 Полное воспроизведение из чистой копии — `bash tools/reproduce-accepted.sh`. Зависимости и проверка исходной поставки с `--delivery` описаны в [HANDOFF.md](HANDOFF.md).

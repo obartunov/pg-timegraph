@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Марков · Отношения событий</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><svg width="40" height="32" viewBox="0 0 42 36" aria-hidden="true"><path d="M5 29V6L21 23 37 6V29" stroke="#90eed5" stroke-width="3" fill="none"/><g fill="white"><circle cx="5" cy="29" r="4"/><circle cx="37" cy="29" r="4"/><circle cx="21" cy="23" r="4"/></g></svg>Марков <span>MW–002</span></div>
+<nav><button id="prev" title="Назад">←</button><button id="next" title="Вперёд">→</button><button id="save">Сохранить</button><button id="load">Открыть</button><input id="file" type="file" accept=".json,.svg" hidden></nav></header>
+<main>
+<div class="top"><div><small>ИССЛЕДОВАНИЕ · КОНЕЧНАЯ МОДЕЛЬ</small><h1>Порядок и зависимость</h1></div><div class="buttons"><button id="tour">Маршрут исследования</button><span id="counter"></span></div></div>
+<div id="error" role="alert" hidden></div>
+<div class="layout">
+<aside class="card">
+<h2>Условия опыта</h2>
+<label>Контрпример<select id="case"></select></label>
+<label>Версия знания<select id="knowledge"></select></label>
+<div id="selector"><label>Вход симулятора<select id="variant"></select></label>
+<label>Проекция<select id="level"></select></label>
+<h3>Доступные свидетельства</h3>
+<div id="columns"></div></div>
+<p id="scope"></p>
+<details id="manual"><summary>Изменить срез JSON</summary><p>Передаются только выбранные факты. После применения можно менять вопрос и версию знания.</p><textarea id="raw" aria-label="Срез"></textarea><button id="apply">Применить срез</button></details>
+</aside>
+<div class="center">
+<section class="card">
+<div class="top"><h2>Что наблюдаем</h2><button id="svg">Экспорт SVG</button></div>
+<div id="strip"></div>
+<p id="legend"></p>
+<div id="facts"></div>
+<details><summary>Вход и границы покрытия</summary><pre id="events"></pre></details>
+</section>
+<section class="card">
+<label>Вопрос к срезу<select id="question"></select></label>
+<div id="answer"></div><p id="why"></p><div id="need"></div>
+<details id="pair"><summary>Две совместимые истории</summary><div id="worlds"></div></details>
+<details><summary>Ответ API и основания</summary><button id="download">Скачать JSON</button><pre id="report"></pre></details>
+</section>
+</div>
+<aside class="card">
+<h2>Обязательства</h2><p>От возбуждения до срока · оценка по выбранным данным</p><div id="duties"></div>
+<h3>Остальные вопросы</h3><div id="overview"></div>
+<button id="reveal">Открыть историю симуляции</button><div id="truth" hidden></div>
+</aside>
+</div>
+<section class="card wide" id="difference" hidden></section>
+<section class="card wide"><div class="top"><h2>Достаточность проекций</h2><button id="matrix">Рассчитать QREF</button></div>
+<p>Проверка всех допустимых историй области. При раскрытии матрицы будут видны и альтернативные истории.</p>
+<div id="table"></div><details id="example" hidden><summary>Свидетельства выбранного класса</summary><pre></pre></details></section>
+<section class="card wide"><h2>PGKG · основания и разрывы</h2><div id="graph"></div><p id="note"></p>
+<details><summary>Код, граф и версии</summary><pre id="code"></pre></details></section>
+<footer id="version"></footer>
+</main></body></html>

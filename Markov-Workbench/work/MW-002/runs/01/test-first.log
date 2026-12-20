@@ -1,0 +1,17 @@
+test_deadline (__main__.Test.test_deadline) ... ok
+test_graph (__main__.Test.test_graph) ... ok
+test_invalid (__main__.Test.test_invalid) ... ok
+test_log (__main__.Test.test_log) ... ok
+test_mask (__main__.Test.test_mask) ... ok
+test_matrix (__main__.Test.test_matrix) ... ok
+test_recheck (__main__.Test.test_recheck) ... ok
+test_renaming (__main__.Test.test_renaming) ... ok
+test_same_order (__main__.Test.test_same_order) ... ok
+test_saved (__main__.Test.test_saved) ... ok
+test_three_programs (__main__.Test.test_three_programs) ... ok
+test_transfer (__main__.Test.test_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.470s
+
+OK

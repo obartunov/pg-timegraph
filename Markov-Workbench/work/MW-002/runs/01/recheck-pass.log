@@ -1,0 +1,6 @@
+s1 binding ['channels.predecessors'] ['channels.predecessors'] ['channels.predecessors'] [] True
+s1 flow ['channels.predecessors'] [] ['channels.predecessors'] [['port']] True
+old binding ['channels.predecessors', 'channels.coverage'] ['channels.coverage', 'channels.predecessors'] ['channels.predecessors', 'channels.coverage'] [] True
+old flow ['channels.predecessors', 'channels.coverage'] [] ['channels.predecessors', 'channels.coverage'] [['port']] True
+open binding ['channels.predecessors', 'channels.coverage'] ['channels.coverage', 'channels.predecessors'] ['channels.predecessors', 'channels.coverage'] [] True
+open flow ['channels.predecessors', 'channels.coverage'] [] ['channels.predecessors', 'channels.coverage'] [['port']] True

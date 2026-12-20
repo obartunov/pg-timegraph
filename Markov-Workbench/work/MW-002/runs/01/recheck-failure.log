@@ -1,0 +1,3 @@
+s1 {'answer': True, 'depends': ['scope', 'event.check', 'channels.exclusive', 'port'], 'support': [[]], 'determinacy': {'classes': 1, 'mixed': 0, 'determines': True}}
+s2 {'answer': True, 'depends': ['scope', 'event.check', 'channels.exclusive', 'port'], 'support': [['port']], 'determinacy': {'classes': 2, 'mixed': 0, 'determines': True}}
+Пропущена инвалидация queue

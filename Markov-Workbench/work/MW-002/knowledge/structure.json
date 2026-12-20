@@ -1,0 +1,5 @@
+{
+  "S1": [["form","enqueue"],["enqueue","take.Q"],["take.Q","check"]],
+  "S2": [["form","enqueue"],["enqueue","take.Q"],["take.Q","check"],["form","local"],["local","take.R"],["take.R","check"]],
+  "S*": [["form","enqueue"],["enqueue","take.Q"],["take.Q","check"],["form","local"],["local","take.R"],["take.R","check"]]
+}

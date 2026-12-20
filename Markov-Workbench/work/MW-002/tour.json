@@ -1,0 +1,1578 @@
+{
+  "saved": {
+    "view": {
+      "version": {
+        "api": "mw-research/3",
+        "rule": "mw-relations/2",
+        "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+        "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+        "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+        "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+      },
+      "history": [
+        {
+          "slice": {
+            "case": "time",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {}
+            }
+          },
+          "question": "timely"
+        },
+        {
+          "slice": {
+            "case": "time",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ]
+              }
+            }
+          },
+          "question": "timely"
+        },
+        {
+          "slice": {
+            "case": "time",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "D",
+                  "X"
+                ]
+              }
+            }
+          },
+          "question": "timely"
+        },
+        {
+          "slice": {
+            "case": "identity",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ]
+              }
+            }
+          },
+          "question": "timely"
+        },
+        {
+          "slice": {
+            "case": "identity",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v0",
+                  "site": "diagnostic.slot"
+                }
+              }
+            }
+          },
+          "question": "timely"
+        },
+        {
+          "slice": {
+            "case": "decision",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                }
+              }
+            }
+          },
+          "question": "protected"
+        },
+        {
+          "slice": {
+            "case": "decision",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": [
+                  "X.ret"
+                ]
+              }
+            }
+          },
+          "question": "protected"
+        },
+        {
+          "slice": {
+            "case": "decision",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": []
+              }
+            }
+          },
+          "question": "protected"
+        },
+        {
+          "slice": {
+            "case": "decision",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "swap": false
+              }
+            }
+          },
+          "question": "protected"
+        },
+        {
+          "slice": {
+            "case": "decision",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "flip": false
+              }
+            }
+          },
+          "question": "protected"
+        },
+        {
+          "slice": {
+            "case": "gate",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "F": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "G": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "S": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "U": {
+                  "kind": "load",
+                  "value": true
+                },
+                "V": {
+                  "kind": "load",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": [
+                  "X.ret",
+                  "Y.ret",
+                  "register"
+                ],
+                "opcode": "x | (b & y)"
+              }
+            }
+          },
+          "question": "necessary"
+        },
+        {
+          "slice": {
+            "case": "gate",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "F": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "G": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "S": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "U": {
+                  "kind": "load",
+                  "value": true
+                },
+                "V": {
+                  "kind": "load",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": [
+                  "X.ret",
+                  "Y.ret",
+                  "register"
+                ],
+                "opcode": "x | (b & y)",
+                "both": false
+              }
+            }
+          },
+          "question": "necessary"
+        },
+        {
+          "slice": {
+            "case": "gate",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "F": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "G": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "S": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "U": {
+                  "kind": "load",
+                  "value": true
+                },
+                "V": {
+                  "kind": "load",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": [
+                  "X.ret",
+                  "Y.ret",
+                  "register"
+                ],
+                "opcode": "x | (b & y)",
+                "flip": false
+              }
+            }
+          },
+          "question": "necessary"
+        },
+        {
+          "slice": {
+            "case": "gate",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "F": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "G": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "S": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "U": {
+                  "kind": "load",
+                  "value": true
+                },
+                "V": {
+                  "kind": "load",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": [
+                  "X.ret",
+                  "Y.ret",
+                  "register"
+                ],
+                "opcode": "x | (b & y)",
+                "flip": true
+              }
+            }
+          },
+          "question": "necessary"
+        },
+        {
+          "slice": {
+            "case": "gate",
+            "knowledge": "fixed",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "D": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "E": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "F": {
+                  "kind": "decide",
+                  "value": true
+                },
+                "G": {
+                  "kind": "emit",
+                  "value": true
+                },
+                "R": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "S": {
+                  "kind": "receive",
+                  "value": true
+                },
+                "U": {
+                  "kind": "load",
+                  "value": true
+                },
+                "V": {
+                  "kind": "load",
+                  "value": true
+                },
+                "X": {
+                  "kind": "check",
+                  "value": true
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "X",
+                  "D"
+                ],
+                "owner": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "reads": [
+                  "X.ret",
+                  "Y.ret",
+                  "register"
+                ],
+                "opcode": "x | (b & y)",
+                "bit": 1
+              }
+            }
+          },
+          "question": "necessary"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "s1",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                }
+              }
+            }
+          },
+          "question": "transfer"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "s2",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                }
+              }
+            }
+          },
+          "question": "transfer"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "s2",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                },
+                "port": "R"
+              }
+            }
+          },
+          "question": "transfer"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "old",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                }
+              }
+            }
+          },
+          "question": "transfer"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "open",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                }
+              }
+            }
+          },
+          "question": "transfer"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "new",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                }
+              }
+            }
+          },
+          "question": "transfer"
+        },
+        {
+          "slice": {
+            "case": "route",
+            "knowledge": "new",
+            "context": {
+              "target": "A",
+              "other": "B",
+              "key": "a",
+              "second": "b",
+              "wanted": "2",
+              "different": "1"
+            },
+            "projection": {
+              "events": {
+                "R": {
+                  "kind": "form"
+                },
+                "S": {
+                  "kind": "form"
+                },
+                "U": {
+                  "kind": "receive.Q"
+                },
+                "X": {
+                  "kind": "check",
+                  "value": false
+                },
+                "Y": {
+                  "kind": "check",
+                  "value": true
+                }
+              },
+              "facts": {
+                "pair": [
+                  "S",
+                  "X"
+                ],
+                "owner": {
+                  "object": "2@v1",
+                  "site": "check.slot"
+                },
+                "receipt": false
+              }
+            }
+          },
+          "question": "transfer"
+        }
+      ],
+      "cursor": 0,
+      "hashes": [
+        "9f9f38c8fa7943c9e9acc27eb87e32ad5eaff5e0ee09c97439d5f6971a94d9d5",
+        "7a7ff0db8d10cc6b7265eab3642deef489235e6130dba14162842aba20800144",
+        "141ae875b8efbd7cbbdd6abf1953ce990c8bf9248424267e3766f58f2b440c55",
+        "4274124a6536521ee8b25619dfecc469ddddc92af96be3df1dd4636b625608b0",
+        "c69c0333f148360978e17c9a59a62cc644f3d2dd9bc355e954fbcc439bc6fc79",
+        "75d0dfa5118f9d9490343cff1be2e4030b5263879d7eb6e090e38ed9ca036946",
+        "0a3b2abbef01781d745c00f5b5470026e82010df04bd88941a27c52e0b9bf63f",
+        "16ffb00f20c4acbd3bf45450ebfd9d96ef3aa00e8e971a0ea2f445049c06c04b",
+        "85c6c213a13b01f87ef1902360c0c5e1129f03b61794954ab8e32b2535af18ed",
+        "c45a9889e6c91952e3f4bbd2d3ddedc893cb24d63c9d41b9c805f054dd6cdcc9",
+        "c10079dab8cabdfc0d875af3550ad59a567afea4895f03f0e3dfbb6b0a44d170",
+        "cf670c637321b336bfee1ba5cecba0742d6822fc6eee66d6bd46376eaf4a591c",
+        "faff9960d4e972125dff7c9eae0f5253afac12139b0112bbc8d1642fbc050647",
+        "8c10483a7da8e37adabbae8df82e0f8dfaa21ae4034621ba05d5eeb839858962",
+        "5dde22f7a79a37d0d06cef1afabb122e48050fb1a00c5cbe8ee1849235aa4b87",
+        "381b0c8dd450d93dc698099c91e71276d8cea3a074586b25acd2599478b3255e",
+        "340e9e295ce9a22f6e9c35edeaf25355fa0316feca9c6df0fa8fce437fc705b7",
+        "a29ab2883fd10fa6170366fe919592fe346e0010f873cf3d71eaf708497d0c39",
+        "0756dd20d44137930026a57858633238c5beb3b6434cfe4aeeddac0b3e082fa8",
+        "535c487ef6259a1de59ba532018ad8409c4243927d8799609333ecaee09a6fcd",
+        "81003958f7c12793d3f42b85f03a1816d5912a3fdf38335026bd37b88466592a",
+        "d33d6552e53ec00e6d9eb13b517faa62a3599d8f9c0e809e67d98d437489e61d"
+      ]
+    },
+    "sha256": "f022956955c6af1be0e94dc9f0444125cdc1a1f8f4c19dd65cf2e4cafce99795"
+  },
+  "selectors": [
+    {
+      "case": "time",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": []
+    },
+    {
+      "case": "time",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair"
+      ]
+    },
+    {
+      "case": "time",
+      "n": 1,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair"
+      ]
+    },
+    {
+      "case": "identity",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair"
+      ]
+    },
+    {
+      "case": "identity",
+      "n": 1,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "decision",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "decision",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads"
+      ]
+    },
+    {
+      "case": "decision",
+      "n": 1,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads"
+      ]
+    },
+    {
+      "case": "decision",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "swap"
+      ]
+    },
+    {
+      "case": "decision",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "flip"
+      ]
+    },
+    {
+      "case": "gate",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads",
+        "opcode"
+      ]
+    },
+    {
+      "case": "gate",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads",
+        "opcode",
+        "both"
+      ]
+    },
+    {
+      "case": "gate",
+      "n": 0,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads",
+        "opcode",
+        "flip"
+      ]
+    },
+    {
+      "case": "gate",
+      "n": 1,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads",
+        "opcode",
+        "flip"
+      ]
+    },
+    {
+      "case": "gate",
+      "n": 1,
+      "knowledge": "fixed",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "reads",
+        "opcode",
+        "bit"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "s1",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "s2",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "s2",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "port"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "old",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "open",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "new",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner"
+      ]
+    },
+    {
+      "case": "route",
+      "n": 0,
+      "knowledge": "new",
+      "context": {
+        "target": "A",
+        "other": "B",
+        "key": "a",
+        "second": "b",
+        "wanted": "2",
+        "different": "1"
+      },
+      "columns": [
+        "pair",
+        "owner",
+        "receipt"
+      ]
+    }
+  ]
+}

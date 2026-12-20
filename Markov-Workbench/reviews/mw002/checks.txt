@@ -1,0 +1,17 @@
+s1 negative receipt: MALFORMED None
+old negative receipt: MALFORMED None
+new negative receipt: VALID False
+s2 negative receipt: VALID False
+open negative receipt: VALID False
+Negative controls passed
+BitmapHeapNext ExecQualAndReset DIRECT
+ExecQualAndReset ExecQual DIRECT
+ExecQual ExecEvalExprSwitchContext DIRECT
+ExecEvalExprSwitchContext hstore_contains UNRESOLVED
+533 if (state == NULL)
+534 return true;
+539 ret = ExecEvalExprSwitchContext(state, econtext, &isnull);
+541 /* EEOP_QUAL should never return NULL */
+544 return DatumGetBool(ret);
+556 bool		ret = ExecQual(state, econtext);
+560 return ret;

@@ -1,0 +1,150 @@
+/workspace/scratch/mw002-accepted-check/replay.log
+MW-001 PASS
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -I -B tools/verify.py
+OK baseline files 306
+OK HSTORE-WALK-001, 61 direct pairs, 10 proposed bindings
+OK MW-001 finite domain: 81 databases checked, 4 compatible, results {}, {1}, {2}, {1,2}
+OK T03: two saved pg_trgm events, #10 and #14
+PASS recorded snapshot checks, original SQL discrepancy and corrected GIN tests
+PASS rollback: mixed {1001}, K-only {}, rebuilt with baseline {1001,11001}
+OK TimeGraph: 26 selected tests
+OK baseline files 306
+BASELINE PASS
+
+$ sha256sum -c SHA256SUMS
+./README.md: OK
+./ask.py: OK
+./blind/TASK.md: OK
+./blind/index.json: OK
+./blind/question.json: OK
+./evidence/boundary.json: OK
+./evidence/control.json: OK
+./evidence/prediction.json: OK
+./evidence/reveal.json: OK
+./freeze.py: OK
+./oracle/create_old.sql: OK
+./oracle/old_old.json: OK
+./oracle/old_old.plans: OK
+./oracle/old_old.sql: OK
+./oracle/run.json: OK
+./oracle/world-a.json: OK
+./oracle/world-b.json: OK
+./predict.py: OK
+./run.py: OK
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -I -B run.py
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+reveal.json 106c84b6575d6a70c5e1a63ff650fadf75950244542a7b330a20974ad2f4ad58
+control.json d651ccdf4a23c2de6a101ae51f0f8f6fcf272277b52da08e8de0f4083f9c5427
+boundary.json 58767993245bf951d2701f9660504d618c9ee31cd763dbaa731c2aa35b460bfc
+PASS | 4/81 worlds | cost 1,2 | 4 minimum sets | A=[2], B=[1] | 64/64 archived memberships
+[{'id': 64, 'doc': 'a=>1,b=>1,c=>2', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': False, 'seq': False, 'gin': False}, {'id': 88, 'doc': 'a=>2,b=>1,c=>1', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': True, 'seq': True, 'gin': True}]
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B test_mw.py
+test_against_mw001a (__main__.Experiment.test_against_mw001a) ... ok
+test_all_questions_and_truth (__main__.Experiment.test_all_questions_and_truth) ... ok
+test_bad_evidence (__main__.Experiment.test_bad_evidence) ... ok
+test_boundary_and_minimality (__main__.Experiment.test_boundary_and_minimality) ... ok
+test_check_is_not_inference (__main__.Experiment.test_check_is_not_inference) ... ok
+test_delivery (__main__.Experiment.test_delivery) ... ok
+test_label_range (__main__.Experiment.test_label_range) ... ok
+test_limits (__main__.Experiment.test_limits) ... ok
+test_loss_vs_absence (__main__.Experiment.test_loss_vs_absence) ... ok
+test_missing_and_failed_formation (__main__.Experiment.test_missing_and_failed_formation) ... ok
+test_observation (__main__.Experiment.test_observation) ... ok
+test_open_output (__main__.Experiment.test_open_output) ... ok
+test_termination (__main__.Experiment.test_termination) ... ok
+test_view_and_graph (__main__.Experiment.test_view_and_graph) ... ok
+test_worlds (__main__.Experiment.test_worlds) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.311s
+
+OK
+
+
+Engine {'api': 'mw-research/2', 'rule': 'mw-finite/2', 'graph': {'pgkg-hstore-extended.json': 'd11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b', 'indirect-sites.tsv': 'd0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e', 'semantic-catalog.json': '09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a', 'hstore_gin.c': '2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c'}, 'engine': '20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17'}
+Predictions sealed 0a0787ddd14e9a023d7f336a976aa07cd9c2ccf2502b9b170127f21bb5e64ea9
+PASS 51 cuts, 302 questions, ground truth in each duty projection
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B research.py project
+PASS Python = CLI and alternate input
+$ node browser_test.js http://127.0.0.1:40687 /workspace/scratch/mw002-accepted-check
+127.0.0.1 - - [20/Dec/2026 03:54:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:25] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:25] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:25] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:25] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:25] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] code 404, message Not Found
+127.0.0.1 - - [20/Dec/2026 03:54:26] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:26] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:27] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:54:28] "POST /api HTTP/1.1" 200 -
+PASS Chromium 156.0.8078.79 Python = CLI = UI, two worlds, output prefix, coverage, navigation, JSON/SVG restore, other keys and labels, mobile layout
+
+MW-001 PASS

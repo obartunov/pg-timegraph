@@ -1,0 +1,963 @@
+[
+  {
+    "observe": {
+      "program": "own",
+      "b": null,
+      "action": "observe",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": true,
+        "B": true
+      },
+      "loads_for_A": [
+        "A"
+      ],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_x": {
+      "program": "own",
+      "b": null,
+      "action": "zero_x",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [
+        "A"
+      ],
+      "accept_A": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_xy": {
+      "program": "own",
+      "b": null,
+      "action": "zero_xy",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": false
+      },
+      "loads_for_A": [
+        "A"
+      ],
+      "accept_A": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "change_A": {
+      "program": "own",
+      "b": null,
+      "action": "change_A",
+      "rows": {
+        "A": {
+          "a": "1",
+          "b": "2"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": false,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [
+        "A"
+      ],
+      "accept_A": false,
+      "expected": [
+        "B"
+      ],
+      "output": [
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    }
+  },
+  {
+    "observe": {
+      "program": "always",
+      "b": null,
+      "action": "observe",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": true,
+        "B": true
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_x": {
+      "program": "always",
+      "b": null,
+      "action": "zero_x",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_xy": {
+      "program": "always",
+      "b": null,
+      "action": "zero_xy",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": false
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "change_A": {
+      "program": "always",
+      "b": null,
+      "action": "change_A",
+      "rows": {
+        "A": {
+          "a": "1",
+          "b": "2"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": false,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    }
+  },
+  {
+    "observe": {
+      "program": "again",
+      "b": null,
+      "action": "observe",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": true,
+        "B": true
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_x": {
+      "program": "again",
+      "b": null,
+      "action": "zero_x",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_xy": {
+      "program": "again",
+      "b": null,
+      "action": "zero_xy",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": false
+      },
+      "loads_for_A": [],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "change_A": {
+      "program": "again",
+      "b": null,
+      "action": "change_A",
+      "rows": {
+        "A": {
+          "a": "1",
+          "b": "2"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": false,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [],
+      "accept_A": false,
+      "expected": [
+        "B"
+      ],
+      "output": [
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    }
+  },
+  {
+    "observe": {
+      "program": "combine",
+      "b": 0,
+      "action": "observe",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": true,
+        "B": true
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_x": {
+      "program": "combine",
+      "b": 0,
+      "action": "zero_x",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_xy": {
+      "program": "combine",
+      "b": 0,
+      "action": "zero_xy",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": false
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "change_A": {
+      "program": "combine",
+      "b": 0,
+      "action": "change_A",
+      "rows": {
+        "A": {
+          "a": "1",
+          "b": "2"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": false,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": false,
+      "expected": [
+        "B"
+      ],
+      "output": [
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    }
+  },
+  {
+    "observe": {
+      "program": "combine",
+      "b": 1,
+      "action": "observe",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": true,
+        "B": true
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_x": {
+      "program": "combine",
+      "b": 1,
+      "action": "zero_x",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": true,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "zero_xy": {
+      "program": "combine",
+      "b": 1,
+      "action": "zero_xy",
+      "rows": {
+        "A": {
+          "a": "2",
+          "b": "1"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": true,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": false
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "output": [],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    },
+    "change_A": {
+      "program": "combine",
+      "b": 1,
+      "action": "change_A",
+      "rows": {
+        "A": {
+          "a": "1",
+          "b": "2"
+        },
+        "B": {
+          "a": "2",
+          "b": "1"
+        }
+      },
+      "computed": {
+        "A": false,
+        "B": true
+      },
+      "returned": {
+        "A": false,
+        "B": true
+      },
+      "loads_for_A": [
+        "A",
+        "B"
+      ],
+      "accept_A": true,
+      "expected": [
+        "B"
+      ],
+      "output": [
+        "A",
+        "B"
+      ],
+      "index": {
+        "A": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ],
+        "B": [
+          "Ka",
+          "Kb",
+          "V1",
+          "V2"
+        ]
+      }
+    }
+  }
+]

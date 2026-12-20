@@ -1,0 +1,3246 @@
+[
+  {
+    "study": "change",
+    "interpretation": "Повторная проверка в новой сборке. Прежний вывод для S1 сохранён.",
+    "before": {
+      "title": "S1 · исходная программа",
+      "study": "change",
+      "system": "S1",
+      "run": "t1",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "verified",
+      "stamp": "0972b8fbfb08bc3a8700de4b32d46a96278ffb015f3734ed5ea6e78c14c36f38",
+      "model_build": "1cbe3aa44fe92071261665bca394650b196894b4bc84238706883fdede39c330",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "after": {
+      "title": "S2 · добавлен второй вход",
+      "study": "change",
+      "system": "S2",
+      "run": "t2",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "1f8180d1f4862dd7d78c34ce4e727d8b5aeb4dc960a4fee7e72f2f88fcc00675",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "delta": [
+      "channels.predecessors"
+    ],
+    "same_log": true,
+    "log": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+    "questions": {
+      "input": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "queue": {
+        "recheck": [
+          "channels.predecessors"
+        ],
+        "proof_recheck": [
+          "channels.predecessors"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "new": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "transfer": {
+        "recheck": [
+          "channels.predecessors"
+        ],
+        "proof_recheck": [
+          "channels.predecessors"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "new": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "completed": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "match": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "agrees_with_recompute": true
+      }
+    }
+  },
+  {
+    "study": "change",
+    "interpretation": "Повторная проверка в новой сборке. Прежний вывод для S1 сохранён.",
+    "before": {
+      "title": "S1 · исходная программа",
+      "study": "change",
+      "system": "S1",
+      "run": "t1",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "verified",
+      "stamp": "0972b8fbfb08bc3a8700de4b32d46a96278ffb015f3734ed5ea6e78c14c36f38",
+      "model_build": "1cbe3aa44fe92071261665bca394650b196894b4bc84238706883fdede39c330",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "after": {
+      "title": "S2 · добавлен второй вход",
+      "study": "change",
+      "system": "S2",
+      "run": "t2",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "1f8180d1f4862dd7d78c34ce4e727d8b5aeb4dc960a4fee7e72f2f88fcc00675",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "delta": [
+      "channels.predecessors"
+    ],
+    "same_log": true,
+    "log": "53e578847eb3e189b2698e2286d3ffa452f58292ca7ec9544e8fa55eea5abdaa",
+    "questions": {
+      "input": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "queue": {
+        "recheck": [],
+        "proof_recheck": [
+          "channels.predecessors"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "port"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "port"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "transfer": {
+        "recheck": [],
+        "proof_recheck": [
+          "channels.predecessors"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "port"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "port"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "completed": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "match": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "agrees_with_recompute": true
+      }
+    }
+  },
+  {
+    "study": "revision",
+    "interpretation": "Тот же запуск. Пересмотр предпосылки о полноте перечня каналов.",
+    "before": {
+      "title": "S* · прежняя гипотеза",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "assumed",
+      "stamp": "d66b474f52205e822ef76ece4eaae100ba7b686251b5a34b508975256a3a5129",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "after": {
+      "title": "S* · исправленный каталог",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "27ad46d22382f681210103f3f66724bdfe75fff605d008083871391e1093bfef",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "delta": [
+      "channels.predecessors",
+      "channels.coverage"
+    ],
+    "same_log": true,
+    "log": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+    "questions": {
+      "input": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "queue": {
+        "recheck": [
+          "channels.coverage",
+          "channels.predecessors"
+        ],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "channels.predecessors",
+            "channels.coverage"
+          ],
+          "conditional_on": "K1 предполагает исчерпывающий перечень входов"
+        },
+        "new": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "transfer": {
+        "recheck": [
+          "channels.coverage",
+          "channels.predecessors"
+        ],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "channels.predecessors",
+            "channels.coverage"
+          ],
+          "conditional_on": "K1 предполагает исчерпывающий перечень входов"
+        },
+        "new": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "completed": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "match": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "agrees_with_recompute": true
+      }
+    }
+  },
+  {
+    "study": "revision",
+    "interpretation": "Тот же запуск. Пересмотр предпосылки о полноте перечня каналов.",
+    "before": {
+      "title": "S* · прежняя гипотеза",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "assumed",
+      "stamp": "d66b474f52205e822ef76ece4eaae100ba7b686251b5a34b508975256a3a5129",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "after": {
+      "title": "S* · исправленный каталог",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "27ad46d22382f681210103f3f66724bdfe75fff605d008083871391e1093bfef",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "delta": [
+      "channels.predecessors",
+      "channels.coverage"
+    ],
+    "same_log": true,
+    "log": "53e578847eb3e189b2698e2286d3ffa452f58292ca7ec9544e8fa55eea5abdaa",
+    "questions": {
+      "input": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "queue": {
+        "recheck": [],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "port"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "port"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "transfer": {
+        "recheck": [],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "port"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "port"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "completed": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "match": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "agrees_with_recompute": true
+      }
+    }
+  },
+  {
+    "study": "revision",
+    "interpretation": "Тот же запуск. Пересмотр предпосылки о полноте перечня каналов.",
+    "before": {
+      "title": "S* · охват не доказан",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1-open",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "open",
+      "stamp": "c79f5800bdb9febd85abcf54976839e2103f31d5d9341cb2ddfe9ad541b77baa",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "after": {
+      "title": "S* · исправленный каталог",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "27ad46d22382f681210103f3f66724bdfe75fff605d008083871391e1093bfef",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "delta": [
+      "channels.predecessors",
+      "channels.coverage"
+    ],
+    "same_log": true,
+    "log": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+    "questions": {
+      "input": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "queue": {
+        "recheck": [
+          "channels.coverage",
+          "channels.predecessors"
+        ],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "new": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "transfer": {
+        "recheck": [
+          "channels.coverage",
+          "channels.predecessors"
+        ],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "new": {
+          "status": "UNKNOWN",
+          "reason": "INSUFFICIENT_OBSERVATION",
+          "alternatives": [
+            false,
+            true
+          ],
+          "refinement": {
+            "cost": 1,
+            "minimum_sets": [
+              [
+                "port"
+              ],
+              [
+                "receipt"
+              ]
+            ],
+            "sufficiency": [
+              {
+                "add": [
+                  "port"
+                ],
+                "classes": 2
+              },
+              {
+                "add": [
+                  "receipt"
+                ],
+                "classes": 2
+              }
+            ],
+            "smaller_rejected": {
+              "0": 1
+            }
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 2,
+            "determines": false,
+            "pair": [
+              0,
+              2
+            ]
+          },
+          "support": [],
+          "witnesses": [
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "R": []
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": true,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            },
+            {
+              "history": {
+                "inputs": {
+                  "Q": [
+                    1
+                  ],
+                  "R": [
+                    2
+                  ]
+                },
+                "formed": [
+                  1,
+                  2
+                ],
+                "checked": [
+                  1,
+                  2
+                ],
+                "bindings": {
+                  "X": 2,
+                  "Y": 1,
+                  "R": 1,
+                  "S": 2,
+                  "U": 1
+                },
+                "deadline": "normal",
+                "verdicts": {
+                  "2": false,
+                  "1": true
+                }
+              },
+              "value": false,
+              "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c"
+            }
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "channels.predecessors",
+            "channels.coverage"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "completed": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "match": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 2,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "agrees_with_recompute": true
+      }
+    }
+  },
+  {
+    "study": "revision",
+    "interpretation": "Тот же запуск. Пересмотр предпосылки о полноте перечня каналов.",
+    "before": {
+      "title": "S* · охват не доказан",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1-open",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "open",
+      "stamp": "c79f5800bdb9febd85abcf54976839e2103f31d5d9341cb2ddfe9ad541b77baa",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "after": {
+      "title": "S* · исправленный каталог",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "27ad46d22382f681210103f3f66724bdfe75fff605d008083871391e1093bfef",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "delta": [
+      "channels.predecessors",
+      "channels.coverage"
+    ],
+    "same_log": true,
+    "log": "53e578847eb3e189b2698e2286d3ffa452f58292ca7ec9544e8fa55eea5abdaa",
+    "questions": {
+      "input": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "requires.input"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "queue": {
+        "recheck": [],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "port"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "port"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "transfer": {
+        "recheck": [],
+        "proof_recheck": [
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "port"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "port"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "channels.exclusive",
+            "formed",
+            "end.normal",
+            "requires.Q",
+            "port"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "completed": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": true,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            []
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label"
+          ]
+        },
+        "agrees_with_recompute": true
+      },
+      "match": {
+        "recheck": [],
+        "proof_recheck": [],
+        "old": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "new": {
+          "status": "VALID",
+          "answer": false,
+          "refinement": {
+            "cost": 0,
+            "minimum_sets": [
+              []
+            ],
+            "sufficiency": [
+              {
+                "add": [],
+                "classes": 1
+              }
+            ],
+            "smaller_rejected": {}
+          },
+          "determinacy": {
+            "classes": 4,
+            "mixed": 0,
+            "determines": true
+          },
+          "support": [
+            [
+              "owner"
+            ]
+          ],
+          "depends": [
+            "scope",
+            "event.check",
+            "one_check_per_label",
+            "check.binding"
+          ]
+        },
+        "agrees_with_recompute": true
+      }
+    }
+  }
+]

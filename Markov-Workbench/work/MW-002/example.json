@@ -1,0 +1,76 @@
+{
+  "slice": {
+    "case": "gate",
+    "knowledge": "fixed",
+    "context": {
+      "target": "A",
+      "other": "B",
+      "key": "a",
+      "second": "b",
+      "wanted": "2",
+      "different": "1"
+    },
+    "projection": {
+      "events": {
+        "D": {
+          "kind": "decide",
+          "value": true
+        },
+        "E": {
+          "kind": "emit",
+          "value": true
+        },
+        "F": {
+          "kind": "decide",
+          "value": true
+        },
+        "G": {
+          "kind": "emit",
+          "value": true
+        },
+        "R": {
+          "kind": "receive",
+          "value": true
+        },
+        "S": {
+          "kind": "receive",
+          "value": true
+        },
+        "U": {
+          "kind": "load",
+          "value": true
+        },
+        "V": {
+          "kind": "load",
+          "value": true
+        },
+        "X": {
+          "kind": "check",
+          "value": true
+        },
+        "Y": {
+          "kind": "check",
+          "value": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "opcode": "x | (b & y)",
+        "both": false
+      }
+    }
+  },
+  "question": "necessary"
+}

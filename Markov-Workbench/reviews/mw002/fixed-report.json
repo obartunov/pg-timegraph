@@ -1,0 +1,1870 @@
+{
+  "counts": {
+    "UNKNOWN": 267,
+    "VALID": 5300,
+    "compared": 450,
+    "matrix": 318,
+    "projections": 845
+  },
+  "gate": [
+    {
+      "atom": "both",
+      "n": 0,
+      "result": {
+        "refinement": {
+          "cost": 1,
+          "minimum_sets": [
+            [
+              "bit"
+            ],
+            [
+              "flip"
+            ],
+            [
+              "swap"
+            ]
+          ],
+          "smaller_rejected": {
+            "0": 1
+          },
+          "sufficiency": [
+            {
+              "add": [
+                "bit"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "flip"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "swap"
+              ],
+              "classes": 2
+            }
+          ]
+        },
+        "status": "UNKNOWN",
+        "witnesses": [
+          {
+            "history": {
+              "bindings": {
+                "D": {
+                  "object": "A@v1",
+                  "site": "decide.slot"
+                },
+                "E": {
+                  "object": "A@v1",
+                  "site": "emit.slot"
+                },
+                "F": {
+                  "object": "B@v1",
+                  "site": "decide.slot"
+                },
+                "G": {
+                  "object": "B@v1",
+                  "site": "emit.slot"
+                },
+                "R": {
+                  "object": "A@v1",
+                  "site": "receive.slot"
+                },
+                "S": {
+                  "object": "B@v1",
+                  "site": "receive.slot"
+                },
+                "U": {
+                  "object": "A@v1",
+                  "site": "load.slot"
+                },
+                "V": {
+                  "object": "B@v1",
+                  "site": "load.slot"
+                },
+                "X": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "Y": {
+                  "object": "B@v1",
+                  "site": "check.slot"
+                }
+              },
+              "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+              "documents": {
+                "A": {
+                  "a": "2",
+                  "b": "1"
+                },
+                "B": {
+                  "a": "2",
+                  "b": "1"
+                }
+              },
+              "operands": [
+                "X.ret",
+                "Y.ret",
+                "register"
+              ],
+              "oracle": [
+                "A",
+                "B"
+              ],
+              "order": [
+                "R",
+                "S",
+                "X",
+                "Y",
+                "U",
+                "V",
+                "D",
+                "F",
+                "E",
+                "G"
+              ],
+              "program": "x | (b & y)",
+              "register": 0,
+              "returned": [
+                "A",
+                "B"
+              ]
+            },
+            "same_projection": "904d3063872fd0099336396caafc3e093236165f7dcac3d8ec8a7cd2e0f478b5",
+            "value": true
+          },
+          {
+            "history": {
+              "bindings": {
+                "D": {
+                  "object": "A@v1",
+                  "site": "decide.slot"
+                },
+                "E": {
+                  "object": "A@v1",
+                  "site": "emit.slot"
+                },
+                "F": {
+                  "object": "B@v1",
+                  "site": "decide.slot"
+                },
+                "G": {
+                  "object": "B@v1",
+                  "site": "emit.slot"
+                },
+                "R": {
+                  "object": "A@v1",
+                  "site": "receive.slot"
+                },
+                "S": {
+                  "object": "B@v1",
+                  "site": "receive.slot"
+                },
+                "U": {
+                  "object": "A@v1",
+                  "site": "load.slot"
+                },
+                "V": {
+                  "object": "B@v1",
+                  "site": "load.slot"
+                },
+                "X": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "Y": {
+                  "object": "B@v1",
+                  "site": "check.slot"
+                }
+              },
+              "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+              "documents": {
+                "A": {
+                  "a": "2",
+                  "b": "1"
+                },
+                "B": {
+                  "a": "2",
+                  "b": "1"
+                }
+              },
+              "operands": [
+                "X.ret",
+                "Y.ret",
+                "register"
+              ],
+              "oracle": [
+                "A",
+                "B"
+              ],
+              "order": [
+                "R",
+                "S",
+                "X",
+                "Y",
+                "U",
+                "V",
+                "D",
+                "F",
+                "E",
+                "G"
+              ],
+              "program": "x | (b & y)",
+              "register": 1,
+              "returned": [
+                "A",
+                "B"
+              ]
+            },
+            "same_projection": "904d3063872fd0099336396caafc3e093236165f7dcac3d8ec8a7cd2e0f478b5",
+            "value": false
+          }
+        ]
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "both": false,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "atom": "flip",
+      "n": 0,
+      "result": {
+        "answer": true,
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "flip": false,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "atom": "swap",
+      "n": 0,
+      "result": {
+        "answer": true,
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ],
+            "swap": false
+          }
+        }
+      }
+    },
+    {
+      "atom": "bit",
+      "n": 0,
+      "result": {
+        "answer": true,
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "bit": 0,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "atom": "both",
+      "n": 1,
+      "result": {
+        "refinement": {
+          "cost": 1,
+          "minimum_sets": [
+            [
+              "bit"
+            ],
+            [
+              "flip"
+            ],
+            [
+              "swap"
+            ]
+          ],
+          "smaller_rejected": {
+            "0": 1
+          },
+          "sufficiency": [
+            {
+              "add": [
+                "bit"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "flip"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "swap"
+              ],
+              "classes": 2
+            }
+          ]
+        },
+        "status": "UNKNOWN",
+        "witnesses": [
+          {
+            "history": {
+              "bindings": {
+                "D": {
+                  "object": "A@v1",
+                  "site": "decide.slot"
+                },
+                "E": {
+                  "object": "A@v1",
+                  "site": "emit.slot"
+                },
+                "F": {
+                  "object": "B@v1",
+                  "site": "decide.slot"
+                },
+                "G": {
+                  "object": "B@v1",
+                  "site": "emit.slot"
+                },
+                "R": {
+                  "object": "A@v1",
+                  "site": "receive.slot"
+                },
+                "S": {
+                  "object": "B@v1",
+                  "site": "receive.slot"
+                },
+                "U": {
+                  "object": "A@v1",
+                  "site": "load.slot"
+                },
+                "V": {
+                  "object": "B@v1",
+                  "site": "load.slot"
+                },
+                "X": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "Y": {
+                  "object": "B@v1",
+                  "site": "check.slot"
+                }
+              },
+              "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+              "documents": {
+                "A": {
+                  "a": "2",
+                  "b": "1"
+                },
+                "B": {
+                  "a": "2",
+                  "b": "1"
+                }
+              },
+              "operands": [
+                "X.ret",
+                "Y.ret",
+                "register"
+              ],
+              "oracle": [
+                "A",
+                "B"
+              ],
+              "order": [
+                "R",
+                "S",
+                "X",
+                "Y",
+                "U",
+                "V",
+                "D",
+                "F",
+                "E",
+                "G"
+              ],
+              "program": "x | (b & y)",
+              "register": 0,
+              "returned": [
+                "A",
+                "B"
+              ]
+            },
+            "same_projection": "904d3063872fd0099336396caafc3e093236165f7dcac3d8ec8a7cd2e0f478b5",
+            "value": true
+          },
+          {
+            "history": {
+              "bindings": {
+                "D": {
+                  "object": "A@v1",
+                  "site": "decide.slot"
+                },
+                "E": {
+                  "object": "A@v1",
+                  "site": "emit.slot"
+                },
+                "F": {
+                  "object": "B@v1",
+                  "site": "decide.slot"
+                },
+                "G": {
+                  "object": "B@v1",
+                  "site": "emit.slot"
+                },
+                "R": {
+                  "object": "A@v1",
+                  "site": "receive.slot"
+                },
+                "S": {
+                  "object": "B@v1",
+                  "site": "receive.slot"
+                },
+                "U": {
+                  "object": "A@v1",
+                  "site": "load.slot"
+                },
+                "V": {
+                  "object": "B@v1",
+                  "site": "load.slot"
+                },
+                "X": {
+                  "object": "A@v1",
+                  "site": "check.slot"
+                },
+                "Y": {
+                  "object": "B@v1",
+                  "site": "check.slot"
+                }
+              },
+              "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+              "documents": {
+                "A": {
+                  "a": "2",
+                  "b": "1"
+                },
+                "B": {
+                  "a": "2",
+                  "b": "1"
+                }
+              },
+              "operands": [
+                "X.ret",
+                "Y.ret",
+                "register"
+              ],
+              "oracle": [
+                "A",
+                "B"
+              ],
+              "order": [
+                "R",
+                "S",
+                "X",
+                "Y",
+                "U",
+                "V",
+                "D",
+                "F",
+                "E",
+                "G"
+              ],
+              "program": "x | (b & y)",
+              "register": 1,
+              "returned": [
+                "A",
+                "B"
+              ]
+            },
+            "same_projection": "904d3063872fd0099336396caafc3e093236165f7dcac3d8ec8a7cd2e0f478b5",
+            "value": false
+          }
+        ]
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "both": false,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "atom": "flip",
+      "n": 1,
+      "result": {
+        "answer": false,
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "flip": true,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "atom": "swap",
+      "n": 1,
+      "result": {
+        "answer": false,
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ],
+            "swap": true
+          }
+        }
+      }
+    },
+    {
+      "atom": "bit",
+      "n": 1,
+      "result": {
+        "answer": false,
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "bit": 1,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "manifest": "99f7d34960657f7ddcc9d345f77f0e06100e3f4bd857d9ed9d59eded1051d291",
+  "reply_digest": "25f7db534ad4ebe1db7960f623033ce8b634ae6030e8ebb01737018a1a53e7bc",
+  "route": [
+    {
+      "result": {
+        "answer": true,
+        "depends": [
+          "scope",
+          "event.check",
+          "channels.exclusive",
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "rule": "Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно.",
+      "slice": {
+        "case": "route",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "s1",
+        "projection": {
+          "events": {
+            "R": {
+              "kind": "form"
+            },
+            "S": {
+              "kind": "form"
+            },
+            "U": {
+              "kind": "receive.Q"
+            },
+            "X": {
+              "kind": "check",
+              "value": false
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "owner": {
+              "object": "2@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "S",
+              "X"
+            ]
+          }
+        }
+      },
+      "tag": "s1"
+    },
+    {
+      "result": {
+        "depends": [
+          "scope",
+          "event.check",
+          "channels.exclusive",
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "refinement": {
+          "cost": 1,
+          "minimum_sets": [
+            [
+              "port"
+            ],
+            [
+              "receipt"
+            ]
+          ],
+          "smaller_rejected": {
+            "0": 1
+          },
+          "sufficiency": [
+            {
+              "add": [
+                "port"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "receipt"
+              ],
+              "classes": 2
+            }
+          ]
+        },
+        "status": "UNKNOWN",
+        "witnesses": [
+          {
+            "history": {
+              "bindings": {
+                "R": 1,
+                "S": 2,
+                "U": 1,
+                "X": 2,
+                "Y": 1
+              },
+              "checked": [
+                1,
+                2
+              ],
+              "deadline": "normal",
+              "formed": [
+                1,
+                2
+              ],
+              "inputs": {
+                "Q": [
+                  1,
+                  2
+                ],
+                "R": []
+              },
+              "verdicts": {
+                "1": true,
+                "2": false
+              }
+            },
+            "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+            "value": true
+          },
+          {
+            "history": {
+              "bindings": {
+                "R": 1,
+                "S": 2,
+                "U": 1,
+                "X": 2,
+                "Y": 1
+              },
+              "checked": [
+                1,
+                2
+              ],
+              "deadline": "normal",
+              "formed": [
+                1,
+                2
+              ],
+              "inputs": {
+                "Q": [
+                  1
+                ],
+                "R": [
+                  2
+                ]
+              },
+              "verdicts": {
+                "1": true,
+                "2": false
+              }
+            },
+            "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+            "value": false
+          }
+        ]
+      },
+      "rule": "Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно.",
+      "slice": {
+        "case": "route",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "s2",
+        "projection": {
+          "events": {
+            "R": {
+              "kind": "form"
+            },
+            "S": {
+              "kind": "form"
+            },
+            "U": {
+              "kind": "receive.Q"
+            },
+            "X": {
+              "kind": "check",
+              "value": false
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "owner": {
+              "object": "2@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "S",
+              "X"
+            ]
+          }
+        }
+      },
+      "tag": "s2"
+    },
+    {
+      "result": {
+        "answer": true,
+        "conditional_on": "K1 предполагает исчерпывающий перечень входов",
+        "depends": [
+          "scope",
+          "event.check",
+          "channels.exclusive",
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "refinement": {
+          "cost": 0,
+          "minimum_sets": [
+            []
+          ],
+          "smaller_rejected": {},
+          "sufficiency": [
+            {
+              "add": [],
+              "classes": 1
+            }
+          ]
+        },
+        "status": "VALID"
+      },
+      "rule": "Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно.",
+      "slice": {
+        "case": "route",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "old",
+        "projection": {
+          "events": {
+            "R": {
+              "kind": "form"
+            },
+            "S": {
+              "kind": "form"
+            },
+            "U": {
+              "kind": "receive.Q"
+            },
+            "X": {
+              "kind": "check",
+              "value": false
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "owner": {
+              "object": "2@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "S",
+              "X"
+            ]
+          }
+        }
+      },
+      "tag": "old"
+    },
+    {
+      "result": {
+        "depends": [
+          "scope",
+          "event.check",
+          "channels.exclusive",
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "refinement": {
+          "cost": 1,
+          "minimum_sets": [
+            [
+              "port"
+            ],
+            [
+              "receipt"
+            ]
+          ],
+          "smaller_rejected": {
+            "0": 1
+          },
+          "sufficiency": [
+            {
+              "add": [
+                "port"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "receipt"
+              ],
+              "classes": 2
+            }
+          ]
+        },
+        "status": "UNKNOWN",
+        "witnesses": [
+          {
+            "history": {
+              "bindings": {
+                "R": 1,
+                "S": 2,
+                "U": 1,
+                "X": 2,
+                "Y": 1
+              },
+              "checked": [
+                1,
+                2
+              ],
+              "deadline": "normal",
+              "formed": [
+                1,
+                2
+              ],
+              "inputs": {
+                "Q": [
+                  1,
+                  2
+                ],
+                "R": []
+              },
+              "verdicts": {
+                "1": true,
+                "2": false
+              }
+            },
+            "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+            "value": true
+          },
+          {
+            "history": {
+              "bindings": {
+                "R": 1,
+                "S": 2,
+                "U": 1,
+                "X": 2,
+                "Y": 1
+              },
+              "checked": [
+                1,
+                2
+              ],
+              "deadline": "normal",
+              "formed": [
+                1,
+                2
+              ],
+              "inputs": {
+                "Q": [
+                  1
+                ],
+                "R": [
+                  2
+                ]
+              },
+              "verdicts": {
+                "1": true,
+                "2": false
+              }
+            },
+            "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+            "value": false
+          }
+        ]
+      },
+      "rule": "Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно.",
+      "slice": {
+        "case": "route",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "open",
+        "projection": {
+          "events": {
+            "R": {
+              "kind": "form"
+            },
+            "S": {
+              "kind": "form"
+            },
+            "U": {
+              "kind": "receive.Q"
+            },
+            "X": {
+              "kind": "check",
+              "value": false
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "owner": {
+              "object": "2@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "S",
+              "X"
+            ]
+          }
+        }
+      },
+      "tag": "open"
+    },
+    {
+      "result": {
+        "depends": [
+          "scope",
+          "event.check",
+          "channels.exclusive",
+          "channels.predecessors",
+          "channels.coverage"
+        ],
+        "refinement": {
+          "cost": 1,
+          "minimum_sets": [
+            [
+              "port"
+            ],
+            [
+              "receipt"
+            ]
+          ],
+          "smaller_rejected": {
+            "0": 1
+          },
+          "sufficiency": [
+            {
+              "add": [
+                "port"
+              ],
+              "classes": 2
+            },
+            {
+              "add": [
+                "receipt"
+              ],
+              "classes": 2
+            }
+          ]
+        },
+        "status": "UNKNOWN",
+        "witnesses": [
+          {
+            "history": {
+              "bindings": {
+                "R": 1,
+                "S": 2,
+                "U": 1,
+                "X": 2,
+                "Y": 1
+              },
+              "checked": [
+                1,
+                2
+              ],
+              "deadline": "normal",
+              "formed": [
+                1,
+                2
+              ],
+              "inputs": {
+                "Q": [
+                  1,
+                  2
+                ],
+                "R": []
+              },
+              "verdicts": {
+                "1": true,
+                "2": false
+              }
+            },
+            "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+            "value": true
+          },
+          {
+            "history": {
+              "bindings": {
+                "R": 1,
+                "S": 2,
+                "U": 1,
+                "X": 2,
+                "Y": 1
+              },
+              "checked": [
+                1,
+                2
+              ],
+              "deadline": "normal",
+              "formed": [
+                1,
+                2
+              ],
+              "inputs": {
+                "Q": [
+                  1
+                ],
+                "R": [
+                  2
+                ]
+              },
+              "verdicts": {
+                "1": true,
+                "2": false
+              }
+            },
+            "same_projection": "4e01a7a1112333cf72ffcdc5eb680ad96420b7d1762e35c8cae3e9bd75c2cc1c",
+            "value": false
+          }
+        ]
+      },
+      "rule": "Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно.",
+      "slice": {
+        "case": "route",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "new",
+        "projection": {
+          "events": {
+            "R": {
+              "kind": "form"
+            },
+            "S": {
+              "kind": "form"
+            },
+            "U": {
+              "kind": "receive.Q"
+            },
+            "X": {
+              "kind": "check",
+              "value": false
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "owner": {
+              "object": "2@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "S",
+              "X"
+            ]
+          }
+        }
+      },
+      "tag": "new"
+    }
+  ],
+  "sorting": {
+    "after": [
+      [
+        "bit"
+      ],
+      [
+        "flip"
+      ],
+      [
+        "swap"
+      ]
+    ],
+    "before": [
+      [
+        "bit"
+      ],
+      [
+        "flip"
+      ],
+      [
+        "swap"
+      ]
+    ],
+    "opened": true,
+    "reason": null,
+    "request": {
+      "question": "necessary",
+      "slice": {
+        "case": "gate",
+        "context": {
+          "different": "1",
+          "key": "a",
+          "other": "B",
+          "second": "b",
+          "target": "A",
+          "wanted": "2"
+        },
+        "knowledge": "fixed",
+        "projection": {
+          "events": {
+            "D": {
+              "kind": "decide",
+              "value": true
+            },
+            "E": {
+              "kind": "emit",
+              "value": true
+            },
+            "F": {
+              "kind": "decide",
+              "value": true
+            },
+            "G": {
+              "kind": "emit",
+              "value": true
+            },
+            "R": {
+              "kind": "receive",
+              "value": true
+            },
+            "S": {
+              "kind": "receive",
+              "value": true
+            },
+            "U": {
+              "kind": "load",
+              "value": true
+            },
+            "V": {
+              "kind": "load",
+              "value": true
+            },
+            "X": {
+              "kind": "check",
+              "value": true
+            },
+            "Y": {
+              "kind": "check",
+              "value": true
+            }
+          },
+          "facts": {
+            "bit": 0,
+            "flip": false,
+            "opcode": "x | (b & y)",
+            "owner": {
+              "object": "A@v1",
+              "site": "check.slot"
+            },
+            "pair": [
+              "X",
+              "D"
+            ],
+            "reads": [
+              "X.ret",
+              "Y.ret",
+              "register"
+            ],
+            "swap": false
+          }
+        }
+      }
+    }
+  }
+}

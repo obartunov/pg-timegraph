@@ -1,0 +1,1430 @@
+{
+  "prediction_sha256": "21dcdd0f3e88a7535604dc97537dda2cdb5ed57bb43ae26c3c21d223d6979e50",
+  "histories": [
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "1",
+        "operands": [],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ]
+      },
+      "scope": "time"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "1",
+        "operands": [],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ]
+      },
+      "scope": "time"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "D",
+          "X",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "1",
+        "operands": [],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "D",
+          "X"
+        ]
+      },
+      "scope": "time"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "Y",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "Y": {
+            "object": "A@v0",
+            "site": "diagnostic.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "1",
+        "operands": [],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": []
+      },
+      "scope": "identity"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "Y",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v0",
+            "site": "diagnostic.slot"
+          },
+          "Y": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "1",
+        "operands": [],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v0",
+          "site": "diagnostic.slot"
+        },
+        "reads": []
+      },
+      "scope": "identity"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "x",
+        "operands": [
+          "X.ret"
+        ],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret"
+        ],
+        "opcode": "x",
+        "flip": false,
+        "swap": false
+      },
+      "scope": "decision"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "x",
+        "operands": [
+          "X.ret"
+        ],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret"
+        ],
+        "opcode": "x",
+        "flip": false,
+        "swap": false
+      },
+      "scope": "decision"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "1",
+        "operands": [],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [],
+        "opcode": "1",
+        "flip": true,
+        "swap": true
+      },
+      "scope": "decision"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "x",
+        "operands": [
+          "X.ret"
+        ],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret"
+        ],
+        "opcode": "x",
+        "flip": false,
+        "swap": false
+      },
+      "scope": "decision"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "X",
+          "D",
+          "E"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A"
+        ],
+        "program": "x",
+        "operands": [
+          "X.ret"
+        ],
+        "register": null,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret"
+        ],
+        "opcode": "x",
+        "flip": false,
+        "swap": false
+      },
+      "scope": "decision"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "S",
+          "X",
+          "Y",
+          "U",
+          "V",
+          "D",
+          "F",
+          "E",
+          "G"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "F": {
+            "object": "B@v1",
+            "site": "decide.slot"
+          },
+          "G": {
+            "object": "B@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "S": {
+            "object": "B@v1",
+            "site": "receive.slot"
+          },
+          "U": {
+            "object": "A@v1",
+            "site": "load.slot"
+          },
+          "V": {
+            "object": "B@v1",
+            "site": "load.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "Y": {
+            "object": "B@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          },
+          "B": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A",
+          "B"
+        ],
+        "program": "x | (b & y)",
+        "operands": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "register": 0,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A",
+          "B"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "opcode": "x | (b & y)",
+        "bit": 0,
+        "flip": false,
+        "both": false,
+        "swap": false
+      },
+      "scope": "gate"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "S",
+          "X",
+          "Y",
+          "U",
+          "V",
+          "D",
+          "F",
+          "E",
+          "G"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "F": {
+            "object": "B@v1",
+            "site": "decide.slot"
+          },
+          "G": {
+            "object": "B@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "S": {
+            "object": "B@v1",
+            "site": "receive.slot"
+          },
+          "U": {
+            "object": "A@v1",
+            "site": "load.slot"
+          },
+          "V": {
+            "object": "B@v1",
+            "site": "load.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "Y": {
+            "object": "B@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          },
+          "B": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A",
+          "B"
+        ],
+        "program": "x | (b & y)",
+        "operands": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "register": 0,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A",
+          "B"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "opcode": "x | (b & y)",
+        "bit": 0,
+        "flip": false,
+        "both": false,
+        "swap": false
+      },
+      "scope": "gate"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "S",
+          "X",
+          "Y",
+          "U",
+          "V",
+          "D",
+          "F",
+          "E",
+          "G"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "F": {
+            "object": "B@v1",
+            "site": "decide.slot"
+          },
+          "G": {
+            "object": "B@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "S": {
+            "object": "B@v1",
+            "site": "receive.slot"
+          },
+          "U": {
+            "object": "A@v1",
+            "site": "load.slot"
+          },
+          "V": {
+            "object": "B@v1",
+            "site": "load.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "Y": {
+            "object": "B@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          },
+          "B": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A",
+          "B"
+        ],
+        "program": "x | (b & y)",
+        "operands": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "register": 0,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A",
+          "B"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "opcode": "x | (b & y)",
+        "bit": 0,
+        "flip": false,
+        "both": false,
+        "swap": false
+      },
+      "scope": "gate"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "S",
+          "X",
+          "Y",
+          "U",
+          "V",
+          "D",
+          "F",
+          "E",
+          "G"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "F": {
+            "object": "B@v1",
+            "site": "decide.slot"
+          },
+          "G": {
+            "object": "B@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "S": {
+            "object": "B@v1",
+            "site": "receive.slot"
+          },
+          "U": {
+            "object": "A@v1",
+            "site": "load.slot"
+          },
+          "V": {
+            "object": "B@v1",
+            "site": "load.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "Y": {
+            "object": "B@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          },
+          "B": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A",
+          "B"
+        ],
+        "program": "x | (b & y)",
+        "operands": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "register": 1,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A",
+          "B"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "opcode": "x | (b & y)",
+        "bit": 1,
+        "flip": true,
+        "both": false,
+        "swap": true
+      },
+      "scope": "gate"
+    },
+    {
+      "snapshot": {
+        "order": [
+          "R",
+          "S",
+          "X",
+          "Y",
+          "U",
+          "V",
+          "D",
+          "F",
+          "E",
+          "G"
+        ],
+        "bindings": {
+          "D": {
+            "object": "A@v1",
+            "site": "decide.slot"
+          },
+          "E": {
+            "object": "A@v1",
+            "site": "emit.slot"
+          },
+          "F": {
+            "object": "B@v1",
+            "site": "decide.slot"
+          },
+          "G": {
+            "object": "B@v1",
+            "site": "emit.slot"
+          },
+          "R": {
+            "object": "A@v1",
+            "site": "receive.slot"
+          },
+          "S": {
+            "object": "B@v1",
+            "site": "receive.slot"
+          },
+          "U": {
+            "object": "A@v1",
+            "site": "load.slot"
+          },
+          "V": {
+            "object": "B@v1",
+            "site": "load.slot"
+          },
+          "X": {
+            "object": "A@v1",
+            "site": "check.slot"
+          },
+          "Y": {
+            "object": "B@v1",
+            "site": "check.slot"
+          }
+        },
+        "documents": {
+          "A": {
+            "a": "2",
+            "b": "1"
+          },
+          "B": {
+            "a": "2",
+            "b": "1"
+          }
+        },
+        "returned": [
+          "A",
+          "B"
+        ],
+        "program": "x | (b & y)",
+        "operands": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "register": 1,
+        "bindings_scope": "scan-1 / attempt-1 / S1 / @>",
+        "oracle": [
+          "A",
+          "B"
+        ]
+      },
+      "facts": {
+        "pair": [
+          "X",
+          "D"
+        ],
+        "owner": {
+          "object": "A@v1",
+          "site": "check.slot"
+        },
+        "reads": [
+          "X.ret",
+          "Y.ret",
+          "register"
+        ],
+        "opcode": "x | (b & y)",
+        "bit": 1,
+        "flip": true,
+        "both": false,
+        "swap": true
+      },
+      "scope": "gate"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1,
+            2
+          ],
+          "R": []
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "Q",
+        "receipt": true
+      },
+      "scope": "route"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1
+          ],
+          "R": [
+            2
+          ]
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "R",
+        "receipt": false
+      },
+      "scope": "route"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1
+          ],
+          "R": [
+            2
+          ]
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "R",
+        "receipt": false
+      },
+      "scope": "route"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1
+          ],
+          "R": [
+            2
+          ]
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "R",
+        "receipt": false
+      },
+      "scope": "route"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1
+          ],
+          "R": [
+            2
+          ]
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "R",
+        "receipt": false
+      },
+      "scope": "route"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1
+          ],
+          "R": [
+            2
+          ]
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "R",
+        "receipt": false
+      },
+      "scope": "route"
+    },
+    {
+      "snapshot": {
+        "inputs": {
+          "Q": [
+            1
+          ],
+          "R": [
+            2
+          ]
+        },
+        "formed": [
+          1,
+          2
+        ],
+        "checked": [
+          1,
+          2
+        ],
+        "bindings": {
+          "X": 2,
+          "Y": 1,
+          "R": 1,
+          "S": 2,
+          "U": 1
+        },
+        "deadline": "normal",
+        "verdicts": {
+          "2": false,
+          "1": true
+        }
+      },
+      "facts": {
+        "pair": [
+          "S",
+          "X"
+        ],
+        "owner": {
+          "object": "2@v1",
+          "site": "check.slot"
+        },
+        "port": "R",
+        "receipt": false
+      },
+      "scope": "route"
+    }
+  ]
+}

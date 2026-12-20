@@ -1,0 +1,443 @@
+{
+  "version": {
+    "api": "mw-research/3",
+    "rule": "mw-relations/2",
+    "knowledge": "6c2e4a537f6929f8d90b9819892daae2bcee3b98ac00f44b679f68bee427f677",
+    "engine": "c48bc6779f34b88c60eb7bde4ae8f6a3698cf7adce3efd2c32017fe9d25e092c",
+    "log": "b61fce17e90c1141d11a31c5a567689230274612f89b52cb0274c94ecba36d1d",
+    "graph": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b"
+  },
+  "domains": {
+    "time": "Два порядка. Одна строка, одна точная проверка, решение безусловно.",
+    "identity": "Две положительные проверки разных версий по разные стороны D. Возможны две биекции.",
+    "decision": "Три выражения D. Своя проверка, константа или повторное вычисление по документу.",
+    "gate": "Одна формула над двумя проверками. Регистр b принимает 0 или 1. Обе загрузки выполняются всегда.",
+    "route": "Наблюдение MW-001, срез 4. Исследуется метка 2. Каналы взаимоисключающие, других входов нет."
+  },
+  "cases": {
+    "time": "01 · Срок принятия",
+    "identity": "02 · Чья проверка?",
+    "decision": "03 · Источник решения",
+    "gate": "04 · Два результата",
+    "route": "05 · Версии путей"
+  },
+  "available": {
+    "time": [
+      "pair"
+    ],
+    "identity": [
+      "pair",
+      "owner",
+      "reads"
+    ],
+    "decision": [
+      "pair",
+      "owner",
+      "reads",
+      "opcode",
+      "flip",
+      "swap"
+    ],
+    "gate": [
+      "pair",
+      "owner",
+      "reads",
+      "opcode",
+      "bit",
+      "flip",
+      "both",
+      "swap"
+    ],
+    "route": [
+      "pair",
+      "owner",
+      "port",
+      "receipt"
+    ]
+  },
+  "levels": {
+    "events": [
+      "P0 · Экземпляры",
+      []
+    ],
+    "order": [
+      "P1 · Порядок",
+      [
+        "pair"
+      ]
+    ],
+    "binding": [
+      "P2 · Объекты и места",
+      [
+        "pair",
+        "owner"
+      ]
+    ],
+    "flow": [
+      "P3 · Поток данных",
+      [
+        "pair",
+        "owner",
+        "reads",
+        "port"
+      ]
+    ],
+    "code": [
+      "P4 · Выражение",
+      [
+        "pair",
+        "owner",
+        "reads",
+        "port",
+        "opcode"
+      ]
+    ],
+    "context": [
+      "P5 · Контекст",
+      [
+        "pair",
+        "owner",
+        "reads",
+        "port",
+        "opcode",
+        "bit"
+      ]
+    ]
+  },
+  "questions": {
+    "timely": [
+      "Проверка вовремя?",
+      "Завершение проверки своей версии строго предшествует принятию D."
+    ],
+    "read": [
+      "Результат прочитан?",
+      "В операнды D поступил результат проверки именно этой версии."
+    ],
+    "necessary": [
+      "Нужен ли положительный результат?",
+      "При подмене только результата своей проверки на 0 решение D должно измениться."
+    ],
+    "protected": [
+      "Принятие защищено?",
+      "Требуются одновременно срок, чтение своего результата и его необходимость."
+    ],
+    "correct": [
+      "Выдача совпала с запросом?",
+      "Сравнение выдачи с точным предикатом по всем документам."
+    ],
+    "flip_result": [
+      "Примут при подмене проверки?",
+      "Изменён только результат своей проверки. Документ, другая строка и режим фиксированы."
+    ],
+    "swap_result": [
+      "Примут при замене документа?",
+      "У A переставлены значения, K и V сохранены. Повторно вычислены все операции."
+    ],
+    "input": [
+      "Был какой-либо вход?",
+      "Проверяющий не может работать без входа."
+    ],
+    "queue": [
+      "Передано через Q?",
+      "Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно."
+    ],
+    "transfer": [
+      "Исполнен договор передачи?",
+      "Сформированный кандидат обязан пройти именно через Q до штатного закрытия."
+    ],
+    "completed": [
+      "Проверка завершена?",
+      "Записано завершение точной проверки выбранной метки."
+    ],
+    "match": [
+      "Строка подходит?",
+      "Результат точной проверки этой версии для данного предиката."
+    ]
+  },
+  "by_case": {
+    "time": [
+      "timely",
+      "read",
+      "necessary",
+      "protected",
+      "correct",
+      "flip_result",
+      "swap_result"
+    ],
+    "identity": [
+      "timely",
+      "read",
+      "necessary",
+      "protected",
+      "correct",
+      "flip_result",
+      "swap_result"
+    ],
+    "decision": [
+      "timely",
+      "read",
+      "necessary",
+      "protected",
+      "correct",
+      "flip_result",
+      "swap_result"
+    ],
+    "gate": [
+      "timely",
+      "read",
+      "necessary",
+      "protected",
+      "correct",
+      "flip_result",
+      "swap_result"
+    ],
+    "route": [
+      "input",
+      "queue",
+      "transfer",
+      "completed",
+      "match"
+    ]
+  },
+  "measures": {
+    "pair": "Порядок X и D",
+    "owner": "Версия у X",
+    "reads": "Источники операндов D",
+    "opcode": "Выражение D",
+    "bit": "Значение регистра b",
+    "flip": "Подмена только x → 0",
+    "both": "Подмена x,y → 0",
+    "swap": "Смена документа A",
+    "port": "Входной порт проверки",
+    "receipt": "Запись приёма Q до срока"
+  },
+  "knowledge": {
+    "s1": {
+      "title": "S1 · исходная программа",
+      "study": "change",
+      "system": "S1",
+      "run": "t1",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "verified",
+      "stamp": "0972b8fbfb08bc3a8700de4b32d46a96278ffb015f3734ed5ea6e78c14c36f38",
+      "model_build": "1cbe3aa44fe92071261665bca394650b196894b4bc84238706883fdede39c330",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "s2": {
+      "title": "S2 · добавлен второй вход",
+      "study": "change",
+      "system": "S2",
+      "run": "t2",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "1f8180d1f4862dd7d78c34ce4e727d8b5aeb4dc960a4fee7e72f2f88fcc00675",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    },
+    "old": {
+      "title": "S* · прежняя гипотеза",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "assumed",
+      "stamp": "d66b474f52205e822ef76ece4eaae100ba7b686251b5a34b508975256a3a5129",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "open": {
+      "title": "S* · охват не доказан",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K1-open",
+      "paths": [
+        "Q"
+      ],
+      "coverage": "open",
+      "stamp": "c79f5800bdb9febd85abcf54976839e2103f31d5d9341cb2ddfe9ad541b77baa",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "none"
+    },
+    "new": {
+      "title": "S* · исправленный каталог",
+      "study": "revision",
+      "system": "S*",
+      "run": "t3",
+      "version": "K2",
+      "paths": [
+        "Q",
+        "R"
+      ],
+      "coverage": "verified",
+      "stamp": "27ad46d22382f681210103f3f66724bdfe75fff605d008083871391e1093bfef",
+      "model_build": "e02f46b72cc9800ffa268a54bc368f388178cd8f95e68d3a8d6c83b18bf6183d",
+      "routes": [
+        [
+          "form",
+          "enqueue",
+          "take.Q",
+          "check"
+        ],
+        [
+          "form",
+          "local",
+          "take.R",
+          "check"
+        ]
+      ],
+      "origin": "MANUAL_MODEL",
+      "certificate": "exhaustive DAG"
+    }
+  },
+  "pgkg": {
+    "revision": "f03a0f8",
+    "binary": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+    "nodes": [
+      {
+        "name": "BitmapHeapNext",
+        "id": 5037,
+        "path": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 172
+      },
+      {
+        "name": "ExecQualAndReset",
+        "id": 21237,
+        "path": "src/include/executor/executor.h",
+        "line": 554
+      },
+      {
+        "name": "ExecQual",
+        "id": 21236,
+        "path": "src/include/executor/executor.h",
+        "line": 527
+      },
+      {
+        "name": "ExecEvalExprSwitchContext",
+        "id": 21233,
+        "path": "src/include/executor/executor.h",
+        "line": 444
+      },
+      {
+        "name": "hstore_contains",
+        "id": 22852,
+        "path": "contrib/hstore/hstore_op.c",
+        "line": 962
+      }
+    ],
+    "edges": [
+      {
+        "src": "BitmapHeapNext",
+        "dst": "ExecQualAndReset",
+        "type": "DIRECT"
+      },
+      {
+        "src": "ExecQualAndReset",
+        "dst": "ExecQual",
+        "type": "DIRECT"
+      },
+      {
+        "src": "ExecQual",
+        "dst": "ExecEvalExprSwitchContext",
+        "type": "DIRECT"
+      },
+      {
+        "src": "ExecEvalExprSwitchContext",
+        "dst": "hstore_contains",
+        "type": "UNRESOLVED"
+      }
+    ],
+    "sha256": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+    "returns": [
+      {
+        "line": 533,
+        "text": "if (state == NULL)"
+      },
+      {
+        "line": 534,
+        "text": "return true;"
+      },
+      {
+        "line": 539,
+        "text": "ret = ExecEvalExprSwitchContext(state, econtext, &isnull);"
+      },
+      {
+        "line": 541,
+        "text": "/* EEOP_QUAL should never return NULL */"
+      },
+      {
+        "line": 544,
+        "text": "return DatumGetBool(ret);"
+      },
+      {
+        "line": 556,
+        "text": "bool\t\tret = ExecQual(state, econtext);"
+      },
+      {
+        "line": 560,
+        "text": "return ret;"
+      }
+    ],
+    "note": "Ручной выбор фрагмента. PGKG не устанавливает использование результата в D. Порты Q и R, место D и выражения решений заданы моделью, не извлечены из PostgreSQL."
+  },
+  "defaults": {
+    "target": "A",
+    "other": "B",
+    "key": "a",
+    "second": "b",
+    "wanted": "2",
+    "different": "1"
+  }
+}

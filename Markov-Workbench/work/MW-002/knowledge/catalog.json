@@ -1,0 +1,7 @@
+{
+  "s1":{"title":"S1 · исходная программа","study":"change","system":"S1","run":"t1","version":"K1","paths":["Q"],"coverage":"verified","actual":["Q"]},
+  "s2":{"title":"S2 · добавлен второй вход","study":"change","system":"S2","run":"t2","version":"K2","paths":["Q","R"],"coverage":"verified","actual":["Q","R"]},
+  "old":{"title":"S* · прежняя гипотеза","study":"revision","system":"S*","run":"t3","version":"K1","paths":["Q"],"coverage":"assumed","actual":["Q","R"]},
+  "open":{"title":"S* · охват не доказан","study":"revision","system":"S*","run":"t3","version":"K1-open","paths":["Q"],"coverage":"open","actual":["Q","R"]},
+  "new":{"title":"S* · исправленный каталог","study":"revision","system":"S*","run":"t3","version":"K2","paths":["Q","R"],"coverage":"verified","actual":["Q","R"]}
+}
