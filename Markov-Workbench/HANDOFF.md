@@ -8,6 +8,7 @@
 | MW-002 · порядок, зависимость и знание | [Первая](work/MW-002-v1/) · [исправленная и журнал](work/MW-002/README.md) | [Контрпример](reviews/MW-002-pre.md) · [заключение](reviews/MW-002-verdict.md) |
 | MW-003 · идентичность значения и память | [Опыт и результаты](work/MW-003/README.md) · [API](work/MW-003/API.md) | [До реализации](reviews/MW-003-pre.md) · [заключение по ядру](reviews/MW-003-verdict.md) |
 | MW-003a · минимальная память | [Исследование](work/MW-003a/README.md) · [API](work/MW-003a/API.md) | [До реализации](reviews/MW-003a-pre.md) · [заключение](reviews/MW-003a-verdict.md) |
+| RESEARCH-WORKBENCH-01 · общий Research API | [Checkpoint и журнал исправлений](work/RESEARCH-WORKBENCH-01/REPORT.md) · [запуск](work/RESEARCH-WORKBENCH-01/README.md) | OPEN · заключения Teodor по этому слою нет |
 
 ## Как восстановить работу
 
@@ -20,6 +21,24 @@ bash tools/reproduce-accepted.sh
 bash tools/reproduce-mw003.sh
 bash tools/reproduce-mw003a.sh
 ```
+
+Для generalized Research Workbench перейдите в `work/RESEARCH-WORKBENCH-01`. Клиент использует исходные sibling-каталоги MW-001–003a; production копирует их в автономный `dist`. `.env` и credentials нужно создать локально по `.env.example`, они не публикуются.
+
+```bash
+cd work/RESEARCH-WORKBENCH-01
+python3 restore.py
+npm ci
+npm run lint
+npm run check
+npm run build
+# Для разработки с собственной MySQL и локальным .env:
+npm run db:push
+npm run dev
+# Production после настройки окружения:
+npm start
+```
+
+[Checkpoint](work/RESEARCH-WORKBENCH-01/REPORT.md) содержит точные границы проверки. `npm test` сейчас сообщает `No test files found`; не считать это успешным unit-test suite. Не начинать полный journal import или следующий предметный опыт без отдельного решения Олега.
 
 Для MW-003a из Markov-Workbench выполните `cd work/MW-003a && python3 -B serve.py`. Снимите Q2, затем Q1. Для CN и YCN сравните Q4 и Q5. Обратите внимание на разницу между мощностью разбиения на короткой сетке и минимальной шириной для всех длин. Для полной проверки MW-003a дополнительно нужен gzip.
 
