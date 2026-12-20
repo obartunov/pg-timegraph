@@ -1,0 +1,37 @@
+3895b348f9230cb0e5d039df356688fced9221f4	refs/heads/main
+4d31588d3b48aee68ccb97534cc001d7e49c8fb8	refs/heads/work/markov-start
+402a07fd8b9d7c3c20c3853f8792cae85fd32d99	refs/heads/work/markov-workbench
+402a07fd8b9d7c3c20c3853f8792cae85fd32d99 cbf0d973a0eab26772f3bf804aa379a9ac1d8cf4 MW-003: проверить память происхождения и замкнутость состояний
+add9d6b17389eac33a555cf0cdf73882001c6dcb d0c54d3d33cca9162633a41a81ce01e1a5b15637 MW-002: сохранить опыты с порядком, зависимостью решения и версиями знания
+PASS GitHub clone, parent, MW-001 and MW-002 unchanged
+Results: /workspace/scratch/mw003.JreTJftU
+/workspace/scratch/mw003.JreTJftU/clients/replay.log
+PASS MW-003 Python CLI Web
+Checking D
+Checking XD
+Checking YD
+Checking CD
+Checking RD
+Checking TD
+Checking VD
+Checking FD
+Checking ND
+Checking ID
+Checking GD
+PASS
+PASS MW-003 matrix and sizes
+M0 40 Counter() ['origin', 'timely', 'allowed'] Counter({'timely': 122221, 'origin': 122221, 'allowed': 36001})
+M1 949 Counter() ['origin', 'timely', 'allowed'] Counter({'origin': 122221, 'timely': 85555, 'allowed': 20977})
+M2 63 Counter({'D': 18351}) ['origin', 'allowed'] Counter({'origin': 122221, 'allowed': 18351})
+P 1458 Counter() ['timely'] Counter({'timely': 25964})
+P+ 1522 Counter() [] Counter()
+M3 1516 Counter() [] Counter()
+M4 11111 Counter() [] Counter()
+compact 266 Counter() [] Counter()
+classes.json 78ef52f66f3ad17e63c4f6e090a66568037e913859d9957cdcf8c38de8eb3de1
+probes.json e1bb89ee5b15ef698a18314c77a3400aa957a8d2e77dfae9181edbc9fc0e08e5
+56 isolated cases, all passed
+{'pair': ['CN', 'YCN'], 'difference': {'YRD': [[False, ['B', 1, 'Y', 1], False, True], [False, ['B', 1, 'Y', 2], False, True]], 'YTD': [[False, ['B', 1, 'Y', 1], False, True], [False, ['B', 1, 'Y', 2], False, True]]}, 'tests': ['D', 'RD', 'GD', 'XD', 'YRD'], 'compact': 266, 'profiles': 266, 'profiles_horizon_two': 237, 'mixed_horizon_two': 23}
+horizon.json c092b2449e0fd6eb373ad50439c3691abaa20930e7a5609e5520cd97862eed39
+PASS MW-003 replay and controls
+PASS clean checkout after replay

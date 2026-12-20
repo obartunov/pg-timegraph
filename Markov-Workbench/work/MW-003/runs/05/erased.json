@@ -1,0 +1,15 @@
+{
+  "cursor": 0,
+  "digest": "f5f7e108a11c4b8cdec28f1e9c34c5cdd4e26f488b51f645f7afa3e007f0488f",
+  "request": {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "M1",
+    "question": "origin"
+  },
+  "version": "mw-memory/1"
+}

@@ -1,0 +1,196 @@
+PASS git fsck
+Results: /workspace/scratch/mw-replay.RvcfeiHf
+PASS MW-001 and MW-002 manifests
+/workspace/scratch/mw-replay.RvcfeiHf/MW-001/replay.log
+MW-001 PASS
+PASS MW-001 JSON
+PASS Python = CLI at each of 20 steps
+127.0.0.1 - - [20/Dec/2026 07:59:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] code 404, message Not Found
+127.0.0.1 - - [20/Dec/2026 07:59:53] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+1 expected VALID [1,2] null
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+2 matches UNKNOWN [[],[1],[2],[1,2]] {"kind":"cell","id":1,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+3 formed VALID [1,2] null
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+4 transfer VALID "OPEN" null
+127.0.0.1 - - [20/Dec/2026 07:59:53] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+5 transfer VALID "VIOLATED" null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+6 lost_at_transfer UNKNOWN [[],[2]] {"kind":"cell","id":2,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+7 recheck VALID "SATISFIED" null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+8 emitted VALID [1] null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+9 complete UNKNOWN [false,true] {"kind":"cell","id":2,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+10 complete VALID true null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+11 complete UNKNOWN [false,true] {"kind":"cell","id":2,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+12 complete VALID false null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+13 transfer UNKNOWN ["SATISFIED","VIOLATED"] {"kind":"delivered","id":2}
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+14 transfer VALID "SATISFIED" null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+15 transfer VALID true null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+16 recheck VALID "SATISFIED" null
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:54] "POST /api HTTP/1.1" 200 -
+17 complete UNKNOWN [false,true] {"kind":"at_close","id":2}
+127.0.0.1 - - [20/Dec/2026 07:59:55] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:55] "POST /api HTTP/1.1" 200 -
+18 complete VALID true null
+127.0.0.1 - - [20/Dec/2026 07:59:55] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:55] "POST /api HTTP/1.1" 200 -
+19 complete UNKNOWN [false,true] {"kind":"emitted","id":86}
+127.0.0.1 - - [20/Dec/2026 07:59:55] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 07:59:55] "POST /api HTTP/1.1" 200 -
+20 complete VALID false null
+PASS 20 restored steps
+projections.json 2dc47724fbafce78da782fabae3d243e6032072132937176ebcd2819f017fdae
+model.py: OK
+research.py: OK
+graph.py: OK
+scenarios.py: OK
+serve.py: OK
+web/app.js: OK
+web/index.html: OK
+web/style.css: OK
+actual.sha256 0aac9e2a085001c15316a98cc1d099cf346314c4747b334edba8b127c4191cfc
+13 624
+1 OK False [] UNKNOWN True UNKNOWN NOT_TRIGGERED UNKNOWN
+2 OK False [] True True True NOT_TRIGGERED SATISFIED
+3 OK True [86] UNKNOWN True UNKNOWN NOT_TRIGGERED UNKNOWN
+4 OK False [] False True False NOT_TRIGGERED VIOLATED
+5 OK True [] True True True SATISFIED SATISFIED
+6 OK True [] True True True UNKNOWN SATISFIED
+7 OK True [] True True True VIOLATED SATISFIED
+8 OK True [] True True True SATISFIED SATISFIED
+9 OK True [] UNKNOWN True UNKNOWN SATISFIED UNKNOWN
+10 OK True [86] True True True NOT_TRIGGERED SATISFIED
+11 OK True [] False True False SATISFIED VIOLATED
+12 OK True [86] False True False NOT_TRIGGERED VIOLATED
+13 UNREPRESENTABLE: emission prefix
+{'VALID': 539, 'UNKNOWN': 37}
+verdicts True CLI VALID [9007199254740993]
+verdicts True JS -> CLI MALFORMED Нет проверки для исхода
+verdicts False CLI VALID [9007199254740993]
+verdicts False JS -> CLI VALID [9007199254740992]
+projections.json bc617c8730c232e311fa9ed9314c8cccad510217f117d575a992df6883bf7e69
+model.py: OK
+research.py: OK
+graph.py: OK
+scenarios.py: OK
+serve.py: OK
+web/app.js: OK
+web/index.html: OK
+web/style.css: OK
+actual.sha256 78cb06b3dff06dcbd0f5a68997e14c7e50056d4433ac32ae1e3248398df60253
+1..12 unchanged: 576 answers
+emitted VALID [94]
+sound VALID True
+complete UNKNOWN [False, True]
+correct UNKNOWN [False, True]
+missing UNKNOWN [[], [86]]
+result VALID OPEN
+13 verified: 48 answers
+{'VALID': 583, 'UNKNOWN': 41}
+9007199254740991 verdicts True CLI VALID [9007199254740991]
+9007199254740991 verdicts True JS -> CLI VALID [9007199254740991]
+9007199254740991 verdicts False CLI VALID [9007199254740991]
+9007199254740991 verdicts False JS -> CLI VALID [9007199254740991]
+9007199254740992 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740992 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740992 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740992 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740991 verdicts True CLI VALID [-9007199254740991]
+-9007199254740991 verdicts True JS -> CLI VALID [-9007199254740991]
+-9007199254740991 verdicts False CLI VALID [-9007199254740991]
+-9007199254740991 verdicts False JS -> CLI VALID [-9007199254740991]
+-9007199254740992 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740992 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740992 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740992 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+PASS MW-001 replay and controls
+/workspace/scratch/mw-replay.RvcfeiHf/MW-002/replay.log
+MW-002 PASS
+PASS MW-002 JSON
+Audit Counter({'VALID': 5300, 'projections': 845, 'compared': 450, 'matrix': 318, 'UNKNOWN': 267})
+Sorted keys view opened False
+Rule queue Возможен ли вход, который не проходит через Q?
+Audit Counter({'VALID': 5300, 'projections': 845, 'compared': 450, 'matrix': 318, 'UNKNOWN': 267})
+Sorted keys view opened True
+Rule queue Проверяется факт приёма в Q. При наличии пути R одного события проверки недостаточно.
+s1 negative receipt: MALFORMED None
+old negative receipt: MALFORMED None
+new negative receipt: VALID False
+s2 negative receipt: VALID False
+open negative receipt: VALID False
+Negative controls passed
+BitmapHeapNext ExecQualAndReset DIRECT
+ExecQualAndReset ExecQual DIRECT
+ExecQual ExecEvalExprSwitchContext DIRECT
+ExecEvalExprSwitchContext hstore_contains UNRESOLVED
+533 if (state == NULL)
+534 return true;
+539 ret = ExecEvalExprSwitchContext(state, econtext, &isnull);
+541 /* EEOP_QUAL should never return NULL */
+544 return DatumGetBool(ret);
+556 bool		ret = ExecQual(state, econtext);
+560 return ret;
+PASS MW-002 replay and controls
+PASS previous stages and clean copy
