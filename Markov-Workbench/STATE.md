@@ -6,6 +6,7 @@
 - [MW-002](work/MW-002/README.md) · [итоговый повтор](work/MW-002/runs/04/replay.log) · [контрпример Teodor](reviews/MW-002-pre.md) · [заключение и ограничения](reviews/MW-002-verdict.md).
 - [MW-003](work/MW-003/README.md) · [матрица и контрпримеры](work/MW-003/runs/02/matrix.json) · [клиенты](work/MW-003/runs/04/replay.log) · [заключение Teodor](reviews/MW-003-verdict.md).
 - [MW-003a](work/MW-003a/README.md) · [разбиения](work/MW-003a/runs/04/summary.json) · [независимое заключение](reviews/MW-003a-verdict.md).
+- [RESEARCH-WORKBENCH-01](work/RESEARCH-WORKBENCH-01/REPORT.md) · универсальный Research API и клиент поверх неизменных MW-001–003a · 49/49 live conformance · автономный production без `node_modules` · независимая экспертиза OPEN.
 - [Восстановление и порядок публикации](HANDOFF.md) · [границы выводов](HYPOTHESES.md).
 
 Ниже сохранён журнал этапов. Статусы OPEN, имена временных веток и ожидаемые решения относятся к моменту соответствующей записи.
@@ -28,6 +29,14 @@
 Для каждого изменения добавить короткую запись. Указать автора, ревизию или дельту, постановку, вход, прогноз до проверки, команду, результат, путь к свидетельству, что осталось неизвестным и ближайшее действие. Для работающей реализации указать фактическое имя команды. Команды git markov в архитектурной записке остаются предложением.
 
 Предмет первой передачи — код, повторяемый комплект опыта, выводы трёх клиентов и независимое заключение. До запуска новых опытов исходные материалы проверяются командой из HANDOFF.md.
+
+## RESEARCH-WORKBENCH-01 · универсальный контур · 21 декабря 2026
+
+Kimi, база `47c265ac81955a2c86d39896a1c3dfeb57977cfe`. По заданию «тогда обобщай» частный Explorer заменён canonical Research API и универсальным клиентом. Исходные MW-001–003a и их Python-движки сохранены; MW-004 не начат. [Полный checkpoint](work/RESEARCH-WORKBENCH-01/REPORT.md).
+
+Прогноз проверки: одинаковый `{op,args,actor}` запрос должен давать тот же canonical result hash в сохранённых моделях, а незнакомый canonical pack — открываться без нового UI. Выполнены `npm ci`, lint, typecheck и build. Изолированный `dist + package.json` без `node_modules` дал health 200 и 49/49 saved-result проверок. Browser открыл MW-U01 с `UNKNOWN / INSUFFICIENT_OBSERVATION`, без console errors; mobile 375 px не имеет horizontal overflow. Human/Slonik commits и выбор активной ветки проверены в основном MySQL-контуре.
+
+Сохранены ошибки canonicalization, partition shape, blind leakage, session payload, active branch, hooks и CSS вместе с исправлениями. Vitest suite отсутствует (`No test files found`), Docker build не запускался, полный journal import в DB не реализован. Независимое заключение Teodor — OPEN. Следующий различающий контроль — round-trip двух веток в пустой store и отдельная blind-экспертиза; не начат.
 
 ## До разработки · контроль R2D2-4d31588-01
 
