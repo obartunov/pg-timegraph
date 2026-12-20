@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="447" viewBox="0 0 800 447" role="img"><title>Чему учить Slonik на двух решениях GiST</title><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="400" y="36" text-anchor="middle" font-size="26" fill="#2266a7" font-weight="700">В момент решения</text>
+<rect x="31" y="60" width="738" height="78" rx="9" stroke="#2266a7" stroke-width="1.6" fill="#2266a7" fill-opacity="0.065"/>
+<text x="400" y="91" text-anchor="middle" font-size="24" fill="#172b3a" font-weight="400">Оба ключа пересекают запрос,</text>
+<text x="400" y="122" text-anchor="middle" font-size="24" fill="#172b3a" font-weight="400">ни один не содержит его целиком</text>
+<line x1="205" y1="139" x2="205" y2="162" stroke="#8497aa" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M199 158h12l-6 10Z" fill="#8497aa"/>
+<rect x="28.5" y="170" width="353" height="52" rx="9" stroke="#b04438" stroke-width="1.6" fill="#b04438" fill-opacity="0.065"/>
+<text x="205" y="203.26" text-anchor="middle" font-size="22" fill="#b04438" font-weight="700">Пропустили ветвь 4</text>
+<line x1="205" y1="227" x2="205" y2="251" stroke="#8497aa" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M199 247h12l-6 10Z" fill="#8497aa"/>
+<line x1="595" y1="139" x2="595" y2="162" stroke="#8497aa" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M589 158h12l-6 10Z" fill="#8497aa"/>
+<rect x="418.5" y="170" width="353" height="52" rx="9" stroke="#b04438" stroke-width="1.6" fill="#b04438" fill-opacity="0.065"/>
+<text x="595" y="203.26" text-anchor="middle" font-size="22" fill="#b04438" font-weight="700">Пропустили ветвь 8</text>
+<line x1="595" y1="227" x2="595" y2="251" stroke="#8497aa" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M589 247h12l-6 10Z" fill="#8497aa"/>
+<line x1="16" y1="268" x2="784" y2="268" stroke="#8497aa" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="400" y="307" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">После контрольного обхода</text>
+<text x="205" y="379" text-anchor="middle" font-size="58" fill="#b04438" font-weight="700">28</text>
+<text x="205" y="419" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">потерянных строк</text>
+<text x="595" y="379" text-anchor="middle" font-size="58" fill="#172b3a" font-weight="700">0</text>
+<text x="595" y="419" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">потерянных строк</text>
+</g></svg>

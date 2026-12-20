@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timegraph-mvp"
+version = "0.1.0"
+description = "Append-only provenance graph for versioned systems, observations and scoped knowledge"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+b02-runtime = [
+  "frida==17.31.1",
+  "pyelftools==0.33",
+]
+
+[project.scripts]
+timegraph = "timegraph.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["timegraph*"]

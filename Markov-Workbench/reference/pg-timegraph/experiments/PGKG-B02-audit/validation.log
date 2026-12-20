@@ -1,0 +1,15 @@
+9fdf05c6646496b13dc3c4f7effd03c8cfe28206af4e4d9e499b36b79ef773cb  ../upload/TimeGraph-full-snapshot.zip
+TimeGraph-full-snapshot.gitbundle: OK
+/workspace/scratch/f603999900bf/audit-b02.FNSQFBM8/TimeGraph-full-snapshot.gitbundle is okay
+The bundle contains this ref:
+e370a453c4569f061a39f529c243ebda254f4a93 refs/heads/timegraph-mvp-snapshot
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1
+f7ca53f8d0d493e47aa30a058a6466156a5f9052
+2437 verified 1063381165 bytes 19 SQLite 16 unique []
+main_files 1427 
+snapshot_files 2437 
+same 0 []
+different 1 ['.gitignore']
+only_main 1426 ['GOALS.md', 'README.md', 'STATE.md', 'docs/GIT-WORKFLOW.md', 'docs/HANDOFF-20261204.md', 'docs/IMPORTS.tsv', 'docs/original-handoff.md']
+only_snapshot 2436 ['deliverables/TimeGraph-MVP.zip', 'deliverables/TimeGraph-PGKG-B02-Semantic-отчёт.md', 'deliverables/TimeGraph-PGKG-T02-GIN-контекст.md', 'deliverables/TimeGraph-PGKG-T02-GIN-трассировка.txt', 'deliverables/TimeGraph-PGKG-T02-graph.txt', 'deliverables/TimeGraph-PGKG-T03-GIN-контексты.md', 'deliverables/TimeGraph-PGKG-T03-GIN-трассировка.txt']

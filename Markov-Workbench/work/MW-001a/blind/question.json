@@ -1,0 +1,7 @@
+{
+  "method": "predict",
+  "question": "sql_result",
+  "facts": [],
+  "allowed_measurement": "visible_value",
+  "cost": "one_per_row_key"
+}

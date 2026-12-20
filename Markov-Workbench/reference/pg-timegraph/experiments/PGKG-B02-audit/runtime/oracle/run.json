@@ -1,0 +1,207 @@
+{
+  "version": "PostgreSQL 20devel",
+  "configure": "'--prefix=/tmp/pg-dev-kit/install' '--enable-debug' '--enable-cassert' '--without-readline'",
+  "new_source": "hstore_gin.c",
+  "source_sha256": {
+    "old": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+    "new": "e63daac65caba1cb3728d5a5f36ea0fa68da874a878f463c9d2740ee5ce1eb66"
+  },
+  "stages": {
+    "old_original": {
+      "gin_plans": 0,
+      "actual": [
+        "t",
+        "t",
+        "f",
+        "f",
+        "f",
+        "f",
+        "f",
+        "f",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "f"
+      ],
+      "expected": [
+        "t",
+        "t",
+        "f",
+        "t",
+        "f",
+        "f",
+        "f",
+        "f",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "f"
+      ]
+    },
+    "old_fixed": {
+      "gin_plans": 10,
+      "results": [
+        "{1,2}",
+        "{}",
+        "{4}",
+        "{3}",
+        "{1,2,3,4,5}",
+        "{1,2,3,4}",
+        "{2,4}",
+        "{2,4}",
+        "{1,2,3,4,5}",
+        "{}"
+      ],
+      "expected": [
+        "{1,2}",
+        "{}",
+        "{4}",
+        "{3}",
+        "{1,2,3,4,5}",
+        "{1,2,3,4}",
+        "{2,4}",
+        "{2,4}",
+        "{1,2,3,4,5}",
+        "{}"
+      ]
+    },
+    "new_original": {
+      "gin_plans": 0,
+      "actual": [
+        "t",
+        "t",
+        "f",
+        "f",
+        "f",
+        "f",
+        "f",
+        "f",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "f"
+      ],
+      "expected": [
+        "t",
+        "t",
+        "f",
+        "t",
+        "f",
+        "f",
+        "f",
+        "f",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "t",
+        "f"
+      ]
+    },
+    "new_fixed": {
+      "gin_plans": 10,
+      "results": [
+        "{1,2}",
+        "{}",
+        "{4}",
+        "{3}",
+        "{1,2,3,4,5}",
+        "{1,2,3,4}",
+        "{2,4}",
+        "{2,4}",
+        "{1,2,3,4,5}",
+        "{}"
+      ],
+      "expected": [
+        "{1,2}",
+        "{}",
+        "{4}",
+        "{3}",
+        "{1,2,3,4,5}",
+        "{1,2,3,4}",
+        "{2,4}",
+        "{2,4}",
+        "{1,2,3,4,5}",
+        "{}"
+      ]
+    }
+  },
+  "loaded": [
+    {
+      "stage": "init",
+      "pid": 89,
+      "library": "old",
+      "device": "00:27",
+      "inode": "10902",
+      "executable_mapping": true,
+      "so_sha256": "dc1ac394c98cc7ec1d29ade5c5f2f6b925564b8903e97b99ada7790f2f9f7e64",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "old_original",
+      "pid": 90,
+      "library": "old",
+      "device": "00:27",
+      "inode": "10902",
+      "executable_mapping": true,
+      "so_sha256": "dc1ac394c98cc7ec1d29ade5c5f2f6b925564b8903e97b99ada7790f2f9f7e64",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "old_fixed",
+      "pid": 91,
+      "library": "old",
+      "device": "00:27",
+      "inode": "10902",
+      "executable_mapping": true,
+      "so_sha256": "dc1ac394c98cc7ec1d29ade5c5f2f6b925564b8903e97b99ada7790f2f9f7e64",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "new_original",
+      "pid": 92,
+      "library": "new",
+      "device": "00:27",
+      "inode": "10902",
+      "executable_mapping": true,
+      "so_sha256": "9d9c8f5c921d1facbb5f83816d7d28c97ca4a55698c8edfd411d909b47e13b2d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "new_fixed",
+      "pid": 93,
+      "library": "new",
+      "device": "00:27",
+      "inode": "10902",
+      "executable_mapping": true,
+      "so_sha256": "9d9c8f5c921d1facbb5f83816d7d28c97ca4a55698c8edfd411d909b47e13b2d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    }
+  ],
+  "library_sha256": {
+    "old": "dc1ac394c98cc7ec1d29ade5c5f2f6b925564b8903e97b99ada7790f2f9f7e64",
+    "new": "9d9c8f5c921d1facbb5f83816d7d28c97ca4a55698c8edfd411d909b47e13b2d"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "branch": "timegraph-mvp-snapshot",
+  "bundle_complete_history": true,
+  "bundle_file": "TimeGraph-full-snapshot.gitbundle",
+  "bundle_prerequisites": [],
+  "bundle_sha256": "5e5ece8b703038dfc8df67b4c2219df320030c9f08434b27ca4f8bced585e548",
+  "bundle_size": 120383651,
+  "commits": [
+    "e370a453c4569f061a39f529c243ebda254f4a93",
+    "5aea3a8d596cfcf334e67f0a43d450e75f57ac4d",
+    "7c98ca12f7ab069d9f7a425a5faad9bb5e4acecb"
+  ],
+  "head": "e370a453c4569f061a39f529c243ebda254f4a93",
+  "publication_protocol": "docs/github-connector-publication.md inside the bundle",
+  "repository": "obartunov/pg-timegraph",
+  "schema": "timegraph-complete-snapshot-v1",
+  "scope": "Complete local branch history and binary content. Remote-only commits, including current remote main 109b879eda24a93cacce6f97ef901e9ba79ebdb7, are not included.",
+  "tracked_entries": 2437,
+  "tree": "f7ca53f8d0d493e47aa30a058a6466156a5f9052",
+  "verification": {
+    "all_2437_tree_entries_identical": true,
+    "git_bundle_verify": "valid",
+    "independent_clone": "valid",
+    "sqlite_bundle_re_read_matches": true,
+    "sqlite_sha256": "5a5534dc21eebfd888d7dae8586765b76fa8f8439cda186473d122ef6052c17f"
+  }
+}

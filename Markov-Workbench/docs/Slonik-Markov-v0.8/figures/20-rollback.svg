@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="544" viewBox="0 0 800 544" role="img"><title>Одни и те же строки нашли по-разному</title><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="400" y="34" text-anchor="middle" font-size="27" fill="#172b3a" font-weight="700">В таблице всё время две подходящие строки</text>
+<text x="143" y="96" text-anchor="middle" font-size="23" fill="#2266a7" font-weight="700">Как записали</text>
+<text x="369" y="96" text-anchor="middle" font-size="23" fill="#2266a7" font-weight="700">Чем читаем</text>
+<text x="551" y="96" text-anchor="middle" font-size="23" fill="#2266a7" font-weight="700">1001</text>
+<text x="700" y="96" text-anchor="middle" font-size="23" fill="#2266a7" font-weight="700">11001</text>
+<line x1="20" y1="114" x2="780" y2="114" stroke="#8497aa" stroke-width="2" stroke-linecap="round"/>
+<text x="143" y="158" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Два формата</text>
+<text x="369" y="158" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">K-only</text>
+<rect x="486.0" y="125" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="551" y="157.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+<rect x="635.0" y="125" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="700" y="157.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+<text x="143" y="226" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Два формата</text>
+<text x="369" y="226" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Исходным</text>
+<rect x="486.0" y="193" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="551" y="225.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+<rect x="635.0" y="193" width="130" height="50" rx="9" stroke="#b04438" stroke-width="1.6" fill="#b04438" fill-opacity="0.065"/>
+<text x="700" y="225.92" text-anchor="middle" font-size="24" fill="#b04438" font-weight="700">нет</text>
+<line x1="20" y1="267" x2="193" y2="267" stroke="#8497aa" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="607" y1="267" x2="780" y2="267" stroke="#8497aa" stroke-width="1.3" stroke-linecap="round"/>
+<text x="400" y="274" text-anchor="middle" font-size="20" fill="#a56a11" font-weight="700">REINDEX с K-only</text>
+<text x="143" y="325" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Только K</text>
+<text x="369" y="325" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">K-only</text>
+<rect x="486.0" y="292" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="551" y="324.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+<rect x="635.0" y="292" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="700" y="324.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+<text x="143" y="393" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Только K</text>
+<text x="369" y="393" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Исходным</text>
+<rect x="486.0" y="360" width="130" height="50" rx="9" stroke="#b04438" stroke-width="1.6" fill="#b04438" fill-opacity="0.065"/>
+<text x="551" y="392.92" text-anchor="middle" font-size="24" fill="#b04438" font-weight="700">нет</text>
+<rect x="635.0" y="360" width="130" height="50" rx="9" stroke="#b04438" stroke-width="1.6" fill="#b04438" fill-opacity="0.065"/>
+<text x="700" y="392.92" text-anchor="middle" font-size="24" fill="#b04438" font-weight="700">нет</text>
+<line x1="20" y1="434" x2="193" y2="434" stroke="#8497aa" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="607" y1="434" x2="780" y2="434" stroke="#8497aa" stroke-width="1.3" stroke-linecap="round"/>
+<text x="400" y="441" text-anchor="middle" font-size="20" fill="#a56a11" font-weight="700">REINDEX с исходной версией</text>
+<text x="143" y="498" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Как прежде</text>
+<text x="369" y="498" text-anchor="middle" font-size="23" fill="#172b3a" font-weight="400">Исходным</text>
+<rect x="486.0" y="465" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="551" y="497.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+<rect x="635.0" y="465" width="130" height="50" rx="9" stroke="#0b8175" stroke-width="1.6" fill="#0b8175" fill-opacity="0.065"/>
+<text x="700" y="497.92" text-anchor="middle" font-size="24" fill="#0b8175" font-weight="700">есть</text>
+</g></svg>

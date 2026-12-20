@@ -1,0 +1,592 @@
+{
+  "checks": [
+    {
+      "doc": "a=>1,b=>1",
+      "gin": true,
+      "id": 61,
+      "predicted": true,
+      "record_index": 50,
+      "seq": true,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1",
+      "gin": false,
+      "id": 61,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1",
+      "gin": true,
+      "id": 61,
+      "predicted": true,
+      "record_index": 10,
+      "seq": true,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1",
+      "gin": false,
+      "id": 61,
+      "predicted": false,
+      "record_index": 15,
+      "seq": false,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2",
+      "gin": true,
+      "id": 66,
+      "predicted": true,
+      "record_index": 50,
+      "seq": true,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2",
+      "gin": false,
+      "id": 66,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2",
+      "gin": false,
+      "id": 66,
+      "predicted": false,
+      "record_index": 10,
+      "seq": false,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2",
+      "gin": true,
+      "id": 66,
+      "predicted": true,
+      "record_index": 15,
+      "seq": true,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1",
+      "gin": false,
+      "id": 86,
+      "predicted": false,
+      "record_index": 50,
+      "seq": false,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1",
+      "gin": true,
+      "id": 86,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1",
+      "gin": true,
+      "id": 86,
+      "predicted": true,
+      "record_index": 10,
+      "seq": true,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1",
+      "gin": false,
+      "id": 86,
+      "predicted": false,
+      "record_index": 15,
+      "seq": false,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2",
+      "gin": false,
+      "id": 91,
+      "predicted": false,
+      "record_index": 50,
+      "seq": false,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2",
+      "gin": true,
+      "id": 91,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2",
+      "gin": false,
+      "id": 91,
+      "predicted": false,
+      "record_index": 10,
+      "seq": false,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2",
+      "gin": true,
+      "id": 91,
+      "predicted": true,
+      "record_index": 15,
+      "seq": true,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>1",
+      "gin": true,
+      "id": 63,
+      "predicted": true,
+      "record_index": 50,
+      "seq": true,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>1",
+      "gin": false,
+      "id": 63,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>1",
+      "gin": true,
+      "id": 63,
+      "predicted": true,
+      "record_index": 10,
+      "seq": true,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>1",
+      "gin": false,
+      "id": 63,
+      "predicted": false,
+      "record_index": 15,
+      "seq": false,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>1",
+      "gin": true,
+      "id": 63,
+      "predicted": true,
+      "record_index": 2,
+      "seq": true,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>1",
+      "gin": false,
+      "id": 63,
+      "predicted": false,
+      "record_index": 3,
+      "seq": false,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": true,
+      "id": 64,
+      "predicted": true,
+      "record_index": 50,
+      "seq": true,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": false,
+      "id": 64,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": true,
+      "id": 64,
+      "predicted": true,
+      "record_index": 10,
+      "seq": true,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": false,
+      "id": 64,
+      "predicted": false,
+      "record_index": 15,
+      "seq": false,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": false,
+      "id": 64,
+      "predicted": false,
+      "record_index": 2,
+      "seq": false,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": true,
+      "id": 64,
+      "predicted": true,
+      "record_index": 3,
+      "seq": true,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>1",
+      "gin": true,
+      "id": 68,
+      "predicted": true,
+      "record_index": 50,
+      "seq": true,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>1",
+      "gin": false,
+      "id": 68,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>1",
+      "gin": false,
+      "id": 68,
+      "predicted": false,
+      "record_index": 10,
+      "seq": false,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>1",
+      "gin": true,
+      "id": 68,
+      "predicted": true,
+      "record_index": 15,
+      "seq": true,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>1",
+      "gin": true,
+      "id": 68,
+      "predicted": true,
+      "record_index": 2,
+      "seq": true,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>1",
+      "gin": false,
+      "id": 68,
+      "predicted": false,
+      "record_index": 3,
+      "seq": false,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>2",
+      "gin": true,
+      "id": 69,
+      "predicted": true,
+      "record_index": 50,
+      "seq": true,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>2",
+      "gin": false,
+      "id": 69,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>2",
+      "gin": false,
+      "id": 69,
+      "predicted": false,
+      "record_index": 10,
+      "seq": false,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>2",
+      "gin": true,
+      "id": 69,
+      "predicted": true,
+      "record_index": 15,
+      "seq": true,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>2",
+      "gin": false,
+      "id": 69,
+      "predicted": false,
+      "record_index": 2,
+      "seq": false,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>1,b=>2,c=>2",
+      "gin": true,
+      "id": 69,
+      "predicted": true,
+      "record_index": 3,
+      "seq": true,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": false,
+      "id": 88,
+      "predicted": false,
+      "record_index": 50,
+      "seq": false,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": true,
+      "id": 88,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": true,
+      "id": 88,
+      "predicted": true,
+      "record_index": 10,
+      "seq": true,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": false,
+      "id": 88,
+      "predicted": false,
+      "record_index": 15,
+      "seq": false,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": true,
+      "id": 88,
+      "predicted": true,
+      "record_index": 2,
+      "seq": true,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": false,
+      "id": 88,
+      "predicted": false,
+      "record_index": 3,
+      "seq": false,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>2",
+      "gin": false,
+      "id": 89,
+      "predicted": false,
+      "record_index": 50,
+      "seq": false,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>2",
+      "gin": true,
+      "id": 89,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>2",
+      "gin": true,
+      "id": 89,
+      "predicted": true,
+      "record_index": 10,
+      "seq": true,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>2",
+      "gin": false,
+      "id": 89,
+      "predicted": false,
+      "record_index": 15,
+      "seq": false,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>2",
+      "gin": false,
+      "id": 89,
+      "predicted": false,
+      "record_index": 2,
+      "seq": false,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>2",
+      "gin": true,
+      "id": 89,
+      "predicted": true,
+      "record_index": 3,
+      "seq": true,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>1",
+      "gin": false,
+      "id": 93,
+      "predicted": false,
+      "record_index": 50,
+      "seq": false,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>1",
+      "gin": true,
+      "id": 93,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>1",
+      "gin": false,
+      "id": 93,
+      "predicted": false,
+      "record_index": 10,
+      "seq": false,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>1",
+      "gin": true,
+      "id": 93,
+      "predicted": true,
+      "record_index": 15,
+      "seq": true,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>1",
+      "gin": true,
+      "id": 93,
+      "predicted": true,
+      "record_index": 2,
+      "seq": true,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>1",
+      "gin": false,
+      "id": 93,
+      "predicted": false,
+      "record_index": 3,
+      "seq": false,
+      "sql": "h @> 'c=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>2",
+      "gin": false,
+      "id": 94,
+      "predicted": false,
+      "record_index": 50,
+      "seq": false,
+      "sql": "h @> 'a=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>2",
+      "gin": true,
+      "id": 94,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>2",
+      "gin": false,
+      "id": 94,
+      "predicted": false,
+      "record_index": 10,
+      "seq": false,
+      "sql": "h @> 'b=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>2",
+      "gin": true,
+      "id": 94,
+      "predicted": true,
+      "record_index": 15,
+      "seq": true,
+      "sql": "h @> 'b=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>2",
+      "gin": false,
+      "id": 94,
+      "predicted": false,
+      "record_index": 2,
+      "seq": false,
+      "sql": "h @> 'c=>1'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>2,c=>2",
+      "gin": true,
+      "id": 94,
+      "predicted": true,
+      "record_index": 3,
+      "seq": true,
+      "sql": "h @> 'c=>2'::hstore"
+    }
+  ],
+  "commit": "3895b348f9230cb0e5d039df356688fced9221f4",
+  "prediction_sha256": "9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b",
+  "source": "PGKG-B02-audit/runtime/evidence/old_old",
+  "source_sha256": {
+    "create_old.sql": "629870650a6009c18863d0fbec661566c086bc998b31408055fc4032bb938b93",
+    "old_old.json": "5e9caa9860be9d9175bd970a442a352450848d3be18a21c9944c6201af23508b",
+    "old_old.plans": "5d1ed7d835cf044f6ea48616001e448bcad2ee8b20330b872e0fb48795f24429",
+    "old_old.sql": "a24ae5617321884f95e2aca188c9e22cdf808646b55c0598552af3c0ebea5a03",
+    "run.json": "3a40d5c1edd07e6c119e07aabb193d103a065befe98ebffc482e3ba4cb4c0606",
+    "world-a.json": "313d282c5d4045c684c863638549ccad53c33655bf6099e172fb71d1b00bab02",
+    "world-b.json": "1ef2baff43bff64af794ce74d50f336253778642d66979ba6b0e41de7c98efed"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "automatic_open_world_discovery": false,
+  "design_history": {
+    "events": [
+      {
+        "id": "design:pgkg-b02-semantic-catalog:v1",
+        "semantic_support": false,
+        "status": "failed-preserved"
+      },
+      {
+        "id": "design:pgkg-b02-semantic-catalog:v2",
+        "status": "corrected-source-backed",
+        "supersedes": "design:pgkg-b02-semantic-catalog:v1"
+      },
+      {
+        "build_executed": false,
+        "id": "change:pgkg-b02:gin-extract-hstore-k-only:v1",
+        "status": "patch-applicability-checked"
+      },
+      {
+        "id": "analysis:pgkg-b02:k-only:v1",
+        "runtime_status": "unknown_in",
+        "status": "invalid"
+      }
+    ],
+    "knowledge_revision_rule": "New KnowledgeVersions supersede prior design conclusions without deleting prior assessments.",
+    "relations": [
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "produces",
+        "source": "fn:gin_extract_hstore",
+        "target": "repr:stored:baseline"
+      },
+      {
+        "evidence": "source/hstore_gin.c:89-98",
+        "kind": "produces",
+        "source": "fn:gin_extract_hstore_query",
+        "strategies": [
+          7
+        ],
+        "target": "repr:query:contains:baseline",
+        "via_function": "fn:gin_extract_hstore"
+      },
+      {
+        "evidence": "source/hstore_gin.c:100-139",
+        "kind": "produces",
+        "source": "fn:gin_extract_hstore_query",
+        "strategies": [
+          9,
+          10,
+          11
+        ],
+        "target": "repr:query:keys:baseline"
+      },
+      {
+        "condition": "strategy == 7",
+        "evidence": "source/hstore_gin.c:89-95",
+        "kind": "calls",
+        "source": "fn:gin_extract_hstore_query",
+        "target": "fn:gin_extract_hstore"
+      },
+      {
+        "condition": "legacy alias invocation",
+        "evidence": "source/hstore_op.c:20; source/hstore.h:204-208",
+        "kind": "calls",
+        "source": "fn:hs_contains",
+        "target": "fn:hstore_contains"
+      },
+      {
+        "evidence": "source/hstore_op.c:20",
+        "kind": "alias_of",
+        "replacement": false,
+        "source": "fn:hs_contains",
+        "target": "fn:hstore_contains"
+      },
+      {
+        "evidence": "source/hstore_gin.c:166-181",
+        "kind": "interprets",
+        "source": "fn:gin_consistent_hstore",
+        "target": "op:contains"
+      },
+      {
+        "evidence": "source/hstore_gin.c:183-188",
+        "kind": "interprets",
+        "source": "fn:gin_consistent_hstore",
+        "target": "op:exists"
+      },
+      {
+        "evidence": "source/hstore_gin.c:189-194",
+        "kind": "interprets",
+        "source": "fn:gin_consistent_hstore",
+        "target": "op:exists-any"
+      },
+      {
+        "evidence": "source/hstore_gin.c:195-204",
+        "kind": "interprets",
+        "source": "fn:gin_consistent_hstore",
+        "target": "op:exists-all"
+      },
+      {
+        "condition": "Necessary query and stored text entries must use the same encoding.",
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "repr:query:contains:baseline",
+        "target": "repr:stored:baseline"
+      },
+      {
+        "condition": "K query entries must match stored K entries.",
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "repr:query:keys:baseline",
+        "target": "repr:stored:baseline"
+      },
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "op:contains",
+        "target": "obl:contains-completeness"
+      },
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "op:contains",
+        "target": "obl:contains-recheck"
+      },
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "op:exists",
+        "target": "obl:exists-completeness"
+      },
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "op:exists-any",
+        "target": "obl:exists-any-completeness"
+      },
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "requires",
+        "source": "op:exists-all",
+        "target": "obl:exists-all-completeness"
+      },
+      {
+        "condition": "Strategy 7 unconditionally sets recheck=true.",
+        "evidence": "source/hstore_gin.c:166-174",
+        "kind": "guarantees",
+        "source": "fn:gin_consistent_hstore",
+        "target": "obl:contains-recheck"
+      },
+      {
+        "condition": "The executor applies the original SQL predicate to every candidate heap row.",
+        "evidence": "source/hstore_op.c:962-1005",
+        "kind": "guarantees",
+        "source": "fn:hstore_contains",
+        "target": "obl:contains-recheck"
+      },
+      {
+        "condition": "Baseline extraction emits K for every pair.",
+        "evidence": "source/hstore_gin.c:57-65",
+        "kind": "preserves",
+        "source": "fn:gin_extract_hstore",
+        "target": "obl:exists-completeness"
+      },
+      {
+        "condition": "Baseline extraction emits K for every pair.",
+        "evidence": "source/hstore_gin.c:57-65",
+        "kind": "preserves",
+        "source": "fn:gin_extract_hstore",
+        "target": "obl:exists-any-completeness"
+      },
+      {
+        "condition": "Baseline extraction emits K for every pair.",
+        "evidence": "source/hstore_gin.c:57-65",
+        "kind": "preserves",
+        "source": "fn:gin_extract_hstore",
+        "target": "obl:exists-all-completeness"
+      },
+      {
+        "evidence": "source/hstore_gin.c:166-174",
+        "kind": "justified_by",
+        "source": "obl:contains-recheck",
+        "target": "counterexample:cross-association"
+      },
+      {
+        "evidence": "source/hstore_gin.c",
+        "kind": "justified_by",
+        "source": "obl:selectivity-separate",
+        "target": "counterexample:wrong-value"
+      },
+      {
+        "evidence": "source/hstore_gin.c:166-174",
+        "kind": "refuted_by",
+        "source": "claim:contains-index-entries-are-exact",
+        "target": "counterexample:cross-association"
+      },
+      {
+        "corrections": [
+          "shared stored/contains-query producer",
+          "K-only false-negative oracle removed",
+          "legacy alias is not design supersession"
+        ],
+        "evidence": "failed-attempts/manifest.json",
+        "kind": "supersedes",
+        "scope": "catalog design correction only",
+        "source": "design:pgkg-b02-semantic-catalog:v2",
+        "target": "design:pgkg-b02-semantic-catalog:v1"
+      }
+    ]
+  },
+  "execution_history": {
+    "harness_execution": {
+      "kind": "static graph and source analysis",
+      "postgresql_executed": false,
+      "runtime_observations_created": 0,
+      "valid": false
+    },
+    "postgresql_executions": [],
+    "requested_runtime_evidence": [
+      {
+        "absence_means_experiment_did_not_happen": false,
+        "experiment": "000e",
+        "files": [],
+        "path": "evidence/runtime/000e",
+        "semantic_interpretation": "not inferred from file presence",
+        "status": "unknown_in"
+      },
+      {
+        "absence_means_experiment_did_not_happen": false,
+        "experiment": "000f",
+        "files": [],
+        "path": "evidence/runtime/000f",
+        "semantic_interpretation": "not inferred from file presence",
+        "status": "unknown_in"
+      },
+      {
+        "absence_means_experiment_did_not_happen": false,
+        "experiment": "000g",
+        "files": [],
+        "path": "evidence/runtime/000g",
+        "semantic_interpretation": "not inferred from file presence",
+        "status": "unknown_in"
+      },
+      {
+        "absence_means_experiment_did_not_happen": false,
+        "experiment": "000h",
+        "files": [],
+        "path": "evidence/runtime/000h",
+        "semantic_interpretation": "not inferred from file presence",
+        "status": "unknown_in"
+      }
+    ],
+    "semantic_conclusion_from_missing_runs": "unknown_in"
+  },
+  "object_history": {
+    "functions": [
+      "fn:gin_extract_hstore",
+      "fn:gin_extract_hstore_query",
+      "fn:gin_consistent_hstore",
+      "fn:hs_contains",
+      "fn:hstore_contains"
+    ],
+    "index_states": [
+      {
+        "entry_representation": "repr:stored:baseline",
+        "id": "index-design:baseline-built",
+        "physical_instance_observed": false
+      },
+      {
+        "after_change": [
+          "K"
+        ],
+        "entry_representation": "repr:stored:baseline",
+        "id": "index-design:fresh-k-only",
+        "physical_instance_observed": false
+      }
+    ],
+    "note": "Design states are not PhysicalIndexState observations.",
+    "representations": {
+      "repr:query:contains:baseline": {
+        "after": [
+          "K"
+        ],
+        "before": [
+          "K",
+          "V",
+          "N"
+        ],
+        "changed": true,
+        "impact": "shared producer",
+        "removed": [
+          "V",
+          "N"
+        ]
+      },
+      "repr:query:keys:baseline": {
+        "after": [
+          "K"
+        ],
+        "before": [
+          "K"
+        ],
+        "changed": false,
+        "impact": "unchanged",
+        "removed": []
+      },
+      "repr:stored:baseline": {
+        "after": [
+          "K"
+        ],
+        "before": [
+          "K",
+          "V",
+          "N"
+        ],
+        "changed": true,
+        "impact": "direct producer",
+        "removed": [
+          "V",
+          "N"
+        ]
+      }
+    },
+    "source_revision": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0"
+  },
+  "schema": "pgkg-b02-history-projections-v1"
+}

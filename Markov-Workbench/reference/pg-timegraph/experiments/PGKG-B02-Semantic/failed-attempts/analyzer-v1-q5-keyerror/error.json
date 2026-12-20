@@ -1,0 +1,14 @@
+{
+  "cause": "Operation catalog entries use id, not operation; analysis answers were not finalized.",
+  "command": "python3 experiments/PGKG-B02-Semantic/analyze.py",
+  "error": "KeyError: operation",
+  "exit_code": 1,
+  "failure_plane": "harness interpretation/output construction",
+  "id": "analyzer-v1-q5-keyerror",
+  "location": "timegraph/adapters/pgkg_b02_semantic.py:381, q5 existing_regression_anchors",
+  "postgresql_executed": false,
+  "repair": "Use operation id for q5 anchors; protocol, patch, catalog and predictions unchanged.",
+  "runtime_observation_created": false,
+  "schema": "pgkg-b02-failed-analyzer-run-v1",
+  "semantic_support": false
+}

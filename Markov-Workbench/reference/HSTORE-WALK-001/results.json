@@ -1,0 +1,1436 @@
+{
+  "source": {
+    "repository": "https://github.com/postgres/postgres.git",
+    "commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+    "tree": "79964f928d4cd217b96d90185543fd7f690691b3",
+    "tg003_snapshot": "f03a0f8",
+    "tg003_binary_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+    "hstore_loaded_into_tg003_binary_observed": false
+  },
+  "verified_by_TG003_source_hash": [
+    "src/backend/access/gin/ginget.c",
+    "src/backend/access/gin/ginlogic.c",
+    "src/include/access/gin.h",
+    "src/include/access/tableam.h",
+    "src/include/executor/execScan.h",
+    "src/include/executor/executor.h"
+  ],
+  "nodes": 22853,
+  "edges": 121172,
+  "direct_bfs_including_start": 10054,
+  "reachable": {
+    "raw_parser": true,
+    "oper": true,
+    "create_index_paths": true,
+    "ExecInitBitmapHeapScan": true,
+    "ExecProcNode": true,
+    "ExecBitmapHeapScan": false,
+    "BitmapHeapNext": false,
+    "index_getbitmap": false,
+    "gingetbitmap": false,
+    "gin_extract_hstore_query": false,
+    "gin_consistent_hstore": false,
+    "hstore_contains": false
+  },
+  "shortest_oper": [
+    "exec_simple_query",
+    "pg_analyze_and_rewrite_fixedparams",
+    "parse_analyze_fixedparams",
+    "transformTopLevelStmt",
+    "transformOptionalSelectInto",
+    "transformStmt",
+    "transformSelectStmt",
+    "transformSortClause",
+    "addTargetToSortList",
+    "compatible_oper_opid",
+    "compatible_oper",
+    "oper"
+  ],
+  "separate_structure": [
+    {
+      "condition": "strategy == 7",
+      "derivation": "exact-source extension; not an original libclang TG-003 edge",
+      "edge": [
+        22849,
+        22848,
+        1
+      ],
+      "evidence": "source/hstore_gin.c:89-95",
+      "source": "fn:gin_extract_hstore_query",
+      "target": "fn:gin_extract_hstore"
+    },
+    {
+      "condition": "legacy alias invocation",
+      "derivation": "exact-source extension; not an original libclang TG-003 edge",
+      "edge": [
+        22851,
+        22852,
+        1
+      ],
+      "evidence": "source/hstore_op.c:20; source/hstore.h:204-208",
+      "source": "fn:hs_contains",
+      "target": "fn:hstore_contains"
+    }
+  ],
+  "checked_fragments": {
+    "parse": [
+      {
+        "id": 13275,
+        "fn": "exec_simple_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 1030
+      },
+      {
+        "id": 13268,
+        "fn": "pg_parse_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 617
+      },
+      {
+        "id": 9522,
+        "fn": "raw_parser",
+        "file": "src/backend/parser/parser.c",
+        "line": 42
+      }
+    ],
+    "predicate": [
+      {
+        "id": 13275,
+        "fn": "exec_simple_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 1030
+      },
+      {
+        "id": 13269,
+        "fn": "pg_analyze_and_rewrite_fixedparams",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 683
+      },
+      {
+        "id": 9057,
+        "fn": "parse_analyze_fixedparams",
+        "file": "src/backend/parser/analyze.c",
+        "line": 120
+      },
+      {
+        "id": 9061,
+        "fn": "transformTopLevelStmt",
+        "file": "src/backend/parser/analyze.c",
+        "line": 265
+      },
+      {
+        "id": 9062,
+        "fn": "transformOptionalSelectInto",
+        "file": "src/backend/parser/analyze.c",
+        "line": 289
+      },
+      {
+        "id": 9063,
+        "fn": "transformStmt",
+        "file": "src/backend/parser/analyze.c",
+        "line": 328
+      },
+      {
+        "id": 9073,
+        "fn": "transformSelectStmt",
+        "file": "src/backend/parser/analyze.c",
+        "line": 1428
+      },
+      {
+        "id": 9181,
+        "fn": "transformWhereClause",
+        "file": "src/backend/parser/parse_clause.c",
+        "line": 1855
+      },
+      {
+        "id": 9258,
+        "fn": "transformExpr",
+        "file": "src/backend/parser/parse_expr.c",
+        "line": 120
+      },
+      {
+        "id": 9259,
+        "fn": "transformExprRecurse",
+        "file": "src/backend/parser/parse_expr.c",
+        "line": 138
+      },
+      {
+        "id": 9265,
+        "fn": "transformAExprOp",
+        "file": "src/backend/parser/parse_expr.c",
+        "line": 923
+      },
+      {
+        "id": 9375,
+        "fn": "make_op",
+        "file": "src/backend/parser/parse_oper.c",
+        "line": 711
+      },
+      {
+        "id": 9368,
+        "fn": "oper",
+        "file": "src/backend/parser/parse_oper.c",
+        "line": 376
+      }
+    ],
+    "paths": [
+      {
+        "id": 13275,
+        "fn": "exec_simple_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 1030
+      },
+      {
+        "id": 13274,
+        "fn": "pg_plan_queries",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 988
+      },
+      {
+        "id": 13273,
+        "fn": "pg_plan_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 900
+      },
+      {
+        "id": 8438,
+        "fn": "planner",
+        "file": "src/backend/optimizer/plan/planner.c",
+        "line": 339
+      },
+      {
+        "id": 8439,
+        "fn": "standard_planner",
+        "file": "src/backend/optimizer/plan/planner.c",
+        "line": 357
+      },
+      {
+        "id": 8440,
+        "fn": "subquery_planner",
+        "file": "src/backend/optimizer/plan/planner.c",
+        "line": 781
+      },
+      {
+        "id": 8448,
+        "fn": "grouping_planner",
+        "file": "src/backend/optimizer/plan/planner.c",
+        "line": 1743
+      },
+      {
+        "id": 8437,
+        "fn": "query_planner",
+        "file": "src/backend/optimizer/plan/planmain.c",
+        "line": 54
+      },
+      {
+        "id": 7937,
+        "fn": "make_one_rel",
+        "file": "src/backend/optimizer/path/allpaths.c",
+        "line": 183
+      },
+      {
+        "id": 7941,
+        "fn": "set_base_rel_pathlists",
+        "file": "src/backend/optimizer/path/allpaths.c",
+        "line": 384
+      },
+      {
+        "id": 7943,
+        "fn": "set_rel_pathlist",
+        "file": "src/backend/optimizer/path/allpaths.c",
+        "line": 520
+      },
+      {
+        "id": 7946,
+        "fn": "set_plain_rel_pathlist",
+        "file": "src/backend/optimizer/path/allpaths.c",
+        "line": 828
+      },
+      {
+        "id": 8123,
+        "fn": "create_index_paths",
+        "file": "src/backend/optimizer/path/indxpath.c",
+        "line": 239
+      }
+    ],
+    "initialize": [
+      {
+        "id": 13275,
+        "fn": "exec_simple_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 1030
+      },
+      {
+        "id": 13330,
+        "fn": "PortalStart",
+        "file": "src/backend/tcop/pquery.c",
+        "line": 537
+      },
+      {
+        "id": 4640,
+        "fn": "ExecutorStart",
+        "file": "src/backend/executor/execMain.c",
+        "line": 124
+      },
+      {
+        "id": 4641,
+        "fn": "standard_ExecutorStart",
+        "file": "src/backend/executor/execMain.c",
+        "line": 143
+      },
+      {
+        "id": 4653,
+        "fn": "InitPlan",
+        "file": "src/backend/executor/execMain.c",
+        "line": 847
+      },
+      {
+        "id": 4724,
+        "fn": "ExecInitNode",
+        "file": "src/backend/executor/execProcnode.c",
+        "line": 142
+      },
+      {
+        "id": 5043,
+        "fn": "ExecInitBitmapHeapScan",
+        "file": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 385
+      }
+    ],
+    "run": [
+      {
+        "id": 13275,
+        "fn": "exec_simple_query",
+        "file": "src/backend/tcop/postgres.c",
+        "line": 1030
+      },
+      {
+        "id": 13332,
+        "fn": "PortalRun",
+        "file": "src/backend/tcop/pquery.c",
+        "line": 788
+      },
+      {
+        "id": 13333,
+        "fn": "PortalRunSelect",
+        "file": "src/backend/tcop/pquery.c",
+        "line": 967
+      },
+      {
+        "id": 4642,
+        "fn": "ExecutorRun",
+        "file": "src/backend/executor/execMain.c",
+        "line": 308
+      },
+      {
+        "id": 4643,
+        "fn": "standard_ExecutorRun",
+        "file": "src/backend/executor/execMain.c",
+        "line": 318
+      },
+      {
+        "id": 4664,
+        "fn": "ExecutePlan",
+        "file": "src/backend/executor/execMain.c",
+        "line": 1715
+      },
+      {
+        "id": 21230,
+        "fn": "ExecProcNode",
+        "file": "src/include/executor/executor.h",
+        "line": 322
+      }
+    ],
+    "access": [
+      {
+        "id": 5040,
+        "fn": "ExecBitmapHeapScan",
+        "file": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 256
+      },
+      {
+        "id": 4759,
+        "fn": "ExecScan",
+        "file": "src/backend/executor/execScan.c",
+        "line": 47
+      },
+      {
+        "id": 21225,
+        "fn": "ExecScanExtended",
+        "file": "src/include/executor/execScan.h",
+        "line": 162
+      },
+      {
+        "id": 21224,
+        "fn": "ExecScanFetch",
+        "file": "src/include/executor/execScan.h",
+        "line": 34
+      }
+    ],
+    "bitmap": [
+      {
+        "id": 5037,
+        "fn": "BitmapHeapNext",
+        "file": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 172
+      },
+      {
+        "id": 5036,
+        "fn": "BitmapTableScanSetup",
+        "file": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 100
+      },
+      {
+        "id": 4727,
+        "fn": "MultiExecProcNode",
+        "file": "src/backend/executor/execProcnode.c",
+        "line": 488
+      },
+      {
+        "id": 5054,
+        "fn": "MultiExecBitmapIndexScan",
+        "file": "src/backend/executor/nodeBitmapIndexscan.c",
+        "line": 51
+      },
+      {
+        "id": 1153,
+        "fn": "index_getbitmap",
+        "file": "src/backend/access/index/indexam.c",
+        "line": 638
+      }
+    ],
+    "keys": [
+      {
+        "id": 473,
+        "fn": "gingetbitmap",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1928
+      },
+      {
+        "id": 530,
+        "fn": "ginNewScanKey",
+        "file": "src/backend/access/gin/ginscan.c",
+        "line": 267
+      },
+      {
+        "id": 19293,
+        "fn": "FunctionCall7Coll",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 1286
+      }
+    ],
+    "prepare": [
+      {
+        "id": 473,
+        "fn": "gingetbitmap",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1928
+      },
+      {
+        "id": 530,
+        "fn": "ginNewScanKey",
+        "file": "src/backend/access/gin/ginscan.c",
+        "line": 267
+      },
+      {
+        "id": 528,
+        "fn": "ginFillScanKey",
+        "file": "src/backend/access/gin/ginscan.c",
+        "line": 159
+      },
+      {
+        "id": 515,
+        "fn": "ginInitConsistentFunction",
+        "file": "src/backend/access/gin/ginlogic.c",
+        "line": 228
+      }
+    ],
+    "pending": [
+      {
+        "id": 473,
+        "fn": "gingetbitmap",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1928
+      },
+      {
+        "id": 472,
+        "fn": "scanPendingInsert",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1835
+      }
+    ],
+    "probe": [
+      {
+        "id": 473,
+        "fn": "gingetbitmap",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1928
+      },
+      {
+        "id": 464,
+        "fn": "startScan",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 606
+      },
+      {
+        "id": 463,
+        "fn": "startScanKey",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 507
+      }
+    ],
+    "candidate": [
+      {
+        "id": 473,
+        "fn": "gingetbitmap",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1928
+      },
+      {
+        "id": 468,
+        "fn": "scanGetItem",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1300
+      },
+      {
+        "id": 467,
+        "fn": "keyGetItem",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1006
+      }
+    ],
+    "dispatch": [
+      {
+        "id": 514,
+        "fn": "shimTriConsistentFn",
+        "file": "src/backend/access/gin/ginlogic.c",
+        "line": 148
+      },
+      {
+        "id": 511,
+        "fn": "directBoolConsistentFn",
+        "file": "src/backend/access/gin/ginlogic.c",
+        "line": 65
+      },
+      {
+        "id": 19294,
+        "fn": "FunctionCall8Coll",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": 1320
+      }
+    ],
+    "exact_bitmap": [
+      {
+        "id": 473,
+        "fn": "gingetbitmap",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": 1928
+      },
+      {
+        "id": 7873,
+        "fn": "tbm_add_tuples",
+        "file": "src/backend/nodes/tidbitmap.c",
+        "line": 367
+      }
+    ],
+    "fetch": [
+      {
+        "id": 5037,
+        "fn": "BitmapHeapNext",
+        "file": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 172
+      },
+      {
+        "id": 21087,
+        "fn": "table_scan_bitmap_next_tuple",
+        "file": "src/include/access/tableam.h",
+        "line": 2063
+      }
+    ],
+    "recheck": [
+      {
+        "id": 5037,
+        "fn": "BitmapHeapNext",
+        "file": "src/backend/executor/nodeBitmapHeapscan.c",
+        "line": 172
+      },
+      {
+        "id": 21237,
+        "fn": "ExecQualAndReset",
+        "file": "src/include/executor/executor.h",
+        "line": 554
+      },
+      {
+        "id": 21236,
+        "fn": "ExecQual",
+        "file": "src/include/executor/executor.h",
+        "line": 527
+      },
+      {
+        "id": 21233,
+        "fn": "ExecEvalExprSwitchContext",
+        "file": "src/include/executor/executor.h",
+        "line": 444
+      }
+    ]
+  },
+  "unique_pairs": 61,
+  "hypotheses": [
+    {
+      "site": {
+        "site_id": "239488",
+        "file": "src/include/executor/executor.h",
+        "line": "327",
+        "col": "9",
+        "caller": "ExecProcNode",
+        "reference_kind": "FieldDecl",
+        "callee": "ExecProcNode",
+        "field_owner": "PlanState",
+        "caller_node": "21230"
+      },
+      "possible_target": "ExecProcNodeFirst",
+      "condition": "first invocation of plan node"
+    },
+    {
+      "site": {
+        "site_id": "77820",
+        "file": "src/backend/executor/execProcnode.c",
+        "line": "469",
+        "col": "9",
+        "caller": "ExecProcNodeFirst",
+        "reference_kind": "FieldDecl",
+        "callee": "ExecProcNode",
+        "field_owner": "PlanState",
+        "caller_node": "4726"
+      },
+      "possible_target": "ExecBitmapHeapScan",
+      "condition": "bitmap heap plan, no instrument wrapper"
+    },
+    {
+      "site": {
+        "site_id": "239476",
+        "file": "src/include/executor/execScan.h",
+        "line": "136",
+        "col": "9",
+        "caller": "ExecScanFetch",
+        "reference_kind": "InvalidFile",
+        "callee": "",
+        "field_owner": "",
+        "caller_node": "21224"
+      },
+      "possible_target": "BitmapHeapNext",
+      "condition": "scan access method; normal non-EPQ branch"
+    },
+    {
+      "site": {
+        "site_id": "14579",
+        "file": "src/backend/access/index/indexam.c",
+        "line": "651",
+        "col": "10",
+        "caller": "index_getbitmap",
+        "reference_kind": "FieldDecl",
+        "callee": "amgetbitmap",
+        "field_owner": "IndexAmRoutine",
+        "caller_node": "1153"
+      },
+      "possible_target": "gingetbitmap",
+      "condition": "index AM handler is GIN"
+    },
+    {
+      "site": {
+        "site_id": "227876",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": "1310",
+        "col": "11",
+        "caller": "FunctionCall7Coll",
+        "reference_kind": "InvalidFile",
+        "callee": "",
+        "field_owner": "",
+        "caller_node": "19293"
+      },
+      "possible_target": "gin_extract_hstore_query",
+      "condition": "ginNewScanKey caller, gin_hstore_ops slot 3"
+    },
+    {
+      "site": {
+        "site_id": "4949",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": "569",
+        "col": "8",
+        "caller": "startScanKey",
+        "reference_kind": "FieldDecl",
+        "callee": "triConsistentFn",
+        "field_owner": "GinScanKeyData",
+        "caller_node": "463"
+      },
+      "possible_target": "shimTriConsistentFn",
+      "condition": "setup, slot 4 present and 6 absent"
+    },
+    {
+      "site": {
+        "site_id": "5062",
+        "file": "src/backend/access/gin/ginget.c",
+        "line": "1249",
+        "col": "8",
+        "caller": "keyGetItem",
+        "reference_kind": "FieldDecl",
+        "callee": "triConsistentFn",
+        "field_owner": "GinScanKeyData",
+        "caller_node": "467"
+      },
+      "possible_target": "shimTriConsistentFn",
+      "condition": "exact candidate, slot 4 present and 6 absent"
+    },
+    {
+      "site": {
+        "site_id": "227883",
+        "file": "src/backend/utils/fmgr/fmgr.c",
+        "line": "1346",
+        "col": "11",
+        "caller": "FunctionCall8Coll",
+        "reference_kind": "InvalidFile",
+        "callee": "",
+        "field_owner": "",
+        "caller_node": "19294"
+      },
+      "possible_target": "gin_consistent_hstore",
+      "condition": "directBoolConsistentFn caller, slot 4"
+    },
+    {
+      "site": {
+        "site_id": "239247",
+        "file": "src/include/access/tableam.h",
+        "line": "2069",
+        "col": "9",
+        "caller": "table_scan_bitmap_next_tuple",
+        "reference_kind": "FieldDecl",
+        "callee": "scan_bitmap_next_tuple",
+        "field_owner": "TableAmRoutine",
+        "caller_node": "21087"
+      },
+      "possible_target": "heapam_scan_bitmap_next_tuple",
+      "condition": "heap table AM"
+    },
+    {
+      "site": {
+        "site_id": "239493",
+        "file": "src/include/executor/executor.h",
+        "line": "452",
+        "col": "13",
+        "caller": "ExecEvalExprSwitchContext",
+        "reference_kind": "FieldDecl",
+        "callee": "evalfunc",
+        "field_owner": "ExprState",
+        "caller_node": "21233"
+      },
+      "possible_target": "ExecInterpExpr",
+      "condition": "interpreter assumed; exact evaluator not deduced"
+    }
+  ],
+  "heap_candidate_initializer": [
+    {
+      "file": "src/backend/access/heap/heapam_handler.c",
+      "line": "2709",
+      "column": "28",
+      "table": "heapam_methods",
+      "table_type": "const TableAmRoutine",
+      "function": "heapam_scan_bitmap_next_tuple",
+      "function_usr": "c:heapam_handler.c@F@heapam_scan_bitmap_next_tuple"
+    }
+  ],
+  "expression_gap": "The evaluated operator must resolve to hstore_contains. No specific interpreter opcode or callback site inferred.",
+  "plan": "UNKNOWN. Compare logical predicate with assumed ordinary nonparallel GIN bitmap path.",
+  "binding": {
+    "op": {
+      "id": "op:contains",
+      "sql": "@>",
+      "strategy": 7,
+      "stored_representation": "repr:stored:baseline",
+      "query_representation": "repr:query:contains:baseline",
+      "required_entry_classes": [
+        "K",
+        "V",
+        "N"
+      ],
+      "candidate_logic": "all",
+      "recheck": true,
+      "heap_oracle": "fn:hstore_contains",
+      "completeness_obligation": "obl:contains-completeness",
+      "reason": "All extracted entries are necessary but not sufficient: GIN entries lose key-value correspondence.",
+      "regression_lines": "hstore.sql:287-294,299-301,309-311,320-322,330-332"
+    },
+    "sql_function": "hs_contains",
+    "c_symbol": "hstore_contains",
+    "slots": {
+      "1": "bttextcmp",
+      "2": "gin_extract_hstore",
+      "3": "gin_extract_hstore_query",
+      "4": "gin_consistent_hstore"
+    },
+    "model": "baseline, no patch"
+  },
+  "assumptions": "typed hstore; visible independent tuples, unique keys, no NULL; fixed snapshot; no concurrent writes, triggers or RLS; built GIN, no pending records, default strategy search, no lossy pages or fuzzy cap",
+  "world_A": {
+    "rows": {
+      "1": {
+        "a": "1",
+        "b": "2"
+      },
+      "2": {
+        "a": "2",
+        "b": "1"
+      }
+    },
+    "query": [
+      "Ka",
+      "V2"
+    ],
+    "postings": {
+      "Ka": [
+        1,
+        2
+      ],
+      "V1": [
+        1,
+        2
+      ],
+      "Kb": [
+        1,
+        2
+      ],
+      "V2": [
+        1,
+        2
+      ]
+    },
+    "logical_check": {
+      "1": [
+        true,
+        true
+      ],
+      "2": [
+        true,
+        true
+      ]
+    },
+    "candidates": [
+      1,
+      2
+    ],
+    "recheck": true,
+    "result": [
+      2
+    ],
+    "seq_model": [
+      2
+    ],
+    "skip_recheck": [
+      1,
+      2
+    ]
+  },
+  "world_B": {
+    "rows": {
+      "1": {
+        "a": "2",
+        "b": "1"
+      },
+      "2": {
+        "a": "1",
+        "b": "2"
+      }
+    },
+    "query": [
+      "Ka",
+      "V2"
+    ],
+    "postings": {
+      "Ka": [
+        1,
+        2
+      ],
+      "V2": [
+        1,
+        2
+      ],
+      "Kb": [
+        1,
+        2
+      ],
+      "V1": [
+        1,
+        2
+      ]
+    },
+    "logical_check": {
+      "1": [
+        true,
+        true
+      ],
+      "2": [
+        true,
+        true
+      ]
+    },
+    "candidates": [
+      1,
+      2
+    ],
+    "recheck": true,
+    "result": [
+      1
+    ],
+    "seq_model": [
+      1
+    ],
+    "skip_recheck": [
+      1,
+      2
+    ]
+  },
+  "setup_order_cases": [
+    {
+      "assumed_first": 0,
+      "entryRes": [
+        false,
+        "M"
+      ],
+      "bool_inputs": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "results": [
+        false,
+        false
+      ],
+      "ternary": false,
+      "nrequired": 1
+    },
+    {
+      "assumed_first": 1,
+      "entryRes": [
+        "M",
+        false
+      ],
+      "bool_inputs": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "results": [
+        false,
+        false
+      ],
+      "ternary": false,
+      "nrequired": 1
+    }
+  ],
+  "finite_control": {
+    "tests": [
+      {
+        "rows": {
+          "1": {
+            "a": "1",
+            "b": "1"
+          },
+          "2": {
+            "a": "1",
+            "b": "2"
+          },
+          "3": {
+            "a": "2",
+            "b": "1"
+          },
+          "4": {
+            "a": "2",
+            "b": "2"
+          }
+        },
+        "query": [
+          "Ka",
+          "V1"
+        ],
+        "postings": {
+          "Ka": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V1": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "Kb": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V2": [
+            2,
+            3,
+            4,
+            4
+          ]
+        },
+        "logical_check": {
+          "1": [
+            true,
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "3": [
+            true,
+            true
+          ],
+          "4": [
+            true,
+            false
+          ]
+        },
+        "candidates": [
+          1,
+          2,
+          3
+        ],
+        "recheck": true,
+        "result": [
+          1,
+          2
+        ],
+        "seq_model": [
+          1,
+          2
+        ],
+        "skip_recheck": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "rows": {
+          "1": {
+            "a": "1",
+            "b": "1"
+          },
+          "2": {
+            "a": "1",
+            "b": "2"
+          },
+          "3": {
+            "a": "2",
+            "b": "1"
+          },
+          "4": {
+            "a": "2",
+            "b": "2"
+          }
+        },
+        "query": [
+          "Ka",
+          "V2"
+        ],
+        "postings": {
+          "Ka": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V1": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "Kb": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V2": [
+            2,
+            3,
+            4,
+            4
+          ]
+        },
+        "logical_check": {
+          "1": [
+            true,
+            false
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "3": [
+            true,
+            true
+          ],
+          "4": [
+            true,
+            true
+          ]
+        },
+        "candidates": [
+          2,
+          3,
+          4
+        ],
+        "recheck": true,
+        "result": [
+          3,
+          4
+        ],
+        "seq_model": [
+          3,
+          4
+        ],
+        "skip_recheck": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "rows": {
+          "1": {
+            "a": "1",
+            "b": "1"
+          },
+          "2": {
+            "a": "1",
+            "b": "2"
+          },
+          "3": {
+            "a": "2",
+            "b": "1"
+          },
+          "4": {
+            "a": "2",
+            "b": "2"
+          }
+        },
+        "query": [
+          "Kb",
+          "V1"
+        ],
+        "postings": {
+          "Ka": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V1": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "Kb": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V2": [
+            2,
+            3,
+            4,
+            4
+          ]
+        },
+        "logical_check": {
+          "1": [
+            true,
+            true
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "3": [
+            true,
+            true
+          ],
+          "4": [
+            true,
+            false
+          ]
+        },
+        "candidates": [
+          1,
+          2,
+          3
+        ],
+        "recheck": true,
+        "result": [
+          1,
+          3
+        ],
+        "seq_model": [
+          1,
+          3
+        ],
+        "skip_recheck": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "rows": {
+          "1": {
+            "a": "1",
+            "b": "1"
+          },
+          "2": {
+            "a": "1",
+            "b": "2"
+          },
+          "3": {
+            "a": "2",
+            "b": "1"
+          },
+          "4": {
+            "a": "2",
+            "b": "2"
+          }
+        },
+        "query": [
+          "Kb",
+          "V2"
+        ],
+        "postings": {
+          "Ka": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V1": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "Kb": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "V2": [
+            2,
+            3,
+            4,
+            4
+          ]
+        },
+        "logical_check": {
+          "1": [
+            true,
+            false
+          ],
+          "2": [
+            true,
+            true
+          ],
+          "3": [
+            true,
+            true
+          ],
+          "4": [
+            true,
+            true
+          ]
+        },
+        "candidates": [
+          2,
+          3,
+          4
+        ],
+        "recheck": true,
+        "result": [
+          2,
+          4
+        ],
+        "seq_model": [
+          2,
+          4
+        ],
+        "skip_recheck": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "predicates": 16,
+    "false_positives": 4
+  },
+  "callers": {
+    "FunctionCall7Coll": [
+      "directTriConsistentFn",
+      "shimBoolConsistentFn",
+      "ginNewScanKey",
+      "gincost_pattern",
+      "OidFunctionCall7Coll"
+    ],
+    "FunctionCall8Coll": [
+      "directBoolConsistentFn",
+      "OidFunctionCall8Coll"
+    ],
+    "ExecProcNode": [
+      "ExecPostprocessPlan",
+      "ExecutePlan",
+      "EvalPlanQualNext",
+      "fetch_input_tuple",
+      "ExecAppend",
+      "CteScanNext",
+      "gather_getnext",
+      "gather_merge_readnext",
+      "ExecGroup",
+      "MultiExecPrivateHash",
+      "MultiExecParallelHash",
+      "ExecHashJoinImpl",
+      "ExecHashJoinOuterGetTuple",
+      "ExecParallelHashJoinOuterGetTuple",
+      "ExecParallelHashJoinPartitionOuter",
+      "ExecIncrementalSort",
+      "ExecLimit",
+      "ExecLockRows",
+      "ExecMaterial",
+      "ExecMemoize",
+      "ExecMergeAppend",
+      "ExecMergeJoin",
+      "ExecModifyTable",
+      "ExecNestLoop",
+      "ExecProjectSet",
+      "ExecRecursiveUnion",
+      "ExecResult",
+      "setop_retrieve_sorted",
+      "setop_load_group",
+      "setop_fill_hash_table",
+      "ExecSort",
+      "ExecScanSubPlan",
+      "buildSubPlanHash",
+      "ExecSetParamPlan",
+      "SubqueryNext",
+      "ExecUnique",
+      "begin_partition",
+      "spool_tuples"
+    ]
+  },
+  "hypothetical_connectivity_only": {
+    "gingetbitmap": [
+      "exec_simple_query",
+      "PortalRun",
+      "PortalRunSelect",
+      "ExecutorRun",
+      "standard_ExecutorRun",
+      "ExecutePlan",
+      "ExecProcNode",
+      "ExecProcNodeFirst",
+      "ExecBitmapHeapScan",
+      "ExecScan",
+      "ExecScanExtended",
+      "ExecScanFetch",
+      "BitmapHeapNext",
+      "BitmapTableScanSetup",
+      "MultiExecProcNode",
+      "MultiExecBitmapIndexScan",
+      "index_getbitmap",
+      "gingetbitmap"
+    ],
+    "gin_extract_hstore_query": [
+      "exec_simple_query",
+      "PortalRun",
+      "PortalRunSelect",
+      "ExecutorRun",
+      "standard_ExecutorRun",
+      "ExecutePlan",
+      "ExecProcNode",
+      "ExecProcNodeFirst",
+      "ExecBitmapHeapScan",
+      "ExecScan",
+      "ExecScanExtended",
+      "ExecScanFetch",
+      "BitmapHeapNext",
+      "BitmapTableScanSetup",
+      "MultiExecProcNode",
+      "MultiExecBitmapIndexScan",
+      "index_getbitmap",
+      "gingetbitmap",
+      "ginNewScanKey",
+      "FunctionCall7Coll",
+      "gin_extract_hstore_query"
+    ],
+    "gin_consistent_hstore": [
+      "exec_simple_query",
+      "PortalRun",
+      "PortalRunSelect",
+      "ExecutorRun",
+      "standard_ExecutorRun",
+      "ExecutePlan",
+      "ExecProcNode",
+      "ExecProcNodeFirst",
+      "ExecBitmapHeapScan",
+      "ExecScan",
+      "ExecScanExtended",
+      "ExecScanFetch",
+      "BitmapHeapNext",
+      "BitmapTableScanSetup",
+      "MultiExecProcNode",
+      "MultiExecBitmapIndexScan",
+      "index_getbitmap",
+      "gingetbitmap",
+      "startScan",
+      "startScanKey",
+      "shimTriConsistentFn",
+      "directBoolConsistentFn",
+      "FunctionCall8Coll",
+      "gin_consistent_hstore"
+    ],
+    "hstore_contains": null
+  },
+  "inputs": {
+    "execScan.h": "7142e56cb73af993f10f977916f601234f11d598a95c4d16d62b787f36be728d",
+    "executor.h": "2c36c6ea68f219ab0e54391a60df04b5859d6d1b1a76df2f2d6cd82f4b3df028",
+    "gin.h": "2f03ccb8a5a5f792541983f5fb3b5457a8be45a51f6f08da046061c809c94e40",
+    "ginget.c": "b43e51d4df4d2e44808de167f03b86af076e01fba7e00486647ffba6302768f1",
+    "ginlogic.c": "01794baf683b761c6961c72eeec81b544e9ed43fa07e71a54e06a2e9cb15ba23",
+    "hstore--1.4.sql": "bcd0328004e985554dc3831cb0db92da3f45bec48b6501fce962187b7a2c2bbf",
+    "hstore.h": "73046911306be7a93451d74855838cd3ee5c8f326e45adf9eec96a3331c9f250",
+    "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+    "hstore_op.c": "9658de24790b6ad3dd6013e0346f88e6d85bfcafa7539b8db80f71ce56366aa7",
+    "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+    "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+    "selected-initializer-refs.tsv": "3005bf6e4261b8daa5c2c5eb2d7f6255d4510da02346f6624f554c1bb2bfc3e4",
+    "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+    "source-sha256.json": "8d29cb6bce4d31b95d17e17a11d8ef02d32d034f7418048d47a280340d7b1485",
+    "tableam.h": "0b855d9ab9a7b6d7d6936c47346dc639177cb017c06ca900443df9f9091d4222",
+    "query.sql": "a263a351b897b39ab2fc474e15ca868ac2ae85a8da48d75b34fb399a9f77cea0"
+  }
+}

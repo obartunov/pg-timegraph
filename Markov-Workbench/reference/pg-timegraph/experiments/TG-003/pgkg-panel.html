@@ -1,0 +1,8 @@
+<section class="panel" id="pgkgPanel">
+<h2>03 / PGKG · полное статическое окружение</h2>
+<div class="note">Точная версия f03a0f8. Пространственная раскладка по каталогам исходников; время задаёт курсор выше. Серые звёзды и рёбра — возможная структура, не наблюдение.</div>
+<div class="toolbar" style="margin:12px 0"><button id="pgAll">Весь PGKG</button><button id="pgObserved">К якорю трассы / кандидату</button><input id="pgSearch" placeholder="Имя функции или путь" aria-label="Поиск по PGKG" style="min-width:170px;max-width:100%;flex:1;background:#111b29;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px"><select id="pgFound" aria-label="Результаты поиска" style="max-width:100%"></select><label><input id="pgEdges" type="checkbox" checked> Статические рёбра</label></div>
+<div id="pgStats" class="note"></div><canvas id="pgCanvas" width="1200" height="560" style="display:block;width:100%;height:auto;background:#060a10;border-radius:8px;margin:10px 0" aria-label="Граф исходников PGKG с наложением Timegraph"></canvas>
+<div class="toolbar" style="gap:12px;flex-wrap:wrap;font-size:12px"><span class="muted">● статическая структура</span><span style="color:#80caff">● наблюдавшийся caller / вызов</span><span style="color:#ffc476">○ соответствие фазе, не вызов</span><span style="color:#c6a9ec">◇ происхождение кода</span><span style="color:#ff827a">● нарушение в модуле</span></div>
+<div id="pgEvidence" class="note" style="margin-top:10px"></div><div class="cols" style="margin-top:12px"><div id="pgNode"></div><div id="pgNeighbors" class="scroll" style="max-height:300px"></div></div>
+</section>

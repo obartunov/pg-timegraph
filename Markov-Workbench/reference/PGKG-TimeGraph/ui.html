@@ -1,0 +1,186 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TimeGraph · GIN</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183346;background:#f2f5f6;font:16px/1.49 system-ui,sans-serif}header{color:white;background:#123248}main,.head{max-width:1220px;margin:auto;padding:18px 24px}.head,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.head{justify-content:space-between}.brand{font-size:20px;letter-spacing:-.4px}.brand b{color:#8ce3cb}nav{display:flex;gap:6px;flex-wrap:wrap}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #cfdbdf;border-radius:8px;cursor:pointer;padding:8px 12px;max-width:100%;font-size:14px;min-height:40px}button:hover,select:hover{border-color:#09806c}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e0ad3c}nav button{background:#23475c;border-color:transparent;color:#fff}.on,button.on{background:#096d65;color:#fff;border-color:#096d65}nav button.on{background:#daf5ec;color:#113e38}.split{display:grid;grid-template-columns:1.28fr 1fr;gap:16px;align-items:start}.box{background:#fff;border:1px solid #dfe6e9;border-radius:14px;padding:18px;margin:12px 0;min-width:0}h1{font-size:clamp(23px,3vw,32px);line-height:1.2;letter-spacing:-.55px;margin:6px 0 7px}h2{font-size:19px;margin:0 0 7px;line-height:1.3}p{margin:7px 0 10px}.muted,small{font-size:14px;color:#516779}.cap{color:#096d65;font-size:12px;font-weight:700;letter-spacing:1.15px;text-transform:uppercase}.row{margin:10px 0}.right{margin-left:auto}svg{display:block;width:100%;height:auto}.figure{overflow:auto}svg [data-i],svg [data-op]{cursor:pointer}svg [data-op]:hover rect,svg [data-op]:focus rect{stroke:#00766e;stroke-width:2}svg [data-i]:hover rect,svg [data-i]:focus rect{stroke:#00766e;stroke-width:2}details{margin:12px 0 0;padding-top:10px;border-top:1px solid #e4e9ec}summary{cursor:pointer;font-weight:600;font-size:15px;overflow-wrap:anywhere}pre,code{font:13px/1.55 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}pre{background:#f4f7f8;padding:12px;max-height:335px;overflow:auto;white-space:pre-wrap;border-radius:7px}code{color:#11605a;background:#edf6f5;padding:2px 4px}a{color:#126394;overflow-wrap:anywhere}select{font-family:monospace;flex:1;min-width:140px}input[type=range]{width:100%;accent-color:#096d65;min-height:22px;padding:0}.loss{color:#af3e28}.good{color:#096d65}.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.3px;background:#e6f4f1;color:#07695e;padding:3px 7px;border-radius:5px}.warn{background:#fcf1d8;color:#785212}.fail{background:#ffede7;color:#9e3923}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}th,td{text-align:right;border-bottom:1px solid #e3eaed;padding:7px 4px}th:first-child,td:first-child{text-align:left}th{color:#476476}td{overflow-wrap:anywhere}td:nth-child(3){background:#f4f9fa}footer{margin:14px 0 35px;font-size:13px;color:#557083}label{font-size:14px}.tight{padding:7px 10px}.note{border-left:3px solid #cca353;padding-left:12px;font-size:15px;margin-top:12px}summary+div{margin-top:8px}.block{display:block;width:100%;text-align:left;margin:6px 0;overflow-wrap:anywhere}#notice{font-size:13px}.links{font-size:14px}.row select{width:0}.pair{display:flex;gap:8px;flex-wrap:wrap}.pair label{flex:1;min-width:120px}.pair select{display:block;width:100%;min-width:0;margin-top:4px}section{min-width:0}summary small{font-weight:400}button:disabled{opacity:.55;cursor:default}
+@media(max-width:850px){.split{display:block}.head,main{padding:13px}.box{padding:13px}h2{font-size:18px}.figure{margin:0 -8px}.right{margin-left:0}select{font-size:14px}nav button{font-size:13px}.head{gap:12px}.row{gap:6px}body{font-size:15px}}
+</style>
+<header><div class="head"><div class="brand"><b>TimeGraph</b> / PGKG</div><nav id="nav"></nav></div></header>
+<main><div id="app"></div><footer>Срез <a href="https://github.com/obartunov/pg-timegraph/tree/3895b348f9230cb0e5d039df356688fced9221f4">pg-timegraph · 3895b34</a>. Данные внутри файла. Чтобы вернуться к выбранному опыту, откройте здесь сохранённый SVG или JSON. Для ссылок на оригиналы нужен доступ к репозиторию. <span id="notice"></span></footer></main>
+<script id="data" type="application/json">___DATA___</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
+const E=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),J=x=>JSON.stringify(x,null,2);
+const url='https://github.com/obartunov/pg-timegraph/blob/'+D.sha+'/experiments/',B='PGKG-B02-audit/runtime/evidence/',S='PGKG-B02-Semantic/',T='PGKG-T03/evidence/';
+const link=(p,s)=>'<a target="_blank" rel="noopener" href="'+url+E(p)+'">'+E(s)+'</a>',pre=s=>'<pre>'+E(s)+'</pre>',det=(name,body,open=false)=>'<details '+(open?'open':'')+'><summary>'+name+'</summary>'+body+'</details>',btn=(v,label,active=false)=>'<button data-op="'+E(v)+'" class="'+(active?'on':'')+'">'+E(label)+'</button>',opt=(v,t,selected)=>'<option value="'+v+'" '+(selected?'selected':'')+'>'+E(t)+'</option>',tag=(t,c='')=>'<span class="badge '+c+'">'+E(t)+'</span>';
+const green='#00786b',red='#b44129',navy='#183346',gray='#566e80',blue='#216999',gold='#976213';
+const svg=(w,h,body)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" font-family="DejaVu Sans,Arial,sans-serif"><metadata id="timegraph">'+E(JSON.stringify(bookmark()))+'</metadata><rect width="100%" height="100%" fill="white"/>'+body+'</svg>';
+const tx=(x,y,s,size=16,c=navy,weight=400,anchor='start')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="'+size+'" fill="'+c+'" font-weight="'+weight+'">'+E(s)+'</text>';
+const rect=(x,y,w,h,c,stroke='none')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="6" fill="'+c+'" stroke="'+stroke+'"/>',ln=(x,y,i,j,c='#d9e3e7',w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+i+'" y2="'+j+'" stroke="'+c+'" stroke-width="'+w+'"/>',dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+const short=(s,n)=>s.length<=n?s:s.slice(0,n-1)+'…';
+const names=['Исходный','Исходный','Смешанный','Смешанный','После K-only','После K-only','Восстановлен'],st=D.stages,readers=st.map(s=>s.reader==='new'?'K-only':'старый');
+let mode='b',q=316,a=2,b=3,focus=11001,trace='pending-direct',pos=10,view='out',filter=false;
+const tr=()=>D.trace[trace],ev=()=>tr().events[pos],tableRow=(s,x,y)=>'<tr><td>'+s+'</td><td>'+x+'</td><td>'+y+'</td></tr>';
+const dl=(name,str,type)=>{let o=URL.createObjectURL(new Blob([str],{type})),l=document.createElement('a');l.href=o;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(o),2000)};
+let center='';
+const opNow=()=>D.ops.find(o=>o.sql===D.queries[q].split(' ')[1]);
+const vertices=[...new Set(D.relations.flatMap(r=>[r.source,r.target]))].sort();
+function bookmark(){return {format:'pg-timegraph/1',commit:D.sha,mode,q,a,b,focus,trace,pos,view,filter,center}}
+function restore(o){
+ const index=(x,ar)=>Number.isInteger(x)&&x>=0&&x<ar.length;
+ if(!o||o.format!=='pg-timegraph/1'||o.commit!==D.sha||!['b','t'].includes(o.mode)||!index(o.q,D.queries)||!index(o.a,st)||!index(o.b,st)||o.a===o.b||!Number.isSafeInteger(o.focus)||o.focus<=0||!Object.keys(D.trace).includes(o.trace)||!index(o.pos,D.trace[o.trace].events)||!['out','pg','plan'].includes(o.view)||typeof o.filter!=='boolean'||(o.filter&&!st.some(s=>s.rows[o.q][2].length))||!(o.center===''||vertices.includes(o.center)))throw Error('Неизвестный вид или другая версия данных');
+ ({mode,q,a,b,focus,trace,pos,view,filter,center}=o);draw()
+}
+async function loadView(f){
+ if(!f)return;
+ try{
+  if(f.size>8000000)throw Error('large');
+  let s=(await f.text()).trim();
+  let o=s.startsWith('<')?JSON.parse(new DOMParser().parseFromString(s,'image/svg+xml').querySelector('metadata#timegraph').textContent):JSON.parse(s).bookmark;
+  restore(o)
+ }catch{alert('Нужен оригинальный SVG или JSON из этой версии просмотрщика.')}
+}
+function neighbors(id){return D.relations.filter(r=>[r.source,r.target].includes(id))}
+function localGraph(){
+ const id=center||opNow().id,rels=neighbors(id);
+ let g=tx(14,26,'PGKG   /   B02    ·    каталог k2',16,green,700)+tx(14,55,'Связи узла    ·    '+rels.length,19,navy,700)+rect(8,76,524,52,navy)+tx(270,108,id,18,'white',600,'middle');
+ const last=168+70*(rels.length-1);
+ g+=ln(30,128,30,last,gray,2);
+ for(let [i,r] of rels.entries()){
+  let from=r.source===id,n=from?r.target:r.source,y=168+i*70,c=from?green:blue;
+  g+=ln(30,y,60,y,c,2)+dot(30,y,4,c)+'<g tabindex="0" role="button" aria-label="'+E(n)+'" data-op="node'+vertices.indexOf(n)+'">'+rect(59,y-29,473,60,from?'#e7f6f1':'#eaf3fb')+tx(73,y-6,(from?'→   ':'←   ')+r.kind,15,c,600)+tx(73,y+17,n,17,navy,600)+'</g>';
+ }
+ g+=tx(14,last+62,'→ от узла     ← к узлу     ·     статические связи',16,gray)+tx(14,last+90,'pg-timegraph · '+D.sha.slice(0,7)+'   /   semantic-catalog.json',14,gray);
+ return svg(540,last+104,g)
+}
+const picture=()=>mode==='t'?timeline():view==='pg'?localGraph():matrix();
+function toolbar(){return '<div class="row">'+btn('svg','Сохранить SVG')+btn('state','Данные вида · JSON')+btn('open','Открыть SVG / JSON')+'<input type="file" id="restore" hidden accept=".svg,.json"></div>'}
+function matrix(){
+ const query=D.queries[q],seq=D.seq[q],id=focus,exists=seq.includes(id);
+ let g=tx(12,26,'B02   /   hstore    ·    запрос '+(q+1)+' из 318',16,green,700)+tx(12,55,short(query,46),18,navy,700)+tx(12,81,'Seq Scan: '+seq.length+' строк   ·   '+(exists?'id '+id+' входит в ответ':'id '+id+' вне ответа'),16,gray);
+ for(let [x,h] of [[15,'№'],[62,'Индекс'],[218,'Чтение'],[323,'Из GIN'],[406,'Потери'],[492,'id']])g+=tx(x,119,h,15,gray,600);
+ for(let [i,s] of st.entries()){
+ let y=132+54*i,r=s.rows[q],missing=r[2].length,lost=r[2].includes(id),mark=i==a?'A':i==b?'B':(i+1),c=i==a?blue:i==b?green:gray;
+ g+='<g data-i="'+i+'" role="button" tabindex="0" aria-label="Этап '+(i+1)+'">'+rect(5,y,530,48,i==a?'#eaf3fb':i==b?'#e4f5ef':i%2?'#f6f9fa':'#fff',i==a||i==b?c:'none')+tx(23,y+30,mark,17,c,700,'middle')+tx(59,y+30,names[i],17)+tx(218,y+30,readers[i],17)+tx(354,y+30,r[0],18,navy,600,'middle')+tx(437,y+30,missing,18,missing?red:green,700,'middle')+tx(502,y+30,!exists?'—':lost?'нет':'есть',16,!exists?gray:lost?red:green,700,'middle')+'</g>';
+ }
+ g+=tx(12,535,'Из GIN — кандидаты до перепроверки.',15,gray)+tx(12,557,'Потери — число отсутствующих id после запроса.',15,gray)+tx(12,587,'pg-timegraph · 3895b34    /    '+st[a].key+'  →  '+st[b].key,14,gray);
+ return svg(540,603,g)
+}
+const choose=(v,key)=>'<select id="'+key+'">'+st.map((s,i)=>opt(i,(i+1)+' · '+names[i]+' / '+readers[i],v===i)).join('')+'</select>';
+function extract(s){let r=s.rows[q];return {stage:s.key,reader:s.reader,oid:s.oid[0],relfilenode:s.oid[1],candidates:r[0],removed:r[1],missing:r[2],result:D.seq[q].filter(x=>!r[2].includes(x)),plans:[r[3],r[4]],sha256:s.hash,plans_sha256:s.hashplan}}
+function metrics(x,y){
+ let id=v=>!D.seq[q].includes(focus)?'вне ответа':v.result.includes(focus)?'<b class="good">есть</b>':'<b class="loss">потерян</b>';
+ return '<table><tr><th>Наблюдение</th><th>A · '+(a+1)+'</th><th>B · '+(b+1)+'</th></tr>'+tableRow('OID / файл',x.oid+' / '+x.relfilenode,y.oid+' / '+y.relfilenode)+tableRow('Кандидатов',x.candidates,y.candidates)+tableRow('Отброшено',x.removed,y.removed)+tableRow('Строк в ответе',x.result.length,y.result.length)+tableRow('Пропущено',x.missing.length,y.missing.length)+tableRow('id '+focus,id(x),id(y))+'</table>'
+}
+function observations(x,y){
+ const same=x.oid===y.oid&&x.relfilenode===y.relfilenode;
+ let t=(same?'Те же OID и номер файла. ':x.oid===y.oid?'Тот же OID, номер файла изменился. ':'Здесь разные OID индекса. ');
+ if(x.reader!==y.reader)t+='Сменился читатель. ';
+ let miss=y.missing.filter(z=>!x.missing.includes(z)),back=x.missing.filter(z=>!y.missing.includes(z));
+ t+=miss.length||back.length?'В B по сравнению с A потеряно '+miss.length+', вернулось '+back.length+'.':'Состав ответа одинаковый.';
+ let g=tag('По планам и ответам')+'<p>'+t+'</p>'+metrics(x,y);
+ if((q===316||q===317)&&[a,b].includes(3))g+='<div class="note">'+tag('Объяснение по коду и SQL','warn')+'<p>'+(q===316?'На смешанном индексе старому коду нужны ключ hot и значение needle. Для 11001 новый писатель сохранил только ключ. Уже при отборе не хватает записи для значения. До recheck строка не доходит.':'Для проверки наличия ключа оба читателя ищут K(hot). Это контроль к примеру с потерей 11001. Значение needle здесь не требуется.')+'</p><small>Содержимое страниц и путь каждого TID в B02 не записаны.</small></div>';
+ return g+det('Ответы и пропуски по id',pre(J({seq:D.seq[q],A:x.result,B:y.result,missingA:x.missing,missingB:y.missing})))+det('Сводка по 318 запросам','<table><tr><th>Этап</th><th>Расхождений</th><th>Пропусков</th></tr>'+st.map((s,i)=>tableRow(i+1+' · '+s.key,s.rows.filter(r=>r[2].length).length,s.rows.reduce((v,r)=>v+r[2].length,0))).join('')+'</table><small>Вхождения суммируются по запросам. Состав запросов фиксирован.</small>')
+}
+function selectedNode(){
+ const id=center||opNow().id,o=D.catalog[id];
+ if(!o)return '';
+ let h='<h2>'+E(id)+'</h2>';
+ if(o.contract){
+  let c=D.fragments[id];
+  h+='<p>'+E(o.contract)+'</p>'+link(S+'evidence/'+o.evidence+'#L'+o.line,o.path+' · '+o.line+'–'+o.end_line)+pre(c)
+ }else if(o.statement)h+='<p>'+E(o.statement)+'</p>';
+ else if(o.value!=null&&o.query!=null)h+=pre(o.value+'  @>  '+o.query+'  →  '+o.expected_sql)+'<p>'+E(o.reason)+'</p>';
+ else if(o.encoding)h+='<p>'+E(o.encoding)+'</p>';
+ return h+det('Запись каталога',pre(J(o)))+'<hr>'
+}
+function graph(){
+ let op=D.ops.find(o=>o.sql===D.queries[q].split(' ')[1]),rs=D.relations.filter(v=>[v.source,v.target].includes(op.id)||v.source===op.query_representation||v.target===op.query_representation||v.target===op.stored_representation&&v.kind==='produces'||v.kind==='calls'&&v.source==='fn:gin_extract_hstore_query'&&op.strategy===7);
+ let h=selectedNode()+'<h2>Исходный вопрос · '+E(op.sql)+'</h2>'+tag('Статический каталог · k2','warn')+'<p>Стратегия '+op.strategy+' · '+E(op.sql)+' · '+(op.recheck?'нужна перепроверка по строке':'ключи достаточны при точном bitmap')+'</p>';
+ let c=D.change[op.query_representation];h+='<p>Классы записей при поиске <b>'+c.before.join(', ')+' → '+c.after.join(', ')+'</b>. Это описание двух версий функции, не трасса её вызовов.</p>';
+ h+=rs.map(r=>det('<code>'+E(r.source)+'</code> '+E(r.kind)+' <code>'+E(r.target)+'</code>',pre(J(r)))).join('');
+ return h+det('Обязательство полноты',pre(J(D.obls.find(v=>v.id===op.completeness_obligation))))+det('Фрагменты C из PGKG',D.nodes.filter(n=>n[1][0]===1136).map(([id,f])=>det(E(f[4])+' · '+f[1]+'–'+f[3],pre(D.code.old.split('\n').slice(f[1]-1,f[3]).join('\n')))).join(''))+det('Патч K-only',pre(D.patch))+det('Что было известно до прогона',pre(J(D.assess)))+'<p class="links">'+link(S+'evidence/semantic/semantic-catalog.json','Каталог связей')+' · '+link(S+'semantic-timegraph.json','Исходная история')+'</p>'
+}
+function plans(){return [a,b].map((i,j)=>{let s=st[i],r=s.rows[q];return '<h2>'+(j?'B':'A')+' · '+s.key+'</h2>'+pre(r[4])+det('Контрольный Seq Scan',pre(r[3]))+det('Библиотека и SHA-256',pre(J({loaded:D.run.loaded.find(l=>l.stage===s.key),answers:s.hash,plans:s.hashplan})))+'<p>'+link(B+s.key+'.plans','Планы')+' · '+link(B+s.key+'.sql','SQL')+' · '+link(B+s.key+'.json','Ответы')+'</p>'}).join('')}
+function b02(){
+ let x=extract(st[a]),y=extract(st[b]),list=D.queries.map((s,i)=>({s,i})).filter(o=>!filter||st.some(k=>k.rows[o.i][2].length));
+ let h='<div class="cap">B02   /   PostgreSQL 20devel · f03a0f8</div><h1>Какие строки потерялись при смене читателя?</h1><p class="muted">Семь контрольных чтений. Нажмите строку, чтобы выбрать B. Этапы идут в порядке опыта, без шкалы длительности.</p>';
+ h+='<div class="row">'+btn('lost','Пропавшая строка',q===316)+btn('key','Тот же ключ · ?',q===317)+btn('flip','Поменять A и B')+btn('filter',filter?'Все запросы':'Только с потерями',filter)+'</div><div class="row"><select aria-label="Запрос" id="query">'+list.map(({i,s})=>opt(i,(i+1)+' · '+s,q===i)).join('')+'</select><label>id <input id="focusid" type="number" min="1" style="width:92px" value="'+focus+'"></label></div>';
+ h+='<div class="split"><section class="box"><div class="figure" id="fig">'+(view==='pg'?'<div class="row">'+btn('resetnode','К оператору '+opNow().sql)+'<select id="node" aria-label="Узел PGKG">'+vertices.map((x,i)=>opt(i,x,x===(center||opNow().id))).join('')+'</select></div>'+localGraph()+'<small>Выберите связанный узел. Панель оператора сохраняет исходный вопрос.</small>'+det('Свидетельства связей',pre(J(neighbors(center||opNow().id)))):matrix())+'</div>'+toolbar()+'<small>После K-only означает REINDEX новой библиотекой. На этапе 7 индекс перестроили исходной.</small></section>';
+ h+='<section class="box"><div class="pair"><label>A'+choose(a,'first')+'</label><label>B'+choose(b,'second')+'</label></div><div class="row">'+btn('out','Результат',view==='out')+btn('plan','Планы',view==='plan')+btn('pg','PGKG и код',view==='pg')+'</div>'+(view==='pg'?graph():view==='plan'?plans():observations(x,y))+'<p class="links">'+link('PGKG-B02-audit/ROLLBACK.md','Условия опыта')+' · '+link(B+'run.json','Загрузки библиотек')+'</p></section></div>';return h
+}
+</script>
+<script>
+const loc=e=>e?.data.caller?.source_location?.replace('/tmp/tg-trgm-src/','')||'';
+function context(){
+ let v=ev(),d=v.data,events=tr().events;
+ const start=d.call_id!=null?events.find(i=>i.data.call_id===d.call_id&&i.phase==='enter'):v,
+ end=d.call_id!=null?events.find(i=>i.data.call_id===d.call_id&&i.phase==='leave'):null;
+ return {v,d,events,start,end,call:start?.data.caller?.resolved_function,site:loc(start),tid:(d.tid??d.current_item??start?.data.tid)?.ctid,phase:d.phase||start?.data.phase}
+}
+const explain={scan_organization:'Организация поиска. Пробуем, какие элементы обязательны. Здесь нет конкретной строки.',candidate_exact_or_page:'Проверка текущего кандидата. TID относится к состоянию сканирования, видимость строки ещё не установлена.',pending_heap_row:'Проверка записи из pending list. Это ещё не итоговый результат SQL.'}
+function timeline(){
+ let {v,events,start,end,call,site,tid,phase}=context(),t0=events[0].timestamp_us,dt=x=>(x.timestamp_us-t0)/1000,total=dt(events.at(-1)),names=[...new Set(events.map(j=>j.name))];
+ let gg=tx(14,26,'T03   /   '+trace+'   ·   '+events.length+' событий',16,green,700)+tx(14,55,tr().predicate,19,navy,700);
+ let X=x=>228+284*dt(x)/total,top=113,bottom=top+names.length*42,sel=X(v);
+ for(let i=0;i<5;i++){let x=228+i*71;gg+=ln(x,97,x,bottom-13)+tx(x,88,+(i*total/4).toFixed(2),14,gray,400,'middle')}
+ gg+=tx(14,88,'От первого события, мс',15,gray)+ln(sel,98,sel,bottom-12,blue,2);
+ for(let [k,n] of names.entries()){
+  let y=top+k*42,hit=n===v.name;
+  gg+=tx(12,y+5,n,n.length>21?14:15,hit?blue:navy,hit?700:400)+ln(222,y,525,y);
+  let groups={};events.forEach((j,i)=>{if(j.name===n)(groups[j.timestamp_us]??=[]).push(i)});
+  for(let ids of Object.values(groups)){
+   let x=X(events[ids[0]]),on=ids.includes(pos),ix=on?ids[(ids.indexOf(pos)+1)%ids.length]:ids[0];
+   gg+='<g data-i="'+ix+'" tabindex="0" role="button" aria-label="События '+ids.map(i=>events[i].sequence).join(', ')+'"><title>'+ids.map(i=>'#'+events[i].sequence+' '+events[i].phase).join(', ')+'</title>'+dot(x,y,on?11:ids.length>1?9:5,on?blue:green)+(ids.length>1?tx(x,y+4,ids.length,11,'white',700,'middle'):'')+'</g>'
+  }
+ }
+ let c=bottom+16;
+ gg+=tx(13,c,'#'+v.sequence+'   ·   +'+dt(v)+' мс   ·   '+v.phase,17,blue,700)+tx(13,c+30,v.name,20,navy,700);
+ gg+=tx(13,c+60,call?'Контекст: '+call+'   ·   '+site.split('/').pop():'Место вызова в этом событии не задано',16,gray);
+ gg+=tx(13,c+89,'TID: '+(tid||'—')+'    '+(phase||''),16,navy,600);
+ let check=start?.data.check_codes;
+ gg+=tx(13,c+117,check?'check = ['+check.join(', ')+']   '+(start.data.check_domain||''):'Нет массива check в записи',16,navy);
+ gg+=tx(13,c+145,'pg-timegraph · 3895b34   /   '+D.build.source_commit.slice(0,8)+'   /   строка '+v.line,14,gray);
+ return svg(540,c+161,gg)
+}
+function t03(){
+ let {v,d,events,start,end,call,site,tid,phase}=context(),txt=explain[phase]||d.semantics||'',check=start?.data.check_codes;
+ let h='<div class="cap">T03 / pg_trgm · '+D.build.source_commit.slice(0,8)+'</div><h1>Зачем вызвали одну и ту же функцию?</h1><p class="muted">Сравните события #10 и #14. Затем выберите точку на шкале. Цифра в кружке — несколько отметок в одно время. Повторное нажатие перебирает их.</p>';
+ h+='<div class="row">'+btn('ten','#10 · Как искать',v.sequence===10)+btn('fourteen','#14 · Кандидат',v.sequence===14)+'<select id="tr" aria-label="Трасса">'+Object.keys(D.trace).map(k=>opt(k,k,k===trace)).join('')+'</select></div>';
+ h+='<div class="split"><section class="box"><div id="fig" class="figure">'+timeline()+'</div><input id="pos" type="range" min="0" max="'+(events.length-1)+'" value="'+pos+'" aria-label="Порядковый номер"><div class="row">'+btn('prev','←')+btn('next','→')+'<select id="event" aria-label="Событие">'+events.map((i,k)=>opt(k,'#'+i.sequence+' '+i.phase+' '+i.name,k===pos)).join('')+'</select></div>'+toolbar()+'<small>Точки размещены по timestamp_us. Шаг ползунка — одно событие. Время под наблюдением, без оценки стоимости функций.</small></section>';
+ h+='<section class="box"><div class="cap">Событие #'+v.sequence+' / '+v.phase+'</div><h2>'+E(v.name)+'</h2>'+tag('Наблюдение')+'<p>Строка журнала '+v.line+' · TID <b>'+E(tid||'не указан')+'</b></p>';
+ if(check)h+=pre('check = ['+check.join(', ')+']  ·  '+start.data.check_domain+'\ncall_id = '+d.call_id+'   result_code = '+(end?.data.result_code??'—')+'\nвход #'+start.sequence+' / выход #'+(end?.sequence??'—'));
+ if(txt)h+='<div class="note">'+tag('Интерпретация','warn')+'<p>'+E(txt)+'</p></div>';
+ if(site){let [path,n]=site.split(':');h+='<p>'+link(T+'source/'+path+'#L'+n,site.split('/').pop())+' · '+E(call)+'</p>'+pre(D.sources[site]||'Фрагмента нет в выборке');}
+ if(start?.data.immediate_caller)h+='<small>Контекст наблюдателя · '+E(call)+' · непосредственный вызов через '+E(start.data.immediate_caller.function_name)+' · '+E((start.data.wrapper_path||[]).join(' → '))+'</small>';
+ let z=tr();h+=det('Итог запроса и план',pre(J({seq:z.seq,gin:z.gin,ctid_to_id:z.ctid_to_id})) +pre(z.plan))+det('Исходное событие #'+v.sequence,pre(J(v)))+det('Границы наблюдения','<p>Четыре из пяти запусков T03, 133 события pg_trgm. Запуск lossy-tsvector сюда не включён. Содержимое поля phase и место вызова взяты из обогащённого журнала. Полный стек не восстанавливался. B02 проводился на другой сборке.</p>'+pre(J(D.build)))+'<p class="links">'+link(T+'runs/gin-contexts/trace.enriched.jsonl#L'+v.line,'Журнал')+' · '+link('PGKG-T03/protocol.json','Протокол')+'</p></section></div>';return h
+}
+function snapshot(){
+ let base={repo:'obartunov/pg-timegraph',commit:D.sha,mode,bookmark:bookmark()};
+ if(mode==='b')return {...base,experiment:'PGKG-B02-audit',relations:view==='pg'?neighbors(center||opNow().id):undefined,query:D.queries[q],ordinal:q+1,focus,seq:D.seq[q],A:extract(st[a]),B:extract(st[b]),order:st.map(i=>i.key),limit:'Separate measurements. No per-TID callback trace.'};
+ let {v,start,end,site}=context();return {...base,experiment:'PGKG-T03',trace,event:v,enter:start,leave:end,site,source:D.sources[site],sha256:D.trhash,build:D.build}
+}
+function draw(){
+ $('nav').innerHTML=btn('b','B02 · История индекса',mode==='b')+btn('t','T03 · Время вызовов',mode==='t');
+ $('app').innerHTML=mode==='b'?b02():t03();
+}
+function pick(i){if(mode==='b'){if(a===i)a=b;b=i}else pos=i;draw()}
+function action(k){
+ if(!k)return;
+ if(k==='open')return $('restore').click();
+ if(k.startsWith('node'))center=vertices[+k.slice(4)];
+ if(['lost','key','filter','resetnode'].includes(k))center='';
+ if(k==='svg'||k==='state'){let lab=mode==='b'?'B02-q'+(q+1)+'-'+(a+1)+'-'+(b+1)+'-id'+focus:'T03-'+trace+'-event'+ev().sequence;return k==='svg'?dl(lab+(mode==='b'&&view==='pg'?'-PGKG':'')+'.svg',picture(),'image/svg+xml'):dl(lab+'.json',J(snapshot()),'application/json')}
+ if(k==='b'||k==='t')mode=k;
+ if(k==='flip')[a,b]=[b,a];
+ if(k==='filter'){filter=!filter;if(filter&&!st.some(s=>s.rows[q][2].length))q=316}
+ if(k==='lost'||k==='key'){q=k==='lost'?316:317;focus=11001;filter=false;a=2;b=3;view='out'}
+ if(['plan','pg','out'].includes(k))view=k;
+ if(k==='ten'||k==='fourteen'){trace='pending-direct';pos=k==='ten'?10:14}
+ if(k==='prev'||k==='next')pos=Math.max(0,Math.min(tr().events.length-1,pos+(k==='next'?1:-1)));
+ draw()
+}
+document.addEventListener('click',e=>{let i=e.target.closest('[data-i]');if(i)pick(+i.dataset.i);else action(e.target.closest('[data-op]')?.dataset.op)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='g'&&e.target.dataset.op)action(e.target.dataset.op);else if(e.key==='Enter'&&e.target.dataset.i!=null)pick(+e.target.dataset.i)});
+document.addEventListener('change',e=>{let t=e.target,v=t.value;
+ switch(t.id){case 'first':if(b===+v)b=a;a=+v;break;case 'second':pick(+v);return;case 'restore':loadView(t.files[0]);t.value='';return;case 'node':center=vertices[+v];break;case 'query':center='';q=+v;focus=st[b].rows[q][2][0]??D.seq[q][0]??11001;break;case 'focusid':focus=Math.min(Number.MAX_SAFE_INTEGER,Math.max(1,Math.trunc(+v)));break;case 'tr':trace=v;pos=0;break;case 'event':case 'pos':pos=+v;break;default:return}draw()})
+draw()
+</script></html>

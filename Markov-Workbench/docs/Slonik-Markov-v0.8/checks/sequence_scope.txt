@@ -1,0 +1,43 @@
+
+PostgreSQL stand-alone backend 20devel
+backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> 	 1: outer_ticket	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: outer_ticket = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> backend> backend> 	 1: outer_rows	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: outer_rows = "0"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: outer_curr	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 2: last_value	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 3: outer_used	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: outer_curr = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 2: last_value = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 3: outer_used = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: outer_next	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: outer_next = "43"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> backend> backend> backend> backend> backend> 	 1: inner_ticket	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: inner_ticket = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> backend> backend> 	 1: inner_rows	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: inner_rows = "0"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: inner_curr	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 2: last_value	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 3: inner_used	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: inner_curr = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 2: last_value = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	 3: inner_used = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: inner_next	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: inner_next = "42"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 

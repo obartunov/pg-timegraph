@@ -1,0 +1,12 @@
+{
+  "schema": "pgkg-b02-patch-validation-v1",
+  "patch": "gin-extract-hstore-k-only.patch",
+  "source_commit": "f03a0f879631d2e310f01d9bf0016d5298f4dbe0",
+  "source_file_sha256": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+  "patch_sha256": "c99d95fc62fca833c51c3bea8c83c8f3ade5595d57bd74098b642baa1b61a8d5",
+  "git_apply_check": "valid",
+  "applied_to_temporary_copy": true,
+  "build_executed": false,
+  "postgresql_executed": false,
+  "runtime_evidence": false
+}

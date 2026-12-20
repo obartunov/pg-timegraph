@@ -1,0 +1,175 @@
+
+PostgreSQL stand-alone backend 20devel
+backend> backend> backend> backend> backend> backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 3: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "t"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: actual	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+	 1: actual = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	 2: expected = "f"	(typeid = 16, len = 1, typmod = -1, byval = t)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 2)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 3)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=5.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 4)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 4)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 4)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 5)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: QUERY PLAN	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "Index Scan using b02_k_only_pkey on b02_k_only (actual rows=1.00 loops=1)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Cond: (id = 4)"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: QUERY PLAN = "  Index Searches: 1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> backend> backend> 

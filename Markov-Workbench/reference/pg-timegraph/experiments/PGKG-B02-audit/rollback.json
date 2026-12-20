@@ -1,0 +1,136 @@
+{
+  "predicate": "h @> 'hot=>needle'",
+  "baseline": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+  "k_only": "e63daac65caba1cb3728d5a5f36ea0fa68da874a878f463c9d2740ee5ce1eb66",
+  "stages": [
+    {
+      "stage": "old_old",
+      "reader": "old",
+      "query_index_zero_based": 316,
+      "relation": "{14085,14085,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [
+        1001,
+        11001
+      ],
+      "candidates": 2,
+      "rejected": 0,
+      "total_queries": 318,
+      "errors": 0,
+      "missing": 0
+    },
+    {
+      "stage": "old_new",
+      "reader": "new",
+      "query_index_zero_based": 316,
+      "relation": "{14085,14085,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [
+        1001,
+        11001
+      ],
+      "candidates": 1000,
+      "rejected": 998,
+      "total_queries": 318,
+      "errors": 0,
+      "missing": 0
+    },
+    {
+      "stage": "mixed_new",
+      "reader": "new",
+      "query_index_zero_based": 316,
+      "relation": "{14091,14091,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [
+        1001,
+        11001
+      ],
+      "candidates": 1000,
+      "rejected": 998,
+      "total_queries": 318,
+      "errors": 0,
+      "missing": 0
+    },
+    {
+      "stage": "mixed_old",
+      "reader": "old",
+      "query_index_zero_based": 316,
+      "relation": "{14091,14091,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [
+        1001
+      ],
+      "candidates": 1,
+      "rejected": 0,
+      "total_queries": 318,
+      "errors": 132,
+      "missing": 643
+    },
+    {
+      "stage": "fresh_new",
+      "reader": "new",
+      "query_index_zero_based": 316,
+      "relation": "{14091,14092,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [
+        1001,
+        11001
+      ],
+      "candidates": 1000,
+      "rejected": 998,
+      "total_queries": 318,
+      "errors": 0,
+      "missing": 0
+    },
+    {
+      "stage": "fresh_old",
+      "reader": "old",
+      "query_index_zero_based": 316,
+      "relation": "{14091,14092,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [],
+      "candidates": 0,
+      "rejected": 0,
+      "total_queries": 318,
+      "errors": 132,
+      "missing": 1286
+    },
+    {
+      "stage": "restored_old",
+      "reader": "old",
+      "query_index_zero_based": 316,
+      "relation": "{14091,14093,1268}",
+      "seq": [
+        1001,
+        11001
+      ],
+      "gin": [
+        1001,
+        11001
+      ],
+      "candidates": 2,
+      "rejected": 0,
+      "total_queries": 318,
+      "errors": 0,
+      "missing": 0
+    }
+  ]
+}

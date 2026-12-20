@@ -1,0 +1,308 @@
+{
+  "version": "PostgreSQL 20devel",
+  "configure": "'--prefix=/tmp/pg-dev-kit/install' '--enable-debug' '--enable-cassert' '--without-readline'",
+  "new_source": "hstore_gin.c",
+  "source_sha256": {
+    "old": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+    "new": "e63daac65caba1cb3728d5a5f36ea0fa68da874a878f463c9d2740ee5ce1eb66"
+  },
+  "stages": {
+    "old_old": {
+      "reader": "old",
+      "index_oid_node_count": "{14085,14085,1268}",
+      "queries": 318,
+      "changed": 0,
+      "errors_by_operator": {
+        "@>": 0,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [
+          1001,
+          11001
+        ],
+        "candidates": 2,
+        "rejected": 0
+      }
+    },
+    "old_new": {
+      "reader": "new",
+      "index_oid_node_count": "{14085,14085,1268}",
+      "queries": 318,
+      "changed": 0,
+      "errors_by_operator": {
+        "@>": 0,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [
+          1001,
+          11001
+        ],
+        "candidates": 1000,
+        "rejected": 998
+      }
+    },
+    "mixed_new": {
+      "reader": "new",
+      "index_oid_node_count": "{14091,14091,1268}",
+      "queries": 318,
+      "changed": 0,
+      "errors_by_operator": {
+        "@>": 0,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [
+          1001,
+          11001
+        ],
+        "candidates": 1000,
+        "rejected": 998
+      }
+    },
+    "mixed_old": {
+      "reader": "old",
+      "index_oid_node_count": "{14091,14091,1268}",
+      "queries": 318,
+      "changed": 132,
+      "errors_by_operator": {
+        "@>": 132,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [
+          1001
+        ],
+        "candidates": 1,
+        "rejected": 0
+      }
+    },
+    "fresh_new": {
+      "reader": "new",
+      "index_oid_node_count": "{14091,14092,1268}",
+      "queries": 318,
+      "changed": 0,
+      "errors_by_operator": {
+        "@>": 0,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [
+          1001,
+          11001
+        ],
+        "candidates": 1000,
+        "rejected": 998
+      }
+    },
+    "fresh_old": {
+      "reader": "old",
+      "index_oid_node_count": "{14091,14092,1268}",
+      "queries": 318,
+      "changed": 132,
+      "errors_by_operator": {
+        "@>": 132,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [],
+        "candidates": 0,
+        "rejected": 0
+      }
+    },
+    "restored_old": {
+      "reader": "old",
+      "index_oid_node_count": "{14091,14093,1268}",
+      "queries": 318,
+      "changed": 0,
+      "errors_by_operator": {
+        "@>": 0,
+        "?": 0,
+        "?|": 0,
+        "?&": 0
+      },
+      "hot": {
+        "q": "h @> 'hot=>needle'",
+        "seq": [
+          1001,
+          11001
+        ],
+        "gin": [
+          1001,
+          11001
+        ],
+        "candidates": 2,
+        "rejected": 0
+      }
+    }
+  },
+  "loaded": [
+    {
+      "stage": "create_old",
+      "pid": 98,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "old_old",
+      "pid": 99,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "old_new",
+      "pid": 100,
+      "library": "new",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "51565f6097676cc05735c18a33954a796a2c4640d4a7bd2e1b5f71f72aecb92d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "prepare_mixed",
+      "pid": 101,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "append_mixed",
+      "pid": 102,
+      "library": "new",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "51565f6097676cc05735c18a33954a796a2c4640d4a7bd2e1b5f71f72aecb92d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "mixed_new",
+      "pid": 103,
+      "library": "new",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "51565f6097676cc05735c18a33954a796a2c4640d4a7bd2e1b5f71f72aecb92d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "mixed_old",
+      "pid": 104,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "reindex_new",
+      "pid": 105,
+      "library": "new",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "51565f6097676cc05735c18a33954a796a2c4640d4a7bd2e1b5f71f72aecb92d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "fresh_new",
+      "pid": 106,
+      "library": "new",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "51565f6097676cc05735c18a33954a796a2c4640d4a7bd2e1b5f71f72aecb92d",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "fresh_old",
+      "pid": 107,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "reindex_old",
+      "pid": 108,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    },
+    {
+      "stage": "restored_old",
+      "pid": 109,
+      "library": "old",
+      "device": "00:27",
+      "inode": "906",
+      "executable_mapping": true,
+      "so_sha256": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+      "postgres_sha256": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd"
+    }
+  ],
+  "library_sha256": {
+    "old": "2d031519ea7168a51b22cb2a8760d6653f0b15a71eceb8a21763e17a8d409b29",
+    "new": "51565f6097676cc05735c18a33954a796a2c4640d4a7bd2e1b5f71f72aecb92d"
+  }
+}

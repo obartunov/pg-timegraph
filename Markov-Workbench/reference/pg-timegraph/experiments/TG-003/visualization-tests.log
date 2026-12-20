@@ -1,0 +1,1 @@
+PASS: 12 traces / 5 contrasts; full PGKG canvas data; correct time filtering; observed vs candidate vs provenance; search, focus, neighborhood, first violation, zoom, playback. DOM/canvas doubles, not browser rendering.
