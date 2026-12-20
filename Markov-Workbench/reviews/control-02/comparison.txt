@@ -1,0 +1,19 @@
+projections.json bc617c8730c232e311fa9ed9314c8cccad510217f117d575a992df6883bf7e69
+model.py: OK
+research.py: OK
+graph.py: OK
+scenarios.py: OK
+serve.py: OK
+web/app.js: OK
+web/index.html: OK
+web/style.css: OK
+actual.sha256 78cb06b3dff06dcbd0f5a68997e14c7e50056d4433ac32ae1e3248398df60253
+1..12 unchanged: 576 answers
+emitted VALID [94]
+sound VALID True
+complete UNKNOWN [False, True]
+correct UNKNOWN [False, True]
+missing UNKNOWN [[], [86]]
+result VALID OPEN
+13 verified: 48 answers
+{'VALID': 583, 'UNKNOWN': 41}

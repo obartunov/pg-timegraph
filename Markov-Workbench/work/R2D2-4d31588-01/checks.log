@@ -1,0 +1,16 @@
+chosen_plan {'basis': 'DERIVED_FROM_MANUAL_MODEL', 'reason': 'UNSUPPORTED_QUESTION', 'rule': 'split-kv-finite/1', 'status': 'UNKNOWN'}
+can_accept_without_recheck {'basis': 'DERIVED_FROM_MANUAL_MODEL', 'reason': 'UNSUPPORTED_QUESTION', 'rule': 'split-kv-finite/1', 'status': 'UNKNOWN'}
+10 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+14 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+24 ('scanPendingInsert', 'ginget.c:1903') None pending_heap_row
+29 ('scanPendingInsert', 'ginget.c:1903') None pending_heap_row
+35 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+39 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+106 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+110 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+114 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+118 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+123 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+127 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+Counter({'candidate_exact_or_page': 6, 'scan_organization': 4, None: 2})
+Counter({'UNKNOWN': 44, 'VALID': 20})

@@ -1,0 +1,2097 @@
+{
+  "view": {
+    "view": {
+      "version": {
+        "api": "mw-research/2",
+        "rule": "mw-finite/2",
+        "graph": {
+          "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+          "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+          "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+          "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c"
+        },
+        "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+      },
+      "results": [
+        "4aeef621dacdd53925133b91eab5732aacaabd1696b449370e9b1c4c3179cc09",
+        "d31153b1475175cf7371f4c673ae0af746a78b8cfdd8b257ae59c2e5ef2cdf21",
+        "57249424685abdcaa53298461b6d067e75283bc427cad6d32e27a7acd780799e",
+        "51df1d556eab3a62aeb0605b3778680584add3c30113b797da4cdbe60148476d",
+        "d12f57a2cccee0e129a39691a3e237b7d8c6cfe88725103822aa9753a8431525",
+        "5a951d7b09fa49c512a8fad36db8e07efcdeec25593d841475b940af67285925",
+        "be1d8d47508afdda0e4a0eea80b8d7e9ce6de071ff7595a6dc1fce7b1428e260",
+        "68a75d4c9cde8402e81706b9f584e2ba3a74d16c73d2f69efaa4327f63b09086",
+        "3b43daec631062f1d35c52290dc518ade1037fe095bba7f9953de9e5ae55a3f9",
+        "7f206926202dfef1803c1463d1962d37d09a30b5544b723014b4c2d5b7871c26",
+        "3b43daec631062f1d35c52290dc518ade1037fe095bba7f9953de9e5ae55a3f9",
+        "d73091736c93d5233ff378ac5957861ecd42f11c5b68a43be72f5df9e177c958",
+        "4c8e1c253fdcb5af1efd4af74d9d0f9a89497134a3b8b6d60507a3f47a0aefe0",
+        "5fc19673e717e87629245ca6577bacdd0cccadcd2b6a6c2390cc27e9593fb414",
+        "16ffe81b2ab853819e1914b3876c2d1264240fd68ddb0e4a1d3206400563e808",
+        "6e96b047077be15eea3c238f417bd3d503e3078da3067c4aee20460e2c5ab3d6",
+        "5dd3a4e2dce70fad704cc99c5f48ed81c3db369706c3b03c4dc118667cfbab53",
+        "7c621a7157f10001753ceacc77cc127117ee9d39cbd55220c1fe80978b5acc0b",
+        "4e217d7a98bd2ff6a1881633c32e5adda70ec76cad2a746382485d7357b0c338",
+        "38156baff182c13a046d1943fde1c10b7c61bd992892813d8d7850da8cd83368"
+      ],
+      "history": [
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {},
+            "point": 0,
+            "end": "pending",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "expected"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {},
+            "point": 0,
+            "end": "pending",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "matches"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              }
+            },
+            "point": 1,
+            "end": "pending",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "formed"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 2,
+            "end": "pending",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "transfer",
+            "id": 2,
+            "metric": "state"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 3,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "transfer",
+            "id": 2,
+            "metric": "state"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 3,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "lost_at_transfer"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ],
+                "verdicts": {
+                  "1": true
+                }
+              }
+            },
+            "point": 4,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "recheck",
+            "id": 1,
+            "metric": "state"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ],
+                "verdicts": {
+                  "1": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 5,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "emitted"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ],
+                "verdicts": {
+                  "1": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 5,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [
+              {
+                "id": 2,
+                "coverage": "partial",
+                "h": {
+                  "a": "1"
+                }
+              }
+            ],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ],
+                "verdicts": {
+                  "1": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 5,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ],
+                "verdicts": {
+                  "1": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 5,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [
+              {
+                "id": 2,
+                "coverage": "partial",
+                "h": {
+                  "a": "2"
+                }
+              }
+            ],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ],
+                "verdicts": {
+                  "1": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 5,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "partial",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 3,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "transfer",
+            "id": 2,
+            "metric": "state"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "partial",
+                "ids": [
+                  1
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ],
+                "verdicts": {
+                  "1": true,
+                  "2": false
+                }
+              }
+            },
+            "point": 4,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "transfer",
+            "id": 2,
+            "metric": "state"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 3,
+            "end": "cancel",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "transfer",
+            "id": 2,
+            "metric": "ceased"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ],
+                "verdicts": {
+                  "1": false,
+                  "2": true
+                }
+              }
+            },
+            "point": 4,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "recheck",
+            "id": 1,
+            "metric": "state"
+          }
+        },
+        {
+          "projection": {
+            "streaming": true,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ],
+                "verdicts": {
+                  "1": true,
+                  "2": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1
+                ]
+              }
+            },
+            "point": 4,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "streaming": false,
+            "index": {
+              "operator": "hstore @> hstore",
+              "opclass": "gin_hstore_ops",
+              "representation": "split-KV",
+              "query": {
+                "a": "2"
+              },
+              "visible_labels": [
+                1,
+                2
+              ],
+              "postings": {
+                "Ka": [
+                  1,
+                  2
+                ],
+                "Kb": [
+                  1,
+                  2
+                ],
+                "V1": [
+                  1,
+                  2
+                ],
+                "V2": [
+                  1,
+                  2
+                ]
+              },
+              "scope": {
+                "key_domain": [
+                  "a",
+                  "b"
+                ],
+                "value_domain": [
+                  "1",
+                  "2"
+                ],
+                "nulls": false,
+                "unique_keys": true,
+                "complete_index": true,
+                "one_version_per_label": true,
+                "exact_bitmap": true,
+                "pending": false,
+                "concurrency": false,
+                "fuzzy_limit": 0
+              }
+            },
+            "index_coverage": "full",
+            "rows": [],
+            "logs": {
+              "formed": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "delivered": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              },
+              "checked": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ],
+                "verdicts": {
+                  "1": true,
+                  "2": true
+                }
+              },
+              "emitted": {
+                "coverage": "full",
+                "ids": [
+                  1,
+                  2
+                ]
+              }
+            },
+            "point": 5,
+            "end": "normal",
+            "scope_id": "demo/S1/one-visible-version",
+            "source": "simulation"
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "index": {
+              "opclass": "gin_hstore_ops",
+              "operator": "hstore @> hstore",
+              "postings": {
+                "Kmint": [
+                  86,
+                  94
+                ],
+                "Kochre": [
+                  86,
+                  94
+                ],
+                "Vlake": [
+                  86,
+                  94
+                ],
+                "Vsea": [
+                  86,
+                  94
+                ]
+              },
+              "query": {
+                "ochre": "lake"
+              },
+              "representation": "split-KV",
+              "scope": {
+                "complete_index": true,
+                "concurrency": false,
+                "exact_bitmap": true,
+                "fuzzy_limit": 0,
+                "key_domain": [
+                  "mint",
+                  "ochre"
+                ],
+                "nulls": false,
+                "one_version_per_label": true,
+                "pending": false,
+                "unique_keys": true,
+                "value_domain": [
+                  "lake",
+                  "sea"
+                ]
+              },
+              "visible_labels": [
+                86,
+                94
+              ]
+            },
+            "index_coverage": "full",
+            "scope_id": "control/09",
+            "source": "simulation",
+            "end": "normal",
+            "point": 5,
+            "logs": {
+              "formed": {
+                "ids": [
+                  94,
+                  86
+                ],
+                "coverage": "full"
+              },
+              "delivered": {
+                "ids": [
+                  94,
+                  86
+                ],
+                "coverage": "full"
+              },
+              "checked": {
+                "ids": [
+                  94,
+                  86
+                ],
+                "coverage": "full",
+                "verdicts": {
+                  "94": true,
+                  "86": true
+                }
+              },
+              "emitted": {
+                "ids": [
+                  94
+                ],
+                "coverage": "partial"
+              }
+            },
+            "rows": [
+              {
+                "id": 94,
+                "h": {
+                  "ochre": "lake"
+                },
+                "coverage": "partial"
+              },
+              {
+                "id": 86,
+                "h": {
+                  "mint": "sea"
+                },
+                "coverage": "partial"
+              }
+            ]
+          },
+          "question": {
+            "name": "complete"
+          }
+        },
+        {
+          "projection": {
+            "index": {
+              "opclass": "gin_hstore_ops",
+              "operator": "hstore @> hstore",
+              "postings": {
+                "Kmint": [
+                  86,
+                  94
+                ],
+                "Kochre": [
+                  86,
+                  94
+                ],
+                "Vlake": [
+                  86,
+                  94
+                ],
+                "Vsea": [
+                  86,
+                  94
+                ]
+              },
+              "query": {
+                "ochre": "lake"
+              },
+              "representation": "split-KV",
+              "scope": {
+                "complete_index": true,
+                "concurrency": false,
+                "exact_bitmap": true,
+                "fuzzy_limit": 0,
+                "key_domain": [
+                  "mint",
+                  "ochre"
+                ],
+                "nulls": false,
+                "one_version_per_label": true,
+                "pending": false,
+                "unique_keys": true,
+                "value_domain": [
+                  "lake",
+                  "sea"
+                ]
+              },
+              "visible_labels": [
+                86,
+                94
+              ]
+            },
+            "index_coverage": "full",
+            "scope_id": "control/11",
+            "source": "simulation",
+            "end": "normal",
+            "point": 5,
+            "logs": {
+              "formed": {
+                "ids": [
+                  94,
+                  86
+                ],
+                "coverage": "full"
+              },
+              "delivered": {
+                "ids": [
+                  94,
+                  86
+                ],
+                "coverage": "full"
+              },
+              "checked": {
+                "ids": [
+                  94,
+                  86
+                ],
+                "coverage": "full",
+                "verdicts": {
+                  "94": true,
+                  "86": true
+                }
+              },
+              "emitted": {
+                "ids": [
+                  94
+                ],
+                "coverage": "full"
+              }
+            },
+            "rows": [
+              {
+                "id": 94,
+                "h": {
+                  "ochre": "lake"
+                },
+                "coverage": "partial"
+              },
+              {
+                "id": 86,
+                "h": {
+                  "mint": "sea"
+                },
+                "coverage": "partial"
+              }
+            ]
+          },
+          "question": {
+            "name": "complete"
+          }
+        }
+      ],
+      "cursor": 0
+    },
+    "sha256": "d9954972c17f971b036130f9512a6f2c54f7df53359102a4be59ac55395d35a2"
+  },
+  "selectors": [
+    {
+      "scene": "first",
+      "point": 0,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 0,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 1,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 2,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 3,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 3,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 4,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 5,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 5,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "first",
+      "point": 5,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "a"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "second",
+      "point": 5,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "second",
+      "point": 5,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "a"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "shadow",
+      "point": 3,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": true
+    },
+    {
+      "scene": "shadow",
+      "point": 4,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": true
+    },
+    {
+      "scene": "abort",
+      "point": 3,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "base",
+      "point": 4,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "stream",
+      "point": 4,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    {
+      "scene": "stream",
+      "point": 5,
+      "coverage": {
+        "formed": "full",
+        "delivered": "full",
+        "checked": "full",
+        "emitted": "full"
+      },
+      "reveal": [
+        "none",
+        "none"
+      ],
+      "show_end": true,
+      "verdicts": true,
+      "omit_receipt": false
+    },
+    null,
+    null
+  ]
+}

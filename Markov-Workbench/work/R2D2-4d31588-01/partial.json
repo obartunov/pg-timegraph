@@ -1,0 +1,83 @@
+{
+  "alternatives": [
+    [],
+    [
+      2
+    ]
+  ],
+  "basis": "DERIVED_FROM_MANUAL_MODEL",
+  "candidates": [
+    1,
+    2
+  ],
+  "constructed_witnesses": [
+    {
+      "possible_result": [],
+      "rows": [
+        {
+          "h": {
+            "a": "1",
+            "b": "2"
+          },
+          "id": 1
+        },
+        {
+          "h": {
+            "a": "1",
+            "b": "2"
+          },
+          "id": 2
+        }
+      ]
+    },
+    {
+      "possible_result": [
+        2
+      ],
+      "rows": [
+        {
+          "h": {
+            "a": "1",
+            "b": "2"
+          },
+          "id": 1
+        },
+        {
+          "h": {
+            "a": "2",
+            "b": "1"
+          },
+          "id": 2
+        }
+      ]
+    }
+  ],
+  "need": {
+    "min_cost": 1,
+    "minimum_sets": [
+      [
+        {
+          "id": 2,
+          "key": "a",
+          "kind": "visible_value"
+        }
+      ],
+      [
+        {
+          "id": 2,
+          "key": "b",
+          "kind": "visible_value"
+        }
+      ]
+    ],
+    "next": {
+      "id": 2,
+      "key": "a",
+      "kind": "visible_value"
+    }
+  },
+  "reason": "INSUFFICIENT_OBSERVATION",
+  "rule": "split-kv-finite/1",
+  "status": "UNKNOWN",
+  "world_count": 2
+}

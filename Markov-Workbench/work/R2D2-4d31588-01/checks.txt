@@ -1,0 +1,27 @@
+python3 -I -B - <<'PY'
+import collections,json,subprocess,sys,pathlib
+d=pathlib.Path("work/MW-001a")
+read=lambda p: json.loads((d/p).read_bytes())
+for name in ['chosen_plan','can_accept_without_recheck']:
+    req=dict(index=read('blind/index.json'),request=dict(read('blind/question.json'),question=name,focus=1))
+    out=json.loads(subprocess.check_output([sys.executable,'-I','-B','predict.py'],cwd=d,input=json.dumps(req).encode()))
+    print(name,out)
+    assert 'answer' not in out and out['reason']=='UNSUPPORTED_QUESTION'
+lookup={('startScanKey','ginget.c:569'):'scan_organization',('keyGetItem','ginget.c:1249'):'candidate_exact_or_page'}
+hits=collections.Counter()
+with open('reference/pg-timegraph/experiments/PGKG-T03/evidence/runs/gin-contexts/trace.enriched.jsonl') as f:
+    for e in map(json.loads,f):
+        if e['name']!='gin_trgm_triconsistent' or e['phase']!='enter': continue
+        c=e['data']['caller']
+        site=(c['resolved_function'],c['source_location'].split('/')[-1])
+        prediction=lookup.get(site)
+        hits[prediction]+=1
+        print(e['sequence'],site,prediction,e['data']['phase'])
+        if prediction: assert prediction==e['data']['phase']
+print(hits)
+assert sum(hits.values())==12
+controls=read('evidence/prediction.json')['controls']
+counts=collections.Counter(r['before'] for r in controls)
+print(counts)
+assert counts==dict(VALID=20, UNKNOWN=44)
+PY

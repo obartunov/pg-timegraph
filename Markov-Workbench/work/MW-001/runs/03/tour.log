@@ -1,0 +1,40 @@
+PASS Python = CLI at each of 20 steps
+127.0.0.1 - - [20/Dec/2026 03:27:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] code 404, message Not Found
+127.0.0.1 - - [20/Dec/2026 03:27:11] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:11] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:12] "POST /api HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58712)
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 766, in __init__
+    self.handle()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 440, in handle
+    self.handle_one_request()
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/http/server.py", line 428, in handle_one_request
+    method()
+  File "/workspace/pg-timegraph/Markov-Workbench/work/MW-001/serve.py", line 50, in do_POST
+    self.send(json.dumps(value,ensure_ascii=False).encode(),'application/json')
+  File "/workspace/pg-timegraph/Markov-Workbench/work/MW-001/serve.py", line 20, in send
+    self.wfile.write(data)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+TypeError: Cannot read properties of undefined (reading 'entries')
+    at /workspace/pg-timegraph/Markov-Workbench/work/MW-001/tour_test.js:14:32
+Traceback (most recent call last):
+  File "/workspace/pg-timegraph/Markov-Workbench/work/MW-001/check_tour.py", line 20, in <module>
+    subprocess.run(['node','tour_test.js',f'http://127.0.0.1:{http.server_port}','tour.json'],check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'tour_test.js', 'http://127.0.0.1:33353', 'tour.json']' returned non-zero exit status 1.

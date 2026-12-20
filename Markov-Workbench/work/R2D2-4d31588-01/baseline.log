@@ -1,0 +1,23 @@
+4d31588d3b48aee68ccb97534cc001d7e49c8fb8
+?? work/R2D2-4d31588-01/
+Python 3.12.14
+v24.22.3
+OK baseline files 317
+OK baseline files 306
+OK HSTORE-WALK-001, 61 direct pairs, 10 proposed bindings
+OK MW-001 finite domain: 81 databases checked, 4 compatible, results {}, {1}, {2}, {1,2}
+OK T03: two saved pg_trgm events, #10 and #14
+PASS recorded snapshot checks, original SQL discrepancy and corrected GIN tests
+PASS rollback: mixed {1001}, K-only {}, rebuilt with baseline {1001,11001}
+OK TimeGraph: 26 selected tests
+OK baseline files 306
+BASELINE PASS
+OK baseline files 306
+OK HSTORE-WALK-001, 61 direct pairs, 10 proposed bindings
+OK MW-001 finite domain: 81 databases checked, 4 compatible, results {}, {1}, {2}, {1,2}
+OK T03: two saved pg_trgm events, #10 and #14
+PASS recorded snapshot checks, original SQL discrepancy and corrected GIN tests
+PASS rollback: mixed {1001}, K-only {}, rebuilt with baseline {1001,11001}
+OK TimeGraph: 26 selected tests
+OK baseline files 306
+BASELINE PASS

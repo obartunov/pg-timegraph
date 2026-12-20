@@ -1,0 +1,3047 @@
+{
+  "histories": [
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 0,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": []
+        },
+        "point": 0,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 0,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": []
+        },
+        "point": 0,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "VIOLATED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": true,
+        "point": 0,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "shadow",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": []
+        },
+        "point": 0,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": true,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "shadow",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": true,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "shadow",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "OPEN"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": true,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "shadow",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "OPEN"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": true,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "shadow",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1,
+            2
+          ],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true,
+          "2": false
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": true,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "shadow",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1,
+            2
+          ],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true,
+          "2": false
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 0,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "base",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": []
+        },
+        "point": 0,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "base",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "base",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "OPEN"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "base",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "OPEN"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          2
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "base",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1,
+            2
+          ],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          2
+        ],
+        "verdicts": {
+          "1": false,
+          "2": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "base",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1,
+            2
+          ],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [
+            2
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          2
+        ],
+        "verdicts": {
+          "1": false,
+          "2": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 0,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "swap",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": []
+        },
+        "point": 0,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "swap",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "swap",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "OPEN"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "swap",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "OPEN"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "swap",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1,
+            2
+          ],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true,
+          "2": false
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "swap",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "SATISFIED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1,
+            2
+          ],
+          "delivered": [
+            1,
+            2
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true,
+          "2": false
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 0,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "abort",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": []
+        },
+        "point": 0,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "abort",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "abort",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "abort",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "CEASED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "CEASED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "CEASED"
+          }
+        },
+        "end": "cancel",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "abort",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "CEASED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "CEASED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "CEASED"
+          }
+        },
+        "end": "cancel",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "abort",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "CEASED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "CEASED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "CEASED"
+          }
+        },
+        "end": "cancel",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "a"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "b"
+        ],
+        "scene": "first",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "a"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "VIOLATED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "full",
+          "delivered": "full",
+          "emitted": "full",
+          "formed": "full"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "b"
+        ],
+        "scene": "second",
+        "show_end": true,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "VIOLATED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1,
+          2
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "off",
+          "delivered": "off",
+          "emitted": "off",
+          "formed": "off"
+        },
+        "omit_receipt": false,
+        "point": 1,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": false,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "NOT_TRIGGERED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "OPEN",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 1,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "off",
+          "delivered": "off",
+          "emitted": "off",
+          "formed": "off"
+        },
+        "omit_receipt": false,
+        "point": 2,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": false,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "OPEN"
+          }
+        },
+        "end": "pending",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 2,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "off",
+          "delivered": "off",
+          "emitted": "off",
+          "formed": "off"
+        },
+        "omit_receipt": false,
+        "point": 3,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": false,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "OPEN",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 3,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {}
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "off",
+          "delivered": "off",
+          "emitted": "off",
+          "formed": "off"
+        },
+        "omit_receipt": false,
+        "point": 4,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": false,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "OPEN",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 4,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    },
+    {
+      "settings": {
+        "coverage": {
+          "checked": "off",
+          "delivered": "off",
+          "emitted": "off",
+          "formed": "off"
+        },
+        "omit_receipt": false,
+        "point": 5,
+        "reveal": [
+          "none",
+          "none"
+        ],
+        "scene": "first",
+        "show_end": false,
+        "verdicts": true
+      },
+      "simulation": {
+        "actual": {
+          "recheck": {
+            "1": "SATISFIED",
+            "2": "NOT_TRIGGERED"
+          },
+          "result": "SATISFIED",
+          "transfer": {
+            "1": "SATISFIED",
+            "2": "VIOLATED"
+          }
+        },
+        "end": "normal",
+        "events": {
+          "checked": [
+            1
+          ],
+          "delivered": [
+            1
+          ],
+          "emitted": [
+            1
+          ],
+          "formed": [
+            1,
+            2
+          ]
+        },
+        "point": 5,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ],
+        "source": "simulation",
+        "truth": [
+          1
+        ],
+        "verdicts": {
+          "1": true
+        }
+      }
+    }
+  ],
+  "prediction_sha256": "9acccf1dc2231a38964187fcfbd21aebd09a3e03f582d5d2d19a4cb05d499e12"
+}

@@ -1,0 +1,702 @@
+{
+  "status": "UNKNOWN",
+  "reason": "INSUFFICIENT_OBSERVATION",
+  "alternatives": [
+    false,
+    true
+  ],
+  "sufficiency": {
+    "method": "exact-partition",
+    "worlds": 2,
+    "groups": 1,
+    "constant": false,
+    "refinements": [
+      {
+        "measurements": [
+          {
+            "kind": "cell",
+            "id": 2,
+            "key": "a"
+          }
+        ],
+        "constant_groups": 2
+      },
+      {
+        "measurements": [
+          {
+            "kind": "cell",
+            "id": 2,
+            "key": "b"
+          }
+        ],
+        "constant_groups": 2
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "world": {
+        "end": "normal",
+        "rows": [
+          {
+            "id": 1,
+            "h": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          {
+            "id": 2,
+            "h": {
+              "a": "1",
+              "b": "2"
+            }
+          }
+        ],
+        "events": {
+          "formed": [
+            1,
+            2
+          ],
+          "delivered": [
+            1
+          ],
+          "checked": [
+            1
+          ],
+          "emitted": [
+            1
+          ]
+        },
+        "verdicts": {
+          "1": true
+        }
+      },
+      "value": true
+    },
+    {
+      "world": {
+        "end": "normal",
+        "rows": [
+          {
+            "id": 1,
+            "h": {
+              "a": "2",
+              "b": "1"
+            }
+          },
+          {
+            "id": 2,
+            "h": {
+              "a": "2",
+              "b": "1"
+            }
+          }
+        ],
+        "events": {
+          "formed": [
+            1,
+            2
+          ],
+          "delivered": [
+            1
+          ],
+          "checked": [
+            1
+          ],
+          "emitted": [
+            1
+          ]
+        },
+        "verdicts": {
+          "1": true
+        }
+      },
+      "value": false
+    }
+  ],
+  "minimality": {
+    "cost": 1,
+    "sets": [
+      [
+        {
+          "kind": "cell",
+          "id": 2,
+          "key": "a"
+        }
+      ],
+      [
+        {
+          "kind": "cell",
+          "id": 2,
+          "key": "b"
+        }
+      ]
+    ],
+    "smaller_rejected": {
+      "0": 1
+    },
+    "method": "all smaller subsets have a conflicting pair"
+  },
+  "next": {
+    "kind": "cell",
+    "id": 2,
+    "key": "a"
+  },
+  "question": {
+    "name": "complete"
+  },
+  "version": {
+    "api": "mw-research/1",
+    "rule": "mw-finite/1",
+    "graph": {
+      "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+      "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+      "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+      "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c"
+    },
+    "engine": "5ff4c9105c60ecea721e3991c3edd47a60bc278304d607f20e5cb72644f2196b"
+  },
+  "projection": "bea75242079b2e136996aa7a084510165f966a2a501f97ae2b1cc288b1188f79",
+  "world_count": 2,
+  "obligations": [
+    {
+      "kind": "transfer",
+      "object": 1,
+      "scope": "demo/S1/one-visible-version",
+      "owner": "Производитель кандидатов",
+      "trigger": "Метка сформирована",
+      "success": "Метка принята очередью перепроверки",
+      "deadline": 3,
+      "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+      "knowledge": {
+        "status": "VALID",
+        "answer": "SATISFIED"
+      },
+      "basis": [
+        "transfer",
+        "scope_id",
+        "logs",
+        "end",
+        "point",
+        "index",
+        "rows"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "object": 2,
+      "scope": "demo/S1/one-visible-version",
+      "owner": "Производитель кандидатов",
+      "trigger": "Метка сформирована",
+      "success": "Метка принята очередью перепроверки",
+      "deadline": 3,
+      "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+      "knowledge": {
+        "status": "VALID",
+        "answer": "VIOLATED"
+      },
+      "basis": [
+        "transfer",
+        "scope_id",
+        "logs",
+        "end",
+        "point",
+        "index",
+        "rows"
+      ]
+    },
+    {
+      "kind": "recheck",
+      "object": 1,
+      "scope": "demo/S1/one-visible-version",
+      "owner": "Потребитель",
+      "trigger": "Метка доставлена, стратегия 7",
+      "success": "Точный предикат вычислен и решение принято, включая false",
+      "deadline": 4,
+      "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+      "knowledge": {
+        "status": "VALID",
+        "answer": "SATISFIED"
+      },
+      "basis": [
+        "recheck",
+        "scope_id",
+        "logs",
+        "end",
+        "point",
+        "index",
+        "rows"
+      ]
+    },
+    {
+      "kind": "recheck",
+      "object": 2,
+      "scope": "demo/S1/one-visible-version",
+      "owner": "Потребитель",
+      "trigger": "Метка доставлена, стратегия 7",
+      "success": "Точный предикат вычислен и решение принято, включая false",
+      "deadline": 4,
+      "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+      "knowledge": {
+        "status": "VALID",
+        "answer": "NOT_TRIGGERED"
+      },
+      "basis": [
+        "recheck",
+        "scope_id",
+        "logs",
+        "end",
+        "point",
+        "index",
+        "rows"
+      ]
+    },
+    {
+      "kind": "result",
+      "object": "SELECT",
+      "scope": "demo/S1/one-visible-version",
+      "owner": "Исполнитель SELECT",
+      "trigger": "Запрос открыт",
+      "deadline": 5,
+      "success": "Множество выданных меток совпало с точным предикатом",
+      "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+      "knowledge": {
+        "status": "UNKNOWN",
+        "reason": "INSUFFICIENT_OBSERVATION",
+        "alternatives": [
+          "SATISFIED",
+          "VIOLATED"
+        ]
+      },
+      "basis": [
+        "result",
+        "scope_id",
+        "logs",
+        "end",
+        "point",
+        "index",
+        "rows"
+      ]
+    }
+  ],
+  "overview": {
+    "expected": {
+      "status": "VALID",
+      "answer": [
+        1,
+        2
+      ]
+    },
+    "formed": {
+      "status": "VALID",
+      "answer": [
+        1,
+        2
+      ]
+    },
+    "delivered": {
+      "status": "VALID",
+      "answer": [
+        1
+      ]
+    },
+    "required": {
+      "status": "VALID",
+      "answer": [
+        1
+      ]
+    },
+    "checked": {
+      "status": "VALID",
+      "answer": [
+        1
+      ]
+    },
+    "matches": {
+      "status": "UNKNOWN",
+      "reason": "INSUFFICIENT_OBSERVATION",
+      "alternatives": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "emitted": {
+      "status": "VALID",
+      "answer": [
+        1
+      ]
+    },
+    "sound": {
+      "status": "VALID",
+      "answer": true
+    },
+    "complete": {
+      "status": "UNKNOWN",
+      "reason": "INSUFFICIENT_OBSERVATION",
+      "alternatives": [
+        false,
+        true
+      ]
+    },
+    "correct": {
+      "status": "UNKNOWN",
+      "reason": "INSUFFICIENT_OBSERVATION",
+      "alternatives": [
+        false,
+        true
+      ]
+    },
+    "missing": {
+      "status": "UNKNOWN",
+      "reason": "INSUFFICIENT_OBSERVATION",
+      "alternatives": [
+        [],
+        [
+          2
+        ]
+      ]
+    },
+    "extra": {
+      "status": "VALID",
+      "answer": []
+    },
+    "generation": {
+      "status": "VALID",
+      "answer": true
+    },
+    "unjustified": {
+      "status": "VALID",
+      "answer": []
+    },
+    "undelivered": {
+      "status": "VALID",
+      "answer": [
+        2
+      ]
+    },
+    "unchecked": {
+      "status": "VALID",
+      "answer": []
+    },
+    "lost_at_selection": {
+      "status": "VALID",
+      "answer": []
+    },
+    "lost_at_transfer": {
+      "status": "UNKNOWN",
+      "reason": "INSUFFICIENT_OBSERVATION",
+      "alternatives": [
+        [],
+        [
+          2
+        ]
+      ]
+    },
+    "result": {
+      "status": "UNKNOWN",
+      "reason": "INSUFFICIENT_OBSERVATION",
+      "alternatives": [
+        "SATISFIED",
+        "VIOLATED"
+      ]
+    }
+  },
+  "basis": {
+    "origin": "simulation",
+    "inference": "EXHAUSTIVE_DERIVATION",
+    "point": "Выдача завершена",
+    "scope": "demo/S1/one-visible-version",
+    "rule": "Точный SELECT ⊆ выдача.",
+    "rules": {
+      "expected": "Все K и V запроса присутствуют в списках метки. Данные не связывают K с V.",
+      "formed": "Факт формирования независим от ожидаемого множества. Приём требует формирования.",
+      "delivered": "Требуется приём очередью. При единственном входе проверка также доказывает приём.",
+      "required": "Каждая принятая метка требует перепроверки. Завершённые тоже входят в набор.",
+      "checked": "Проверена эта версия. Наличие значения без события не удостоверяет проверку.",
+      "matches": "Пары запроса входят в документ, включая соответствие ключа значению.",
+      "emitted": "Выдача учитывается отдельно от решения локального проверяющего.",
+      "transfer": "Сформировано → принято до штатного закрытия канала.",
+      "recheck": "Принято → проверено до закрытия проверок. Отрицательный исход допустим.",
+      "result": "При штатном завершении требуется равенство множеств выдачи и точного SELECT.",
+      "sound": "Выдача ⊆ точный SELECT.",
+      "complete": "Точный SELECT ⊆ выдача.",
+      "correct": "Одновременно полнота и отсутствие лишних строк.",
+      "missing": "Точный SELECT минус выдача.",
+      "extra": "Выдача минус точный SELECT.",
+      "generation": "Равенство ожидаемых и сформированных кандидатов.",
+      "permit": "Стратегия 7 требует проверки независимо от логической определимости ответа.",
+      "row_match": "В документе выбранной метки присутствуют все пары запроса.",
+      "unjustified": "Фактически выданы без проверки или при отрицательном исходе.",
+      "undelivered": "Сформированы минус приняты на текущий момент. До срока это не нарушение.",
+      "unchecked": "Приняты минус проверены на текущий момент.",
+      "lost_at_selection": "Подходящие за вычетом сформированных на границе отбора.",
+      "lost_at_transfer": "Подходящие среди сформированных без приёма при штатном закрытии.",
+      "plan": "Фактический план не измеряется."
+    },
+    "observations": {
+      "index": {
+        "operator": "hstore @> hstore",
+        "opclass": "gin_hstore_ops",
+        "representation": "split-KV",
+        "query": {
+          "a": "2"
+        },
+        "visible_labels": [
+          1,
+          2
+        ],
+        "postings": {
+          "Ka": [
+            1,
+            2
+          ],
+          "Kb": [
+            1,
+            2
+          ],
+          "V1": [
+            1,
+            2
+          ],
+          "V2": [
+            1,
+            2
+          ]
+        },
+        "scope": {
+          "key_domain": [
+            "a",
+            "b"
+          ],
+          "value_domain": [
+            "1",
+            "2"
+          ],
+          "nulls": false,
+          "unique_keys": true,
+          "complete_index": true,
+          "one_version_per_label": true,
+          "exact_bitmap": true,
+          "pending": false,
+          "concurrency": false,
+          "fuzzy_limit": 0
+        }
+      },
+      "index_coverage": "full",
+      "rows": [],
+      "logs": {
+        "formed": {
+          "coverage": "full",
+          "ids": [
+            1,
+            2
+          ]
+        },
+        "delivered": {
+          "coverage": "full",
+          "ids": [
+            1
+          ]
+        },
+        "checked": {
+          "coverage": "full",
+          "ids": [
+            1
+          ],
+          "verdicts": {
+            "1": true
+          }
+        },
+        "emitted": {
+          "coverage": "full",
+          "ids": [
+            1
+          ]
+        }
+      },
+      "point": 5,
+      "end": "normal",
+      "scope_id": "demo/S1/one-visible-version",
+      "source": "simulation"
+    },
+    "assumptions": [
+      "Один запрос, снимок и версия на метку. Без LIMIT, повторов и смены индексного формата.",
+      "Полный корректный индекс. Частичное наблюдение его списков разрешено.",
+      "Передача только после формирования. Единственный вход проверки через очередь.",
+      "Проверка означает точное вычисление предиката и решение, включая отрицательное.",
+      "Допустимы пропуски отбора, передачи, проверки и произвольная выдача видимых меток.",
+      "Отмена или ошибка до штатного закрытия канала прекращает открытые обязанности.",
+      "Полнота журнала заявляется отдельно для каждого участка до выбранной точки. Доверяем привязке событий и отсутствию потерь на полном участке."
+    ],
+    "readings": [
+      {
+        "kind": "index",
+        "label": "Индекс · full",
+        "value": {
+          "Ka": [
+            1,
+            2
+          ],
+          "Kb": [
+            1,
+            2
+          ],
+          "V1": [
+            1,
+            2
+          ],
+          "V2": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "kind": "formed",
+        "label": "Сформированы · full",
+        "value": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "delivered",
+        "label": "Доставлены · full",
+        "value": [
+          1
+        ]
+      },
+      {
+        "kind": "checked",
+        "label": "Перепроверены · full",
+        "value": [
+          1
+        ]
+      },
+      {
+        "kind": "checked",
+        "label": "Решения",
+        "value": {
+          "1": true
+        }
+      },
+      {
+        "kind": "emitted",
+        "label": "Фактическая выдача · full",
+        "value": [
+          1
+        ]
+      }
+    ],
+    "counts": [
+      {
+        "value": true,
+        "count": 1
+      },
+      {
+        "value": false,
+        "count": 1
+      }
+    ],
+    "graph": {
+      "revision": "f03a0f8",
+      "binary": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+      "digests": {
+        "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+        "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+        "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+        "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c"
+      },
+      "nodes": [
+        {
+          "id": 5054,
+          "name": "MultiExecBitmapIndexScan",
+          "file": "src/backend/executor/nodeBitmapIndexscan.c",
+          "line": 51
+        },
+        {
+          "id": 1153,
+          "name": "index_getbitmap",
+          "file": "src/backend/access/index/indexam.c",
+          "line": 638
+        },
+        {
+          "id": 473,
+          "name": "gingetbitmap",
+          "file": "src/backend/access/gin/ginget.c",
+          "line": 1928
+        },
+        {
+          "id": 468,
+          "name": "scanGetItem",
+          "file": "src/backend/access/gin/ginget.c",
+          "line": 1300
+        },
+        {
+          "id": 467,
+          "name": "keyGetItem",
+          "file": "src/backend/access/gin/ginget.c",
+          "line": 1006
+        },
+        {
+          "id": 22850,
+          "name": "gin_consistent_hstore",
+          "file": "contrib/hstore/hstore_gin.c",
+          "line": 151
+        },
+        {
+          "id": 22852,
+          "name": "hstore_contains",
+          "file": "contrib/hstore/hstore_op.c",
+          "line": 962
+        }
+      ],
+      "edges": [
+        {
+          "kind": "DIRECT",
+          "src": 5054,
+          "dst": 1153,
+          "count": 1
+        },
+        {
+          "kind": "MANUAL",
+          "src": 1153,
+          "dst": 473,
+          "site": {
+            "site_id": "14579",
+            "file": "src/backend/access/index/indexam.c",
+            "line": "651",
+            "col": "10",
+            "caller": "index_getbitmap",
+            "reference_kind": "FieldDecl",
+            "callee": "amgetbitmap",
+            "field_owner": "IndexAmRoutine",
+            "caller_node": "1153"
+          },
+          "condition": "IndexAmRoutine текущего индекса обслуживается GIN"
+        },
+        {
+          "kind": "DIRECT",
+          "src": 473,
+          "dst": 468,
+          "count": 1
+        },
+        {
+          "kind": "DIRECT",
+          "src": 468,
+          "dst": 467,
+          "count": 1
+        }
+      ],
+      "root": "reference/HSTORE-WALK-001/input/",
+      "rule": "gin_hstore_ops · стратегия 7 · hstore_gin.c:173",
+      "gap": "До hstore_contains не установлена динамическая привязка вычислителя выражения."
+    }
+  }
+}

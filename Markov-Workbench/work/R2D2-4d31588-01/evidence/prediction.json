@@ -1,0 +1,1380 @@
+{
+  "controls": [
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1"
+      },
+      "match": true,
+      "query": {
+        "a": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1"
+      },
+      "match": false,
+      "query": {
+        "a": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1"
+      },
+      "match": true,
+      "query": {
+        "b": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1"
+      },
+      "match": false,
+      "query": {
+        "b": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2"
+      },
+      "match": true,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2"
+      },
+      "match": false,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2"
+      },
+      "match": false,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2"
+      },
+      "match": true,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1"
+      },
+      "match": false,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1"
+      },
+      "match": true,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1"
+      },
+      "match": true,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1"
+      },
+      "match": false,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2"
+      },
+      "match": false,
+      "query": {
+        "a": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2"
+      },
+      "match": true,
+      "query": {
+        "a": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2"
+      },
+      "match": false,
+      "query": {
+        "b": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2"
+      },
+      "match": true,
+      "query": {
+        "b": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "a": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "a": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "b": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "b": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "c": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "c": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "c": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "1",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "c": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "c": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "c": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "c": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "1",
+        "b": "2",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "c": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "c": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "c": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "c": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "1",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "c": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "a": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "a": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "a",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "b": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "b": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "b",
+          "kind": "visible_value",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "1"
+      },
+      "match": true,
+      "query": {
+        "c": "1"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "UNKNOWN",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "1"
+      },
+      "match": false,
+      "query": {
+        "c": "2"
+      },
+      "revealed": [
+        {
+          "id": 1,
+          "key": "c",
+          "kind": "visible_value",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "a": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "a": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "b": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "b": "2"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "2"
+      },
+      "match": false,
+      "query": {
+        "c": "1"
+      },
+      "revealed": []
+    },
+    {
+      "before": "VALID",
+      "doc": {
+        "a": "2",
+        "b": "2",
+        "c": "2"
+      },
+      "match": true,
+      "query": {
+        "c": "2"
+      },
+      "revealed": []
+    }
+  ],
+  "input_hashes": {
+    "blind/index.json": "e17e800f678a1754fbd446d7b915de5ff4a2c657e17edb016fa0c2515f62da13",
+    "blind/question.json": "4f23a1bdd7e64de3e32a29f8e13e4c2f213ffe2cc3a352cb0a44352dd41c1b73",
+    "freeze.py": "ff5a972c553c7182ae615741abdca65f7dd1a3c18ba8dc130b135a5ceb48ea37",
+    "predict.py": "2b1769b8f50b9752259f7f3ecf030edcccddb2e34b6bb72ee0d0e52988163db8"
+  },
+  "row_1": {
+    "alternatives": [
+      false,
+      true
+    ],
+    "basis": "DERIVED_FROM_MANUAL_MODEL",
+    "candidates": [
+      1,
+      2
+    ],
+    "constructed_witnesses": [
+      {
+        "possible_result": false,
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ]
+      },
+      {
+        "possible_result": true,
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ]
+      }
+    ],
+    "need": {
+      "min_cost": 1,
+      "minimum_sets": [
+        [
+          {
+            "id": 1,
+            "key": "a",
+            "kind": "visible_value"
+          }
+        ],
+        [
+          {
+            "id": 1,
+            "key": "b",
+            "kind": "visible_value"
+          }
+        ]
+      ],
+      "next": {
+        "id": 1,
+        "key": "a",
+        "kind": "visible_value"
+      }
+    },
+    "reason": "INSUFFICIENT_OBSERVATION",
+    "rule": "split-kv-finite/1",
+    "status": "UNKNOWN",
+    "world_count": 4
+  },
+  "sql_result": {
+    "alternatives": [
+      [],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "basis": "DERIVED_FROM_MANUAL_MODEL",
+    "candidates": [
+      1,
+      2
+    ],
+    "constructed_witnesses": [
+      {
+        "possible_result": [],
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ]
+      },
+      {
+        "possible_result": [
+          1
+        ],
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 2
+          }
+        ]
+      },
+      {
+        "possible_result": [
+          2
+        ],
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "2"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ]
+      },
+      {
+        "possible_result": [
+          1,
+          2
+        ],
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 1
+          },
+          {
+            "h": {
+              "a": "2",
+              "b": "1"
+            },
+            "id": 2
+          }
+        ]
+      }
+    ],
+    "need": {
+      "min_cost": 2,
+      "minimum_sets": [
+        [
+          {
+            "id": 1,
+            "key": "a",
+            "kind": "visible_value"
+          },
+          {
+            "id": 2,
+            "key": "a",
+            "kind": "visible_value"
+          }
+        ],
+        [
+          {
+            "id": 1,
+            "key": "a",
+            "kind": "visible_value"
+          },
+          {
+            "id": 2,
+            "key": "b",
+            "kind": "visible_value"
+          }
+        ],
+        [
+          {
+            "id": 2,
+            "key": "a",
+            "kind": "visible_value"
+          },
+          {
+            "id": 1,
+            "key": "b",
+            "kind": "visible_value"
+          }
+        ],
+        [
+          {
+            "id": 1,
+            "key": "b",
+            "kind": "visible_value"
+          },
+          {
+            "id": 2,
+            "key": "b",
+            "kind": "visible_value"
+          }
+        ]
+      ],
+      "next": {
+        "id": 1,
+        "key": "a",
+        "kind": "visible_value"
+      }
+    },
+    "reason": "INSUFFICIENT_OBSERVATION",
+    "rule": "split-kv-finite/1",
+    "status": "UNKNOWN",
+    "world_count": 4
+  }
+}

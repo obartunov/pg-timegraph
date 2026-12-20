@@ -1,0 +1,162 @@
+{
+  "contradictory": {
+    "reason": "contradictory facts",
+    "status": "MALFORMED"
+  },
+  "controls": [
+    {
+      "doc": "a=>1,b=>1,c=>2",
+      "gin": false,
+      "id": 64,
+      "predicted": false,
+      "record_index": 75,
+      "seq": false,
+      "sql": "h @> 'a=>2'::hstore"
+    },
+    {
+      "doc": "a=>2,b=>1,c=>1",
+      "gin": true,
+      "id": 88,
+      "predicted": true,
+      "record_index": 75,
+      "seq": true,
+      "sql": "h @> 'a=>2'::hstore"
+    }
+  ],
+  "excluded": {
+    "basis": "DERIVED_FROM_MANUAL_MODEL",
+    "reason": "OUTSIDE_MODEL",
+    "rule": "split-kv-finite/1",
+    "status": "UNKNOWN"
+  },
+  "extra_input": {
+    "opclass": "gin_hstore_ops",
+    "operator": "hstore @> hstore",
+    "postings": {
+      "Ka": [
+        1
+      ],
+      "Kb": [
+        1
+      ],
+      "Kc": [
+        1
+      ],
+      "V1": [
+        1
+      ],
+      "V2": [
+        1
+      ]
+    },
+    "query": {
+      "a": "2"
+    },
+    "representation": "split-KV",
+    "scope": {
+      "complete_index": true,
+      "concurrency": false,
+      "exact_bitmap": true,
+      "fuzzy_limit": 0,
+      "key_domain": [
+        "a",
+        "b",
+        "c"
+      ],
+      "nulls": false,
+      "one_version_per_label": true,
+      "pending": false,
+      "unique_keys": true,
+      "value_domain": [
+        "1",
+        "2"
+      ]
+    },
+    "visible_labels": [
+      1
+    ]
+  },
+  "impossible": {
+    "reason": "no compatible world",
+    "status": "MALFORMED"
+  },
+  "missing_version": {
+    "reason": "RULE_VERSION",
+    "status": "UNAVAILABLE"
+  },
+  "three_keys": {
+    "alternatives": [
+      [],
+      [
+        1
+      ]
+    ],
+    "basis": "DERIVED_FROM_MANUAL_MODEL",
+    "candidates": [
+      1
+    ],
+    "constructed_witnesses": [
+      {
+        "possible_result": [],
+        "rows": [
+          {
+            "h": {
+              "a": "1",
+              "b": "1",
+              "c": "2"
+            },
+            "id": 1
+          }
+        ]
+      },
+      {
+        "possible_result": [
+          1
+        ],
+        "rows": [
+          {
+            "h": {
+              "a": "2",
+              "b": "1",
+              "c": "1"
+            },
+            "id": 1
+          }
+        ]
+      }
+    ],
+    "need": {
+      "min_cost": 1,
+      "minimum_sets": [
+        [
+          {
+            "id": 1,
+            "key": "a",
+            "kind": "visible_value"
+          }
+        ]
+      ],
+      "next": {
+        "id": 1,
+        "key": "a",
+        "kind": "visible_value"
+      }
+    },
+    "reason": "INSUFFICIENT_OBSERVATION",
+    "rule": "split-kv-finite/1",
+    "status": "UNKNOWN",
+    "world_count": 3
+  },
+  "two_keys": {
+    "answer": [
+      1
+    ],
+    "basis": "DERIVED_FROM_MANUAL_MODEL",
+    "candidates": [
+      1
+    ],
+    "rule": "split-kv-finite/1",
+    "status": "VALID",
+    "world_count": 1
+  }
+}

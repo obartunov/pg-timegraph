@@ -1,0 +1,72 @@
+{
+  "end": "pending",
+  "index": {
+    "opclass": "gin_hstore_ops",
+    "operator": "hstore @> hstore",
+    "postings": {
+      "Kw": [
+        70,
+        71
+      ],
+      "Kz": [
+        70,
+        71
+      ],
+      "Vblue": [
+        70,
+        71
+      ],
+      "Vred": [
+        70,
+        71
+      ]
+    },
+    "query": {
+      "z": "blue"
+    },
+    "representation": "split-KV",
+    "scope": {
+      "complete_index": true,
+      "concurrency": false,
+      "exact_bitmap": true,
+      "fuzzy_limit": 0,
+      "key_domain": [
+        "z",
+        "w"
+      ],
+      "nulls": false,
+      "one_version_per_label": true,
+      "pending": false,
+      "unique_keys": true,
+      "value_domain": [
+        "red",
+        "blue"
+      ]
+    },
+    "visible_labels": [
+      70,
+      71
+    ]
+  },
+  "index_coverage": "full",
+  "logs": {},
+  "point": 0,
+  "rows": [
+    {
+      "coverage": "partial",
+      "h": {
+        "z": "red"
+      },
+      "id": 70
+    },
+    {
+      "coverage": "partial",
+      "h": {
+        "z": "blue"
+      },
+      "id": 71
+    }
+  ],
+  "scope_id": "demo/S1/one-visible-version",
+  "source": "simulation"
+}

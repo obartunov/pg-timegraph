@@ -1,0 +1,405 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 142" role="img" aria-label="Прямые связи и ручная привязка"><metadata>{
+  "view": {
+    "version": {
+      "api": "mw-research/1",
+      "rule": "mw-finite/1",
+      "graph": {
+        "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+        "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+        "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+        "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c"
+      },
+      "engine": "5ff4c9105c60ecea721e3991c3edd47a60bc278304d607f20e5cb72644f2196b"
+    },
+    "results": [
+      "89a42ba1e8ac8a8f57726433a425331537b3e5e4d51fbae5689afe58eb2b038e",
+      "54d669308277fafa97b4a11731a42beec5dc1a1ca854bccf773d4bd4c0fee28e",
+      "89a42ba1e8ac8a8f57726433a425331537b3e5e4d51fbae5689afe58eb2b038e",
+      "fca1f9b9add16d72d3cc445fb22ec703c2b6c5e0a384c9b7ebcb94a7ddd90742"
+    ],
+    "history": [
+      {
+        "projection": {
+          "index": {
+            "operator": "hstore @&gt; hstore",
+            "opclass": "gin_hstore_ops",
+            "representation": "split-KV",
+            "query": {
+              "a": "2"
+            },
+            "visible_labels": [
+              1,
+              2
+            ],
+            "postings": {
+              "Ka": [
+                1,
+                2
+              ],
+              "Kb": [
+                1,
+                2
+              ],
+              "V1": [
+                1,
+                2
+              ],
+              "V2": [
+                1,
+                2
+              ]
+            },
+            "scope": {
+              "key_domain": [
+                "a",
+                "b"
+              ],
+              "value_domain": [
+                "1",
+                "2"
+              ],
+              "nulls": false,
+              "unique_keys": true,
+              "complete_index": true,
+              "one_version_per_label": true,
+              "exact_bitmap": true,
+              "pending": false,
+              "concurrency": false,
+              "fuzzy_limit": 0
+            }
+          },
+          "index_coverage": "full",
+          "rows": [],
+          "logs": {
+            "formed": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            },
+            "delivered": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            },
+            "checked": {
+              "coverage": "full",
+              "ids": [
+                1
+              ],
+              "verdicts": {
+                "1": true
+              }
+            },
+            "emitted": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            }
+          },
+          "point": 5,
+          "end": "normal",
+          "scope_id": "demo/S1/one-visible-version",
+          "source": "simulation"
+        },
+        "question": {
+          "name": "complete"
+        }
+      },
+      {
+        "projection": {
+          "index": {
+            "operator": "hstore @&gt; hstore",
+            "opclass": "gin_hstore_ops",
+            "representation": "split-KV",
+            "query": {
+              "a": "2"
+            },
+            "visible_labels": [
+              1,
+              2
+            ],
+            "postings": {
+              "Ka": [
+                1,
+                2
+              ],
+              "Kb": [
+                1,
+                2
+              ],
+              "V1": [
+                1,
+                2
+              ],
+              "V2": [
+                1,
+                2
+              ]
+            },
+            "scope": {
+              "key_domain": [
+                "a",
+                "b"
+              ],
+              "value_domain": [
+                "1",
+                "2"
+              ],
+              "nulls": false,
+              "unique_keys": true,
+              "complete_index": true,
+              "one_version_per_label": true,
+              "exact_bitmap": true,
+              "pending": false,
+              "concurrency": false,
+              "fuzzy_limit": 0
+            }
+          },
+          "index_coverage": "full",
+          "rows": [
+            {
+              "id": 2,
+              "coverage": "partial",
+              "h": {
+                "a": "1"
+              }
+            }
+          ],
+          "logs": {
+            "formed": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            },
+            "delivered": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            },
+            "checked": {
+              "coverage": "full",
+              "ids": [
+                1
+              ],
+              "verdicts": {
+                "1": true
+              }
+            },
+            "emitted": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            }
+          },
+          "point": 5,
+          "end": "normal",
+          "scope_id": "demo/S1/one-visible-version",
+          "source": "simulation"
+        },
+        "question": {
+          "name": "complete"
+        }
+      },
+      {
+        "projection": {
+          "index": {
+            "operator": "hstore @&gt; hstore",
+            "opclass": "gin_hstore_ops",
+            "representation": "split-KV",
+            "query": {
+              "a": "2"
+            },
+            "visible_labels": [
+              1,
+              2
+            ],
+            "postings": {
+              "Ka": [
+                1,
+                2
+              ],
+              "Kb": [
+                1,
+                2
+              ],
+              "V1": [
+                1,
+                2
+              ],
+              "V2": [
+                1,
+                2
+              ]
+            },
+            "scope": {
+              "key_domain": [
+                "a",
+                "b"
+              ],
+              "value_domain": [
+                "1",
+                "2"
+              ],
+              "nulls": false,
+              "unique_keys": true,
+              "complete_index": true,
+              "one_version_per_label": true,
+              "exact_bitmap": true,
+              "pending": false,
+              "concurrency": false,
+              "fuzzy_limit": 0
+            }
+          },
+          "index_coverage": "full",
+          "rows": [],
+          "logs": {
+            "formed": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            },
+            "delivered": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            },
+            "checked": {
+              "coverage": "full",
+              "ids": [
+                1
+              ],
+              "verdicts": {
+                "1": true
+              }
+            },
+            "emitted": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            }
+          },
+          "point": 5,
+          "end": "normal",
+          "scope_id": "demo/S1/one-visible-version",
+          "source": "simulation"
+        },
+        "question": {
+          "name": "complete"
+        }
+      },
+      {
+        "projection": {
+          "index": {
+            "operator": "hstore @&gt; hstore",
+            "opclass": "gin_hstore_ops",
+            "representation": "split-KV",
+            "query": {
+              "a": "2"
+            },
+            "visible_labels": [
+              1,
+              2
+            ],
+            "postings": {
+              "Ka": [
+                1,
+                2
+              ],
+              "Kb": [
+                1,
+                2
+              ],
+              "V1": [
+                1,
+                2
+              ],
+              "V2": [
+                1,
+                2
+              ]
+            },
+            "scope": {
+              "key_domain": [
+                "a",
+                "b"
+              ],
+              "value_domain": [
+                "1",
+                "2"
+              ],
+              "nulls": false,
+              "unique_keys": true,
+              "complete_index": true,
+              "one_version_per_label": true,
+              "exact_bitmap": true,
+              "pending": false,
+              "concurrency": false,
+              "fuzzy_limit": 0
+            }
+          },
+          "index_coverage": "full",
+          "rows": [
+            {
+              "id": 2,
+              "coverage": "partial",
+              "h": {
+                "b": "1"
+              }
+            }
+          ],
+          "logs": {
+            "formed": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            },
+            "delivered": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            },
+            "checked": {
+              "coverage": "full",
+              "ids": [
+                1
+              ],
+              "verdicts": {
+                "1": true
+              }
+            },
+            "emitted": {
+              "coverage": "full",
+              "ids": [
+                1
+              ]
+            }
+          },
+          "point": 5,
+          "end": "normal",
+          "scope_id": "demo/S1/one-visible-version",
+          "source": "simulation"
+        },
+        "question": {
+          "name": "complete"
+        }
+      }
+    ],
+    "cursor": 3
+  },
+  "sha256": "02426c0fb73ab3c8bbeca5c9d524e9d1b46ba195d8300c49224048dbd21923a0"
+}</metadata><path d="M231 70 H266" stroke="#007764" stroke-width="2" stroke-dasharray="none"/><text x="261" y="75" fill="#007764" font-size="18" font-family="monospace" text-anchor="middle">›</text><text x="248.5" y="25" fill="#007764" font-size="14" font-family="monospace" text-anchor="middle">прямая связь</text><path d="M478 70 H513" stroke="#99500a" stroke-width="2" stroke-dasharray="5 3"/><text x="508" y="75" fill="#99500a" font-size="18" font-family="monospace" text-anchor="middle">›</text><text x="495.5" y="25" fill="#99500a" font-size="14" font-family="monospace" text-anchor="middle">amgetbitmap · 14579</text><text x="495.5" y="127" fill="#99500a" font-size="14" font-family="monospace" text-anchor="middle">ручная гипотеза</text><path d="M725 70 H760" stroke="#007764" stroke-width="2" stroke-dasharray="none"/><text x="755" y="75" fill="#007764" font-size="18" font-family="monospace" text-anchor="middle">›</text><text x="742.5" y="25" fill="#007764" font-size="14" font-family="monospace" text-anchor="middle">прямая связь</text><path d="M972 70 H1007" stroke="#007764" stroke-width="2" stroke-dasharray="none"/><text x="1002" y="75" fill="#007764" font-size="18" font-family="monospace" text-anchor="middle">›</text><text x="989.5" y="25" fill="#007764" font-size="14" font-family="monospace" text-anchor="middle">прямая связь</text><rect x="19" y="45" width="212" height="52" rx="9" fill="#e5f2ee"/><text x="125" y="66" fill="#143b44" font-size="14" font-family="monospace" text-anchor="middle">MultiExecBitmapIndexScan</text><text x="125" y="85" fill="#53696a" font-size="12" font-family="monospace" text-anchor="middle">nodeBitmapIndexscan.c:51</text><rect x="266" y="45" width="212" height="52" rx="9" fill="#e5f2ee"/><text x="372" y="66" fill="#143b44" font-size="14" font-family="monospace" text-anchor="middle">index_getbitmap</text><text x="372" y="85" fill="#53696a" font-size="12" font-family="monospace" text-anchor="middle">indexam.c:638</text><rect x="513" y="45" width="212" height="52" rx="9" fill="#e5f2ee"/><text x="619" y="66" fill="#143b44" font-size="14" font-family="monospace" text-anchor="middle">gingetbitmap</text><text x="619" y="85" fill="#53696a" font-size="12" font-family="monospace" text-anchor="middle">ginget.c:1928</text><rect x="760" y="45" width="212" height="52" rx="9" fill="#e5f2ee"/><text x="866" y="66" fill="#143b44" font-size="14" font-family="monospace" text-anchor="middle">scanGetItem</text><text x="866" y="85" fill="#53696a" font-size="12" font-family="monospace" text-anchor="middle">ginget.c:1300</text><rect x="1007" y="45" width="212" height="52" rx="9" fill="#e5f2ee"/><text x="1113" y="66" fill="#143b44" font-size="14" font-family="monospace" text-anchor="middle">keyGetItem</text><text x="1113" y="85" fill="#53696a" font-size="12" font-family="monospace" text-anchor="middle">ginget.c:1006</text></svg>

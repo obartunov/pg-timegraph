@@ -1,0 +1,73 @@
+OK baseline files 317
+OK baseline files 306
+OK HSTORE-WALK-001, 61 direct pairs, 10 proposed bindings
+OK MW-001 finite domain: 81 databases checked, 4 compatible, results {}, {1}, {2}, {1,2}
+OK T03: two saved pg_trgm events, #10 and #14
+PASS recorded snapshot checks, original SQL discrepancy and corrected GIN tests
+PASS rollback: mixed {1001}, K-only {}, rebuilt with baseline {1001,11001}
+OK TimeGraph: 26 selected tests
+OK baseline files 306
+BASELINE PASS
+OK baseline files 306
+OK HSTORE-WALK-001, 61 direct pairs, 10 proposed bindings
+OK MW-001 finite domain: 81 databases checked, 4 compatible, results {}, {1}, {2}, {1,2}
+OK T03: two saved pg_trgm events, #10 and #14
+PASS recorded snapshot checks, original SQL discrepancy and corrected GIN tests
+PASS rollback: mixed {1001}, K-only {}, rebuilt with baseline {1001,11001}
+OK TimeGraph: 26 selected tests
+OK baseline files 306
+BASELINE PASS
+./README.md: OK
+./ask.py: OK
+./blind/TASK.md: OK
+./blind/index.json: OK
+./blind/question.json: OK
+./evidence/boundary.json: OK
+./evidence/control.json: OK
+./evidence/prediction.json: OK
+./evidence/reveal.json: OK
+./freeze.py: OK
+./oracle/create_old.sql: OK
+./oracle/old_old.json: OK
+./oracle/old_old.plans: OK
+./oracle/old_old.sql: OK
+./oracle/run.json: OK
+./oracle/world-a.json: OK
+./oracle/world-b.json: OK
+./predict.py: OK
+./run.py: OK
+238 Git blobs OK 3895b348f9230cb0e5d039df356688fced9221f4
+5 oracle blobs OK
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+reveal.json 106c84b6575d6a70c5e1a63ff650fadf75950244542a7b330a20974ad2f4ad58
+control.json d651ccdf4a23c2de6a101ae51f0f8f6fcf272277b52da08e8de0f4083f9c5427
+boundary.json 58767993245bf951d2701f9660504d618c9ee31cd763dbaa731c2aa35b460bfc
+PASS | 4/81 worlds | cost 1,2 | 4 minimum sets | A=[2], B=[1] | 64/64 archived memberships
+[{'id': 64, 'doc': 'a=>1,b=>1,c=>2', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': False, 'seq': False, 'gin': False}, {'id': 88, 'doc': 'a=>2,b=>1,c=>1', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': True, 'seq': True, 'gin': True}]
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+reveal.json 106c84b6575d6a70c5e1a63ff650fadf75950244542a7b330a20974ad2f4ad58
+control.json d651ccdf4a23c2de6a101ae51f0f8f6fcf272277b52da08e8de0f4083f9c5427
+boundary.json 58767993245bf951d2701f9660504d618c9ee31cd763dbaa731c2aa35b460bfc
+PASS | 4/81 worlds | cost 1,2 | 4 minimum sets | A=[2], B=[1] | 64/64 archived memberships
+[{'id': 64, 'doc': 'a=>1,b=>1,c=>2', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': False, 'seq': False, 'gin': False}, {'id': 88, 'doc': 'a=>2,b=>1,c=>1', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': True, 'seq': True, 'gin': True}]
+PASS restored three figures from metadata and JSON
+PASS nodes 23
+PASS 318 queries x 7 stages, four trace sets, 133 events
+PASS 3 SVG byte comparisons
+chosen_plan {'basis': 'DERIVED_FROM_MANUAL_MODEL', 'reason': 'UNSUPPORTED_QUESTION', 'rule': 'split-kv-finite/1', 'status': 'UNKNOWN'}
+can_accept_without_recheck {'basis': 'DERIVED_FROM_MANUAL_MODEL', 'reason': 'UNSUPPORTED_QUESTION', 'rule': 'split-kv-finite/1', 'status': 'UNKNOWN'}
+10 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+14 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+24 ('scanPendingInsert', 'ginget.c:1903') None pending_heap_row
+29 ('scanPendingInsert', 'ginget.c:1903') None pending_heap_row
+35 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+39 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+106 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+110 ('startScanKey', 'ginget.c:569') scan_organization scan_organization
+114 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+118 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+123 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+127 ('keyGetItem', 'ginget.c:1249') candidate_exact_or_page candidate_exact_or_page
+Counter({'candidate_exact_or_page': 6, 'scan_organization': 4, None: 2})
+Counter({'UNKNOWN': 44, 'VALID': 20})

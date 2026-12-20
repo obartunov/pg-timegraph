@@ -1,0 +1,200 @@
+{
+  "assumptions": [
+    "Один запрос, снимок и версия на метку. Без LIMIT, повторов и смены индексного формата.",
+    "Полный корректный индекс. Частичное наблюдение его списков разрешено.",
+    "Передача только после формирования. Единственный вход проверки через очередь.",
+    "Проверка означает точное вычисление предиката и решение, включая отрицательное.",
+    "Допустимы пропуски отбора, передачи, проверки и произвольная выдача видимых меток.",
+    "Отмена или ошибка до штатного закрытия канала прекращает открытые обязанности.",
+    "Полнота журнала заявляется отдельно для каждого участка до выбранной точки. Доверяем привязке событий и отсутствию потерь на полном участке."
+  ],
+  "graph": {
+    "binary": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+    "digests": {
+      "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+      "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+      "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+      "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a"
+    },
+    "edges": [
+      {
+        "count": 1,
+        "dst": 1153,
+        "kind": "DIRECT",
+        "src": 5054
+      },
+      {
+        "condition": "IndexAmRoutine текущего индекса обслуживается GIN",
+        "dst": 473,
+        "kind": "MANUAL",
+        "site": {
+          "callee": "amgetbitmap",
+          "caller": "index_getbitmap",
+          "caller_node": "1153",
+          "col": "10",
+          "field_owner": "IndexAmRoutine",
+          "file": "src/backend/access/index/indexam.c",
+          "line": "651",
+          "reference_kind": "FieldDecl",
+          "site_id": "14579"
+        },
+        "src": 1153
+      },
+      {
+        "count": 1,
+        "dst": 468,
+        "kind": "DIRECT",
+        "src": 473
+      },
+      {
+        "count": 1,
+        "dst": 467,
+        "kind": "DIRECT",
+        "src": 468
+      }
+    ],
+    "gap": "До hstore_contains не установлена динамическая привязка вычислителя выражения.",
+    "nodes": [
+      {
+        "file": "src/backend/executor/nodeBitmapIndexscan.c",
+        "id": 5054,
+        "line": 51,
+        "name": "MultiExecBitmapIndexScan"
+      },
+      {
+        "file": "src/backend/access/index/indexam.c",
+        "id": 1153,
+        "line": 638,
+        "name": "index_getbitmap"
+      },
+      {
+        "file": "src/backend/access/gin/ginget.c",
+        "id": 473,
+        "line": 1928,
+        "name": "gingetbitmap"
+      },
+      {
+        "file": "src/backend/access/gin/ginget.c",
+        "id": 468,
+        "line": 1300,
+        "name": "scanGetItem"
+      },
+      {
+        "file": "src/backend/access/gin/ginget.c",
+        "id": 467,
+        "line": 1006,
+        "name": "keyGetItem"
+      },
+      {
+        "file": "contrib/hstore/hstore_gin.c",
+        "id": 22850,
+        "line": 151,
+        "name": "gin_consistent_hstore"
+      },
+      {
+        "file": "contrib/hstore/hstore_op.c",
+        "id": 22852,
+        "line": 962,
+        "name": "hstore_contains"
+      }
+    ],
+    "revision": "f03a0f8",
+    "root": "reference/HSTORE-WALK-001/input/",
+    "rule": "gin_hstore_ops · стратегия 7 · hstore_gin.c:173"
+  },
+  "lifecycle": [
+    "transfer",
+    "recheck"
+  ],
+  "metrics": {
+    "arose": "Возникло?",
+    "ceased": "Прекратилось?",
+    "open": "Открыто?",
+    "satisfied": "Исполнено?",
+    "state": "Состояние",
+    "violated": "Нарушено?"
+  },
+  "per_row": [
+    "row_match",
+    "permit",
+    "transfer",
+    "recheck"
+  ],
+  "points": [
+    "До отбора",
+    "Сформированы",
+    "Передача",
+    "Канал закрыт",
+    "Проверки завершены",
+    "Выдача завершена"
+  ],
+  "questions": {
+    "checked": "Перепроверены",
+    "complete": "Все подходящие выданы?",
+    "correct": "Ответ точен и полон?",
+    "delivered": "Доставлены",
+    "emitted": "Фактическая выдача",
+    "expected": "Ожидаемые кандидаты",
+    "extra": "Лишние строки",
+    "formed": "Сформированы",
+    "generation": "Отбор соответствует индексу?",
+    "lost_at_selection": "Подходят, но не отобраны",
+    "lost_at_transfer": "Подходят и пропущены при передаче",
+    "matches": "Истинный SELECT",
+    "missing": "Потерянные подходящие строки",
+    "permit": "Можно выдать без проверки?",
+    "plan": "Фактический план PostgreSQL",
+    "recheck": "Обязанность проверки",
+    "required": "Назначена перепроверка",
+    "result": "Обязанность точного ответа",
+    "row_match": "Строка подходит?",
+    "sound": "Все выданные подходят?",
+    "transfer": "Обязанность передачи",
+    "unchecked": "Доставлены без проверки",
+    "undelivered": "Сформированы без доставки",
+    "unjustified": "Выданы без успешной проверки"
+  },
+  "rules": {
+    "checked": "Проверена эта версия. Наличие значения без события не удостоверяет проверку.",
+    "complete": "Точный SELECT ⊆ выдача.",
+    "correct": "Одновременно полнота и отсутствие лишних строк.",
+    "delivered": "Требуется приём очередью. При единственном входе проверка также доказывает приём.",
+    "emitted": "Выдача учитывается отдельно от решения локального проверяющего.",
+    "expected": "Все K и V запроса присутствуют в списках метки. Данные не связывают K с V.",
+    "extra": "Выдача минус точный SELECT.",
+    "formed": "Факт формирования независим от ожидаемого множества. Приём требует формирования.",
+    "generation": "Равенство ожидаемых и сформированных кандидатов.",
+    "lost_at_selection": "Подходящие за вычетом сформированных на границе отбора.",
+    "lost_at_transfer": "Подходящие среди сформированных без приёма при штатном закрытии.",
+    "matches": "Пары запроса входят в документ, включая соответствие ключа значению.",
+    "missing": "Точный SELECT минус выдача.",
+    "permit": "Стратегия 7 требует проверки независимо от логической определимости ответа.",
+    "plan": "Фактический план не измеряется.",
+    "recheck": "Принято → проверено до закрытия проверок. Отрицательный исход допустим.",
+    "required": "Каждая принятая метка требует перепроверки. Завершённые тоже входят в набор.",
+    "result": "При штатном завершении требуется равенство множеств выдачи и точного SELECT.",
+    "row_match": "В документе выбранной метки присутствуют все пары запроса.",
+    "sound": "Выдача ⊆ точный SELECT.",
+    "transfer": "Сформировано → принято до штатного закрытия канала.",
+    "unchecked": "Приняты минус проверены на текущий момент.",
+    "undelivered": "Сформированы минус приняты на текущий момент. До срока это не нарушение.",
+    "unjustified": "Фактически выданы без проверки или при отрицательном исходе."
+  },
+  "stages": {
+    "checked": 4,
+    "delivered": 2,
+    "emitted": 5,
+    "formed": 1
+  },
+  "version": {
+    "api": "mw-research/1",
+    "engine": "5ff4c9105c60ecea721e3991c3edd47a60bc278304d607f20e5cb72644f2196b",
+    "graph": {
+      "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+      "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+      "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+      "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a"
+    },
+    "rule": "mw-finite/1"
+  }
+}

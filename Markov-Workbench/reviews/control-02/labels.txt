@@ -1,0 +1,24 @@
+9007199254740991 verdicts True CLI VALID [9007199254740991]
+9007199254740991 verdicts True JS -> CLI VALID [9007199254740991]
+9007199254740991 verdicts False CLI VALID [9007199254740991]
+9007199254740991 verdicts False JS -> CLI VALID [9007199254740991]
+9007199254740992 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740992 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740992 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740992 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+9007199254740993 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740991 verdicts True CLI VALID [-9007199254740991]
+-9007199254740991 verdicts True JS -> CLI VALID [-9007199254740991]
+-9007199254740991 verdicts False CLI VALID [-9007199254740991]
+-9007199254740991 verdicts False JS -> CLI VALID [-9007199254740991]
+-9007199254740992 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740992 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740992 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740992 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts True CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts True JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts False CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)
+-9007199254740993 verdicts False JS -> CLI MALFORMED Метки должны быть целыми в диапазоне ±(2^53−1)

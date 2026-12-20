@@ -1,0 +1,4 @@
+verdicts True CLI VALID [9007199254740993]
+verdicts True JS -> CLI MALFORMED Нет проверки для исхода
+verdicts False CLI VALID [9007199254740993]
+verdicts False JS -> CLI VALID [9007199254740992]

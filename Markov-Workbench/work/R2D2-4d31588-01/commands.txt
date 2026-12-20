@@ -1,0 +1,44 @@
+set -euo pipefail
+d=work/R2D2-4d31588-01
+s=work/MW-001a
+(cd "$s" && sha256sum -c SHA256SUMS)
+python3 -I -B - <<'PY'
+import csv, subprocess, hashlib, pathlib
+P=pathlib.Path
+rev='3895b348f9230cb0e5d039df356688fced9221f4'
+objects={p:t.split()[2] for t,p in (s.split('\t',1) for s in subprocess.check_output(['git','ls-tree','-r','--full-tree',rev],text=True).splitlines())}
+def check(p,blob):
+    b=p.read_bytes()
+    assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==blob,p
+rows=list(csv.DictReader(open('GIT-INPUTS.tsv'),delimiter='\t'))
+for row in rows:
+    p=row['path']
+    assert row['commit']==rev and objects[p]==row['git_blob']
+    check(P('reference/pg-timegraph')/p,objects[p])
+print(len(rows),'Git blobs OK',rev)
+for name in 'old_old.json old_old.plans create_old.sql old_old.sql run.json'.split():
+    check(P('work/MW-001a/oracle')/name, objects['experiments/PGKG-B02-audit/runtime/evidence/'+name])
+print('5 oracle blobs OK')
+PY
+cmp work/fixtures/index.json "$s/blind/index.json"
+for f in world-a.json world-b.json; do cmp work/fixtures/"$f" "$s/oracle/$f"; done
+t=$(mktemp -d)
+mkdir "$t/evidence"
+cp -r "$s"/{blind,predict.py,freeze.py,ask.py} "$t/"
+(cd "$t" && python3 -I -B freeze.py)
+cmp "$t/evidence/prediction.json" "$s/evidence/prediction.json"
+python3 -I -B "$t/ask.py" > "$d/index.json"
+python3 -I -B "$t/ask.py" --row 1 --fact 1 a 1 > "$d/local.json"
+python3 -I -B "$t/ask.py" --fact 1 a 1 > "$d/partial.json"
+python3 -I -B "$t/ask.py" --fact 1 a 1 --fact 2 a 2 > "$d/full-a.json"
+python3 -I -B "$t/ask.py" --fact 1 b 2 --fact 2 b 1 > "$d/full-b.json"
+cp -r "$s"/{oracle,run.py} "$t/"
+(cd "$t" && python3 -I -B run.py)
+for f in prediction reveal control boundary; do cmp "$t/evidence/$f.json" "$s/evidence/$f.json"; done
+cp -r "$t/evidence" "$d/"
+(cd "$s" && python3 -I -B run.py)
+mkdir "$t/view"
+cp reference/PGKG-TimeGraph/{test.js,PGKG-TimeGraph.html} "$t/view/"
+(cd "$t/view" && node test.js)
+for f in B02 T03 PGKG; do cmp "$t/view/$f.svg" "reference/PGKG-TimeGraph/$f.svg"; done
+echo 'PASS 3 SVG byte comparisons'

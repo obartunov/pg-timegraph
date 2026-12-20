@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Марков · Лаборатория наблюдений</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 42 36" width="40" height="34" aria-hidden="true"><path d="M5 29V6L21 23 37 6V29" stroke="#88efc9" stroke-width="3" fill="none"/><g fill="white"><circle cx="5" cy="29" r="4"/><circle cx="37" cy="29" r="4"/><circle cx="21" cy="23" r="4"/></g></svg>Марков <span>MW–001</span></div>
+<nav><button id="back" title="Назад">←</button><button id="forward" title="Вперёд">→</button><button id="save">Сохранить</button><button id="load">Открыть</button><input id="file" type="file" accept=".json,.svg" hidden></nav></header>
+<main>
+<section class="top"><div><small>ИССЛЕДОВАНИЕ · <span id="origin"></span></small><h1 id="query">Загрузка…</h1></div><div><label for="scene">Сценарий</label><select id="scene"></select></div></section>
+<div id="error" role="alert" hidden></div>
+<section class="strip" id="timeline" aria-label="Момент наблюдения"></section>
+<div class="layout">
+<aside class="card">
+<h2>Наблюдения</h2>
+<div id="controls"><div id="sources"></div>
+<label class="toggle"><input id="show_end" type="checkbox">Причина закрытия</label>
+<label class="toggle"><input id="verdicts" type="checkbox">Исходы проверок</label>
+<label class="toggle"><input id="omit_receipt" type="checkbox"><span id="omitlabel"></span></label>
+<hr><h3>Документы</h3><div id="rows"></div></div>
+<details id="editor"><summary>Входной JSON</summary><p>Все данные среза. Применение переключает на ручной вход.</p><textarea id="raw" spellcheck="false" aria-label="Доступные данные"></textarea><button id="apply">Применить вход</button></details>
+<details><summary>Предпосылки</summary><div id="scope"></div></details>
+</aside>
+<div class="center">
+<section class="card main">
+<label for="question">Вопрос к срезу</label><select id="question"></select>
+<div class="inline"><select id="focus" aria-label="Метка"></select><select id="metric" aria-label="Свойство"></select></div>
+<div id="answer"></div><div id="why"></div><div id="readings"></div><div id="need"></div>
+<details id="witness"><summary>Два различающих мира</summary><div id="worlds"></div></details>
+<details><summary>Основания и ответ API</summary><button id="export">Скачать JSON</button><pre id="result"></pre></details>
+</section>
+<section class="card"><h2>Что установлено</h2><div id="overview"></div></section>
+</div>
+<aside class="card"><h2>Обязательства</h2><p id="moment"></p><div id="duties"></div>
+<button id="truth">Открыть историю симуляции</button><div id="actual" hidden></div>
+</aside></div>
+<section class="card graph"><div class="top"><h2>Граф кода <span id="revision"></span></h2><button id="svg">Экспорт SVG</button></div><div id="drawing"></div><p id="gap"></p><details><summary>Узлы, места вызова и источники</summary><pre id="graph"></pre></details></section>
+<footer>MW-001 · <span id="version"></span> · Только конечная модель. Сервер PostgreSQL не запускался.</footer>
+</main></body></html>

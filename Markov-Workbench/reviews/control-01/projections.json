@@ -1,0 +1,1318 @@
+[
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/01",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/02",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "lake"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/03",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/04",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/05",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true,
+          "86": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/06",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "partial",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/07",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/08",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true,
+          "86": false
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "lake"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/09",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true,
+          "86": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "partial"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/10",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "lake"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/11",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true,
+          "86": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/12",
+    "source": "simulation",
+    "end": "normal",
+    "point": 5,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  },
+  {
+    "index": {
+      "opclass": "gin_hstore_ops",
+      "operator": "hstore @> hstore",
+      "postings": {
+        "Kmint": [
+          86,
+          94
+        ],
+        "Kochre": [
+          86,
+          94
+        ],
+        "Vlake": [
+          86,
+          94
+        ],
+        "Vsea": [
+          86,
+          94
+        ]
+      },
+      "query": {
+        "ochre": "lake"
+      },
+      "representation": "split-KV",
+      "scope": {
+        "complete_index": true,
+        "concurrency": false,
+        "exact_bitmap": true,
+        "fuzzy_limit": 0,
+        "key_domain": [
+          "mint",
+          "ochre"
+        ],
+        "nulls": false,
+        "one_version_per_label": true,
+        "pending": false,
+        "unique_keys": true,
+        "value_domain": [
+          "lake",
+          "sea"
+        ]
+      },
+      "visible_labels": [
+        86,
+        94
+      ]
+    },
+    "index_coverage": "full",
+    "scope_id": "control/13",
+    "source": "simulation",
+    "end": "normal",
+    "point": 4,
+    "logs": {
+      "formed": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "delivered": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full"
+      },
+      "checked": {
+        "ids": [
+          94,
+          86
+        ],
+        "coverage": "full",
+        "verdicts": {
+          "94": true,
+          "86": true
+        }
+      },
+      "emitted": {
+        "ids": [
+          94
+        ],
+        "coverage": "full"
+      }
+    },
+    "rows": [
+      {
+        "id": 94,
+        "h": {
+          "ochre": "lake"
+        },
+        "coverage": "partial"
+      },
+      {
+        "id": 86,
+        "h": {
+          "mint": "sea"
+        },
+        "coverage": "partial"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+./README.md: OK
+./ask.py: OK
+./blind/TASK.md: OK
+./blind/index.json: OK
+./blind/question.json: OK
+./evidence/boundary.json: OK
+./evidence/control.json: OK
+./evidence/prediction.json: OK
+./evidence/reveal.json: OK
+./freeze.py: OK
+./oracle/create_old.sql: OK
+./oracle/old_old.json: OK
+./oracle/old_old.plans: OK
+./oracle/old_old.sql: OK
+./oracle/run.json: OK
+./oracle/world-a.json: OK
+./oracle/world-b.json: OK
+./predict.py: OK
+./run.py: OK
+238 Git blobs OK 3895b348f9230cb0e5d039df356688fced9221f4
+5 oracle blobs OK
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+reveal.json 106c84b6575d6a70c5e1a63ff650fadf75950244542a7b330a20974ad2f4ad58
+control.json d651ccdf4a23c2de6a101ae51f0f8f6fcf272277b52da08e8de0f4083f9c5427
+boundary.json 58767993245bf951d2701f9660504d618c9ee31cd763dbaa731c2aa35b460bfc
+PASS | 4/81 worlds | cost 1,2 | 4 minimum sets | A=[2], B=[1] | 64/64 archived memberships
+[{'id': 64, 'doc': 'a=>1,b=>1,c=>2', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': False, 'seq': False, 'gin': False}, {'id': 88, 'doc': 'a=>2,b=>1,c=>1', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': True, 'seq': True, 'gin': True}]
+prediction.json 9a10b387893dfaf9c78a38d935e59d9b538dd36cd895325b99323d5cd5e33c3b
+reveal.json 106c84b6575d6a70c5e1a63ff650fadf75950244542a7b330a20974ad2f4ad58
+control.json d651ccdf4a23c2de6a101ae51f0f8f6fcf272277b52da08e8de0f4083f9c5427
+boundary.json 58767993245bf951d2701f9660504d618c9ee31cd763dbaa731c2aa35b460bfc
+PASS | 4/81 worlds | cost 1,2 | 4 minimum sets | A=[2], B=[1] | 64/64 archived memberships
+[{'id': 64, 'doc': 'a=>1,b=>1,c=>2', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': False, 'seq': False, 'gin': False}, {'id': 88, 'doc': 'a=>2,b=>1,c=>1', 'sql': "h @> 'a=>2'::hstore", 'record_index': 75, 'predicted': True, 'seq': True, 'gin': True}]
+PASS restored three figures from metadata and JSON
+PASS nodes 23
+PASS 318 queries x 7 stages, four trace sets, 133 events
+PASS 3 SVG byte comparisons

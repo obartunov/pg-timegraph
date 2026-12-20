@@ -1,0 +1,11 @@
+{
+  "answer": false,
+  "basis": "DERIVED_FROM_MANUAL_MODEL",
+  "candidates": [
+    1,
+    2
+  ],
+  "rule": "split-kv-finite/1",
+  "status": "VALID",
+  "world_count": 2
+}

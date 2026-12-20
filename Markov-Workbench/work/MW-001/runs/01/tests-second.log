@@ -1,0 +1,18 @@
+test_against_mw001a (__main__.Experiment.test_against_mw001a) ... ok
+test_all_questions_and_truth (__main__.Experiment.test_all_questions_and_truth) ... ok
+test_bad_evidence (__main__.Experiment.test_bad_evidence) ... ok
+test_boundary_and_minimality (__main__.Experiment.test_boundary_and_minimality) ... ok
+test_check_is_not_inference (__main__.Experiment.test_check_is_not_inference) ... ok
+test_delivery (__main__.Experiment.test_delivery) ... ok
+test_limits (__main__.Experiment.test_limits) ... ok
+test_loss_vs_absence (__main__.Experiment.test_loss_vs_absence) ... ok
+test_missing_and_failed_formation (__main__.Experiment.test_missing_and_failed_formation) ... ok
+test_observation (__main__.Experiment.test_observation) ... ok
+test_termination (__main__.Experiment.test_termination) ... ok
+test_view_and_graph (__main__.Experiment.test_view_and_graph) ... ok
+test_worlds (__main__.Experiment.test_worlds) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.144s
+
+OK

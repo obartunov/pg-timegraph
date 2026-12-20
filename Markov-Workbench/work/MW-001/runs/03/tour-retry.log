@@ -1,0 +1,89 @@
+PASS Python = CLI at each of 20 steps
+127.0.0.1 - - [20/Dec/2026 03:27:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] code 404, message Not Found
+127.0.0.1 - - [20/Dec/2026 03:27:22] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:22] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+1 expected VALID [1,2] null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+2 matches UNKNOWN [[],[1],[2],[1,2]] {"kind":"cell","id":1,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+3 formed VALID [1,2] null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+4 transfer VALID "OPEN" null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+5 transfer VALID "VIOLATED" null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+6 lost_at_transfer UNKNOWN [[],[2]] {"kind":"cell","id":2,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+7 recheck VALID "SATISFIED" null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+8 emitted VALID [1] null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+9 complete UNKNOWN [false,true] {"kind":"cell","id":2,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+10 complete VALID true null
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+11 complete UNKNOWN [false,true] {"kind":"cell","id":2,"key":"a"}
+127.0.0.1 - - [20/Dec/2026 03:27:23] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+12 complete VALID false null
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+13 transfer UNKNOWN ["SATISFIED","VIOLATED"] {"kind":"delivered","id":2}
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+14 transfer VALID "SATISFIED" null
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+15 transfer VALID true null
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+16 recheck VALID "SATISFIED" null
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+17 complete UNKNOWN [false,true] {"kind":"at_close","id":2}
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+18 complete VALID true null
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+19 complete UNKNOWN [false,true] {"kind":"emitted","id":86}
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 03:27:24] "POST /api HTTP/1.1" 200 -
+20 complete VALID false null
+PASS 20 restored steps
