@@ -1,0 +1,3 @@
+{"ts":"2026-12-20T18:08:53.697Z","level":"info","msg":"Server running on http://localhost:3102/"}
+{"ts":"2026-12-20T18:08:53.887Z","level":"info","requestId":"cc71c3ac-795a-4b35-a3a6-dddf2f6b32cd","msg":"request","method":"GET","path":"/api/research/health","status":200,"durationMs":2}
+{"ts":"2026-12-20T18:09:00.923Z","level":"info","requestId":"2d1a6768-f27c-4589-bc53-7cf084525bf2","msg":"request","method":"POST","path":"/api/research","status":200,"durationMs":6957}

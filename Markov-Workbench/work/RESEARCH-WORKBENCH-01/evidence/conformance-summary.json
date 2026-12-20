@@ -1,0 +1,7 @@
+{
+  "status": "VALID",
+  "total": 49,
+  "passed": 49,
+  "failed": [],
+  "runtime": "restored source; isolated dist + package.json; no node_modules; original sibling engines"
+}

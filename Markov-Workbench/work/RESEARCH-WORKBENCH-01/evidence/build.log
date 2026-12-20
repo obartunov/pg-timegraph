@@ -1,0 +1,17 @@
+
+> timegraph-obligations@0.0.0 build
+> vite build && esbuild api/boot.ts --platform=node --bundle --format=esm --outdir=dist --banner:js="import { createRequire } from 'module';const require = createRequire(import.meta.url);" && node scripts/copy-engines.mjs
+
+vite v7.3.0 building client environment for production...
+transforming...
+✓ 1787 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/public/index.html                   0.97 kB │ gzip:   0.54 kB
+dist/public/assets/index-Bs2IGqsF.css  456.74 kB │ gzip: 315.24 kB
+dist/public/assets/index-CnVmXDbf.js   494.06 kB │ gzip: 160.48 kB
+✓ built in 3.36s
+
+  dist/boot.js  1.9mb ⚠️
+
+⚡ Done in 89ms

@@ -1,0 +1,8 @@
+{
+  "title": true,
+  "unknown": true,
+  "reason": true,
+  "foreignProtocol": true,
+  "graph": true,
+  "consoleErrors": 0
+}

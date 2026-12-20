@@ -1,0 +1,4 @@
+{"ts":"2026-12-20T17:53:28.278Z","level":"info","msg":"Server running on http://localhost:3102/"}
+{"ts":"2026-12-20T17:53:28.461Z","level":"info","requestId":"070035c4-64f2-43a4-9a05-c91906ec93c2","msg":"request","method":"GET","path":"/api/research/health","status":200,"durationMs":1}
+{"ts":"2026-12-20T17:53:30.028Z","level":"info","requestId":"49e68629-bf6b-4e75-a973-69b8bf39c910","msg":"request","method":"POST","path":"/api/research","status":200,"durationMs":114}
+{"ts":"2026-12-20T17:53:30.316Z","level":"info","requestId":"894e7470-cfec-4cde-90bd-ae3abe0da2a6","msg":"request","method":"POST","path":"/api/research","status":200,"durationMs":269}
