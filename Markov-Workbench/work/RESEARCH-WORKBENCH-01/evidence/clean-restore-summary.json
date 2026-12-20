@@ -1,0 +1,25 @@
+{
+  "tested_commit": "023c42eea28f2d4c685bfc5e75853cfea2e984d6",
+  "clone": "PASS",
+  "snapshot_sha256": "04d40748493cfa9f29de609ea7f646f2b5bbe19ee676f75bbb109fada84441e9",
+  "segments_match": true,
+  "published_files_preserved_by_restore": true,
+  "npm_ci": "PASS",
+  "lint": "PASS",
+  "typecheck": "PASS",
+  "build": "PASS",
+  "production_without_node_modules": "PASS",
+  "root_http": 200,
+  "health": {
+    "version": "markov-research/1",
+    "status": "VALID",
+    "transport": "single-rest-contract"
+  },
+  "conformance": {
+    "status": "VALID",
+    "passed": 49,
+    "total": 49
+  },
+  "database_used_by_clean_runtime_check": false,
+  "environment": "NODE_ENV=production with non-secret placeholder APP_ID, APP_SECRET and DATABASE_URL"
+}
