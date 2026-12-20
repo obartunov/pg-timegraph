@@ -19,10 +19,14 @@ if actual != EXPECTED:
     raise SystemExit(f"Snapshot hash mismatch: expected {EXPECTED}, got {actual}")
 
 with tarfile.open(fileobj=io.BytesIO(lzma.decompress(compressed)), mode="r:") as archive:
+    members = []
     for member in archive.getmembers():
         path = PurePosixPath(member.name)
         if path.is_absolute() or ".." in path.parts or not (member.isfile() or member.isdir()):
             raise SystemExit(f"Unsafe archive member: {member.name}")
-    archive.extractall(ROOT, filter="data")
+        if path.parts and path.parts[0] == "evidence":
+            continue
+        members.append(member)
+    archive.extractall(ROOT, members=members, filter="data")
 
 print(f"Restored source snapshot {actual} into {ROOT}")
