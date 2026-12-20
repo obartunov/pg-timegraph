@@ -1,0 +1,248 @@
+{
+  "kind": "markov-canonical-pack/1",
+  "result": {
+    "version": "markov-research/1",
+    "experimentId": "MW-U01",
+    "operation": "blind.project",
+    "status": "UNKNOWN",
+    "reason": "INSUFFICIENT_OBSERVATION",
+    "origin": "SIMULATED",
+    "title": "MW-U01 · unfamiliar blind observation",
+    "request": {
+      "foreign_protocol": "Q-UNKNOWN/7",
+      "observations": [
+        {
+          "symbol": "α",
+          "seen": true
+        },
+        {
+          "symbol": "β",
+          "seen": false
+        }
+      ]
+    },
+    "facts": [
+      {
+        "id": "coverage",
+        "label": "coverage",
+        "status": "UNKNOWN",
+        "value": "2 / 3"
+      },
+      {
+        "id": "rule",
+        "label": "foreign rule",
+        "value": "Q-UNKNOWN/7"
+      }
+    ],
+    "worlds": [
+      {
+        "id": "U-world",
+        "label": "Compatible foreign world",
+        "payload": {
+          "symbol": "α",
+          "continuation": "unknown"
+        }
+      }
+    ],
+    "obligations": [
+      {
+        "id": "U-duty",
+        "label": "Observe β before decision",
+        "state": "OPEN",
+        "payload": {
+          "deadline": "D2"
+        }
+      }
+    ],
+    "timeline": [
+      {
+        "id": "U0",
+        "index": 0,
+        "label": "α observed",
+        "kind": "foreign-observation",
+        "origin": "SIMULATED",
+        "payload": {
+          "symbol": "α"
+        }
+      },
+      {
+        "id": "U1",
+        "index": 1,
+        "label": "decision boundary",
+        "kind": "foreign-boundary",
+        "origin": "SIMULATED",
+        "payload": {
+          "symbol": "β"
+        }
+      }
+    ],
+    "states": [
+      {
+        "id": "U-capsule",
+        "label": "Foreign state capsule",
+        "kind": "capsule",
+        "value": {
+          "lattice": [
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "q",
+          "label": "Need β?",
+          "kind": "question",
+          "lane": "inquiry",
+          "order": 0
+        },
+        {
+          "id": "a",
+          "label": "α",
+          "kind": "observation",
+          "lane": "observed",
+          "order": 0
+        },
+        {
+          "id": "w",
+          "label": "Compatible world",
+          "kind": "world",
+          "lane": "possible",
+          "order": 0
+        },
+        {
+          "id": "o",
+          "label": "Observe β",
+          "kind": "obligation",
+          "lane": "duty",
+          "order": 0
+        }
+      ],
+      "edges": [
+        {
+          "id": "qa",
+          "source": "q",
+          "target": "a",
+          "kind": "direct"
+        },
+        {
+          "id": "aw",
+          "source": "a",
+          "target": "w",
+          "kind": "projection"
+        },
+        {
+          "id": "wo",
+          "source": "w",
+          "target": "o",
+          "kind": "dependency"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "id": "U-source",
+        "label": "Foreign observation log",
+        "path": "unknown/Q7/log.json",
+        "line": 7,
+        "digest": "41a7f77b8c8a8a6e44501914a60bdfa030c760424a43a805e240643e3fca9b73"
+      }
+    ],
+    "presentation": {
+      "nodeKinds": {
+        "knowledge": {
+          "label": "knowledge",
+          "color": "#8AB2D1"
+        },
+        "observation": {
+          "label": "observation",
+          "color": "#FFC09A"
+        },
+        "world": {
+          "label": "world",
+          "color": "#C6A1CE"
+        },
+        "state": {
+          "label": "state",
+          "color": "#AAF7B3"
+        },
+        "obligation": {
+          "label": "obligation",
+          "color": "#EFEDBD"
+        },
+        "question": {
+          "label": "question",
+          "color": "#2474FF"
+        },
+        "event": {
+          "label": "event",
+          "color": "#8AC1A0"
+        }
+      },
+      "edgeKinds": {
+        "direct": {
+          "label": "direct",
+          "color": "#8AB2D1",
+          "dashed": false
+        },
+        "inferred": {
+          "label": "inferred",
+          "color": "#C6A1CE",
+          "dashed": true
+        },
+        "projection": {
+          "label": "projection",
+          "color": "#FFC09A",
+          "dashed": true
+        },
+        "dependency": {
+          "label": "dependency",
+          "color": "#EFEDBD",
+          "dashed": false
+        },
+        "continuation": {
+          "label": "continuation",
+          "color": "#8AC1A0",
+          "dashed": false
+        }
+      }
+    },
+    "evidence": {
+      "inference": "No decision rule for the unobserved β",
+      "observations": [
+        {
+          "symbol": "α",
+          "seen": true
+        },
+        {
+          "symbol": "β",
+          "seen": false
+        }
+      ],
+      "next": "Observe β"
+    },
+    "raw": {
+      "foreign_payload": {
+        "lattice": [
+          0,
+          1,
+          2
+        ],
+        "coverage": "partial"
+      },
+      "note": "No adapter knows this shape"
+    },
+    "hashes": {
+      "request": "40714a2797cafde929555b9be5b22409c543756556e97e9e27cf25142566eea1",
+      "result": "41a7f77b8c8a8a6e44501914a60bdfa030c760424a43a805e240643e3fca9b73"
+    }
+  },
+  "selection": {
+    "kind": "result",
+    "id": "41a7f77b8c8a8a6e44501914a60bdfa030c760424a43a805e240643e3fca9b73",
+    "cursor": 0
+  },
+  "cursor": 0
+}

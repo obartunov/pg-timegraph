@@ -1,0 +1,395 @@
+{
+  "version": "markov-research/1",
+  "status": "VALID",
+  "checks": [
+    {
+      "experiment": "MW-001",
+      "case": 1,
+      "expected": "4aeef621dacdd53925133b91eab5732aacaabd1696b449370e9b1c4c3179cc09",
+      "actual": "4aeef621dacdd53925133b91eab5732aacaabd1696b449370e9b1c4c3179cc09",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 2,
+      "expected": "d31153b1475175cf7371f4c673ae0af746a78b8cfdd8b257ae59c2e5ef2cdf21",
+      "actual": "d31153b1475175cf7371f4c673ae0af746a78b8cfdd8b257ae59c2e5ef2cdf21",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 3,
+      "expected": "57249424685abdcaa53298461b6d067e75283bc427cad6d32e27a7acd780799e",
+      "actual": "57249424685abdcaa53298461b6d067e75283bc427cad6d32e27a7acd780799e",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 4,
+      "expected": "51df1d556eab3a62aeb0605b3778680584add3c30113b797da4cdbe60148476d",
+      "actual": "51df1d556eab3a62aeb0605b3778680584add3c30113b797da4cdbe60148476d",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 5,
+      "expected": "d12f57a2cccee0e129a39691a3e237b7d8c6cfe88725103822aa9753a8431525",
+      "actual": "d12f57a2cccee0e129a39691a3e237b7d8c6cfe88725103822aa9753a8431525",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 6,
+      "expected": "5a951d7b09fa49c512a8fad36db8e07efcdeec25593d841475b940af67285925",
+      "actual": "5a951d7b09fa49c512a8fad36db8e07efcdeec25593d841475b940af67285925",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 7,
+      "expected": "be1d8d47508afdda0e4a0eea80b8d7e9ce6de071ff7595a6dc1fce7b1428e260",
+      "actual": "be1d8d47508afdda0e4a0eea80b8d7e9ce6de071ff7595a6dc1fce7b1428e260",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 8,
+      "expected": "68a75d4c9cde8402e81706b9f584e2ba3a74d16c73d2f69efaa4327f63b09086",
+      "actual": "68a75d4c9cde8402e81706b9f584e2ba3a74d16c73d2f69efaa4327f63b09086",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 9,
+      "expected": "3b43daec631062f1d35c52290dc518ade1037fe095bba7f9953de9e5ae55a3f9",
+      "actual": "3b43daec631062f1d35c52290dc518ade1037fe095bba7f9953de9e5ae55a3f9",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 10,
+      "expected": "7f206926202dfef1803c1463d1962d37d09a30b5544b723014b4c2d5b7871c26",
+      "actual": "7f206926202dfef1803c1463d1962d37d09a30b5544b723014b4c2d5b7871c26",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 11,
+      "expected": "3b43daec631062f1d35c52290dc518ade1037fe095bba7f9953de9e5ae55a3f9",
+      "actual": "3b43daec631062f1d35c52290dc518ade1037fe095bba7f9953de9e5ae55a3f9",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 12,
+      "expected": "d73091736c93d5233ff378ac5957861ecd42f11c5b68a43be72f5df9e177c958",
+      "actual": "d73091736c93d5233ff378ac5957861ecd42f11c5b68a43be72f5df9e177c958",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 13,
+      "expected": "4c8e1c253fdcb5af1efd4af74d9d0f9a89497134a3b8b6d60507a3f47a0aefe0",
+      "actual": "4c8e1c253fdcb5af1efd4af74d9d0f9a89497134a3b8b6d60507a3f47a0aefe0",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 14,
+      "expected": "5fc19673e717e87629245ca6577bacdd0cccadcd2b6a6c2390cc27e9593fb414",
+      "actual": "5fc19673e717e87629245ca6577bacdd0cccadcd2b6a6c2390cc27e9593fb414",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 15,
+      "expected": "16ffe81b2ab853819e1914b3876c2d1264240fd68ddb0e4a1d3206400563e808",
+      "actual": "16ffe81b2ab853819e1914b3876c2d1264240fd68ddb0e4a1d3206400563e808",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 16,
+      "expected": "6e96b047077be15eea3c238f417bd3d503e3078da3067c4aee20460e2c5ab3d6",
+      "actual": "6e96b047077be15eea3c238f417bd3d503e3078da3067c4aee20460e2c5ab3d6",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 17,
+      "expected": "5dd3a4e2dce70fad704cc99c5f48ed81c3db369706c3b03c4dc118667cfbab53",
+      "actual": "5dd3a4e2dce70fad704cc99c5f48ed81c3db369706c3b03c4dc118667cfbab53",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 18,
+      "expected": "7c621a7157f10001753ceacc77cc127117ee9d39cbd55220c1fe80978b5acc0b",
+      "actual": "7c621a7157f10001753ceacc77cc127117ee9d39cbd55220c1fe80978b5acc0b",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 19,
+      "expected": "4e217d7a98bd2ff6a1881633c32e5adda70ec76cad2a746382485d7357b0c338",
+      "actual": "4e217d7a98bd2ff6a1881633c32e5adda70ec76cad2a746382485d7357b0c338",
+      "pass": true
+    },
+    {
+      "experiment": "MW-001",
+      "case": 20,
+      "expected": "38156baff182c13a046d1943fde1c10b7c61bd992892813d8d7850da8cd83368",
+      "actual": "38156baff182c13a046d1943fde1c10b7c61bd992892813d8d7850da8cd83368",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 1,
+      "expected": "9f9f38c8fa7943c9e9acc27eb87e32ad5eaff5e0ee09c97439d5f6971a94d9d5",
+      "actual": "9f9f38c8fa7943c9e9acc27eb87e32ad5eaff5e0ee09c97439d5f6971a94d9d5",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 2,
+      "expected": "7a7ff0db8d10cc6b7265eab3642deef489235e6130dba14162842aba20800144",
+      "actual": "7a7ff0db8d10cc6b7265eab3642deef489235e6130dba14162842aba20800144",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 3,
+      "expected": "141ae875b8efbd7cbbdd6abf1953ce990c8bf9248424267e3766f58f2b440c55",
+      "actual": "141ae875b8efbd7cbbdd6abf1953ce990c8bf9248424267e3766f58f2b440c55",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 4,
+      "expected": "4274124a6536521ee8b25619dfecc469ddddc92af96be3df1dd4636b625608b0",
+      "actual": "4274124a6536521ee8b25619dfecc469ddddc92af96be3df1dd4636b625608b0",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 5,
+      "expected": "c69c0333f148360978e17c9a59a62cc644f3d2dd9bc355e954fbcc439bc6fc79",
+      "actual": "c69c0333f148360978e17c9a59a62cc644f3d2dd9bc355e954fbcc439bc6fc79",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 6,
+      "expected": "75d0dfa5118f9d9490343cff1be2e4030b5263879d7eb6e090e38ed9ca036946",
+      "actual": "75d0dfa5118f9d9490343cff1be2e4030b5263879d7eb6e090e38ed9ca036946",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 7,
+      "expected": "0a3b2abbef01781d745c00f5b5470026e82010df04bd88941a27c52e0b9bf63f",
+      "actual": "0a3b2abbef01781d745c00f5b5470026e82010df04bd88941a27c52e0b9bf63f",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 8,
+      "expected": "16ffb00f20c4acbd3bf45450ebfd9d96ef3aa00e8e971a0ea2f445049c06c04b",
+      "actual": "16ffb00f20c4acbd3bf45450ebfd9d96ef3aa00e8e971a0ea2f445049c06c04b",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 9,
+      "expected": "85c6c213a13b01f87ef1902360c0c5e1129f03b61794954ab8e32b2535af18ed",
+      "actual": "85c6c213a13b01f87ef1902360c0c5e1129f03b61794954ab8e32b2535af18ed",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 10,
+      "expected": "c45a9889e6c91952e3f4bbd2d3ddedc893cb24d63c9d41b9c805f054dd6cdcc9",
+      "actual": "c45a9889e6c91952e3f4bbd2d3ddedc893cb24d63c9d41b9c805f054dd6cdcc9",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 11,
+      "expected": "c10079dab8cabdfc0d875af3550ad59a567afea4895f03f0e3dfbb6b0a44d170",
+      "actual": "c10079dab8cabdfc0d875af3550ad59a567afea4895f03f0e3dfbb6b0a44d170",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 12,
+      "expected": "cf670c637321b336bfee1ba5cecba0742d6822fc6eee66d6bd46376eaf4a591c",
+      "actual": "cf670c637321b336bfee1ba5cecba0742d6822fc6eee66d6bd46376eaf4a591c",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 13,
+      "expected": "faff9960d4e972125dff7c9eae0f5253afac12139b0112bbc8d1642fbc050647",
+      "actual": "faff9960d4e972125dff7c9eae0f5253afac12139b0112bbc8d1642fbc050647",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 14,
+      "expected": "8c10483a7da8e37adabbae8df82e0f8dfaa21ae4034621ba05d5eeb839858962",
+      "actual": "8c10483a7da8e37adabbae8df82e0f8dfaa21ae4034621ba05d5eeb839858962",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 15,
+      "expected": "5dde22f7a79a37d0d06cef1afabb122e48050fb1a00c5cbe8ee1849235aa4b87",
+      "actual": "5dde22f7a79a37d0d06cef1afabb122e48050fb1a00c5cbe8ee1849235aa4b87",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 16,
+      "expected": "381b0c8dd450d93dc698099c91e71276d8cea3a074586b25acd2599478b3255e",
+      "actual": "381b0c8dd450d93dc698099c91e71276d8cea3a074586b25acd2599478b3255e",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 17,
+      "expected": "340e9e295ce9a22f6e9c35edeaf25355fa0316feca9c6df0fa8fce437fc705b7",
+      "actual": "340e9e295ce9a22f6e9c35edeaf25355fa0316feca9c6df0fa8fce437fc705b7",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 18,
+      "expected": "a29ab2883fd10fa6170366fe919592fe346e0010f873cf3d71eaf708497d0c39",
+      "actual": "a29ab2883fd10fa6170366fe919592fe346e0010f873cf3d71eaf708497d0c39",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 19,
+      "expected": "0756dd20d44137930026a57858633238c5beb3b6434cfe4aeeddac0b3e082fa8",
+      "actual": "0756dd20d44137930026a57858633238c5beb3b6434cfe4aeeddac0b3e082fa8",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 20,
+      "expected": "535c487ef6259a1de59ba532018ad8409c4243927d8799609333ecaee09a6fcd",
+      "actual": "535c487ef6259a1de59ba532018ad8409c4243927d8799609333ecaee09a6fcd",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 21,
+      "expected": "81003958f7c12793d3f42b85f03a1816d5912a3fdf38335026bd37b88466592a",
+      "actual": "81003958f7c12793d3f42b85f03a1816d5912a3fdf38335026bd37b88466592a",
+      "pass": true
+    },
+    {
+      "experiment": "MW-002",
+      "case": 22,
+      "expected": "d33d6552e53ec00e6d9eb13b517faa62a3599d8f9c0e809e67d98d437489e61d",
+      "actual": "d33d6552e53ec00e6d9eb13b517faa62a3599d8f9c0e809e67d98d437489e61d",
+      "pass": true
+    },
+    {
+      "experiment": "MW-003",
+      "case": "saved-view-digest",
+      "expected": "017c4adce29de77d03da27d8057cac243254fbf6d134dbdbbaa5a0f0c6bc0754",
+      "actual": "017c4adce29de77d03da27d8057cac243254fbf6d134dbdbbaa5a0f0c6bc0754",
+      "pass": true
+    },
+    {
+      "experiment": "MW-003",
+      "case": "counterexample",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "experiment": "MW-003",
+      "case": "shortest-separator",
+      "expected": "RD",
+      "actual": "RD",
+      "pass": true
+    },
+    {
+      "experiment": "MW-003a",
+      "case": "answers-equal-mw003-reference",
+      "expected": [
+        {
+          "1": true,
+          "2": false,
+          "3": true
+        },
+        {
+          "1": true,
+          "2": true,
+          "3": true
+        }
+      ],
+      "actual": [
+        {
+          "1": true,
+          "2": false,
+          "3": true
+        },
+        {
+          "1": true,
+          "2": true,
+          "3": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "experiment": "MW-003a",
+      "case": "q123-global-bits",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "experiment": "MW-003a",
+      "case": "q123-classes",
+      "expected": 76,
+      "actual": 76,
+      "pass": true
+    },
+    {
+      "experiment": "MW-003a",
+      "case": "separator",
+      "expected": [
+        {
+          "1": true,
+          "2": false,
+          "3": true
+        },
+        {
+          "1": true,
+          "2": true,
+          "3": true
+        }
+      ],
+      "actual": [
+        {
+          "1": true,
+          "2": false,
+          "3": true
+        },
+        {
+          "1": true,
+          "2": true,
+          "3": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "passed": 49,
+  "total": 49
+}
