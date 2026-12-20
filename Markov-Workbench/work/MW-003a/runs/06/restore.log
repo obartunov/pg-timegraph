@@ -1,0 +1,100 @@
+3895b348f9230cb0e5d039df356688fced9221f4	refs/heads/main
+d860925a42b2b437c9ec7d6311d1a9cf80ee145f	refs/heads/work/markov-workbench
+d860925a42b2b437c9ec7d6311d1a9cf80ee145f e3b80fcabc4de1bc4a4d3f93347caa14c6333cf9 MW-003a: вычислить минимальную память для всех наборов вопросов
+ceb7967a051659f3b50519f001413900b6137099 4d8b34c27fd9713d8bac6fafe5742070b6bef55e MW-003a: зафиксировать контракт, вопросы и независимое доказательство до реализации
+e5c2af29d27d0b4b2ac510c1016afc8a8bc565b7 9ef88d8155febca6db6d38ab114405680e3972bf MW-003: сохранить контроль восстановления 402a07fd и два вида с одинаковым окном
+PASS GitHub clone, parent chain and unchanged MW-003
+PASS git fsck
+Results: /workspace/scratch/mw003a.7dqIHBT9
+226 2260 {'': ([16, 16], 1), '1': ([31, 31], 2), '2': ([20, 30, 30], 7), '3': ([16, 16], 1), '12': ([34, 44, 44], 8), '13': ([31, 31], 2), '23': ([20, 30, 30], 7), '123': ([34, 44, 44], 8)}
+PASS exact partitions 37 sets 11111 histories 55555 full-history probe runs
+PASS closed graphs, fixed-base witnesses and versions 1..8
+PASS identity controls
+/workspace/scratch/mw003a.7dqIHBT9/clients/replay.log
+PASS MW-003a grid, refinement and three clients
+[{'version': 1, 'states': 39, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 8, 'E': 18, '123E': 22}}, {'version': 2, 'states': 182, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57}}, {'version': 3, 'states': 291, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57}}, {'version': 4, 'states': 305, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57}}] 4
+{'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57} 98040
+ {'classes': 40, 'peak': 1, 'bits': 0, 'globalBits': 0, 'shortest': {}}
+1 {'classes': 63, 'peak': 2, 'bits': 1, 'globalBits': 1, 'shortest': {1: 23}}
+2 {'classes': 61, 'peak': 5, 'bits': 3, 'globalBits': 3, 'shortest': {2: 12, 1: 20}}
+3 {'classes': 40, 'peak': 1, 'bits': 0, 'globalBits': 0, 'shortest': {}}
+4 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+5 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+12 {'classes': 76, 'peak': 6, 'bits': 3, 'globalBits': 3, 'shortest': {1: 46, 2: 11}}
+13 {'classes': 63, 'peak': 2, 'bits': 1, 'globalBits': 1, 'shortest': {1: 23}}
+14 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+15 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+23 {'classes': 61, 'peak': 5, 'bits': 3, 'globalBits': 3, 'shortest': {2: 12, 1: 20}}
+24 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+25 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+34 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+35 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+45 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+123 {'classes': 76, 'peak': 6, 'bits': 3, 'globalBits': 3, 'shortest': {1: 46, 2: 11}}
+124 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+125 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+134 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+135 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+145 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+234 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+235 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+245 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+345 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+1234 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+1235 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+1245 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+1345 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+2345 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+12345 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+O {'classes': 81, 'peak': 7, 'bits': 3, 'globalBits': 3, 'shortest': {2: 32, 1: 49}}
+123O {'classes': 113, 'peak': 8, 'bits': 3, 'globalBits': 5, 'shortest': {1: 141, 2: 42}}
+123E {'classes': 132, 'peak': 11, 'bits': 4, 'globalBits': 6, 'shortest': {1: 295, 2: 2}}
+L {'classes': 133, 'peak': 10, 'bits': 4, 'globalBits': None, 'shortest': {1: 267}}
+1234L {'classes': 146, 'peak': 11, 'bits': 4, 'globalBits': None, 'shortest': {1: 334}}
+shortest certificates 25182
+489 CLI checks passed
+[{'q': '123', 'native': {'1': True, '2': True, '3': True}, 'raw_json_decoded': {'1': True, '2': True, '3': True}, 'raw_copy': [[1, True, True, True, False], 6]}, {'q': '24', 'native': {'2': True, '4': ['A', 1]}, 'raw_json_decoded': {'2': False, '4': ['A', 1]}, 'raw_copy': [[1, True, True, True, False], [None, [['A', 1], ['A', 1], None], []]]}, {'q': '25', 'native': {'2': True, '5': ['A', 1, 'X', 1]}, 'raw_json_decoded': {'2': False, '5': ['A', 1, 'X', 1]}, 'raw_copy': [[1, True, True, True, False], [None, [['A', 1, 'X', 1], ['A', 1, 'X', 1], None], [1, 0]]]}, {'q': '123E', 'native': {'1': True, '2': True, '3': True, 'E': [['A', 0], None, None]}, 'raw_json_decoded': {'1': True, '2': True, '3': True, 'E': [['A', 0], None, None]}, 'raw_copy': "unhashable type: 'list'"}, {'q': '1234L', 'native': {'1': True, '2': True, '3': True, '4': ['A', 1], 'L': [['A', 1, 0], None, None]}, 'raw_json_decoded': {'1': True, '2': False, '3': True, '4': ['A', 1], 'L': [['A', 1, 0], None, None]}, 'raw_copy': "unhashable type: 'list'"}]
+[{'version': 1, 'states': 39, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 8, 'E': 18, '123E': 22}}, {'version': 2, 'states': 182, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57}}, {'version': 3, 'states': 291, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57}}, {'version': 4, 'states': 305, 'peaks': {'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57}}] 4
+{'': 1, '1': 2, '2': 7, '3': 1, '12': 8, '13': 2, '23': 7, '123': 8, 'O': 7, '123O': 28, 'E': 18, '123E': 57} 98040
+ {'classes': 40, 'peak': 1, 'bits': 0, 'globalBits': 0, 'shortest': {}}
+1 {'classes': 63, 'peak': 2, 'bits': 1, 'globalBits': 1, 'shortest': {1: 23}}
+2 {'classes': 61, 'peak': 5, 'bits': 3, 'globalBits': 3, 'shortest': {2: 12, 1: 20}}
+3 {'classes': 40, 'peak': 1, 'bits': 0, 'globalBits': 0, 'shortest': {}}
+4 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+5 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+12 {'classes': 76, 'peak': 6, 'bits': 3, 'globalBits': 3, 'shortest': {1: 46, 2: 11}}
+13 {'classes': 63, 'peak': 2, 'bits': 1, 'globalBits': 1, 'shortest': {1: 23}}
+14 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+15 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+23 {'classes': 61, 'peak': 5, 'bits': 3, 'globalBits': 3, 'shortest': {2: 12, 1: 20}}
+24 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+25 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+34 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+35 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+45 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+123 {'classes': 76, 'peak': 6, 'bits': 3, 'globalBits': 3, 'shortest': {1: 46, 2: 11}}
+124 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+125 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+134 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+135 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+145 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+234 {'classes': 115, 'peak': 7, 'bits': 3, 'globalBits': None, 'shortest': {2: 46, 1: 127}}
+235 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+245 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+345 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+1234 {'classes': 127, 'peak': 8, 'bits': 3, 'globalBits': None, 'shortest': {1: 176, 2: 44}}
+1235 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+1245 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+1345 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+2345 {'classes': 256, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {2: 313, 3: 36, 1: 983}}
+12345 {'classes': 266, 'peak': 28, 'bits': 5, 'globalBits': None, 'shortest': {1: 1168, 3: 36, 2: 242}}
+O {'classes': 81, 'peak': 7, 'bits': 3, 'globalBits': 3, 'shortest': {2: 32, 1: 49}}
+123O {'classes': 113, 'peak': 8, 'bits': 3, 'globalBits': 5, 'shortest': {1: 141, 2: 42}}
+123E {'classes': 132, 'peak': 11, 'bits': 4, 'globalBits': 6, 'shortest': {1: 295, 2: 2}}
+L {'classes': 133, 'peak': 10, 'bits': 4, 'globalBits': None, 'shortest': {1: 267}}
+1234L {'classes': 146, 'peak': 11, 'bits': 4, 'globalBits': None, 'shortest': {1: 334}}
+shortest certificates 25182
+489 CLI checks passed
+[{'q': '123', 'native': {'1': True, '2': True, '3': True}, 'raw_json_decoded': {'1': True, '2': True, '3': True}, 'raw_copy': [[1, True, True, True, False], 6]}, {'q': '24', 'native': {'2': True, '4': ['A', 1]}, 'raw_json_decoded': {'2': True, '4': ['A', 1]}, 'raw_copy': [[1, True, True, True, False], [None, [['A', 1], ['A', 1], None], []]]}, {'q': '25', 'native': {'2': True, '5': ['A', 1, 'X', 1]}, 'raw_json_decoded': {'2': True, '5': ['A', 1, 'X', 1]}, 'raw_copy': [[1, True, True, True, False], [None, [['A', 1, 'X', 1], ['A', 1, 'X', 1], None], [1, 0]]]}, {'q': '123E', 'native': {'1': True, '2': True, '3': True, 'E': [['A', 0], None, None]}, 'raw_json_decoded': {'1': True, '2': True, '3': True, 'E': [['A', 0], None, None]}, 'raw_copy': [[1, True, True, True, False], [True, [['A', True, 0], ['A', True, 0], None], []]]}, {'q': '1234L', 'native': {'1': True, '2': True, '3': True, '4': ['A', 1], 'L': [['A', 1, 0], None, None]}, 'raw_json_decoded': {'1': True, '2': True, '3': True, '4': ['A', 1], 'L': [['A', 1, 0], None, None]}, 'raw_copy': [[1, True, True, True, False], [True, [['A', 1, 0], ['A', 1, 0], None], []]]}]
+PASS MW-003a replay and independent checks
+PASS clean checkout after replay
