@@ -1,0 +1,262 @@
+{
+  "histories": 11111,
+  "stats": {
+    "M0": {
+      "classes": 40,
+      "closure": null,
+      "collisions": {
+        "allowed": {
+          "H": [
+            "XY",
+            "YR"
+          ],
+          "U": "D",
+          "answers": [
+            true,
+            false
+          ]
+        },
+        "origin": {
+          "H": [
+            "X",
+            "XX"
+          ],
+          "U": "D",
+          "answers": [
+            [
+              "A",
+              1,
+              "X",
+              1
+            ],
+            [
+              "A",
+              1,
+              "X",
+              2
+            ]
+          ]
+        },
+        "timely": {
+          "H": [
+            "",
+            "XR"
+          ],
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "inexact": {},
+      "unknown": {
+        "allowed": 36001,
+        "origin": 122221,
+        "timely": 122221
+      },
+      "updates": 233331
+    },
+    "M1": {
+      "classes": 949,
+      "closure": null,
+      "collisions": {
+        "allowed": {
+          "H": [
+            "YXR",
+            "XCXR"
+          ],
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        },
+        "origin": {
+          "H": [
+            "XX",
+            "XXX"
+          ],
+          "U": "D",
+          "answers": [
+            [
+              "A",
+              1,
+              "X",
+              2
+            ],
+            [
+              "A",
+              1,
+              "X",
+              3
+            ]
+          ]
+        },
+        "timely": {
+          "H": [
+            "YR",
+            "XYR"
+          ],
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "inexact": {},
+      "unknown": {
+        "allowed": 20977,
+        "origin": 122221,
+        "timely": 85555
+      },
+      "updates": 233331
+    },
+    "M2": {
+      "classes": 63,
+      "closure": {
+        "H": [
+          "XY",
+          "XYR"
+        ],
+        "e": "D",
+        "states": [
+          {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "check": "SATISFIED",
+            "out": true,
+            "r": true,
+            "s": true,
+            "t": false,
+            "use": "SATISFIED"
+          },
+          {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "check": "SATISFIED",
+            "out": true,
+            "r": true,
+            "s": true,
+            "t": false,
+            "use": "VIOLATED"
+          }
+        ]
+      },
+      "collisions": {
+        "allowed": {
+          "H": [
+            "XY",
+            "XYR"
+          ],
+          "U": "D",
+          "answers": [
+            true,
+            false
+          ]
+        },
+        "origin": {
+          "H": [
+            "X",
+            "XX"
+          ],
+          "U": "D",
+          "answers": [
+            [
+              "A",
+              1,
+              "X",
+              1
+            ],
+            [
+              "A",
+              1,
+              "X",
+              2
+            ]
+          ]
+        }
+      },
+      "inexact": {
+        "D": 18351
+      },
+      "unknown": {
+        "allowed": 18351,
+        "origin": 122221
+      },
+      "updates": 233331
+    },
+    "M3": {
+      "classes": 1516,
+      "closure": null,
+      "collisions": {},
+      "inexact": {},
+      "unknown": {},
+      "updates": 233331
+    },
+    "M4": {
+      "classes": 11111,
+      "closure": null,
+      "collisions": {},
+      "inexact": {},
+      "unknown": {},
+      "updates": 233331
+    },
+    "P": {
+      "classes": 1458,
+      "closure": null,
+      "collisions": {
+        "timely": {
+          "H": [
+            "XRV",
+            "VXR"
+          ],
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "inexact": {},
+      "unknown": {
+        "timely": 25964
+      },
+      "updates": 233331
+    },
+    "P+": {
+      "classes": 1522,
+      "closure": null,
+      "collisions": {},
+      "inexact": {},
+      "unknown": {},
+      "updates": 233331
+    },
+    "compact": {
+      "classes": 266,
+      "closure": null,
+      "collisions": {},
+      "inexact": {},
+      "unknown": {},
+      "updates": 233331
+    }
+  },
+  "suffixes": [
+    "D",
+    "XD",
+    "YD",
+    "CD",
+    "RD",
+    "TD",
+    "VD",
+    "FD",
+    "ND",
+    "ID",
+    "GD"
+  ]
+}

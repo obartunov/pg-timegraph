@@ -1,0 +1,1110 @@
+{
+  "controls": [
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIGCG",
+      "m": "M3",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": true,
+        "correct": true,
+        "origin": [
+          "A",
+          1,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "XYIRCG",
+      "m": "M3",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": false
+      },
+      "h": "XVR",
+      "m": "M3",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VXR",
+      "m": "M3",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          2,
+          "X",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          2,
+          "X",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          2,
+          "X",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": false,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          2,
+          "X",
+          1
+        ],
+        "timely": false
+      },
+      "h": "FXIYRCGV",
+      "m": "M3",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        "timely": true
+      },
+      "h": "FFXXYYIRT",
+      "m": "M3",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          3,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "P+",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "P+",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "P+",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          3,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "P+",
+      "u": "CRD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          3,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "M3",
+      "u": "D"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "M3",
+      "u": "RD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": null,
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "M3",
+      "u": "TD"
+    },
+    {
+      "answers": {
+        "allowed": false,
+        "correct": true,
+        "origin": [
+          "A",
+          3,
+          "X",
+          1
+        ],
+        "timely": true
+      },
+      "h": "VFX",
+      "m": "M3",
+      "u": "CRD"
+    }
+  ],
+  "decoder_XR": "UNKNOWN",
+  "pairs": {
+    "XR / XXR": {
+      "origin": [
+        "XD"
+      ]
+    },
+    "XVR / VXR": {
+      "timely": [
+        "D",
+        "YD",
+        "CD",
+        "RD",
+        "TD",
+        "ND",
+        "ID",
+        "GD"
+      ]
+    },
+    "XVVR / VXVR": {},
+    "XY / XYR": {
+      "allowed": [
+        "D",
+        "YD",
+        "CD",
+        "ND",
+        "ID"
+      ],
+      "origin": [
+        "D",
+        "YD",
+        "CD",
+        "VD",
+        "FD",
+        "ND",
+        "ID"
+      ]
+    },
+    "XYIGCG / XYIRCG": {
+      "allowed": [
+        "RD",
+        "TD"
+      ],
+      "origin": [
+        "RD",
+        "TD"
+      ]
+    }
+  },
+  "sizes": [
+    {
+      "k": 0,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 20,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 20,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 20,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "X": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 20,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        }
+      }
+    },
+    {
+      "k": 1,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 21,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 21,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 99,
+          "M3": 334,
+          "M4": 21,
+          "P": 306,
+          "P+": 316,
+          "compact": 175
+        },
+        "X": {
+          "M2": 104,
+          "M3": 336,
+          "M4": 21,
+          "P": 303,
+          "P+": 313,
+          "compact": 174
+        }
+      }
+    },
+    {
+      "k": 2,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 22,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 22,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 99,
+          "M3": 334,
+          "M4": 22,
+          "P": 306,
+          "P+": 316,
+          "compact": 175
+        },
+        "X": {
+          "M2": 104,
+          "M3": 336,
+          "M4": 22,
+          "P": 303,
+          "P+": 313,
+          "compact": 174
+        }
+      }
+    },
+    {
+      "k": 3,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 23,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 23,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 99,
+          "M3": 334,
+          "M4": 23,
+          "P": 306,
+          "P+": 316,
+          "compact": 175
+        },
+        "X": {
+          "M2": 104,
+          "M3": 336,
+          "M4": 23,
+          "P": 303,
+          "P+": 313,
+          "compact": 174
+        }
+      }
+    },
+    {
+      "k": 32,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 340,
+          "M4": 52,
+          "P": 307,
+          "P+": 317,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 52,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 100,
+          "M3": 335,
+          "M4": 52,
+          "P": 307,
+          "P+": 317,
+          "compact": 176
+        },
+        "X": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 52,
+          "P": 306,
+          "P+": 316,
+          "compact": 176
+        }
+      }
+    },
+    {
+      "k": 4096,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 342,
+          "M4": 4116,
+          "P": 309,
+          "P+": 319,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 4116,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 102,
+          "M3": 337,
+          "M4": 4116,
+          "P": 309,
+          "P+": 319,
+          "compact": 178
+        },
+        "X": {
+          "M2": 104,
+          "M3": 345,
+          "M4": 4116,
+          "P": 312,
+          "P+": 322,
+          "compact": 180
+        }
+      }
+    },
+    {
+      "k": 32768,
+      "sizes": {
+        "C": {
+          "M2": 104,
+          "M3": 343,
+          "M4": 32788,
+          "P": 310,
+          "P+": 320,
+          "compact": 174
+        },
+        "N": {
+          "M2": 104,
+          "M3": 339,
+          "M4": 32788,
+          "P": 306,
+          "P+": 316,
+          "compact": 174
+        },
+        "V": {
+          "M2": 103,
+          "M3": 338,
+          "M4": 32788,
+          "P": 310,
+          "P+": 320,
+          "compact": 179
+        },
+        "X": {
+          "M2": 104,
+          "M3": 348,
+          "M4": 32788,
+          "P": 315,
+          "P+": 325,
+          "compact": 182
+        }
+      }
+    }
+  ]
+}

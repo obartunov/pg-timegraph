@@ -1,0 +1,67 @@
+{
+  "compact": 266,
+  "difference": {
+    "YRD": [
+      [
+        false,
+        [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        false,
+        true
+      ],
+      [
+        false,
+        [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        false,
+        true
+      ]
+    ],
+    "YTD": [
+      [
+        false,
+        [
+          "B",
+          1,
+          "Y",
+          1
+        ],
+        false,
+        true
+      ],
+      [
+        false,
+        [
+          "B",
+          1,
+          "Y",
+          2
+        ],
+        false,
+        true
+      ]
+    ]
+  },
+  "mixed_horizon_two": 23,
+  "pair": [
+    "CN",
+    "YCN"
+  ],
+  "profiles": 266,
+  "profiles_horizon_two": 237,
+  "tests": [
+    "D",
+    "RD",
+    "GD",
+    "XD",
+    "YRD"
+  ]
+}

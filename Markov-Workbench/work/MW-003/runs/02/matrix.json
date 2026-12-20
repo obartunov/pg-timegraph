@@ -1,0 +1,420 @@
+{
+  "histories": 11111,
+  "k": 2,
+  "limit": 4,
+  "models": {
+    "M0": {
+      "classes": 40,
+      "closure": null,
+      "collisions": {
+        "allowed": {
+          "H": [
+            "XY",
+            "YR"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "out": null,
+            "r": true,
+            "s": true,
+            "t": false
+          },
+          "U": "D",
+          "answers": [
+            true,
+            false
+          ]
+        },
+        "origin": {
+          "H": [
+            "X",
+            "XX"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "out": null,
+            "r": true,
+            "s": false,
+            "t": false
+          },
+          "U": "D",
+          "answers": [
+            [
+              "A",
+              1,
+              "X",
+              1
+            ],
+            [
+              "A",
+              1,
+              "X",
+              2
+            ]
+          ]
+        },
+        "timely": {
+          "H": [
+            "",
+            "XR"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "out": null,
+            "r": false,
+            "s": false,
+            "t": false
+          },
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "merged": [
+        "",
+        "C"
+      ],
+      "unequal": 0,
+      "unknown": {
+        "allowed": 36001,
+        "origin": 122221,
+        "timely": 122221
+      },
+      "updates": 233331
+    },
+    "M1": {
+      "classes": 949,
+      "closure": null,
+      "collisions": {
+        "allowed": {
+          "H": [
+            "YXR",
+            "XCXR"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "k": 2,
+            "out": null,
+            "r": true,
+            "s": true,
+            "t": false,
+            "tail": "XR"
+          },
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        },
+        "origin": {
+          "H": [
+            "XX",
+            "XXX"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "k": 2,
+            "out": null,
+            "r": true,
+            "s": false,
+            "t": false,
+            "tail": "XX"
+          },
+          "U": "D",
+          "answers": [
+            [
+              "A",
+              1,
+              "X",
+              2
+            ],
+            [
+              "A",
+              1,
+              "X",
+              3
+            ]
+          ]
+        },
+        "timely": {
+          "H": [
+            "YR",
+            "XYR"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "k": 2,
+            "out": null,
+            "r": true,
+            "s": true,
+            "t": false,
+            "tail": "YR"
+          },
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "merged": [
+        "XX",
+        "XXX"
+      ],
+      "unequal": 0,
+      "unknown": {
+        "allowed": 20977,
+        "origin": 122221,
+        "timely": 85555
+      },
+      "updates": 233331
+    },
+    "M2": {
+      "classes": 63,
+      "closure": {
+        "H": [
+          "XY",
+          "XYR"
+        ],
+        "S": {
+          "A": true,
+          "B": true,
+          "av": 1,
+          "bv": 1,
+          "check": "SATISFIED",
+          "out": null,
+          "r": true,
+          "s": true,
+          "t": false,
+          "use": "OPEN"
+        },
+        "e": "D",
+        "nextStates": [
+          {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "check": "SATISFIED",
+            "out": true,
+            "r": true,
+            "s": true,
+            "t": false,
+            "use": "SATISFIED"
+          },
+          {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "check": "SATISFIED",
+            "out": true,
+            "r": true,
+            "s": true,
+            "t": false,
+            "use": "VIOLATED"
+          }
+        ]
+      },
+      "collisions": {
+        "allowed": {
+          "H": [
+            "XY",
+            "XYR"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "check": "SATISFIED",
+            "out": null,
+            "r": true,
+            "s": true,
+            "t": false,
+            "use": "OPEN"
+          },
+          "U": "D",
+          "answers": [
+            true,
+            false
+          ]
+        },
+        "origin": {
+          "H": [
+            "X",
+            "XX"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 1,
+            "bv": 1,
+            "check": "SATISFIED",
+            "out": null,
+            "r": true,
+            "s": false,
+            "t": false,
+            "use": "OPEN"
+          },
+          "U": "D",
+          "answers": [
+            [
+              "A",
+              1,
+              "X",
+              1
+            ],
+            [
+              "A",
+              1,
+              "X",
+              2
+            ]
+          ]
+        }
+      },
+      "merged": [
+        "",
+        "C"
+      ],
+      "unequal": 18351,
+      "unknown": {
+        "allowed": 18351,
+        "origin": 122221
+      },
+      "updates": 233331
+    },
+    "M3": {
+      "classes": 1516,
+      "closure": null,
+      "collisions": {},
+      "merged": [
+        "",
+        "N"
+      ],
+      "unequal": 0,
+      "unknown": {},
+      "updates": 233331
+    },
+    "M4": {
+      "classes": 11111,
+      "closure": null,
+      "collisions": {},
+      "merged": null,
+      "unequal": 0,
+      "unknown": {},
+      "updates": 233331
+    },
+    "P": {
+      "classes": 1458,
+      "closure": null,
+      "collisions": {
+        "timely": {
+          "H": [
+            "XRV",
+            "VXR"
+          ],
+          "S": {
+            "A": true,
+            "B": true,
+            "av": 2,
+            "bv": 1,
+            "calls": {
+              "X": 1,
+              "Y": 0
+            },
+            "live": {
+              "r": {
+                "parent": [
+                  "s",
+                  0
+                ],
+                "root": null,
+                "via": "R",
+                "write": 2
+              },
+              "s": {
+                "parent": null,
+                "root": null,
+                "via": null,
+                "write": 0
+              },
+              "t": {
+                "parent": null,
+                "root": null,
+                "via": null,
+                "write": 0
+              }
+            },
+            "out": null,
+            "r": false,
+            "read": null,
+            "s": false,
+            "t": false
+          },
+          "U": "D",
+          "answers": [
+            false,
+            true
+          ]
+        }
+      },
+      "merged": [
+        "",
+        "N"
+      ],
+      "unequal": 0,
+      "unknown": {
+        "timely": 25964
+      },
+      "updates": 233331
+    },
+    "P+": {
+      "classes": 1522,
+      "closure": null,
+      "collisions": {},
+      "merged": [
+        "",
+        "N"
+      ],
+      "unequal": 0,
+      "unknown": {},
+      "updates": 233331
+    }
+  },
+  "suffixes": [
+    "D",
+    "XD",
+    "YD",
+    "CD",
+    "RD",
+    "TD",
+    "VD",
+    "FD",
+    "ND",
+    "ID",
+    "GD"
+  ],
+  "trials": 122221
+}

@@ -1,0 +1,772 @@
+[
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M2",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M3",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M0",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M1",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "P",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "P+",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M4",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M0",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M1",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M2",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "P",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "P+",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M3",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "RD",
+    "k": 2,
+    "mode": "M4",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "M0",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "M1",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "M2",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "P",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "P+",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "M3",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XYIGCG",
+      "XYIRCG"
+    ],
+    "U": "CRD",
+    "k": 2,
+    "mode": "M4",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M0",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M1",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M2",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P+",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M3",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VXYR",
+      "XVYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M4",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M0",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M1",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M2",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P+",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M3",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "VX",
+      "XV"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M4",
+    "question": "allowed"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M0",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M1",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M2",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "P",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "P+",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M3",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XCX",
+      "XXC"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M4",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M0",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M1",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M2",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "P",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "P+",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M3",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XYC",
+      "XYN"
+    ],
+    "U": "TD",
+    "k": 2,
+    "mode": "M4",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M0",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M1",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M2",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P+",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M3",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "FX",
+      "FYR"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M4",
+    "question": "correct"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "M0",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "M1",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "M2",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "P",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "P+",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "M3",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "CN",
+      "YCN"
+    ],
+    "U": "YRD",
+    "k": 2,
+    "mode": "M4",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M0",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M1",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M2",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "P+",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M3",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "XR",
+      "XRN"
+    ],
+    "U": "D",
+    "k": 2,
+    "mode": "M4",
+    "question": "timely"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "M0",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "M1",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "M2",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "P",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "P+",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "M3",
+    "question": "origin"
+  },
+  {
+    "H": [
+      "NXY",
+      "XNY"
+    ],
+    "U": "CD",
+    "k": 2,
+    "mode": "M4",
+    "question": "origin"
+  }
+]

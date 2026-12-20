@@ -1,0 +1,15 @@
+{
+  "version": "mw-memory/1",
+  "request": {
+    "H": [
+      "XYCNN",
+      "XYNNN"
+    ],
+    "U": "RD",
+    "mode": "M2",
+    "k": 2,
+    "question": "allowed"
+  },
+  "cursor": 1,
+  "digest": "017c4adce29de77d03da27d8057cac243254fbf6d134dbdbbaa5a0f0c6bc0754"
+}

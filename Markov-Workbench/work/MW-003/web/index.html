@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MW-003 · Память траектории</title><link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script></head>
+<body>
+<header><div class="shell line"><b>MARKOV <span>/</span> WORKBENCH</b><div class="line actions"><button id="save">Сохранить вид</button><button id="load">Открыть</button><input id="file" type="file" accept=".json" hidden></div></div></header>
+<main class="shell">
+<div class="line title"><h1>Память траектории</h1><span class="badge">MW–003</span></div>
+<p class="intro">Две предыстории, одно продолжение. Анализатор получает только снимок и будущие операции. Журнал остаётся у проверяющего.</p>
+<section class="panel">
+<div class="grid top">
+<label>Опыт<select id="case"></select></label>
+<label>Состояние<select id="mode"></select></label>
+<label>Окно k<input id="k" type="number" min="0" max="512" value="2"></label>
+<label>Вопрос<select id="question"></select></label>
+</div>
+<div class="grid words">
+<label>История I<input id="a" class="code"></label><label>История II<input id="b" class="code"></label>
+<label>Продолжение<input id="u" class="code"></label>
+<button id="cut" class="accent">Забыть и продолжить →</button>
+</div>
+<details><summary>Операции и контракт</summary><div id="legend"></div>
+<p>Начало · A₁ и B₁ истинны, r, s, t ложны. Версия A меняется при V и F. Запишите операции буквами, D допускается один раз в конце продолжения. Меняйте точку остановки, перенося общие шаги между историями и продолжением.</p>
+<p>До D требуется X текущей A, включая отрицательную проверку. Принимать A можно по собственному истинному результату этой версии. Выдача проверяется только для A. До D ответы относятся к пробному решению в текущей точке.</p></details>
+</section>
+<p id="error" role="alert"></p>
+<div id="result" hidden>
+<section class="panel timeline">
+<div class="line"><strong id="summary"></strong><small id="bytes"></small></div>
+<p id="forecast"></p><p id="basis"></p>
+<div class="line controls"><button id="prev" aria-label="Назад">←</button><div id="steps"></div><button id="next" aria-label="Вперёд">→</button></div>
+<div class="line tools"><button id="recut">Сделать этот шаг новой точкой остановки</button><button id="packet">Скачать снимки анализатора</button></div>
+</section>
+<div class="line"><h2 id="now"></h2><small id="same"></small></div>
+<div id="pair"></div>
+<section class="panel evidence"><h2>Основания</h2><p id="why"></p><details><summary>Переданные снимки</summary><pre id="capsules"></pre></details>
+<details><summary>Ответы анализатора и независимая реконструкция</summary><pre id="raw"></pre></details></section>
+</div>
+</main></body></html>

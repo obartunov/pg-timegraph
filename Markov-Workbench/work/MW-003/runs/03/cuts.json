@@ -1,0 +1,107 @@
+[
+  {
+    "version": "mw-memory/1",
+    "mode": "M3",
+    "state": {
+      "A": true,
+      "B": true,
+      "av": 1,
+      "bv": 1,
+      "r": true,
+      "s": true,
+      "t": false,
+      "out": null,
+      "check": "SATISFIED",
+      "use": "OPEN",
+      "calls": {
+        "X": 1,
+        "Y": 1
+      },
+      "live": {
+        "r": {
+          "write": 1,
+          "via": "X",
+          "parent": null,
+          "root": [
+            "A",
+            1,
+            "X",
+            1
+          ]
+        },
+        "s": {
+          "write": 2,
+          "via": "C",
+          "parent": [
+            "r",
+            1
+          ],
+          "root": [
+            "A",
+            1,
+            "X",
+            1
+          ]
+        },
+        "t": {
+          "write": 0,
+          "via": null,
+          "parent": null,
+          "root": null
+        }
+      },
+      "read": null
+    }
+  },
+  {
+    "version": "mw-memory/1",
+    "mode": "M3",
+    "state": {
+      "A": true,
+      "B": true,
+      "av": 1,
+      "bv": 1,
+      "r": true,
+      "s": true,
+      "t": false,
+      "out": null,
+      "check": "SATISFIED",
+      "use": "OPEN",
+      "calls": {
+        "X": 1,
+        "Y": 1
+      },
+      "live": {
+        "r": {
+          "write": 1,
+          "via": "X",
+          "parent": null,
+          "root": [
+            "A",
+            1,
+            "X",
+            1
+          ]
+        },
+        "s": {
+          "write": 1,
+          "via": "Y",
+          "parent": null,
+          "root": [
+            "B",
+            1,
+            "Y",
+            1
+          ]
+        },
+        "t": {
+          "write": 0,
+          "via": null,
+          "parent": null,
+          "root": null
+        }
+      },
+      "read": null
+    }
+  }
+]

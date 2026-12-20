@@ -13,6 +13,10 @@ python3 -I -B tools/verify.py
 - [Workbench](docs/Markov-Workbench-v0.1.md) · [Slonik и Markov](docs/Slonik-Markov-v0.8/Slonik-Markov-v0.8.md)
 - [Первый опыт без сервера](reference/HSTORE-WALK-001/HSTORE-WALK-001.md) · [Демонстрационный интерфейс](reference/PGKG-TimeGraph/PGKG-TimeGraph.html)
 
+## MW-003 · проверен, ожидает приёмки
+
+[Память траектории](work/MW-003/README.md) · [API](work/MW-003/API.md) · [контроль Teodor](reviews/MW-003-verdict.md). Команда полного повтора — `bash tools/reproduce-mw003.sh`.
+
 ## Принятые этапы
 
 - [MW-001 · кандидаты и обязательства](work/MW-001/README.md) · [проверки](work/MW-001/runs/04/replay.log) · [Teodor](reviews/MW-001-verdict.md)
