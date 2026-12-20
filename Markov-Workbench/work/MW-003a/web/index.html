@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MW-003a · Память относительно вопроса</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div class="shell row"><b>MARKOV <span>/</span> WORKBENCH</b><div class="row"><button id="save">Сохранить</button><button id="open">Открыть</button><input id="file" type="file" accept=".json" hidden></div></div></header>
+<main class="shell">
+<div class="row"><h1>Память относительно вопроса</h1><code>MW–003a</code></div>
+<p>Выключите вопрос и посмотрите, какие предыстории теперь можно считать эквивалентными. Текущее состояние M0 уже известно.</p>
+<div id="questions"></div>
+<p id="error" role="alert"></p>
+<div id="results" hidden>
+<section class="metrics">
+<div><small>Классы на сетке</small><strong id="classes"></strong><small>11 111 слов · длина 0–4</small></div>
+<div><small>Максимум при одном M0</small><strong id="peak"></strong><small>На той же сетке</small></div>
+<div><small>Доп. биты на сетке</small><strong id="bits"></strong><small>Фиксированная ширина</small></div>
+<div><small>Биты для всех длин</small><strong id="globalBits"></strong><small>Худший случай при данном M0</small></div>
+</section>
+<div class="columns">
+<section><h2>Что помнить <code id="selected"></code></h2>
+<p id="memory"></p><h3>Если убрать один вопрос</h3><div id="drop"></div><small>Длина полосы показывает число оставшихся классов на сетке. Нажмите строку, чтобы убрать вопрос.</small>
+</section>
+<section>
+<h2>Различимость пары</h2>
+<select id="case" aria-label="Контрольный пример"></select>
+<div class="pair"><label>История I<input id="a"></label><label>История II<input id="b"></label><label>Общее U<input id="u"></label></div>
+<button id="compare">Сравнить</button>
+<p id="base"></p><div id="witness"></div>
+<div class="scroll"><table><thead><tr><th>Вопрос</th><th>I после U</th><th>II после U</th></tr></thead><tbody id="answers"></tbody></table></div>
+<details><summary>Снимки и сверка с MW-003</summary><pre id="inspect"></pre></details>
+</section></div>
+<section>
+<div class="row"><h2>Классы при одном M0</h2><small id="domain"></small></div>
+<p id="family"></p><p>Выберите две строки для сравнения. В столбцах показаны ответы на пробы в порядке выбранных вопросов. Пустое слово обозначено ε.</p>
+<div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
+</section>
+</div>
+<details class="help"><summary>Обозначения, контракт и границы</summary>
+<p id="events"></p>
+<p>Изначально A и B истинны, r, s, t ложны. X текущей A нужна до D. Для принятия требуется собственный положительный результат. Правильность выдачи относится к A. Продолжение заканчивается единственной D.</p>
+<p>Эквивалентность требует равенства M0 и ответов на все продолжения. Пять проб достаточны по правилам этой машины. Минимум бит на сетке относится к снимкам на срезе. Оценка для всех длин включает более длинные истории. ∅ означает отсутствие источника или дополнительной памяти. Метки корней учитывают объект, версию, а для Q5 также номер вызова.</p></details>
+</main></body></html>

@@ -1,0 +1,3 @@
+PASS exact partitions 37 sets 11111 histories 55555 full-history probe runs
+PASS closed graphs, fixed-base witnesses and versions 1..8
+PASS identity controls

@@ -1,0 +1,192 @@
+{
+  "cases": [
+    {
+      "native": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "q": "123",
+      "raw_copy": [
+        [
+          1,
+          true,
+          true,
+          true,
+          false
+        ],
+        6
+      ],
+      "raw_json_decoded": {
+        "1": true,
+        "2": true,
+        "3": true
+      }
+    },
+    {
+      "native": {
+        "2": true,
+        "4": [
+          "A",
+          1
+        ]
+      },
+      "q": "24",
+      "raw_copy": [
+        [
+          1,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          null,
+          [
+            [
+              "A",
+              1
+            ],
+            [
+              "A",
+              1
+            ],
+            null
+          ],
+          []
+        ]
+      ],
+      "raw_json_decoded": {
+        "2": false,
+        "4": [
+          "A",
+          1
+        ]
+      }
+    },
+    {
+      "native": {
+        "2": true,
+        "5": [
+          "A",
+          1,
+          "X",
+          1
+        ]
+      },
+      "q": "25",
+      "raw_copy": [
+        [
+          1,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          null,
+          [
+            [
+              "A",
+              1,
+              "X",
+              1
+            ],
+            [
+              "A",
+              1,
+              "X",
+              1
+            ],
+            null
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "raw_json_decoded": {
+        "2": false,
+        "5": [
+          "A",
+          1,
+          "X",
+          1
+        ]
+      }
+    },
+    {
+      "native": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "E": [
+          [
+            "A",
+            0
+          ],
+          null,
+          null
+        ]
+      },
+      "q": "123E",
+      "raw_copy": "unhashable type: 'list'",
+      "raw_json_decoded": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "E": [
+          [
+            "A",
+            0
+          ],
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "native": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": [
+          "A",
+          1
+        ],
+        "L": [
+          [
+            "A",
+            1,
+            0
+          ],
+          null,
+          null
+        ]
+      },
+      "q": "1234L",
+      "raw_copy": "unhashable type: 'list'",
+      "raw_json_decoded": {
+        "1": true,
+        "2": false,
+        "3": true,
+        "4": [
+          "A",
+          1
+        ],
+        "L": [
+          [
+            "A",
+            1,
+            0
+          ],
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "steps": 489,
+  "word": "XYICYRVFXTNGD"
+}

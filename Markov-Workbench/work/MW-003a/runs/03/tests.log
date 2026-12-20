@@ -1,0 +1,16 @@
+test_every_deletion (__main__.Minimum.test_every_deletion) ... ok
+test_identities (__main__.Minimum.test_identities) ... ok
+test_invalid (__main__.Minimum.test_invalid) ... ok
+test_negative (__main__.Minimum.test_negative) ... ok
+test_no_history (__main__.Minimum.test_no_history) ... ok
+test_refine (__main__.Minimum.test_refine) ... ok
+test_removal_api (__main__.Minimum.test_removal_api) ... ok
+test_serialization (__main__.Minimum.test_serialization) ... ok
+test_three (__main__.Minimum.test_three) ... ok
+test_width (__main__.Minimum.test_width) ... ok
+test_yoda (__main__.Minimum.test_yoda) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.505s
+
+OK

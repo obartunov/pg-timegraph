@@ -1,0 +1,42 @@
+ {'classes': 40, 'peak': 1, 'bits': 0, 'bases': 40, 'worst': (1, True, False, False, False), 'globalBits': 0}
+1 {'classes': 63, 'peak': 2, 'bits': 1, 'bases': 40, 'worst': (1, True, False, False, False), 'globalBits': 1}
+2 {'classes': 61, 'peak': 5, 'bits': 3, 'bases': 40, 'worst': (1, True, True, True, True), 'globalBits': 3}
+3 {'classes': 40, 'peak': 1, 'bits': 0, 'bases': 40, 'worst': (1, True, False, False, False), 'globalBits': 0}
+4 {'classes': 115, 'peak': 7, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+5 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+12 {'classes': 76, 'peak': 6, 'bits': 3, 'bases': 40, 'worst': (1, True, True, True, True), 'globalBits': 3}
+13 {'classes': 63, 'peak': 2, 'bits': 1, 'bases': 40, 'worst': (1, True, False, False, False), 'globalBits': 1}
+14 {'classes': 127, 'peak': 8, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+15 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+23 {'classes': 61, 'peak': 5, 'bits': 3, 'bases': 40, 'worst': (1, True, True, True, True), 'globalBits': 3}
+24 {'classes': 115, 'peak': 7, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+25 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+34 {'classes': 115, 'peak': 7, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+35 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+45 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+123 {'classes': 76, 'peak': 6, 'bits': 3, 'bases': 40, 'worst': (1, True, True, True, True), 'globalBits': 3}
+124 {'classes': 127, 'peak': 8, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+125 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+134 {'classes': 127, 'peak': 8, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+135 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+145 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+234 {'classes': 115, 'peak': 7, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+235 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+245 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+345 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+1234 {'classes': 127, 'peak': 8, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+1235 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+1245 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+1345 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+2345 {'classes': 256, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+12345 {'classes': 266, 'peak': 28, 'bits': 5, 'bases': 40, 'worst': (1, True, True, True, False), 'globalBits': None}
+O {'classes': 81, 'peak': 7, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+123O {'classes': 113, 'peak': 8, 'bits': 3, 'bases': 40, 'worst': (2, False, False, False, False), 'globalBits': None}
+L {'classes': 133, 'peak': 10, 'bits': 4, 'bases': 40, 'worst': (1, True, True, True, True), 'globalBits': None}
+1234L {'classes': 146, 'peak': 11, 'bits': 4, 'bases': 40, 'worst': (1, True, True, True, True), 'globalBits': None}
+123 [8, 8, 8, 8, 8]
+123O [8, 28, 28, 28, 28]
+O [7, 7, 7, 7, 7]
+4 [7, 21, 45, 81, 131]
+1234 [8, 28, 64, 118, 192]
+1234L [22, 57, 111, 186, 284]

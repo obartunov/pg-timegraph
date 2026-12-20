@@ -1,0 +1,758 @@
+{
+  "": {
+    "bases": 40,
+    "bits": 0,
+    "classes": 40,
+    "globalBits": 0,
+    "pairs": 0,
+    "peak": 1,
+    "separators": {},
+    "worst": [
+      1,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "1": {
+    "bases": 40,
+    "bits": 1,
+    "classes": 63,
+    "globalBits": 1,
+    "pairs": 23,
+    "peak": 2,
+    "separators": {
+      "D": 23
+    },
+    "worst": [
+      1,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "12": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 76,
+    "globalBits": 3,
+    "pairs": 57,
+    "peak": 6,
+    "separators": {
+      "D": 46,
+      "GD": 3,
+      "RD": 8
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "123": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 76,
+    "globalBits": 3,
+    "pairs": 57,
+    "peak": 6,
+    "separators": {
+      "D": 46,
+      "GD": 3,
+      "RD": 8
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "1234": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 127,
+    "globalBits": null,
+    "pairs": 220,
+    "peak": 8,
+    "separators": {
+      "D": 176,
+      "GD": 10,
+      "RD": 34
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "12345": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "1234L": {
+    "bases": 40,
+    "bits": 4,
+    "classes": 146,
+    "globalBits": null,
+    "pairs": 334,
+    "peak": 11,
+    "separators": {
+      "D": 334
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "1235": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "123E": {
+    "bases": 40,
+    "bits": 4,
+    "classes": 132,
+    "globalBits": 6,
+    "pairs": 297,
+    "peak": 11,
+    "separators": {
+      "D": 295,
+      "GD": 1,
+      "RD": 1
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "123O": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 113,
+    "globalBits": 5,
+    "pairs": 183,
+    "peak": 8,
+    "separators": {
+      "D": 141,
+      "GD": 10,
+      "RD": 32
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "124": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 127,
+    "globalBits": null,
+    "pairs": 220,
+    "peak": 8,
+    "separators": {
+      "D": 176,
+      "GD": 10,
+      "RD": 34
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "1245": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "125": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "13": {
+    "bases": 40,
+    "bits": 1,
+    "classes": 63,
+    "globalBits": 1,
+    "pairs": 23,
+    "peak": 2,
+    "separators": {
+      "D": 23
+    },
+    "worst": [
+      1,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "134": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 127,
+    "globalBits": null,
+    "pairs": 220,
+    "peak": 8,
+    "separators": {
+      "D": 176,
+      "GD": 10,
+      "RD": 34
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "1345": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "135": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "14": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 127,
+    "globalBits": null,
+    "pairs": 220,
+    "peak": 8,
+    "separators": {
+      "D": 176,
+      "GD": 10,
+      "RD": 34
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "145": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "15": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 266,
+    "globalBits": null,
+    "pairs": 1446,
+    "peak": 28,
+    "separators": {
+      "D": 1168,
+      "GD": 29,
+      "RD": 174,
+      "XD": 39,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "2": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 61,
+    "globalBits": 3,
+    "pairs": 32,
+    "peak": 5,
+    "separators": {
+      "D": 20,
+      "GD": 4,
+      "RD": 8
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "23": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 61,
+    "globalBits": 3,
+    "pairs": 32,
+    "peak": 5,
+    "separators": {
+      "D": 20,
+      "GD": 4,
+      "RD": 8
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "234": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 115,
+    "globalBits": null,
+    "pairs": 173,
+    "peak": 7,
+    "separators": {
+      "D": 127,
+      "GD": 11,
+      "RD": 35
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "2345": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "235": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "24": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 115,
+    "globalBits": null,
+    "pairs": 173,
+    "peak": 7,
+    "separators": {
+      "D": 127,
+      "GD": 11,
+      "RD": 35
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "245": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "25": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "3": {
+    "bases": 40,
+    "bits": 0,
+    "classes": 40,
+    "globalBits": 0,
+    "pairs": 0,
+    "peak": 1,
+    "separators": {},
+    "worst": [
+      1,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "34": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 115,
+    "globalBits": null,
+    "pairs": 173,
+    "peak": 7,
+    "separators": {
+      "D": 127,
+      "GD": 11,
+      "RD": 35
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "345": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "35": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "4": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 115,
+    "globalBits": null,
+    "pairs": 173,
+    "peak": 7,
+    "separators": {
+      "D": 127,
+      "GD": 11,
+      "RD": 35
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "45": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "5": {
+    "bases": 40,
+    "bits": 5,
+    "classes": 256,
+    "globalBits": null,
+    "pairs": 1332,
+    "peak": 28,
+    "separators": {
+      "D": 983,
+      "GD": 34,
+      "RD": 216,
+      "XD": 63,
+      "YRD": 36
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "L": {
+    "bases": 40,
+    "bits": 4,
+    "classes": 133,
+    "globalBits": null,
+    "pairs": 267,
+    "peak": 10,
+    "separators": {
+      "D": 267
+    },
+    "worst": [
+      1,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "O": {
+    "bases": 40,
+    "bits": 3,
+    "classes": 81,
+    "globalBits": 3,
+    "pairs": 81,
+    "peak": 7,
+    "separators": {
+      "D": 49,
+      "GD": 8,
+      "RD": 24
+    },
+    "worst": [
+      2,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}
