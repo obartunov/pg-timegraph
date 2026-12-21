@@ -41,7 +41,7 @@ Kimi, база `47c265ac81955a2c86d39896a1c3dfeb57977cfe`. По заданию �
 
 ## HSTORE-WALK-001-AUDIT-01 · предметный аудит · 21 декабря 2026
 
-Kimi, база `bd59a2648567d487af514e6db9f31bc730d0904b`. Дельта ограничена аудитом и записями состояния; исходные движки не изменены, MW-004 не начат. [Отчёт](work/HSTORE-WALK-001-AUDIT-01/REPORT.md), [компактные свидетельства вызовов](work/HSTORE-WALK-001-AUDIT-01/TimeGraph-HSTORE-WALK-001-evidence-summary.json), SHA-256 свидетельств `4b3141ac3b1aac9d27fd5b87eedca60306a27a5ec8ff5a8ae6d6d6eaa9851db1`.
+Kimi, база `bd59a2648567d487af514e6db9f31bc730d0904b`. Дельта ограничена аудитом и записями состояния; исходные движки не изменены, MW-004 не начат. [Отчёт](work/HSTORE-WALK-001-AUDIT-01/REPORT.md), [компактные свидетельства вызовов](work/HSTORE-WALK-001-AUDIT-01/TimeGraph-HSTORE-WALK-001-evidence-summary.json), SHA-256 свидетельств `45d1761dd6bae90b814dff3306fd8a4d5befe63230aa0b5412169f836aef0623`.
 
 Прогноз проверки: существующий Research API должен пройти HSTORE-WALK-001 без отдельной предметной UI-реализации и явно показать границу между structural inference, конечной моделью и отсутствующим PostgreSQL observation. Snapshot восстановлен с ожидаемым SHA-256; повтор `walk.py`, исходные описи, lint/typecheck/build, production health и 49/49 live conformance прошли. Browser-проверки custom Query, универсальных представлений и Selection дали 0 console errors. `npm test` по-прежнему завершается `No test files found`; MySQL и PostgreSQL binaries в окружении отсутствуют.
 
