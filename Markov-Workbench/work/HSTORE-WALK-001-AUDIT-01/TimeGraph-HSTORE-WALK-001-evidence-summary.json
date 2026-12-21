@@ -1,0 +1,2130 @@
+{
+  "schema": "timegraph-hstore-audit-evidence-summary/1",
+  "created_at": "2026-12-21T01:00:00Z",
+  "author": "Kimi",
+  "authoritative_base": {
+    "repository": "obartunov/pg-timegraph",
+    "branch": "work/markov-workbench",
+    "commit": "bd59a2648567d487af514e6db9f31bc730d0904b"
+  },
+  "scope": "Read-only capability audit; no MW-004, no new PostgreSQL observation, no source-code changes.",
+  "restore": {
+    "snapshot_sha256": "04d40748493cfa9f29de609ea7f646f2b5bbe19ee676f75bbb109fada84441e9",
+    "hstore_walk_manifest": "PASS",
+    "hstore_walk_rerun_cmp": "PASS",
+    "npm_ci": "PASS",
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "production_build": "PASS",
+    "conformance": {
+      "passed": 49,
+      "total": 49
+    },
+    "vitest": {
+      "exit_code": 1,
+      "result": "No test files found"
+    },
+    "browser_console_errors": 0,
+    "workbench_version": "d915c6560bd1"
+  },
+  "environment_limits": [
+    "No PostgreSQL binaries in this sandbox.",
+    "No MySQL server; session.create returned HTTP 500, so SavedResearch was not reverified here.",
+    "Production API and UI were verified with placeholder non-secret APP_ID, APP_SECRET and DATABASE_URL."
+  ],
+  "ui_checks": [
+    {
+      "check": "Custom matches query without rows",
+      "result": "UNKNOWN / INSUFFICIENT_OBSERVATION; two witness worlds visible; Evidence and Next observation visible."
+    },
+    {
+      "check": "Node Selection",
+      "result": "index_getbitmap; file and line visible."
+    },
+    {
+      "check": "Edge Selection",
+      "result": "MANUAL edge visible, but guard and call-site payload are absent from Canonical GraphEdge and Selection."
+    },
+    {
+      "check": "Source Selection",
+      "result": "source reference, revision and digest visible; source text not loaded."
+    },
+    {
+      "check": "Obligation Selection",
+      "result": "recheck-1 OPEN with trigger, deadline, release and basis visible."
+    },
+    {
+      "check": "Timeline cursor",
+      "result": "Selection changes; State and obligations are not recomputed at cursor."
+    },
+    {
+      "check": "Browser console",
+      "result": "0 errors and 0 warnings during audited flows."
+    }
+  ],
+  "implementation_references": [
+    {
+      "path": "Markov-Workbench/work/RESEARCH-WORKBENCH-01/api/research/service.ts",
+      "lines": "9-20,152-181",
+      "finding": "Only MW-001..003a; unsupported kernel operations return NO_CAPABILITY."
+    },
+    {
+      "path": "Markov-Workbench/work/RESEARCH-WORKBENCH-01/api/research/engine.ts",
+      "lines": "9-20,103-151",
+      "finding": "Live Python adapters; no PostgreSQL runner or ChangeSet adapter."
+    },
+    {
+      "path": "Markov-Workbench/work/RESEARCH-WORKBENCH-01/api/research/normalize.ts",
+      "lines": "203-245,264-329",
+      "finding": "Fixed excerpt normalization; NO_CAPABILITY receives REPLAY origin."
+    },
+    {
+      "path": "Markov-Workbench/work/RESEARCH-WORKBENCH-01/contracts/research.ts",
+      "lines": "115-120",
+      "finding": "GraphEdge has no guard/payload field."
+    },
+    {
+      "path": "Markov-Workbench/work/MW-001/graph.py",
+      "lines": "1-49",
+      "finding": "Checked structural excerpt, manual indirect edge and explicit dynamic-binding gap; not observed call sequence."
+    },
+    {
+      "path": "Markov-Workbench/work/MW-001/model.py",
+      "lines": "58-115,145-194",
+      "finding": "Finite enumeration over a narrow hstore model."
+    },
+    {
+      "path": "Markov-Workbench/work/RESEARCH-WORKBENCH-01/src/components/research/ResearchTimeline.tsx",
+      "lines": "18-33",
+      "finding": "Timeline updates Selection only."
+    }
+  ],
+  "note": "Exact requests where captured and decisive response fields. Full unabridged responses are supplied separately as a session deliverable.",
+  "calls": [
+    {
+      "case": "01_candidates",
+      "request": {
+        "op": "project",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "projection": {
+              "streaming": false,
+              "index": {
+                "operator": "hstore @> hstore",
+                "opclass": "gin_hstore_ops",
+                "representation": "split-KV",
+                "query": {
+                  "a": "2"
+                },
+                "visible_labels": [
+                  1,
+                  2
+                ],
+                "postings": {
+                  "Ka": [
+                    1,
+                    2
+                  ],
+                  "Kb": [
+                    1,
+                    2
+                  ],
+                  "V1": [
+                    1,
+                    2
+                  ],
+                  "V2": [
+                    1,
+                    2
+                  ]
+                },
+                "scope": {
+                  "key_domain": [
+                    "a",
+                    "b"
+                  ],
+                  "value_domain": [
+                    "1",
+                    "2"
+                  ],
+                  "nulls": false,
+                  "unique_keys": true,
+                  "complete_index": true,
+                  "one_version_per_label": true,
+                  "exact_bitmap": true,
+                  "pending": false,
+                  "concurrency": false,
+                  "fuzzy_limit": 0
+                }
+              },
+              "index_coverage": "full",
+              "rows": [],
+              "logs": {},
+              "point": 0,
+              "end": "pending",
+              "scope_id": "demo/S1/one-visible-version",
+              "source": "simulation"
+            },
+            "question": {
+              "name": "expected"
+            }
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "project",
+        "status": "VALID",
+        "answer": [
+          1,
+          2
+        ],
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "a15a914217968b78ecd8b959b0054ba20840c746a22cec4d056d5644031e3bc1",
+          "result": "4aeef621dacdd53925133b91eab5732aacaabd1696b449370e9b1c4c3179cc09",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        },
+        "raw": {
+          "world_count": 4,
+          "basis": {
+            "origin": "simulation",
+            "inference": "EXHAUSTIVE_DERIVATION",
+            "graph": {
+              "revision": "f03a0f8",
+              "binary": "64e22618c431aaf2ca0fb5248e0b409b2e16c20adb653de2d0c5d3f04c642acd",
+              "digests": {
+                "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+                "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+                "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+                "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c"
+              },
+              "nodes": [
+                {
+                  "id": 5054,
+                  "name": "MultiExecBitmapIndexScan",
+                  "file": "src/backend/executor/nodeBitmapIndexscan.c",
+                  "line": 51
+                },
+                {
+                  "id": 1153,
+                  "name": "index_getbitmap",
+                  "file": "src/backend/access/index/indexam.c",
+                  "line": 638
+                },
+                {
+                  "id": 473,
+                  "name": "gingetbitmap",
+                  "file": "src/backend/access/gin/ginget.c",
+                  "line": 1928
+                },
+                {
+                  "id": 468,
+                  "name": "scanGetItem",
+                  "file": "src/backend/access/gin/ginget.c",
+                  "line": 1300
+                },
+                {
+                  "id": 467,
+                  "name": "keyGetItem",
+                  "file": "src/backend/access/gin/ginget.c",
+                  "line": 1006
+                },
+                {
+                  "id": 22850,
+                  "name": "gin_consistent_hstore",
+                  "file": "contrib/hstore/hstore_gin.c",
+                  "line": 151
+                },
+                {
+                  "id": 22852,
+                  "name": "hstore_contains",
+                  "file": "contrib/hstore/hstore_op.c",
+                  "line": 962
+                }
+              ],
+              "edges": [
+                {
+                  "kind": "DIRECT",
+                  "src": 5054,
+                  "dst": 1153,
+                  "count": 1
+                },
+                {
+                  "kind": "MANUAL",
+                  "src": 1153,
+                  "dst": 473,
+                  "site": {
+                    "site_id": "14579",
+                    "file": "src/backend/access/index/indexam.c",
+                    "line": "651",
+                    "col": "10",
+                    "caller": "index_getbitmap",
+                    "reference_kind": "FieldDecl",
+                    "callee": "amgetbitmap",
+                    "field_owner": "IndexAmRoutine",
+                    "caller_node": "1153"
+                  },
+                  "condition": "IndexAmRoutine текущего индекса обслуживается GIN"
+                },
+                {
+                  "kind": "DIRECT",
+                  "src": 473,
+                  "dst": 468,
+                  "count": 1
+                },
+                {
+                  "kind": "DIRECT",
+                  "src": 468,
+                  "dst": 467,
+                  "count": 1
+                }
+              ],
+              "root": "reference/HSTORE-WALK-001/input/",
+              "rule": "gin_hstore_ops · стратегия 7 · hstore_gin.c:173",
+              "gap": "До hstore_contains не установлена динамическая привязка вычислителя выражения."
+            },
+            "assumptions": [
+              "Один запрос, снимок и версия на метку. Без LIMIT, повторов и смены индексного формата.",
+              "Полный корректный индекс. Частичное наблюдение его списков разрешено.",
+              "Передача только после формирования. Единственный вход проверки через очередь.",
+              "Проверка означает точное вычисление предиката и решение, включая отрицательное.",
+              "Допустимы пропуски отбора, передачи, проверки и произвольная выдача видимых меток.",
+              "Отмена или ошибка до штатного закрытия канала прекращает открытые обязанности.",
+              "При открытой выдаче emitted означает текущий префикс. Прогноз окончательных свойств учитывает все его продолжения без отзыва уже выданных строк.",
+              "Полнота журнала заявляется отдельно для каждого участка до выбранной точки. Доверяем привязке событий и отсутствию потерь на полном участке."
+            ]
+          }
+        },
+        "obligations": [
+          {
+            "id": "transfer-1",
+            "label": "transfer",
+            "object": "1",
+            "owner": "Производитель кандидатов",
+            "trigger": "Метка сформирована",
+            "deadline": 3,
+            "state": {
+              "status": "VALID",
+              "answer": "NOT_TRIGGERED"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "transfer",
+              "object": 1,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Производитель кандидатов",
+              "trigger": "Метка сформирована",
+              "success": "Метка принята очередью перепроверки",
+              "deadline": 3,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "NOT_TRIGGERED"
+              },
+              "basis": [
+                "transfer",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "transfer-2",
+            "label": "transfer",
+            "object": "2",
+            "owner": "Производитель кандидатов",
+            "trigger": "Метка сформирована",
+            "deadline": 3,
+            "state": {
+              "status": "VALID",
+              "answer": "NOT_TRIGGERED"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "transfer",
+              "object": 2,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Производитель кандидатов",
+              "trigger": "Метка сформирована",
+              "success": "Метка принята очередью перепроверки",
+              "deadline": 3,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "NOT_TRIGGERED"
+              },
+              "basis": [
+                "transfer",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "recheck-1",
+            "label": "recheck",
+            "object": "1",
+            "owner": "Потребитель",
+            "trigger": "Метка доставлена, стратегия 7",
+            "deadline": 4,
+            "state": {
+              "status": "VALID",
+              "answer": "NOT_TRIGGERED"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "recheck",
+              "object": 1,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Потребитель",
+              "trigger": "Метка доставлена, стратегия 7",
+              "success": "Точный предикат вычислен и решение принято, включая false",
+              "deadline": 4,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "NOT_TRIGGERED"
+              },
+              "basis": [
+                "recheck",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "recheck-2",
+            "label": "recheck",
+            "object": "2",
+            "owner": "Потребитель",
+            "trigger": "Метка доставлена, стратегия 7",
+            "deadline": 4,
+            "state": {
+              "status": "VALID",
+              "answer": "NOT_TRIGGERED"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "recheck",
+              "object": 2,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Потребитель",
+              "trigger": "Метка доставлена, стратегия 7",
+              "success": "Точный предикат вычислен и решение принято, включая false",
+              "deadline": 4,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "NOT_TRIGGERED"
+              },
+              "basis": [
+                "recheck",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "result-SELECT",
+            "label": "result",
+            "object": "SELECT",
+            "owner": "Исполнитель SELECT",
+            "trigger": "Запрос открыт",
+            "deadline": 5,
+            "state": {
+              "status": "VALID",
+              "answer": "OPEN"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "result",
+              "object": "SELECT",
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Исполнитель SELECT",
+              "trigger": "Запрос открыт",
+              "deadline": 5,
+              "success": "Множество выданных меток совпало с точным предикатом",
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "OPEN"
+              },
+              "basis": [
+                "result",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          }
+        ],
+        "graph": {
+          "nodes": [
+            {
+              "id": "5054",
+              "label": "MultiExecBitmapIndexScan",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 0,
+              "detail": "src/backend/executor/nodeBitmapIndexscan.c:51",
+              "payload": {
+                "id": 5054,
+                "name": "MultiExecBitmapIndexScan",
+                "file": "src/backend/executor/nodeBitmapIndexscan.c",
+                "line": 51
+              }
+            },
+            {
+              "id": "1153",
+              "label": "index_getbitmap",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 1,
+              "detail": "src/backend/access/index/indexam.c:638",
+              "payload": {
+                "id": 1153,
+                "name": "index_getbitmap",
+                "file": "src/backend/access/index/indexam.c",
+                "line": 638
+              }
+            },
+            {
+              "id": "473",
+              "label": "gingetbitmap",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 2,
+              "detail": "src/backend/access/gin/ginget.c:1928",
+              "payload": {
+                "id": 473,
+                "name": "gingetbitmap",
+                "file": "src/backend/access/gin/ginget.c",
+                "line": 1928
+              }
+            },
+            {
+              "id": "468",
+              "label": "scanGetItem",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 3,
+              "detail": "src/backend/access/gin/ginget.c:1300",
+              "payload": {
+                "id": 468,
+                "name": "scanGetItem",
+                "file": "src/backend/access/gin/ginget.c",
+                "line": 1300
+              }
+            },
+            {
+              "id": "467",
+              "label": "keyGetItem",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 4,
+              "detail": "src/backend/access/gin/ginget.c:1006",
+              "payload": {
+                "id": 467,
+                "name": "keyGetItem",
+                "file": "src/backend/access/gin/ginget.c",
+                "line": 1006
+              }
+            },
+            {
+              "id": "22850",
+              "label": "gin_consistent_hstore",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 5,
+              "detail": "contrib/hstore/hstore_gin.c:151",
+              "payload": {
+                "id": 22850,
+                "name": "gin_consistent_hstore",
+                "file": "contrib/hstore/hstore_gin.c",
+                "line": 151
+              }
+            },
+            {
+              "id": "22852",
+              "label": "hstore_contains",
+              "kind": "knowledge",
+              "lane": "PGKG",
+              "order": 6,
+              "detail": "contrib/hstore/hstore_op.c:962",
+              "payload": {
+                "id": 22852,
+                "name": "hstore_contains",
+                "file": "contrib/hstore/hstore_op.c",
+                "line": 962
+              }
+            }
+          ],
+          "edges": [
+            {
+              "id": "knowledge-0",
+              "source": "5054",
+              "target": "1153",
+              "kind": "direct",
+              "label": "DIRECT"
+            },
+            {
+              "id": "knowledge-1",
+              "source": "1153",
+              "target": "473",
+              "kind": "inferred",
+              "label": "MANUAL"
+            },
+            {
+              "id": "knowledge-2",
+              "source": "473",
+              "target": "468",
+              "kind": "direct",
+              "label": "DIRECT"
+            },
+            {
+              "id": "knowledge-3",
+              "source": "468",
+              "target": "467",
+              "kind": "direct",
+              "label": "DIRECT"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "id": "engine",
+            "label": "MW-001 · mw-research/2",
+            "path": "Markov-Workbench/work/MW-001",
+            "revision": "47c265ac81955a2c86d39896a1c3dfeb57977cfe",
+            "digest": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17",
+            "payload": {
+              "api": "mw-research/2",
+              "rule": "mw-finite/2",
+              "graph": {
+                "pgkg-hstore-extended.json": "d11d0ad44ff0e5c2fead756c7f7b2d272da71280f30ffb189b3b400bdccb495b",
+                "indirect-sites.tsv": "d0579e1968ac97e6470e1b680af7b88d66ab5c63d1acbe39bf1861afa8217e1e",
+                "semantic-catalog.json": "09983ab4c4739f886da4326727906989a1c02a758ea2d1cdf7498810af6cab4a",
+                "hstore_gin.c": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c"
+              },
+              "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+            }
+          },
+          {
+            "id": "source-5054",
+            "label": "MultiExecBitmapIndexScan",
+            "path": "src/backend/executor/nodeBitmapIndexscan.c",
+            "line": 51,
+            "payload": {
+              "id": 5054,
+              "name": "MultiExecBitmapIndexScan",
+              "file": "src/backend/executor/nodeBitmapIndexscan.c",
+              "line": 51
+            }
+          },
+          {
+            "id": "source-1153",
+            "label": "index_getbitmap",
+            "path": "src/backend/access/index/indexam.c",
+            "line": 638,
+            "payload": {
+              "id": 1153,
+              "name": "index_getbitmap",
+              "file": "src/backend/access/index/indexam.c",
+              "line": 638
+            }
+          },
+          {
+            "id": "source-473",
+            "label": "gingetbitmap",
+            "path": "src/backend/access/gin/ginget.c",
+            "line": 1928,
+            "payload": {
+              "id": 473,
+              "name": "gingetbitmap",
+              "file": "src/backend/access/gin/ginget.c",
+              "line": 1928
+            }
+          },
+          {
+            "id": "source-468",
+            "label": "scanGetItem",
+            "path": "src/backend/access/gin/ginget.c",
+            "line": 1300,
+            "payload": {
+              "id": 468,
+              "name": "scanGetItem",
+              "file": "src/backend/access/gin/ginget.c",
+              "line": 1300
+            }
+          },
+          {
+            "id": "source-467",
+            "label": "keyGetItem",
+            "path": "src/backend/access/gin/ginget.c",
+            "line": 1006,
+            "payload": {
+              "id": 467,
+              "name": "keyGetItem",
+              "file": "src/backend/access/gin/ginget.c",
+              "line": 1006
+            }
+          },
+          {
+            "id": "source-22850",
+            "label": "gin_consistent_hstore",
+            "path": "contrib/hstore/hstore_gin.c",
+            "line": 151,
+            "digest": "2fbb046676f7615b40445d37ee1b387a4588b2d1bacc164fc75cc701c158fa5c",
+            "payload": {
+              "id": 22850,
+              "name": "gin_consistent_hstore",
+              "file": "contrib/hstore/hstore_gin.c",
+              "line": 151
+            }
+          },
+          {
+            "id": "source-22852",
+            "label": "hstore_contains",
+            "path": "contrib/hstore/hstore_op.c",
+            "line": 962,
+            "payload": {
+              "id": 22852,
+              "name": "hstore_contains",
+              "file": "contrib/hstore/hstore_op.c",
+              "line": 962
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": "02_matches_without_rows",
+      "request": {
+        "derived_from": "01_candidates",
+        "changes": {
+          "input.question": {
+            "name": "matches"
+          }
+        }
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "project",
+        "status": "UNKNOWN",
+        "reason": "INSUFFICIENT_OBSERVATION",
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "bc1655ec5a67118ed97d91ef0d878f9bbabae5b617b3ce5249eb55dc0099a2bc",
+          "result": "d31153b1475175cf7371f4c673ae0af746a78b8cfdd8b257ae59c2e5ef2cdf21",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        },
+        "raw": {
+          "world_count": 4,
+          "alternatives": [
+            [],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "witnesses": [
+            {
+              "world": {
+                "end": "pending",
+                "continuation": [],
+                "rows": [
+                  {
+                    "id": 1,
+                    "h": {
+                      "a": "1",
+                      "b": "2"
+                    }
+                  },
+                  {
+                    "id": 2,
+                    "h": {
+                      "a": "1",
+                      "b": "2"
+                    }
+                  }
+                ],
+                "events": {
+                  "formed": [],
+                  "delivered": [],
+                  "checked": [],
+                  "emitted": []
+                },
+                "verdicts": {}
+              },
+              "value": []
+            },
+            {
+              "world": {
+                "end": "pending",
+                "continuation": [],
+                "rows": [
+                  {
+                    "id": 1,
+                    "h": {
+                      "a": "1",
+                      "b": "2"
+                    }
+                  },
+                  {
+                    "id": 2,
+                    "h": {
+                      "a": "2",
+                      "b": "1"
+                    }
+                  }
+                ],
+                "events": {
+                  "formed": [],
+                  "delivered": [],
+                  "checked": [],
+                  "emitted": []
+                },
+                "verdicts": {}
+              },
+              "value": [
+                2
+              ]
+            }
+          ],
+          "next": {
+            "kind": "cell",
+            "id": 1,
+            "key": "a"
+          },
+          "minimality": {
+            "cost": 2,
+            "sets": [
+              [
+                {
+                  "kind": "cell",
+                  "id": 1,
+                  "key": "a"
+                },
+                {
+                  "kind": "cell",
+                  "id": 2,
+                  "key": "a"
+                }
+              ],
+              [
+                {
+                  "kind": "cell",
+                  "id": 1,
+                  "key": "a"
+                },
+                {
+                  "kind": "cell",
+                  "id": 2,
+                  "key": "b"
+                }
+              ],
+              [
+                {
+                  "kind": "cell",
+                  "id": 2,
+                  "key": "a"
+                },
+                {
+                  "kind": "cell",
+                  "id": 1,
+                  "key": "b"
+                }
+              ],
+              [
+                {
+                  "kind": "cell",
+                  "id": 1,
+                  "key": "b"
+                },
+                {
+                  "kind": "cell",
+                  "id": 2,
+                  "key": "b"
+                }
+              ]
+            ],
+            "smaller_rejected": {
+              "0": 1,
+              "1": 4
+            },
+            "method": "all smaller subsets have a conflicting pair"
+          },
+          "sufficiency": {
+            "method": "exact-partition",
+            "worlds": 4,
+            "groups": 1,
+            "constant": false,
+            "refinements": [
+              {
+                "measurements": [
+                  {
+                    "kind": "cell",
+                    "id": 1,
+                    "key": "a"
+                  },
+                  {
+                    "kind": "cell",
+                    "id": 2,
+                    "key": "a"
+                  }
+                ],
+                "constant_groups": 4
+              },
+              {
+                "measurements": [
+                  {
+                    "kind": "cell",
+                    "id": 1,
+                    "key": "a"
+                  },
+                  {
+                    "kind": "cell",
+                    "id": 2,
+                    "key": "b"
+                  }
+                ],
+                "constant_groups": 4
+              },
+              {
+                "measurements": [
+                  {
+                    "kind": "cell",
+                    "id": 2,
+                    "key": "a"
+                  },
+                  {
+                    "kind": "cell",
+                    "id": 1,
+                    "key": "b"
+                  }
+                ],
+                "constant_groups": 4
+              },
+              {
+                "measurements": [
+                  {
+                    "kind": "cell",
+                    "id": 1,
+                    "key": "b"
+                  },
+                  {
+                    "kind": "cell",
+                    "id": 2,
+                    "key": "b"
+                  }
+                ],
+                "constant_groups": 4
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "03_plan",
+      "request": {
+        "derived_from": "01_candidates",
+        "changes": {
+          "input.question": {
+            "name": "plan"
+          }
+        }
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "project",
+        "status": "UNKNOWN",
+        "reason": "NO_RULE",
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "f5de526ba40b1dc72e6502d6b184f6a36c02f2f263f248d02ea5353f9201fb1b",
+          "result": "b2a28863fc27a206df3b929311427d0a570ef607d933765de66010f791af48cd",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_RULE",
+          "answer": null,
+          "world_count": 4
+        }
+      }
+    },
+    {
+      "case": "04_matches_with_rows",
+      "request": {
+        "derived_from": "02_matches_without_rows",
+        "changes": {
+          "input.projection.rows": [
+            {
+              "id": 1,
+              "h": {
+                "a": "1",
+                "b": "2"
+              },
+              "coverage": "full"
+            },
+            {
+              "id": 2,
+              "h": {
+                "a": "2",
+                "b": "1"
+              },
+              "coverage": "full"
+            }
+          ]
+        }
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "project",
+        "status": "VALID",
+        "answer": [
+          2
+        ],
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "e5de94704eeceed0c45dee72c5353e2d351b42887d23e1516482138263f0cdcc",
+          "result": "b35488fc1ce3c97a989419c4daf354d20e536b4d356b01342cf8e8d5af5582de",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        },
+        "raw": {
+          "status": "VALID",
+          "reason": null,
+          "answer": [
+            2
+          ],
+          "world_count": 1
+        }
+      }
+    },
+    {
+      "case": "05_matches_swapped_rows",
+      "request": {
+        "derived_from": "02_matches_without_rows",
+        "changes": {
+          "input.projection.rows": [
+            {
+              "id": 1,
+              "h": {
+                "a": "2",
+                "b": "1"
+              },
+              "coverage": "full"
+            },
+            {
+              "id": 2,
+              "h": {
+                "a": "1",
+                "b": "2"
+              },
+              "coverage": "full"
+            }
+          ]
+        }
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "project",
+        "status": "VALID",
+        "answer": [
+          1
+        ],
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "878fc7f9ed34ca0e227cd782d36fa3ce26003f2383d46040f233615babdbc281",
+          "result": "cd6aa8d50e86ddf1de09e23262cb2148d48f70bb521df0407e0996ee291ebf67",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        },
+        "raw": {
+          "status": "VALID",
+          "reason": null,
+          "answer": [
+            1
+          ],
+          "world_count": 1
+        }
+      }
+    },
+    {
+      "case": "06_recheck_open",
+      "request": {
+        "derived_from": "01_candidates",
+        "changes": {
+          "input.projection.rows": [
+            {
+              "id": 1,
+              "h": {
+                "a": "1",
+                "b": "2"
+              },
+              "coverage": "full"
+            },
+            {
+              "id": 2,
+              "h": {
+                "a": "2",
+                "b": "1"
+              },
+              "coverage": "full"
+            }
+          ],
+          "input.projection.logs": {
+            "formed": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            },
+            "delivered": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            }
+          },
+          "input.projection.point": 2,
+          "input.question": {
+            "name": "recheck",
+            "id": 1,
+            "metric": "state"
+          }
+        }
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "project",
+        "status": "VALID",
+        "answer": "OPEN",
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "1c0af1ed4120df8423a6331ca10bec5f920d5ee2a07282e4b3d30a2beafd8404",
+          "result": "c3470c5e38675dcf5b5289cda49ee27917ad73c39a65f41487e4da263c4eda1f",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        },
+        "raw": {
+          "overview": {
+            "expected": {
+              "status": "VALID",
+              "answer": [
+                1,
+                2
+              ]
+            },
+            "formed": {
+              "status": "VALID",
+              "answer": [
+                1,
+                2
+              ]
+            },
+            "delivered": {
+              "status": "VALID",
+              "answer": [
+                1,
+                2
+              ]
+            },
+            "required": {
+              "status": "VALID",
+              "answer": [
+                1,
+                2
+              ]
+            },
+            "checked": {
+              "status": "VALID",
+              "answer": []
+            },
+            "matches": {
+              "status": "VALID",
+              "answer": [
+                2
+              ]
+            },
+            "emitted": {
+              "status": "VALID",
+              "answer": []
+            },
+            "sound": {
+              "status": "VALID",
+              "answer": "NOT_DUE"
+            },
+            "complete": {
+              "status": "VALID",
+              "answer": "NOT_DUE"
+            },
+            "correct": {
+              "status": "VALID",
+              "answer": "NOT_DUE"
+            },
+            "missing": {
+              "status": "VALID",
+              "answer": "NOT_DUE"
+            },
+            "extra": {
+              "status": "VALID",
+              "answer": "NOT_DUE"
+            },
+            "generation": {
+              "status": "VALID",
+              "answer": true
+            },
+            "unjustified": {
+              "status": "VALID",
+              "answer": []
+            },
+            "undelivered": {
+              "status": "VALID",
+              "answer": []
+            },
+            "unchecked": {
+              "status": "VALID",
+              "answer": [
+                1,
+                2
+              ]
+            },
+            "lost_at_selection": {
+              "status": "VALID",
+              "answer": []
+            },
+            "lost_at_transfer": {
+              "status": "VALID",
+              "answer": "NOT_DUE"
+            },
+            "result": {
+              "status": "VALID",
+              "answer": "OPEN"
+            }
+          }
+        },
+        "obligations": [
+          {
+            "id": "transfer-1",
+            "label": "transfer",
+            "object": "1",
+            "owner": "Производитель кандидатов",
+            "trigger": "Метка сформирована",
+            "deadline": 3,
+            "state": {
+              "status": "VALID",
+              "answer": "SATISFIED"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "transfer",
+              "object": 1,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Производитель кандидатов",
+              "trigger": "Метка сформирована",
+              "success": "Метка принята очередью перепроверки",
+              "deadline": 3,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "SATISFIED"
+              },
+              "basis": [
+                "transfer",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "transfer-2",
+            "label": "transfer",
+            "object": "2",
+            "owner": "Производитель кандидатов",
+            "trigger": "Метка сформирована",
+            "deadline": 3,
+            "state": {
+              "status": "VALID",
+              "answer": "SATISFIED"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "transfer",
+              "object": 2,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Производитель кандидатов",
+              "trigger": "Метка сформирована",
+              "success": "Метка принята очередью перепроверки",
+              "deadline": 3,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "SATISFIED"
+              },
+              "basis": [
+                "transfer",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "recheck-1",
+            "label": "recheck",
+            "object": "1",
+            "owner": "Потребитель",
+            "trigger": "Метка доставлена, стратегия 7",
+            "deadline": 4,
+            "state": {
+              "status": "VALID",
+              "answer": "OPEN"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "recheck",
+              "object": 1,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Потребитель",
+              "trigger": "Метка доставлена, стратегия 7",
+              "success": "Точный предикат вычислен и решение принято, включая false",
+              "deadline": 4,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "OPEN"
+              },
+              "basis": [
+                "recheck",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "recheck-2",
+            "label": "recheck",
+            "object": "2",
+            "owner": "Потребитель",
+            "trigger": "Метка доставлена, стратегия 7",
+            "deadline": 4,
+            "state": {
+              "status": "VALID",
+              "answer": "OPEN"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "recheck",
+              "object": 2,
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Потребитель",
+              "trigger": "Метка доставлена, стратегия 7",
+              "success": "Точный предикат вычислен и решение принято, включая false",
+              "deadline": 4,
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "OPEN"
+              },
+              "basis": [
+                "recheck",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          },
+          {
+            "id": "result-SELECT",
+            "label": "result",
+            "object": "SELECT",
+            "owner": "Исполнитель SELECT",
+            "trigger": "Запрос открыт",
+            "deadline": 5,
+            "state": {
+              "status": "VALID",
+              "answer": "OPEN"
+            },
+            "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+            "payload": {
+              "kind": "result",
+              "object": "SELECT",
+              "scope": "demo/S1/one-visible-version",
+              "owner": "Исполнитель SELECT",
+              "trigger": "Запрос открыт",
+              "deadline": 5,
+              "success": "Множество выданных меток совпало с точным предикатом",
+              "release": "Отмена или ошибка до закрытия канала, если ещё открыто",
+              "knowledge": {
+                "status": "VALID",
+                "answer": "OPEN"
+              },
+              "basis": [
+                "result",
+                "scope_id",
+                "logs",
+                "end",
+                "point",
+                "index",
+                "rows"
+              ]
+            }
+          }
+        ],
+        "timeline": [
+          {
+            "id": "log-formed",
+            "index": 0,
+            "label": "formed",
+            "kind": "observation",
+            "origin": "SIMULATED",
+            "payload": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "log-delivered",
+            "index": 1,
+            "label": "delivered",
+            "kind": "observation",
+            "origin": "SIMULATED",
+            "payload": {
+              "coverage": "full",
+              "ids": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "end",
+            "index": 2,
+            "label": "end · pending",
+            "kind": "boundary",
+            "origin": "SIMULATED",
+            "payload": {
+              "point": 2,
+              "end": "pending"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": "07_hstore_experiment",
+      "request": {
+        "op": "project",
+        "args": {
+          "experiment": "HSTORE-WALK-001",
+          "input": {
+            "projection": {
+              "streaming": false,
+              "index": {
+                "operator": "hstore @> hstore",
+                "opclass": "gin_hstore_ops",
+                "representation": "split-KV",
+                "query": {
+                  "a": "2"
+                },
+                "visible_labels": [
+                  1,
+                  2
+                ],
+                "postings": {
+                  "Ka": [
+                    1,
+                    2
+                  ],
+                  "Kb": [
+                    1,
+                    2
+                  ],
+                  "V1": [
+                    1,
+                    2
+                  ],
+                  "V2": [
+                    1,
+                    2
+                  ]
+                },
+                "scope": {
+                  "key_domain": [
+                    "a",
+                    "b"
+                  ],
+                  "value_domain": [
+                    "1",
+                    "2"
+                  ],
+                  "nulls": false,
+                  "unique_keys": true,
+                  "complete_index": true,
+                  "one_version_per_label": true,
+                  "exact_bitmap": true,
+                  "pending": false,
+                  "concurrency": false,
+                  "fuzzy_limit": 0
+                }
+              },
+              "index_coverage": "full",
+              "rows": [],
+              "logs": {},
+              "point": 0,
+              "end": "pending",
+              "scope_id": "demo/S1/one-visible-version",
+              "source": "simulation"
+            },
+            "question": {
+              "name": "expected"
+            }
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "status": "MALFORMED",
+        "reason": "MALFORMED: experiment must be one of MW-001, MW-002, MW-003, MW-003a"
+      }
+    },
+    {
+      "case": "08_run_start",
+      "request": {
+        "op": "run.start",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "projection": {
+              "streaming": false,
+              "index": {
+                "operator": "hstore @> hstore",
+                "opclass": "gin_hstore_ops",
+                "representation": "split-KV",
+                "query": {
+                  "a": "2"
+                },
+                "visible_labels": [
+                  1,
+                  2
+                ],
+                "postings": {
+                  "Ka": [
+                    1,
+                    2
+                  ],
+                  "Kb": [
+                    1,
+                    2
+                  ],
+                  "V1": [
+                    1,
+                    2
+                  ],
+                  "V2": [
+                    1,
+                    2
+                  ]
+                },
+                "scope": {
+                  "key_domain": [
+                    "a",
+                    "b"
+                  ],
+                  "value_domain": [
+                    "1",
+                    "2"
+                  ],
+                  "nulls": false,
+                  "unique_keys": true,
+                  "complete_index": true,
+                  "one_version_per_label": true,
+                  "exact_bitmap": true,
+                  "pending": false,
+                  "concurrency": false,
+                  "fuzzy_limit": 0
+                }
+              },
+              "index_coverage": "full",
+              "rows": [],
+              "logs": {},
+              "point": 0,
+              "end": "pending",
+              "scope_id": "demo/S1/one-visible-version",
+              "source": "simulation"
+            },
+            "question": {
+              "name": "expected"
+            }
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "kernel",
+        "operation": "run.start",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "REPLAY",
+        "hashes": {
+          "request": "83469e7137c28432d30b9ce80357406154129210b0b7ce9455eec76b6c1ac7ec",
+          "result": "71f7a00ad16cd4bd694797042005fdb0f9d4928e491bc2154595272adf24fb28",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "Операция отсутствует в Research API"
+        }
+      }
+    },
+    {
+      "case": "09_predict",
+      "request": {
+        "op": "predict",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "projection": {
+              "streaming": false,
+              "index": {
+                "operator": "hstore @> hstore",
+                "opclass": "gin_hstore_ops",
+                "representation": "split-KV",
+                "query": {
+                  "a": "2"
+                },
+                "visible_labels": [
+                  1,
+                  2
+                ],
+                "postings": {
+                  "Ka": [
+                    1,
+                    2
+                  ],
+                  "Kb": [
+                    1,
+                    2
+                  ],
+                  "V1": [
+                    1,
+                    2
+                  ],
+                  "V2": [
+                    1,
+                    2
+                  ]
+                },
+                "scope": {
+                  "key_domain": [
+                    "a",
+                    "b"
+                  ],
+                  "value_domain": [
+                    "1",
+                    "2"
+                  ],
+                  "nulls": false,
+                  "unique_keys": true,
+                  "complete_index": true,
+                  "one_version_per_label": true,
+                  "exact_bitmap": true,
+                  "pending": false,
+                  "concurrency": false,
+                  "fuzzy_limit": 0
+                }
+              },
+              "index_coverage": "full",
+              "rows": [],
+              "logs": {},
+              "point": 0,
+              "end": "pending",
+              "scope_id": "demo/S1/one-visible-version",
+              "source": "simulation"
+            },
+            "question": {
+              "name": "expected"
+            }
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "kernel",
+        "operation": "predict",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "REPLAY",
+        "hashes": {
+          "request": "83469e7137c28432d30b9ce80357406154129210b0b7ce9455eec76b6c1ac7ec",
+          "result": "71f7a00ad16cd4bd694797042005fdb0f9d4928e491bc2154595272adf24fb28",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "Операция отсутствует в Research API"
+        }
+      }
+    },
+    {
+      "case": "10_activate",
+      "request": {
+        "op": "activate",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "projection": {
+              "streaming": false,
+              "index": {
+                "operator": "hstore @> hstore",
+                "opclass": "gin_hstore_ops",
+                "representation": "split-KV",
+                "query": {
+                  "a": "2"
+                },
+                "visible_labels": [
+                  1,
+                  2
+                ],
+                "postings": {
+                  "Ka": [
+                    1,
+                    2
+                  ],
+                  "Kb": [
+                    1,
+                    2
+                  ],
+                  "V1": [
+                    1,
+                    2
+                  ],
+                  "V2": [
+                    1,
+                    2
+                  ]
+                },
+                "scope": {
+                  "key_domain": [
+                    "a",
+                    "b"
+                  ],
+                  "value_domain": [
+                    "1",
+                    "2"
+                  ],
+                  "nulls": false,
+                  "unique_keys": true,
+                  "complete_index": true,
+                  "one_version_per_label": true,
+                  "exact_bitmap": true,
+                  "pending": false,
+                  "concurrency": false,
+                  "fuzzy_limit": 0
+                }
+              },
+              "index_coverage": "full",
+              "rows": [],
+              "logs": {},
+              "point": 0,
+              "end": "pending",
+              "scope_id": "demo/S1/one-visible-version",
+              "source": "simulation"
+            },
+            "question": {
+              "name": "expected"
+            }
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "kernel",
+        "operation": "activate",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "REPLAY",
+        "hashes": {
+          "request": "83469e7137c28432d30b9ce80357406154129210b0b7ce9455eec76b6c1ac7ec",
+          "result": "71f7a00ad16cd4bd694797042005fdb0f9d4928e491bc2154595272adf24fb28",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "Операция отсутствует в Research API"
+        }
+      }
+    },
+    {
+      "case": "11_code_apply",
+      "request": {
+        "op": "code.apply",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "patch": "k-only.patch"
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "kernel",
+        "operation": "code.apply",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "REPLAY",
+        "hashes": {
+          "request": "a845d917774bad7c199db236c60e22e7c301117a95c501a7d1e745d846370ba4",
+          "result": "71f7a00ad16cd4bd694797042005fdb0f9d4928e491bc2154595272adf24fb28",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "Операция отсутствует в Research API"
+        }
+      }
+    },
+    {
+      "case": "12_impact",
+      "request": {
+        "op": "impact",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "patch": "k-only.patch"
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "kernel",
+        "operation": "impact",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "REPLAY",
+        "hashes": {
+          "request": "a845d917774bad7c199db236c60e22e7c301117a95c501a7d1e745d846370ba4",
+          "result": "71f7a00ad16cd4bd694797042005fdb0f9d4928e491bc2154595272adf24fb28",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "Операция отсутствует в Research API"
+        }
+      }
+    },
+    {
+      "case": "13_graph_open",
+      "request": {
+        "op": "graph.open",
+        "args": {
+          "graph": "pgkg-hstore-extended.json"
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "kernel",
+        "operation": "graph.open",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "REPLAY",
+        "hashes": {
+          "request": "8625e0ff092952eda15c5aca783785785cb514fbcb23d57d56ccc45fb916de56",
+          "result": "71f7a00ad16cd4bd694797042005fdb0f9d4928e491bc2154595272adf24fb28",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "Операция отсутствует в Research API"
+        }
+      }
+    },
+    {
+      "case": "14_mw001_compare",
+      "request": {
+        "op": "compare",
+        "args": {
+          "experiment": "MW-001",
+          "input": {
+            "projection": {
+              "streaming": false,
+              "index": {
+                "operator": "hstore @> hstore",
+                "opclass": "gin_hstore_ops",
+                "representation": "split-KV",
+                "query": {
+                  "a": "2"
+                },
+                "visible_labels": [
+                  1,
+                  2
+                ],
+                "postings": {
+                  "Ka": [
+                    1,
+                    2
+                  ],
+                  "Kb": [
+                    1,
+                    2
+                  ],
+                  "V1": [
+                    1,
+                    2
+                  ],
+                  "V2": [
+                    1,
+                    2
+                  ]
+                },
+                "scope": {
+                  "key_domain": [
+                    "a",
+                    "b"
+                  ],
+                  "value_domain": [
+                    "1",
+                    "2"
+                  ],
+                  "nulls": false,
+                  "unique_keys": true,
+                  "complete_index": true,
+                  "one_version_per_label": true,
+                  "exact_bitmap": true,
+                  "pending": false,
+                  "concurrency": false,
+                  "fuzzy_limit": 0
+                }
+              },
+              "index_coverage": "full",
+              "rows": [],
+              "logs": {},
+              "point": 0,
+              "end": "pending",
+              "scope_id": "demo/S1/one-visible-version",
+              "source": "simulation"
+            },
+            "question": {
+              "name": "expected"
+            }
+          }
+        },
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "experimentId": "MW-001",
+        "operation": "compare",
+        "status": "UNKNOWN",
+        "reason": "NO_CAPABILITY",
+        "origin": "SIMULATED",
+        "hashes": {
+          "request": "a15a914217968b78ecd8b959b0054ba20840c746a22cec4d056d5644031e3bc1",
+          "result": "a1d3830fd0ed0364aadf22c9b3728fbc1b6e7cdd71f924a1c88d75ced23c32a7",
+          "engine": null
+        },
+        "raw": {
+          "status": "UNKNOWN",
+          "reason": "NO_CAPABILITY",
+          "detail": "MW-001 does not expose compare"
+        }
+      }
+    },
+    {
+      "case": "15_conformance",
+      "request": {
+        "op": "conformance",
+        "args": {},
+        "actor": "human"
+      },
+      "response": {
+        "version": "markov-research/1",
+        "status": "VALID",
+        "reason": null,
+        "passed": 49,
+        "total": 49
+      }
+    },
+    {
+      "case": "16_declared_observation",
+      "request": {
+        "derived_from": "01_candidates",
+        "changes": {
+          "input.projection.source": "observation"
+        }
+      },
+      "response": {
+        "status": "VALID",
+        "origin": "OBSERVED",
+        "answer": [
+          1,
+          2
+        ],
+        "request_source": "observation",
+        "raw_basis_origin": "observation",
+        "hashes": {
+          "request": "243231c72edcd527f826d19b32b04d01b0aac24535f32597a37f78823f8a1c14",
+          "result": "1d0f9358087534f676595353b0faa7973f7e32837dc6ff77e16f582a8c969dc4",
+          "engine": "20fe9caddad0e6c380c287335351dcfb52cf90e1285b49c3bb11d8b9fe313b17"
+        }
+      }
+    },
+    {
+      "case": "17_view_save",
+      "request": {
+        "derived_from": "01_candidates",
+        "operation": "view.save",
+        "input": {
+          "history": [
+            "01_candidates exact input"
+          ],
+          "cursor": 0
+        }
+      },
+      "response": {
+        "status": "VALID",
+        "operation": "view.save",
+        "raw": {
+          "sha256": "e8b522754ce48db715ba103a1a1656c0767d138a8c6261a5e319b2ce8852f2d3"
+        },
+        "hashes": {
+          "request": "02d4b16f0cb44b1db78f0dabc49afaf860e28f211b1530f6cc28c29a35414e06",
+          "result": "ec65c0db04660dc77fb2c4ee40598c37e8cfc4ee34dc9925b97dae30ebe24fc2"
+        }
+      }
+    },
+    {
+      "case": "18_view_open",
+      "request": {
+        "derived_from": "17_view_save",
+        "operation": "view.open",
+        "input": "raw result of 17_view_save"
+      },
+      "response": {
+        "status": "VALID",
+        "operation": "view.open",
+        "raw": {
+          "cursor": 0,
+          "result_answer": [
+            1,
+            2
+          ]
+        },
+        "hashes": {
+          "request": "ec65c0db04660dc77fb2c4ee40598c37e8cfc4ee34dc9925b97dae30ebe24fc2",
+          "result": "744f5e0bb15bffdcf4bda1343c96bcf15605fbcdf67ba141e1172ce22f7fe99f"
+        }
+      }
+    }
+  ],
+  "additional_verified_calls": [
+    {
+      "case": "16_declared_observation",
+      "note": "Identical model input with projection.source changed to observation returns origin OBSERVED; this is a declaration, not PostgreSQL evidence."
+    },
+    {
+      "case": "17_view_save",
+      "status": "VALID",
+      "sha256": "e8b522754ce48db715ba103a1a1656c0767d138a8c6261a5e319b2ce8852f2d3"
+    },
+    {
+      "case": "18_view_open",
+      "status": "VALID",
+      "answer": [
+        1,
+        2
+      ],
+      "cursor": 0
+    },
+    {
+      "case": "state_at",
+      "status": "UNKNOWN",
+      "reason": "NO_CAPABILITY"
+    },
+    {
+      "case": "obligations",
+      "status": "UNKNOWN",
+      "reason": "NO_CAPABILITY"
+    },
+    {
+      "case": "first_divergence",
+      "status": "UNKNOWN",
+      "reason": "NO_CAPABILITY"
+    },
+    {
+      "case": "recheck_set",
+      "status": "UNKNOWN",
+      "reason": "NO_CAPABILITY"
+    },
+    {
+      "case": "knowledge.revise",
+      "status": "UNKNOWN",
+      "reason": "NO_CAPABILITY"
+    }
+  ]
+}
