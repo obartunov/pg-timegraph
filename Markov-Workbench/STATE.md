@@ -7,6 +7,7 @@
 - [MW-003](work/MW-003/README.md) · [матрица и контрпримеры](work/MW-003/runs/02/matrix.json) · [клиенты](work/MW-003/runs/04/replay.log) · [заключение Teodor](reviews/MW-003-verdict.md).
 - [MW-003a](work/MW-003a/README.md) · [разбиения](work/MW-003a/runs/04/summary.json) · [независимое заключение](reviews/MW-003a-verdict.md).
 - [RESEARCH-WORKBENCH-01](work/RESEARCH-WORKBENCH-01/REPORT.md) · универсальный Research API и клиент поверх неизменных MW-001–003a · 49/49 live conformance · автономный production без `node_modules` · независимая экспертиза OPEN.
+- [HSTORE-WALK-001-AUDIT-01](work/HSTORE-WALK-001-AUDIT-01/REPORT.md) · аудит предметного контура PostgreSQL через существующий Research API · structural walk и конечная модель проверены · runtime и ChangeSet NO_CAPABILITY · независимая экспертиза OPEN.
 - [Восстановление и порядок публикации](HANDOFF.md) · [границы выводов](HYPOTHESES.md).
 
 Ниже сохранён журнал этапов. Статусы OPEN, имена временных веток и ожидаемые решения относятся к моменту соответствующей записи.
@@ -37,6 +38,18 @@ Kimi, база `47c265ac81955a2c86d39896a1c3dfeb57977cfe`. По заданию �
 Прогноз проверки: одинаковый `{op,args,actor}` запрос должен давать тот же canonical result hash в сохранённых моделях, а незнакомый canonical pack — открываться без нового UI. Выполнены `npm ci`, lint, typecheck и build. Изолированный `dist + package.json` без `node_modules` дал health 200 и 49/49 saved-result проверок. Browser открыл MW-U01 с `UNKNOWN / INSUFFICIENT_OBSERVATION`, без console errors; mobile 375 px не имеет horizontal overflow. Human/Slonik commits и выбор активной ветки проверены в основном MySQL-контуре.
 
 Сохранены ошибки canonicalization, partition shape, blind leakage, session payload, active branch, hooks и CSS вместе с исправлениями. Vitest suite отсутствует (`No test files found`), Docker build не запускался, полный journal import в DB не реализован. Независимое заключение Teodor — OPEN. Следующий различающий контроль — round-trip двух веток в пустой store и отдельная blind-экспертиза; не начат.
+
+## HSTORE-WALK-001-AUDIT-01 · предметный аудит · 21 декабря 2026
+
+Kimi, база `bd59a2648567d487af514e6db9f31bc730d0904b`. Дельта ограничена аудитом и записями состояния; исходные движки не изменены, MW-004 не начат. [Отчёт](work/HSTORE-WALK-001-AUDIT-01/REPORT.md), [компактные свидетельства вызовов](work/HSTORE-WALK-001-AUDIT-01/TimeGraph-HSTORE-WALK-001-evidence-summary.json), SHA-256 свидетельств `4b3141ac3b1aac9d27fd5b87eedca60306a27a5ec8ff5a8ae6d6d6eaa9851db1`.
+
+Прогноз проверки: существующий Research API должен пройти HSTORE-WALK-001 без отдельной предметной UI-реализации и явно показать границу между structural inference, конечной моделью и отсутствующим PostgreSQL observation. Snapshot восстановлен с ожидаемым SHA-256; повтор `walk.py`, исходные описи, lint/typecheck/build, production health и 49/49 live conformance прошли. Browser-проверки custom Query, универсальных представлений и Selection дали 0 console errors. `npm test` по-прежнему завершается `No test files found`; MySQL и PostgreSQL binaries в окружении отсутствуют.
+
+Без PostgreSQL проверены candidates `{1,2}`, содержательный `UNKNOWN / INSUFFICIENT_OBSERVATION` для matches с четырьмя alternatives и witness worlds, точные модельные ответы `[2]` и `[1]` после перестановки документов, `plan → UNKNOWN / NO_RULE`, а также OPEN recheck obligation. Это PARTIAL предметного контура: полного SQL→PGKG walk, guards в canonical Selection, resources и исполнительной predicted trajectory нет. `predict`, `run.start`, `first_divergence`, `code.apply`, `impact`, `recheck_set` и `knowledge.revise` возвращают NO_CAPABILITY. Runtime, predicted/observed comparison и ChangeSet не проверялись как реализованные возможности, потому что операций нет.
+
+Обнаружены два дефекта provenance: клиентское `projection.source="observation"` само меняет origin на OBSERVED без PostgreSQL evidence, а NO_CAPABILITY получает REPLAY. До runtime нужен ObservationEnvelope и разделение происхождения входа, метода вывода и replay. Независимое заключение Teodor — OPEN; собственные контрпримеры Kimi не являются его verdict. H1–H5 в общем виде открыты.
+
+Следующий предложенный, но не начатый эксперимент — HSTORE-WALK-001-R01: две независимо инициализированные базы W0/W1, PredictionBundle до запуска, effective GUC и loaded module identity, EXPLAIN/SELECT и независимый oracle вне исследуемого GIN path. Правильный SQL answer не считается доказательством пути; непокрытая bitmap-ветвь остаётся UNVERIFIED. Полный journal restore, blind-контроль и test suite остаются прежними открытыми обязательствами, а не автоматически следующим этапом.
 
 ## До разработки · контроль R2D2-4d31588-01
 
@@ -78,7 +91,7 @@ Kimi, база `47c265ac81955a2c86d39896a1c3dfeb57977cfe`. По заданию �
 - Граница исходного перебора опровергнута как универсальный предел поиска пар. Для CN и YCN нужен третий шаг. [Независимый контроль](reviews/MW-003-verdict.md) даёт достаточную сводку без явных обязательств, включающую бит о проверке версии. [14 тестов и 77 сравнений клиентов](work/MW-003/runs/04/replay.log) проверены @r2d2 отдельно. Ограничение декодера P для XR зафиксировано и воспроизводится.
 - Следующий различающий опыт для обсуждения — проверить границу единственного источника при маскирующем операнде. Обобщения на PostgreSQL и решения о следующем этапе нет.
 
-[Восстановление MW-003 после публикации](work/MW-003/runs/05/README.md) на 402a07fd прошло из чистого клона GitHub, включая MW-001 и MW-002. Совпали клиентские JSON, матрица и размеры, повторены контроли Teodor. Сохранены два вида для проверки достаточности на всём классе предысторий с одним M1. [Окно XN](work/MW-003/runs/05/window.json) определяет допустимость немедленной D во всех 16 случаях, перенос R уничтожает эту определённость. [Окно CN](work/MW-003/runs/05/erased.json) даёт одинаковый пустой источник в 58 случаях, после YRD возможны три номера Y. Числа относятся к префиксам до четырёх событий.
+[Восстановление MW-003 после публикации](work/MW-003/runs/05/README.md) на 402a07fd прошло из чистого клона GitHub, включая MW-001 и MW-002. Совпали клиентские JSON, матрица и размеры, повторены контроли Teodor. Сохранены два вида для проверки достаточности на всём классе предысторий с одним M1. [Окно XN](work/MW-003/runs/05/window.json) определяет допустимость немедленной D во всех 16 случаях, после YRD возможны три номера Y. Числа относятся к префиксам до четырёх событий.
 
 ## MW-003a · память относительно вопроса
 

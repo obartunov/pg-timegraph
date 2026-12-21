@@ -9,6 +9,7 @@
 | MW-003 · идентичность значения и память | [Опыт и результаты](work/MW-003/README.md) · [API](work/MW-003/API.md) | [До реализации](reviews/MW-003-pre.md) · [заключение по ядру](reviews/MW-003-verdict.md) |
 | MW-003a · минимальная память | [Исследование](work/MW-003a/README.md) · [API](work/MW-003a/API.md) | [До реализации](reviews/MW-003a-pre.md) · [заключение](reviews/MW-003a-verdict.md) |
 | RESEARCH-WORKBENCH-01 · общий Research API | [Checkpoint и журнал исправлений](work/RESEARCH-WORKBENCH-01/REPORT.md) · [запуск](work/RESEARCH-WORKBENCH-01/README.md) | OPEN · заключения Teodor по этому слою нет |
+| HSTORE-WALK-001-AUDIT-01 · предметный аудит | [Отчёт и статусы операций](work/HSTORE-WALK-001-AUDIT-01/REPORT.md) · [свидетельства вызовов](work/HSTORE-WALK-001-AUDIT-01/TimeGraph-HSTORE-WALK-001-evidence-summary.json) | OPEN · запрос контрпримеров сформулирован, verdict отсутствует |
 
 ## Как восстановить работу
 
@@ -21,6 +22,8 @@ bash tools/reproduce-accepted.sh
 bash tools/reproduce-mw003.sh
 bash tools/reproduce-mw003a.sh
 ```
+
+Аудит предметного контура находится в `work/HSTORE-WALK-001-AUDIT-01/REPORT.md`; компактные decisive responses и implementation references сохранены рядом. Он не меняет исходные движки и не содержит новых наблюдений PostgreSQL. HSTORE-WALK-001-R01 — только предложение следующего эксперимента и не начат.
 
 Для generalized Research Workbench перейдите в `work/RESEARCH-WORKBENCH-01`. Клиент использует исходные sibling-каталоги MW-001–003a; production копирует их в автономный `dist`. `.env` и credentials нужно создать локально по `.env.example`, они не публикуются.
 
